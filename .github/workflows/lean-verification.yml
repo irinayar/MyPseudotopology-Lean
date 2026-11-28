@@ -7,22 +7,84 @@ permissions:
   contents: read
 jobs:
   verify:
+    strategy:
+      fail-fast: false
+      matrix:
+        group: [twoprimes, pvg, pg]
     runs-on: ubuntu-latest
-    timeout-minutes: 45
+    timeout-minutes: 60
     steps:
       - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
       - name: Install pinned Lean toolchain
         run: |
           curl -fsSL https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh | sh -s -- -y --default-toolchain none
           echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
-      - name: Retrieve Mathlib cache and compile targets
+      - name: Retrieve Mathlib cache
         run: |
+          set -euo pipefail
           lean --version
           lake --version
+          test "$(cat lean-toolchain)" = leanprover/lean4:v4.35.0
           lake exe cache get
-          lake build LeanCheck.TwoPrimesDigits LeanCheck.TwoPrimesSharp LeanCheck.TwoPrimesEndpoint
-      - name: Axiom audit
+          test "$(git -C .lake/packages/mathlib rev-parse HEAD)" = 56a005855ea17e0b0958f73ec801ae140b0a1679
+      - name: Build and audit
+        env:
+          GROUP: ${{ matrix.group }}
         run: |
-          for f in $(find . -not -path './.lake/*' -name 'Axioms*.lean' | sort); do
-            case "$f" in *Axioms34.lean|*Axioms35.lean|*Axioms36.lean) lake env lean "$f" ;; esac
+          set -euo pipefail
+          mkdir -p verification
+          case "$GROUP" in
+            twoprimes)
+              targets=(TwoPrimesSmoothing TwoPrimesGolden TwoPrimesFreeHeight TwoPrimesHeightLimit TwoPrimesSUnit TwoPrimesLower TwoPrimesDigits TwoPrimesSharp TwoPrimesEndpoint)
+              audits=(TwoPrimesAxioms25 TwoPrimesAxioms29 TwoPrimesAxioms30 TwoPrimesAxioms31 TwoPrimesAxioms32 TwoPrimesAxioms33 TwoPrimesAxioms34 TwoPrimesAxioms35 TwoPrimesAxioms36)
+              ;;
+            pvg)
+              targets=()
+              audits=()
+              for f in LeanCheck/PVGThree*.lean; do
+                n="$(basename "$f" .lean)"
+                case "$n" in *Axioms) audits+=("$n");; *) targets+=("$n");; esac
+              done
+              ;;
+            pg)
+              targets=(PGFourDense PGFourAllGroups PGFourSection PGFourCoreflection PGFourStrict)
+              audits=(PGFourAxioms)
+              ;;
+            *) exit 1 ;;
+          esac
+          test "${#targets[@]}" -gt 0
+          test "${#audits[@]}" -gt 0
+          mods=()
+          for n in "${targets[@]}" "${audits[@]}"; do
+            test -f "LeanCheck/$n.lean"
+            mods+=("LeanCheck.$n")
           done
+          lake build "${mods[@]}" 2>&1 | tee verification/build.log
+          for n in "${audits[@]}"; do
+            grep -q '#print axioms' "LeanCheck/$n.lean"
+            lake env lean "LeanCheck/$n.lean" 2>&1 | tee "verification/$n.log"
+            grep -Eq 'depends on axioms:|does not depend on any axioms' "verification/$n.log"
+          done
+          python3 - <<'PY'
+          import re, pathlib
+          allowed = {"propext", "Classical.choice", "Quot.sound"}
+          for p in pathlib.Path("verification").glob("*Axioms*.log"):
+              log = p.read_text()
+              lines = [s for s in log.splitlines() if "depends on axioms:" in s or "does not depend on any axioms" in s]
+              assert lines, p
+              for line in lines:
+                  if "depends on axioms:" in line:
+                      m = re.search(r"depends on axioms:\s*\[(.*?)\]", line)
+                      assert m, line
+                      assert set(x.strip() for x in m[1].split(",") if x.strip()) <= allowed, line
+              assert "sorryAx" not in log
+              print(p.name, len(lines))
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: lean-verification-${{ matrix.group }}
+          path: verification/
+          if-no-files-found: ignore

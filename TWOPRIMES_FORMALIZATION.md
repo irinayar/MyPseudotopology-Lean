@@ -418,3 +418,13 @@ every late window `(Y, RY]` contains a digit change (`one_mark`, elementary). Fo
 either base at positions in `(Y, RY]` (`free_windows`); hence a generic real number in the sense of Baire
 is irrational and has arbitrarily late such windows (`generic_free_windows`). The case `R = 2` is not
 treated.
+
+## TwoPrimesEndpoint (axioms: TwoPrimesAxioms36)
+
+What happens at the ratio 2, for coprime bases. Every irrational has a mark in every late window
+`(Y, 2Y + C]` (`one_mark_sharp`, elementary). No irrational has arbitrarily late windows `(Y, 2Y]` with
+`a_k = a_{k+1} = 0` in both bases (`none_at_two`, elementary). With Furstenberg's theorem on closed
+sets invariant under `×p` and `×q` as the explicit hypothesis `FurstenbergTimes` (not proved here):
+the points `u/p^n`, `u q^m ≡ 1 mod p^n`, along `n log p ≈ m log q` are dense (`dense_inverse_points`),
+and for every `g → ∞` a generic real number has arbitrarily late free windows `(Y, 2Y - g Y]`
+(`generic_endpoint`), in particular free windows of every ratio below 2 (`generic_below_two`).

@@ -20,6 +20,7 @@ import LeanCheck.PGFourSection
 import LeanCheck.PGFourBohr
 import LeanCheck.PGFourStrict
 import LeanCheck.PGFourBalls
+import LeanCheck.PGFourDense
 
 #print axioms PG.Groupwise.nxt_spec
 #print axioms PG.Groupwise.nxt_mono
@@ -136,3 +137,9 @@ import LeanCheck.PGFourBalls
 #print axioms PG.Strict.strict_of_length
 #print axioms PG.Strict.strict_of_balls
 #print axioms PG.Strict.pretop_of_uniform
+#print axioms PG.Dense.strict_of_family
+#print axioms PG.Dense.escape_iff
+#print axioms PG.Dense.small_nbhd
+#print axioms PG.Dense.countable_limits
+#print axioms PG.Dense.strict_of_large
+#print axioms PG.Dense.strict_of_dense_int

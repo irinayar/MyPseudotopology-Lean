@@ -245,3 +245,15 @@ Ultrafilters `s 0, s 1, …` on a countably infinite abelian group whose vicinit
 |---|---|
 | `strict_of_balls` | If for some family of members of the generators no ball is a vicinity set, some vicinity set contains no open set about `0`. |
 | `pretop_of_uniform` | If one radius gives a vicinity set for every family, every ultrafilter in the closure of the null ultrafilters is null. |
+
+## `PGFourDense` (28 November 2026)
+
+Ultrafilters `s 0, s 1, …` on a countably infinite abelian group whose vicinity sets separate points.
+
+| Declaration | Statement |
+|---|---|
+| `escape_iff` | Some vicinity set `A` has `A - x` not vicinity for every `x` not `0` iff there are ultrafilters `P x` finer than the vicinity sets such that every filter sum has a member in no `x + P x`. |
+| `strict_of_large` | Let `Δ` be closed under `q + p`, with `E + E - E - E` a Bohr neighbourhood of `0` for `E` in its members. If a member of `Δ` is finer than the vicinity sets and the PG is not pretopological, there is such a set `A`. |
+| `strict_of_dense_int` | On `ℤ` this holds with the ultrafilters all of whose members have positive upper density along the intervals `[-n, n]`. |
+
+Not formalized: Følner's theorem for upper Banach density and for other groups.

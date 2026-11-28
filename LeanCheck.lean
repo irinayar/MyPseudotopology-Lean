@@ -708,6 +708,7 @@ import LeanCheck.PGFourSection
 import LeanCheck.PGFourBohr
 import LeanCheck.PGFourStrict
 import LeanCheck.PGFourBalls
+import LeanCheck.PGFourDense
 import LeanCheck.PGFourAxioms
 import LeanCheck.PVGTwoNoWitness
 import LeanCheck.PVGTwoNoWitnessAxioms

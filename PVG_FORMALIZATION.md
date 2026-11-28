@@ -805,3 +805,80 @@ No `sorry`, axioms `propext`, `Classical.choice`, `Quot.sound` only. No Kalton-R
 - `not_rig_of_covers` (`PVGThreeCover`): unbounded covering numbers at one width exclude rigidity.
 - `exists_threshold` (`PVGThreeThreshold`): one construction, rigid with bounded blocks (`rig_const`), not
   rigid with growing blocks (`not_rig_grow`); `dim_H A(delta) = 1` in both cases.
+
+
+## Positive-index constructions and level coverings (28 November 2026)
+
+This section documents new modules for Theorems 4.14 and 4.19–4.23 and two accompanying
+criterion comparisons in PVGthree. Existing theorem statements are retained in their
+original modules. All new construction sequence indices are zero based: formal `k`
+represents manuscript `k+1`. Construction row indices `i` are the manuscript's positive
+indices, with `r i = 4^i` and `Mx i = r i * (r i + 1)`.
+
+**Verified on 28 November 2026:** all 44 existing and new `PVGThree*` modules were built together successfully with Lean 4.35.0 and Mathlib commit `56a005855ea17e0b0958f73ec801ae140b0a1679`. All 21 new modules also passed individual checks with the project options. The final axiom driver produced 19 named checks, and the construction driver produced 11 checks; all reported only `propext`, `Classical.choice`, and `Quot.sound`. The L2 statements and main construction wrappers were printed with explicit arguments. This verifies the PVGThree aggregate; no whole-repository build is claimed.
+
+| Requested item | Principal declarations | Formal scope |
+|---|---|---|
+| L1: Theorem 4.19 | `Construction.theorem_4_19`, `Construction.canonicalChoices`, `Construction.growing_blocks_iff` | Every injective, exhaustive enumeration of retained positive-index pairs with nondecreasing `D`, and every height sequence satisfying `8*D k + 2^(k+1) + 15 ≤ m k` and `2*m k + 16 ≤ m(k+1)`. Dimension one, constant-modulus rigidity, and nonrigidity for the literal positive dyadic blocks. The value of the modulus at row one is unrestricted beyond being at least two. Canonical choices establish existence. |
+| L2: Theorem 4.14, second assertion | `not_finest_lqc_of_dominated`, `strict_lqc_refinement_of_dominated` | Under the domination and separated-exponent hypotheses, a locally quasi-convex serving topology is not coarser than `gamma_delta`; for increasing `L`, its join with `gamma_delta` is a strictly finer locally quasi-convex serving topology. Variable neighborhood filters use explicit topology arguments. |
+| L3: both comparisons | `one_class_hypotheses_of_window_avoidance`, `integer_dyadic_coeff_of_window_avoidance`, `Construction.not_window_avoidance_const` | Variable-width avoidance implies the one-class hypothesis and all signed dyadic coefficients. Every admissible constant-modulus construction defeats avoidance for every width sequence tending to infinity. |
+| L4: full-enumeration rate | `EnumerationRate.tendsto_positive_full_enumeration`, `Shadow.tendsto_D_div_index_sq` | `D_k/k^2 → 0` for every full nondecreasing pair enumeration, with positive manuscript indexing; the general theorem even allows arbitrary row heights `r_i`. The second declaration specializes it to the previously published shadow construction. |
+| L5: aggregate check | All `PVGThree*` modules; `PVGThreeNovemberAxioms` | The aggregate includes the existing modules and the new modules together. The axiom entry point also prints the L2 statements with explicit arguments. |
+| L6: Theorem 4.20 | `rig_of_levels` | The complete level-covering sufficiency criterion, including bounded positive nondecreasing width sequences. |
+| L7: Theorem 4.21 | `theorem_4_21`, `not_rig_of_level_covers` | The independent level-covering obstruction, using the existing `GoodC` relation at the width of each level. |
+| L8: Theorem 4.22 | `LevelExample.BlockLayout.theorem_4_22`, `LevelExample.exists_rigid_dim_one_without_fixed_classes` | Every admissible repeated-block layout and every admissible enumeration and height sequence for the shifted `D = n^2 - M_i + rho` construction. A concrete repeated-block layout and canonical choices also give a closed existential example. |
+| L9: Theorem 4.23(a),(b) | `squeeze_sufficient`, `squeeze_necessary` | Both distinct quantifier orders, with a single tail before all width sequences in (a), and a tail chosen after each width sequence in (b). Width sequences are positive, nondecreasing, and unbounded. |
+
+All declaration names in the table are under `PVG.Three` unless a longer namespace is shown.
+
+### Definitions and indexing
+
+`LevelCov good r c P` permits at most `2^(i-r)` sets at level `i`, for `r < i ≤ c`.
+The finite covering family can be restricted to `P` and partitioned among those slots;
+the hereditary serving relations preserve this operation. Thus its covering formulation
+is equivalent to using sets whose union is exactly `P`.
+
+Levels start at one. The auxiliary value `h 0` is unused in the covering condition;
+a positive nondecreasing manuscript sequence extends by taking `h 0 = 1`.
+`UnboundedWidths` includes the limit `Tendsto h atTop atTop` explicitly.
+
+`KServes L K` represents manuscript tail `K+1`: the exponent indices satisfy `K ≤ k`,
+and the size bound is `p ≤ (n+1)^2 + (K+1)`. Its forbidden equality is written as
+`(m+1)^2 + p + e ≠ (n+1)^2 + L k`, with `1 ≤ e`, `e ≤ h`, and `p+e ≤ (n+1)^2`.
+This is the integer window condition in the article, without truncating a possibly
+negative shifted place to a natural number. All positive square indices occur.
+
+The bridge from old serving to tail-one serving is `kGood_zero_of_fine`. It includes
+the required hypothesis that the finite set avoids its width window. The application
+from the older level criterion obtains this from the final window exclusion and
+monotonicity of the widths.
+
+For the repeated-block example, formal block `b` is manuscript block `b+1`.
+`BlockLayout` therefore records `2 ≤ size b ≤ b+2` and arbitrarily distant repetitions
+of each integer size at least two. `BlockLayout.ofInfinite` accepts the literal
+infinite-repetition formulation. `BlockLayout.standard` supplies a concrete layout.
+The construction rows remain positive, and the omitted residue is the zero-based
+position within its block.
+
+Exponent positivity is also proved: `Construction.L_two` and `LevelExample.L_two`
+give `2 ≤ L 0` for every admissible choice. Together with strict monotonicity they
+give positive exponents at every index. The closed existential for the shifted
+example lists the dimension, rigidity and class-separation conclusions; its
+defined witness also satisfies this separate positivity lemma.
+
+The `theorem_4_21` entry point derives the needed escape of the finite blocks
+from nonempty successive blocks and their separation. Its obstruction proof
+allows arbitrary natural width sequences, so it includes the article's positive
+nondecreasing width sequences as a special case.
+
+### Scope limits
+
+These additions do not formalize the Kalton–Roberts theorem; the earlier explicit
+hypothesis remains in the results that use it. The new rigidity and covering results
+above introduce no Kalton–Roberts assumption. The later exponent-two Theorem 4.24 and
+Corollary 4.25 are separate work and are not claimed by this section.
+
+The full freedom of enumeration and height choices is formalized for Theorems 4.19
+and 4.22. Theorem 4.15's full-enumeration rate is formalized here; any broader
+generalization of all of that theorem's other conclusions must be identified
+separately and is not implied merely by the rate theorem.

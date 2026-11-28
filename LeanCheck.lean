@@ -809,3 +809,25 @@ import LeanCheck.PVGThreeThresholdAxioms
 import LeanCheck.TwoPrimesDigits
 import LeanCheck.TwoPrimesSharp
 import LeanCheck.TwoPrimesEndpoint
+
+import LeanCheck.PVGThreeBlockLayout
+import LeanCheck.PVGThreeComparisons
+import LeanCheck.PVGThreeConstruction
+import LeanCheck.PVGThreeConstructionAxioms
+import LeanCheck.PVGThreeConstructionChoices
+import LeanCheck.PVGThreeConstructionComparisons
+import LeanCheck.PVGThreeEnumerationRate
+import LeanCheck.PVGThreeLevelBase
+import LeanCheck.PVGThreeLevelCover
+import LeanCheck.PVGThreeLevelCoverStatement
+import LeanCheck.PVGThreeLevelExample
+import LeanCheck.PVGThreeLevelExampleChoices
+import LeanCheck.PVGThreeLevelExampleClasses
+import LeanCheck.PVGThreeLevelExampleData
+import LeanCheck.PVGThreeLevelExampleRigidity
+import LeanCheck.PVGThreeLevelLayout
+import LeanCheck.PVGThreeLevels
+import LeanCheck.PVGThreeLqcStrict
+import LeanCheck.PVGThreeNovemberAxioms
+import LeanCheck.PVGThreeShadowRate
+import LeanCheck.PVGThreeSqueeze

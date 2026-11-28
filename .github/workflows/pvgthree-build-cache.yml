@@ -1,0 +1,58 @@
+name: PVGThree compiled cache
+on:
+  push:
+    branches: ['chatgpt/pvgthree-build-cache-*']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  pvg_cache:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Verify unchanged previously published mathematical sources
+        run: |
+          set -euo pipefail
+          git diff --exit-code 3a34ec5ffb735492dc0c47428c9759c16c8b16e0 -- LeanCheck LeanCheck.lean lean-toolchain lakefile.toml lake-manifest.json
+          test "$(cat lean-toolchain)" = leanprover/lean4:v4.35.0
+      - name: Install pinned Lean toolchain
+        run: |
+          curl -fsSL https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh | sh -s -- -y --default-toolchain none
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+      - name: Retrieve exact Mathlib cache
+        run: |
+          set -euo pipefail
+          lean --version
+          lake --version
+          lake exe cache get
+          test "$(git -C .lake/packages/mathlib rev-parse HEAD)" = 56a005855ea17e0b0958f73ec801ae140b0a1679
+      - name: Build existing PVGThree targets and print actual axioms
+        run: |
+          set -euo pipefail
+          mkdir -p pvg-cache/axiom_logs
+          targets=()
+          audits=()
+          for f in LeanCheck/PVGThree*.lean; do
+            n="$(basename "$f" .lean)"
+            targets+=("LeanCheck.$n")
+            case "$n" in *Axioms) audits+=("$n");; esac
+          done
+          test "${#targets[@]}" = 23
+          test "${#audits[@]}" -gt 0
+          lake build "${targets[@]}" 2>&1 | tee pvg-cache/build.log
+          for n in "${audits[@]}"; do
+            grep -q '#print axioms' "LeanCheck/$n.lean"
+            lake env lean "LeanCheck/$n.lean" 2>&1 | tee "pvg-cache/axiom_logs/$n.log"
+            grep -Eq 'depends on axioms:|does not depend on any axioms' "pvg-cache/axiom_logs/$n.log"
+          done
+          python3 scripts/pvgthree_cache_manifest.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: pvgthree-compiled-cache
+          path: pvg-cache/
+          if-no-files-found: error
+          retention-days: 14

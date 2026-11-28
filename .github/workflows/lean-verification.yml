@@ -1,0 +1,28 @@
+name: Lean verification
+on:
+  push:
+    branches: ['chatgpt/verification-access-20261128']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install pinned Lean toolchain
+        run: |
+          curl -fsSL https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh | sh -s -- -y --default-toolchain none
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+      - name: Retrieve Mathlib cache and compile targets
+        run: |
+          lean --version
+          lake --version
+          lake exe cache get
+          lake build LeanCheck.TwoPrimesDigits LeanCheck.TwoPrimesSharp LeanCheck.TwoPrimesEndpoint
+      - name: Axiom audit
+        run: |
+          for f in $(find . -not -path './.lake/*' -name 'Axioms*.lean' | sort); do
+            case "$f" in *Axioms34.lean|*Axioms35.lean|*Axioms36.lean) lake env lean "$f" ;; esac
+          done

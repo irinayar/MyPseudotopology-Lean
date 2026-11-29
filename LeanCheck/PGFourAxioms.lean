@@ -25,6 +25,7 @@ import LeanCheck.PGFourCoref
 import LeanCheck.PGFourMinimax
 import LeanCheck.PGFourTop
 import LeanCheck.PGFourWords
+import LeanCheck.PGFourBohrSub
 
 #print axioms PG.Groupwise.nxt_spec
 #print axioms PG.Groupwise.nxt_mono
@@ -170,3 +171,12 @@ import LeanCheck.PGFourWords
 #print axioms PG.WordsFour.not_ppoint_not_group
 #print axioms PG.WordsFour.exists_not_ppoint
 #print axioms PG.WordsFour.exists_three_filters
+#print axioms PG.BohrSub.bohr_group
+#print axioms PG.BohrSub.open_in_iff
+#print axioms PG.BohrSub.coarsest_iff
+#print axioms PG.BohrSub.opening_coarsest
+#print axioms PG.BohrSub.Jfg_adm
+#print axioms PG.BohrSub.fg_coarsest_iff
+#print axioms PG.BohrSub.torsion_iff_rank
+#print axioms PG.BohrSub.rat_coarsest
+#print axioms PG.BohrSub.rat_strict

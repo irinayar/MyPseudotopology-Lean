@@ -428,3 +428,21 @@ sets invariant under `×p` and `×q` as the explicit hypothesis `FurstenbergTime
 the points `u/p^n`, `u q^m ≡ 1 mod p^n`, along `n log p ≈ m log q` are dense (`dense_inverse_points`),
 and for every `g → ∞` a generic real number has arbitrarily late free windows `(Y, 2Y - g Y]`
 (`generic_endpoint`), in particular free windows of every ratio below 2 (`generic_below_two`).
+
+## TwoPrimesMarks (axioms: TwoPrimesAxioms37)
+
+Several pairwise coprime bases above the ratio `s/(s-1)`, assuming the subspace theorem of
+H. P. Schlickewei, Arch. Math. 29 (1977), 267-270, in the case used, as the explicit hypothesis
+`SubspaceThm` (not proved here; at least two variables, a non-singular rational matrix, the
+coordinates at the primes of the bases). For irrational `ξ`, every `R > s/(s-1)`, every `K` and all
+large `Y` the bases together have more than `K` digit changes, and more than `K` non-zero digits,
+with position in `(Y, RY]` (`many_digits`). For every real `ξ` and `1 < β < (s-1)R/s`: at most `K`
+digit changes (non-zero digits) in one late window put `ξ` within `P exp(-βY)` of `G⁻¹ℤ` (of `ℤ`),
+`G = ∏(p_i - 1)`, `P = max p_i`, uniformly in `ξ` (`uniform_digits`). No effective threshold.
+
+## TwoPrimesThreeBases (axioms: TwoPrimesAxioms38)
+
+Three pairwise coprime bases at the ratio `3/2`, elementary, no hypothesis beyond the stated ones.
+For `Y ≥ 2 log p_i` there is `ξ` with an empty window `(Y, 3Y/2]` and truncations not all equal
+exactly when a certain non-zero integer vector `M` satisfies `∑ M_k P_k = 0` and explicit bounds
+(`small_relation_iff`), and then `M_k = (β_i - β_j) P_i P_j` (`relation_of_empty`).

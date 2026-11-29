@@ -809,6 +809,8 @@ import LeanCheck.PVGThreeThresholdAxioms
 import LeanCheck.TwoPrimesDigits
 import LeanCheck.TwoPrimesSharp
 import LeanCheck.TwoPrimesEndpoint
+import LeanCheck.TwoPrimesMarks
+import LeanCheck.TwoPrimesThreeBases
 
 import LeanCheck.PVGThreeBlockLayout
 import LeanCheck.PVGThreeComparisons

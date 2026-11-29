@@ -1,0 +1,19 @@
+D10000 (s,t)=(17,22) a_p=7 a_q=4 g_p=2^49 window=4.0633 windowAtDmin=4.2426 regular radii in [8193,10000]=1808
+   E_Y[g_p] <= 5.678548e-8; band bound at D: 3.054569e-7; on the interval: 3.869425e-7
+   Q=3^16 dim=2 digits 21..22: L_Q <= 7.417044e-10; with band: 3.061986e-7; interval: 3.876842e-7
+   Q=3^60 dim=12 digits 11..22: L_Q <= 4.530071e-5; with band: 4.560616e-5; interval: 4.568765e-5
+D1000000 (s,t)=(25,32) a_p=10 a_q=6 g_p=2^100 window=3.7911 windowAtDmin=4.1682 regular radii in [524289,1000000]=475711
+   E_Y[g_p] <= 8.796706e-13; band bound at D: 1.665272e-11; on the interval: 4.805895e-11
+   Q=3^36 dim=3 digits 30..32: L_Q <= 3.175074e-13; with band: 1.697023e-11; interval: 4.837646e-11
+   Q=3^200 dim=20 digits 13..32: L_Q <= 1.774547e-2; with band: 1.774547e-2; interval: 1.774547e-2
+D100000000 (s,t)=(33,42) a_p=13 a_q=8 g_p=2^169 window=3.6577 windowAtDmin=4.1296 regular radii in [33554433,100000000]=66445566
+   E_Y[g_p] <= 2.232981e-17; band bound at D: 1.307113e-15; on the interval: 9.680571e-15
+   Q=3^64 dim=4 digits 39..42: L_Q <= 1.841328e-16; with band: 1.491246e-15; interval: 9.864703e-15
+   Q=3^300 dim=14 digits 29..42: L_Q <= 1.692750e-3; with band: 1.692750e-3; interval: 1.692750e-3
+   Q=3^350 dim=24 digits 19..42: L_Q <= 4.391810e-3; with band: 4.391810e-3; interval: 4.391810e-3
+total regular radii in the three intervals: 66923085
+D=10^12 (s,t)=(64,81) window=5.9928: lower digits 99; E0=1334191624e-9 ; top-digit lattice dim 100, first j with E(j)<=E0: 409322015
+   weighted excess <= 1308942199e-9 (floor); C <= 3078589599e-9 (floor); without top digit C <= 3112255498e-9
+resonances D=10000 (s,t)=(17,22): B_Y(top)*(1-E_u) >= 4.652322e55; E_u=2.636580e-6; R=50: 68 frequencies, p-and-kernel factor >= 1 - 6.591451e-3; q-factor mass <= 10^-145.05
+resonances D=1000000 (s,t)=(25,32): B_Y(top)*(1-E_u) >= 2.001404e125; E_u=1.595488e-28; R=1000: 1334 frequencies, p-and-kernel factor >= 1 - 1.595488e-22; q-factor mass <= 10^-316.58
+resonances D=100000000 (s,t)=(33,42): B_Y(top)*(1-E_u) >= 5.941779e222; E_u=2.609897e-63; R=1000: 1334 frequencies, p-and-kernel factor >= 1 - 2.609897e-57; q-factor mass <= 10^-557.45

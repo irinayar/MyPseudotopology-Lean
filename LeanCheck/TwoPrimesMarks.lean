@@ -14,8 +14,8 @@ Let `p_1, ..., p_s` be pairwise coprime bases, `s ≥ 2`.
   how late is late enough depends only on the bases, `R`, `K`, `β`.
 
 Both use `SubspaceThm S`, the following special case of the subspace theorem of H. P. Schlickewei
-(Arch. Math. 29 (1977), 267-270), as a **hypothesis**; it is not proved here.  For a non-singular
-rational matrix `A` of size at least `2` and `ε > 0` the non-zero integer vectors `x` with
+(Arch. Math. 29 (1977), 267-270), as a **hypothesis**; it is not proved here.  For a set `S` of
+primes, a non-singular rational matrix `A` of size at least `2` and `ε > 0` the non-zero integer vectors `x` with
 `∏_u |(A x)_u| * ∏_{r ∈ S} ∏_v |x_v|_r ≤ ‖x‖ ^ (-ε)` (maximum norm) satisfy one of finitely many
 non-trivial rational linear relations.
 
@@ -30,8 +30,10 @@ open scoped Topology
 
 /-! ## The cited theorem -/
 
-/-- The case of the subspace theorem of Schlickewei used here (a hypothesis). -/
+/-- The case of the subspace theorem of Schlickewei used here (a hypothesis), for a set `S` of
+primes. -/
 def SubspaceThm (S : Finset ℕ) : Prop :=
+  (∀ r ∈ S, r.Prime) →
   ∀ (ι : Type) [Fintype ι] [DecidableEq ι], 2 ≤ Fintype.card ι →
     ∀ (A : Matrix ι ι ℚ), A.det ≠ 0 → ∀ ε : ℝ, 0 < ε →
     ∃ T : Finset (ι → ℚ), (∀ c ∈ T, c ≠ 0) ∧
@@ -586,7 +588,7 @@ theorem core {s : ℕ} (p : Fin s → ℕ) (hs : 2 ≤ s) (hp : ∀ i, 2 ≤ p i
   have hε : 0 < ε := div_pos hδ hR0
   have hcard2 : 2 ≤ Fintype.card (Fin s ⊕ {t // t ∈ B}) := by
     rw [Fintype.card_sum, Fintype.card_fin]; omega
-  obtain ⟨T0, hT0, hsubsp⟩ := hE (Fin s ⊕ {t // t ∈ B}) hcard2 Am hdet ε hε
+  obtain ⟨T0, hT0, hsubsp⟩ := hE hS (Fin s ⊕ {t // t ∈ B}) hcard2 Am hdet ε hε
   -- constants
   set P : ℝ := ∑ i, (p i : ℝ) with hPdef
   have hpP : ∀ i, (p i : ℝ) ≤ P := fun i =>

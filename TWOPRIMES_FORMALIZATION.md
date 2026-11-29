@@ -433,7 +433,7 @@ and for every `g → ∞` a generic real number has arbitrarily late free window
 
 Several pairwise coprime bases above the ratio `s/(s-1)`, assuming the subspace theorem of
 H. P. Schlickewei, Arch. Math. 29 (1977), 267-270, in the case used, as the explicit hypothesis
-`SubspaceThm` (not proved here; at least two variables, a non-singular rational matrix, the
+`SubspaceThm` (not proved here; a set of primes, at least two variables, a non-singular rational matrix, the
 coordinates at the primes of the bases). For irrational `ξ`, every `R > s/(s-1)`, every `K` and all
 large `Y` the bases together have more than `K` digit changes, and more than `K` non-zero digits,
 with position in `(Y, RY]` (`many_digits`). For every real `ξ` and `1 < β < (s-1)R/s`: at most `K`

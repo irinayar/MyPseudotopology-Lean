@@ -544,6 +544,29 @@ import LeanCheck.ThreePrimesHeightM11Axioms
 import LeanCheck.ThreePrimesNrFamilyM12Axioms
 import LeanCheck.ThreePrimesDensityM13
 import LeanCheck.ThreePrimesDensityM13Axioms
+import LeanCheck.ThreePrimesRaysM17
+import LeanCheck.ThreePrimesRaysM17Axioms
+import LeanCheck.ThreePrimesCountsM18
+import LeanCheck.ThreePrimesLinesM19
+import LeanCheck.ThreePrimesIndepM20
+import LeanCheck.ThreePrimesIndepM20Axioms
+import LeanCheck.ThreePrimesRelationM21
+import LeanCheck.ThreePrimesRelationM21Axioms
+import LeanCheck.ThreePrimesKernelsM22
+import LeanCheck.ThreePrimesShiftsM23
+import LeanCheck.ThreePrimesSupportM24
+import LeanCheck.ThreePrimesSupportM24Axioms
+import LeanCheck.ThreePrimesWindowsM25
+import LeanCheck.ThreePrimesWindowsM25Axioms
+import LeanCheck.ThreePrimesLossM26
+import LeanCheck.ThreePrimesStepM27
+import LeanCheck.ThreePrimesStepM27Axioms
+import LeanCheck.ThreePrimesMainM28
+import LeanCheck.ThreePrimesMainM28Axioms
+import LeanCheck.ThreePrimesEffLocalM29
+import LeanCheck.ThreePrimesEffWindowM30
+import LeanCheck.ThreePrimesEffMainM31
+import LeanCheck.ThreePrimesEffMainM31Axioms
 
 import LeanCheck.PGNullFilters
 

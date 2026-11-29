@@ -69,3 +69,25 @@ The exact counting bound (Theorem 3.2 of ThreePrimes_v10 (the module docstring o
 
 ## Differences from the prose and what is not formalized
 The article states the theorems for `m = ⌈2/δ⌉`, `h = ⌈log₂ m⌉`, `0 < δ ≤ 1/2`; the modules assume only `m δ ≥ 2`, `m ≤ 2^h` (and `h ≥ 1` in `ThreePrimesUpper`). The retained coordinates are cut off per prime at `⌊√((L+h)/log₂ p)⌋` (respectively `⌊√((Δ+M+h)/log₂ p)⌋` with `n > a_p`) instead of `p^{n²} ≤ N m` (resp. `≤ D 2^M m`); the error is bounded through `δ/2 < δ`, as in `TVGPlus.explicit_upper`. `discQ_nonneg` proves `Q ≥ 0` (the prose has `Q > 0`). Not formalized: the numerical checks, the comparison tables and the asymptotic expansion of the leading constant. The correspondence between these statements and the article needs mathematical review.
+
+## Diagonal density for three pairwise coprime bases, and a bound for the integer (`ThreePrimesRaysM17` to `ThreePrimesEffMainM31`)
+
+Sections 6 and 7 of the article ThreePrimes. Numbers in the module comments are those of that article. The prefix `ThreePrimes` is omitted in the table.
+
+| Module | Contents |
+|---|---|
+| `RaysM17` | the one-ray bound for three-term exponential sums and the three-ray obstruction |
+| `CountsM18`, `LinesM19`, `IndepM20` | counting small triples: rays, affine lines, dyadic blocks, and the case without an integer relation |
+| `RelationM21` | the case of an exact integer relation |
+| `KernelsM22`, `ShiftsM23`, `SupportM24`, `WindowsM25` | windows, kernels, normalized convolution and the finite support theorem |
+| `LossM26`, `StepM27` | the bound for the loss, factor by factor |
+| `MainM28` | `diagonal_density` |
+| `EffLocalM29`, `EffWindowM30`, `EffMainM31` | `effective_density`: the choice of scale and the bound |
+
+**`diagonal_density`.** For integers `2 ≤ p₀ < p₁ < p₂`, pairwise coprime, all integer shifts `b_i` and every `ε > 0` there is an integer `k` such that every `(k − b_i)/p_i^(n²)` is within `ε` of an integer, **assuming** `TwoLogForms` and `TwoTermSeparation` (two consequences of Matveev's theorem) and `NotQuadratic (√(log p₀) / √(log p₁))` (a consequence of the Gelfond–Schneider theorem).
+
+**`effective_density`.** Assuming `TwoLogForms`, `TwoTermSeparation` and `QuadForms` (a consequence of Fel'dman's theorem), there are a real `C` and a natural `κ`, depending on the bases and `ε`, such that for all shifts such a `k` exists with `|k − b₀| ≤ exp (C · log (2 + |b₁ − b₀| + |b₂ − b₀|) ^ κ)`.
+
+**Not formalized.** The classical theorems and the derivation of the hypotheses from them; the statement that `C` and `κ` are effectively computable; any value of `C` or `κ`. Several intermediate statements differ from the written ones in form or constants.
+
+**Checks.** No `sorry`; the axiom-check files report `propext`, `Classical.choice`, `Quot.sound` only. Typechecked with Lean 4.35.0 and the pinned Mathlib, file by file in dependency order (not a full `lake build`).

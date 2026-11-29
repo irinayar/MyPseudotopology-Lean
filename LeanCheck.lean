@@ -567,6 +567,14 @@ import LeanCheck.ThreePrimesEffLocalM29
 import LeanCheck.ThreePrimesEffWindowM30
 import LeanCheck.ThreePrimesEffMainM31
 import LeanCheck.ThreePrimesEffMainM31Axioms
+import LeanCheck.ThreePrimesNrCritM32
+import LeanCheck.ThreePrimesNrCritM32Axioms
+import LeanCheck.ThreePrimesSecondM33
+import LeanCheck.ThreePrimesSecondM33Axioms
+import LeanCheck.ThreePrimesThirdPrimeM35
+import LeanCheck.ThreePrimesThirdPrimeM35Axioms
+import LeanCheck.ThreePrimesQuadFormsM36
+import LeanCheck.ThreePrimesQuadFormsM36Axioms
 
 import LeanCheck.PGNullFilters
 

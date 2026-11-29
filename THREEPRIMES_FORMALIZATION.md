@@ -91,3 +91,18 @@ Sections 6 and 7 of the article ThreePrimes. Numbers in the module comments are 
 **Not formalized.** The classical theorems and the derivation of the hypotheses from them; the statement that `C` and `κ` are effectively computable; any value of `C` or `κ`. Several intermediate statements differ from the written ones in form or constants.
 
 **Checks.** No `sorry`; the axiom-check files report `propext`, `Classical.choice`, `Quot.sound` only. Typechecked with Lean 4.35.0 and the pinned Mathlib, file by file in dependency order (not a full `lake build`).
+
+## A further modulus and the second ball vector (`ThreePrimesNrCritM32`, `SecondM33`, `ThirdPrimeM35`, `QuadFormsM36`)
+
+Article ThreePrimes. There is no module numbered 34. Each module has an axiom-check file `…Axioms`.
+
+| Module | Declarations | Statement and hypotheses |
+|---|---|---|
+| `ThreePrimesNrCritM32` | `nrcrit_prop`, `nrcrit_cor` (and the lattice forms `lattice_crit`, `lattice_cor`) | The sufficient condition for a ball element not divisible by `r`. The proposition assumes `c+1` independent lattice vectors of norm at most `lam < 2/((c+1)r)`. The corollary has no restriction on the size of `(c+1)r` and assumes the product bound of Minkowski's second theorem for independent vectors. |
+| `ThreePrimesSecondM33` | `second_bound`, `second_criterion`, `second_condition`, `second_compare`, `least_not_dvd` | In lattice coordinates, assuming Minkowski's second theorem: `T mu > m^c` gives a lattice vector of norm below `1` which is not a multiple of the first; this covers the condition `T mu (1-mu/2)^c > m^c`. The bound `T ≤ m^c/mu` and its comparison, and the criterion for the least element not divisible by `r`. |
+| `ThreePrimesThirdPrimeM35` | `avoidance`, `three_bases_avoidance`, `pair_bound` | Diagonal density gives ball elements not divisible by a coprime `r`. For three pairwise coprime bases, under the hypotheses of `diagonal_density`, resp. of `effective_density`: avoidance, and for two of the bases a bound `x ≤ 1 + exp (C (log 4)^κ)` for such an element. |
+| `ThreePrimesQuadFormsM36` | `quadForms_of_feldman` | Derives `QuadForms` from `TwoLogForms` and `FeldmanTwo`, a two-term lower bound with a quadratic algebraic coefficient (the case of Fel'dman's theorem used; not proved). |
+
+**Not formalized.** Minkowski's second theorem; that the first ball vector is primitive in the lattice, the existence of the first independent ball element, and the passage from ball elements to complete vectors (`SecondM33`); the projection argument with Minkowski's first theorem beyond the core in `ThreePrimesSecondM7`; computability of constants; the classical theorems of transcendence theory.
+
+**Checks.** No `sorry`; the axiom reports contain at most `propext`, `Classical.choice`, `Quot.sound`. Typechecked with Lean 4.35.0 and the pinned Mathlib, file by file in dependency order (not a full `lake build`).

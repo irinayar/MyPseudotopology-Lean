@@ -740,6 +740,10 @@ import LeanCheck.PGFourBohr
 import LeanCheck.PGFourStrict
 import LeanCheck.PGFourBalls
 import LeanCheck.PGFourDense
+import LeanCheck.PGFourCoref
+import LeanCheck.PGFourMinimax
+import LeanCheck.PGFourTop
+import LeanCheck.PGFourWords
 import LeanCheck.PGFourAxioms
 import LeanCheck.PVGTwoNoWitness
 import LeanCheck.PVGTwoNoWitnessAxioms

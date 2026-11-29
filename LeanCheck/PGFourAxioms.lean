@@ -21,6 +21,10 @@ import LeanCheck.PGFourBohr
 import LeanCheck.PGFourStrict
 import LeanCheck.PGFourBalls
 import LeanCheck.PGFourDense
+import LeanCheck.PGFourCoref
+import LeanCheck.PGFourMinimax
+import LeanCheck.PGFourTop
+import LeanCheck.PGFourWords
 
 #print axioms PG.Groupwise.nxt_spec
 #print axioms PG.Groupwise.nxt_mono
@@ -143,3 +147,26 @@ import LeanCheck.PGFourDense
 #print axioms PG.Dense.countable_limits
 #print axioms PG.Dense.strict_of_large
 #print axioms PG.Dense.strict_of_dense_int
+#print axioms PG.CorefFour.hasCoref_iff
+#print axioms PG.CorefFour.kmem_meet
+#print axioms PG.CorefFour.coarsest_of_minimal
+#print axioms PG.CorefFour.no_minimal_of_no_coreflection
+#print axioms PG.CorefFour.kmem_pair
+#print axioms PG.CorefFour.every_infinite_group_no_coreflection
+#print axioms PG.CorefFour.nocoref_generated
+#print axioms PG.MinimaxFour.artinian_of_socle
+#print axioms PG.MinimaxFour.artinian_of_torsion
+#print axioms PG.MinimaxFour.exists_indep_quotient
+#print axioms PG.MinimaxFour.nonminimax_no_coreflection
+#print axioms PG.TopFour.reindex
+#print axioms PG.TopFour.ppoint_map_iff
+#print axioms PG.TopFour.genFam_neg
+#print axioms PG.TopFour.distinct_tops
+#print axioms PG.WordsFour.unique_limits
+#print axioms PG.WordsFour.coreflection_discrete
+#print axioms PG.WordsFour.strict
+#print axioms PG.WordsFour.private_set
+#print axioms PG.WordsFour.ppoint_group
+#print axioms PG.WordsFour.not_ppoint_not_group
+#print axioms PG.WordsFour.exists_not_ppoint
+#print axioms PG.WordsFour.exists_three_filters

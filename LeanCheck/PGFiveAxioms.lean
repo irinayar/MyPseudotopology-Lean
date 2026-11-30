@@ -1,4 +1,5 @@
 import LeanCheck.PGFiveBelow
+import LeanCheck.PGFiveTall
 
 /-! Axioms used by the PGfive modules. -/
 
@@ -33,3 +34,15 @@ import LeanCheck.PGFiveBelow
 #print axioms PG.BelowFive.hasCoref_fg
 #print axioms PG.BelowFive.lam_sig
 #print axioms PG.BelowFive.hasCoref_generated
+#print axioms PG.TallFive.vicinity_eq_iff_tall
+#print axioms PG.TallFive.open_iff
+#print axioms PG.TallFive.receives_iff
+#print axioms PG.TallFive.pretop_iff
+#print axioms PG.TallFive.discrete_of_countable_lc
+#print axioms PG.TallFive.no_compact_nhds
+#print axioms PG.TallFive.compact_admissible
+#print axioms PG.TallFive.compact_tall
+#print axioms PG.TallFive.compact_not_pretop
+#print axioms PG.TallFive.closed_half
+#print axioms PG.TallFive.sm_add
+#print axioms PG.TallFive.compact_discrete

@@ -8,11 +8,11 @@ import LeanCheck.PGFourPretop
 Scope. `PGfour.tex`, Proposition 5.17(b) and Remark 5.18.
 
 * `balls_gens`, `mixed_base` : Proposition 5.17(b): the sets `Γ(V₁, V₂, …)` with absolutely convex `Vₙ` and the balls
-  of radius `2ⁿ` form a base of neighbourhoods of `0` of the finest group topology below `ξ`. That this is the mixed
+  of radius `2ⁿ` form a base of neighbourhoods of `0` of the finest group topology above `ξ`. That this is the mixed
   topology of Wiweger when the closed unit ball is closed is quoted;
 * `weakstar` : Remark 5.18: on the dual of an infinite-dimensional separable Banach space, with the weak* topology
   and the bounded sets, some vicinity set of `0` contains no set which contains `0` and is open for the modification;
-  `weakstar_not_nbhd` : so it is a neighbourhood of `0` in no group topology below `ξ`.
+  `weakstar_not_nbhd` : so it is a neighbourhood of `0` in no group topology above `ξ`.
 
 A Lean proof verifies its formal statement under its hypotheses; the correspondence with the article requires
 mathematical review.
@@ -241,7 +241,7 @@ theorem weakstar [TopologicalSpace.SeparableSpace X] (hdim : ¬ FiniteDimensiona
   by_contra h
   exact hno ⟨S, hS, h⟩
 
-/-- So the set `S` of Remark 5.18 is a neighbourhood of `0` in no group topology below `ξ`. -/
+/-- So the set `S` of Remark 5.18 is a neighbourhood of `0` in no group topology above `ξ`. -/
 theorem weakstar_not_nbhd (X : Type*) [NormedAddCommGroup X] [NormedSpace ℝ X] [TopologicalSpace.SeparableSpace X]
     (hdim : ¬ FiniteDimensional ℝ X) :
     ∃ S ∈ @Vxi (StrongDual ℝ X) (wstar X) (bdd (StrongDual ℝ X)) 0,

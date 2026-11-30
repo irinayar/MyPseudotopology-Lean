@@ -748,6 +748,7 @@ import LeanCheck.PGFourBohrSub
 import LeanCheck.PGFourUncount
 import LeanCheck.PGFourSmall
 import LeanCheck.PGFourNormed
+import LeanCheck.PGFiveBelow
 import LeanCheck.PGFourAxioms
 import LeanCheck.PVGTwoNoWitness
 import LeanCheck.PVGTwoNoWitnessAxioms

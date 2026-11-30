@@ -108,3 +108,13 @@ automorphism induced by a permutation `p` as in the article.
 | `three_filters`, `exists_cycle` | For the cycle of three points, some vicinity of `0` contains no open set about `0`, and some open set about `0` is no neighbourhood for the finest receiving group topology. |
 
 The chains of adherences of the following theorem of the article are not formalized.
+
+## `PGFiveRankTwo` (30 November 2026)
+
+`M` is the image of `ℤ²` under the automorphism of `bℤ²` induced by `t ↦ (t₀ + N t₀ + 2 N t₁, t₁ + N t₁)`.
+
+| Declaration | Statement |
+|---|---|
+| `dense_data` | `ℤ²` and `M` are dense, `M` is countable, and they meet only in `0`. |
+| `D_line`, `mem_D_even` | The adherence of the first coordinate line is the set of points with even second coordinate, and the adherence of that set contains `(0, ±1)`. |
+| `three_filters` | The three filters at `0` of the PG of `M` are different. |

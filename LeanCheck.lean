@@ -745,6 +745,9 @@ import LeanCheck.PGFourMinimax
 import LeanCheck.PGFourTop
 import LeanCheck.PGFourWords
 import LeanCheck.PGFourBohrSub
+import LeanCheck.PGFourUncount
+import LeanCheck.PGFourSmall
+import LeanCheck.PGFourNormed
 import LeanCheck.PGFourAxioms
 import LeanCheck.PVGTwoNoWitness
 import LeanCheck.PVGTwoNoWitnessAxioms

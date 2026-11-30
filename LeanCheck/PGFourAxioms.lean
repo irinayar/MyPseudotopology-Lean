@@ -26,6 +26,9 @@ import LeanCheck.PGFourMinimax
 import LeanCheck.PGFourTop
 import LeanCheck.PGFourWords
 import LeanCheck.PGFourBohrSub
+import LeanCheck.PGFourUncount
+import LeanCheck.PGFourSmall
+import LeanCheck.PGFourNormed
 
 #print axioms PG.Groupwise.nxt_spec
 #print axioms PG.Groupwise.nxt_mono
@@ -180,3 +183,46 @@ import LeanCheck.PGFourBohrSub
 #print axioms PG.BohrSub.torsion_iff_rank
 #print axioms PG.BohrSub.rat_coarsest
 #print axioms PG.BohrSub.rat_strict
+#print axioms PG.UncountFour.sig_map
+#print axioms PG.UncountFour.vic_iff
+#print axioms PG.UncountFour.open_iff
+#print axioms PG.UncountFour.extend
+#print axioms PG.UncountFour.ppoint_group_all
+#print axioms PG.UncountFour.three_of_data
+#print axioms PG.UncountFour.three_of
+#print axioms PG.UncountFour.many_free
+#print axioms PG.UncountFour.many_not_ppoint
+#print axioms PG.UncountFour.continuum_many
+#print axioms PG.SmallFour.not_nhds_of_escape
+#print axioms PG.SmallFour.strict_of_large'
+#print axioms PG.SmallFour.no_seq
+#print axioms PG.SmallFour.no_countable_base
+#print axioms PG.SmallFour.strict_of_seq
+#print axioms PG.SmallFour.length_example
+#print axioms PG.SmallFour.not_countably_generated
+#print axioms PG.SmallFour.not_countably_tight
+#print axioms PG.SmallFour.nocore_countably_generated
+#print axioms PG.SmallFour.nocore_countable_base
+#print axioms PG.SmallFour.allgroups_countably_generated
+#print axioms PG.SmallFour.allgroups_countable_base
+#print axioms PG.SmallFour.nocore_no_minimal
+#print axioms PG.SmallFour.bot_group
+#print axioms PG.SmallFour.bot_inK
+#print axioms PG.SmallFour.eq_bot_of_zero
+#print axioms PG.SmallFour.discrete_of_finite_subgroups
+#print axioms PG.SmallFour.rational_usual
+#print axioms PG.SmallFour.mem_zmultiples_of_order
+#print axioms PG.SmallFour.prufer_proper_finite
+#print axioms PG.SmallFour.bohr_induced
+#print axioms PG.NormedFour.balls_gens
+#print axioms PG.NormedFour.balls_bdd
+#print axioms PG.NormedFour.balls_cofinal
+#print axioms PG.NormedFour.mixed_base
+#print axioms PG.NormedFour.wstar_group
+#print axioms PG.NormedFour.wstar_t2
+#print axioms PG.NormedFour.wstar_smul
+#print axioms PG.NormedFour.norm_le_wstar
+#print axioms PG.NormedFour.wstar_tight
+#print axioms PG.NormedFour.wstar_ne_norm
+#print axioms PG.NormedFour.weakstar
+#print axioms PG.NormedFour.weakstar_not_nbhd

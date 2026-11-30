@@ -60,3 +60,12 @@ The PG of a countably infinite subgroup `M` of any compact Hausdorff group `C`, 
 |---|---|
 | `second_strict_nonopen` | If `H` is not open, some vicinity set of `0` contains no set which contains `0` and is open for the modification. |
 | `first_strict_kernel` | If `H` contains the image of a point `x ≠ 0`, some open set of the modification is no neighbourhood of `0` for the topology induced from `C ⧸ H`. |
+
+## `PGFiveReflect` (30 November 2026)
+
+| Declaration | Statement |
+|---|---|
+| `exists_quotient` | For countably many points and closed sets of a compact Hausdorff abelian group there is a metrizable quotient in which no point enters the image of a closed set that did not contain it. |
+| `second_strict_firstCountable` | For a countably infinite `M` and countable `G`: if the topological modification has a countable base at `0`, some vicinity set contains no open set about `0`. |
+
+This module is slow to check (several minutes).

@@ -753,6 +753,7 @@ import LeanCheck.PGFiveTall
 import LeanCheck.PGFiveQuot
 import LeanCheck.PGFiveStrict
 import LeanCheck.PGFiveNonMetric
+import LeanCheck.PGFiveReflect
 import LeanCheck.PGFourAxioms
 import LeanCheck.PVGTwoNoWitness
 import LeanCheck.PVGTwoNoWitnessAxioms

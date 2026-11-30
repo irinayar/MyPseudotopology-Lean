@@ -886,3 +886,5 @@ import LeanCheck.ThreePrimesCharactersM40
 import LeanCheck.ThreePrimesCharactersM40Axioms
 import LeanCheck.ThreePrimesEnergyM41
 import LeanCheck.ThreePrimesEnergyM41Axioms
+import LeanCheck.PVGThreeDensity
+import LeanCheck.PVGThreeDensityAxioms

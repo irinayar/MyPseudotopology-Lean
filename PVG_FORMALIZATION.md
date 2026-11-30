@@ -882,3 +882,21 @@ The full freedom of enumeration and height choices is formalized for Theorems 4.
 and 4.22. Theorem 4.15's full-enumeration rate is formalized here; any broader
 generalization of all of that theorem's other conclusions must be identified
 separately and is not implied merely by the rate theorem.
+
+## Rigidity from a count of the distances to the next square (`PVGThreeDensity`, 29 November 2026)
+
+Theorem 4.24 and Corollary 4.25 of PVGthree. Sequences are indexed from `0`. The growth assumption
+`L_k ≥ c k^α` with `α > 4` is written as `(k+1)^(4s+1) ≤ C L_k^s` with integers `s ≥ 1` and `C`;
+the two forms are equivalent.
+
+* `finite_incidence`: a counting lemma that replaces the diagonal subsequence of the first hand proof.
+* `rig_of_density`: Theorem 4.24.
+* `rig_iff_of_square_gap`: Corollary 4.25, with both equivalences.
+* `rig_exL`: the sequence of the example after Corollary 4.25 is rigid, so the assumptions can hold
+  together. The assertions of that example that Theorems 4.10 and 4.12 do not apply are not formalized.
+
+Not formalized: the sharpness paragraph "The bound is the right one" after Theorem 4.24.
+
+No `sorry`; the theorems depend only on `propext`, `Classical.choice` and `Quot.sound`
+(`PVGThreeDensityAxioms`). Built with Lean 4.35.0; the module and its imports were built, not the whole
+repository.

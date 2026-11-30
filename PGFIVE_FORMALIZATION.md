@@ -69,3 +69,15 @@ The PG of a countably infinite subgroup `M` of any compact Hausdorff group `C`, 
 | `second_strict_firstCountable` | For a countably infinite `M` and countable `G`: if the topological modification has a countable base at `0`, some vicinity set contains no open set about `0`. |
 
 This module is slow to check (several minutes).
+
+## `PGFiveBohr` (30 November 2026)
+
+`G` countably infinite, `C` compact Hausdorff with a dense homomorphic image of `G`, `M` a countable subgroup of `C`
+with `c g ∈ M` only for `g = 0`.
+
+| Declaration | Statement |
+|---|---|
+| `noSeq_of_characters`, `noSeq_bohr` | If every character of `G` factors through `C` (in particular in the Bohr compactification), no sequence of distinct points of `G` converges in `C`. The proof uses Haar measure on the dual group. |
+| `exists_closed_discrete` | Under that conclusion, every infinite set contains an infinite set all of whose subsets are closed for the topological modification. |
+| `compact_finite`, `eventually_const` | Compact sets of the modification are finite and its convergent sequences are eventually constant. |
+| `not_countably_generated_nhds`, `not_countably_generated_vicinity` | Neither the neighbourhood filter of `0` in the modification nor the vicinity filter has a countable base. |

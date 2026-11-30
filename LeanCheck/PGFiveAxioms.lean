@@ -4,6 +4,7 @@ import LeanCheck.PGFiveQuot
 import LeanCheck.PGFiveStrict
 import LeanCheck.PGFiveNonMetric
 import LeanCheck.PGFiveReflect
+import LeanCheck.PGFiveBohr
 
 /-! Axioms used by the PGfive modules. -/
 
@@ -72,3 +73,10 @@ import LeanCheck.PGFiveReflect
 #print axioms PG.NonMetricFive.first_strict_kernel
 #print axioms PG.ReflectFive.exists_quotient
 #print axioms PG.ReflectFive.second_strict_firstCountable
+#print axioms PG.BohrFive.noSeq_of_characters
+#print axioms PG.BohrFive.noSeq_bohr
+#print axioms PG.BohrFive.exists_closed_discrete
+#print axioms PG.BohrFive.compact_finite
+#print axioms PG.BohrFive.eventually_const
+#print axioms PG.BohrFive.not_countably_generated_nhds
+#print axioms PG.BohrFive.not_countably_generated_vicinity

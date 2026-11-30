@@ -123,3 +123,7 @@ Article ThreePrimes. Each module has an axiom-check file `…Axioms`.
 ## A coprime modulus which does not divide the witness (`ThreePrimesNondivM39`)
 
 Article ThreePrimes. `nondiv_witness_M39`: from a sparse set of shifts as in `DensityM13`, with `V = ⌊12 D² log (2·17^m·K)⌋`, `log r ≤ A0` and `r ≥ 2` coprime to the bases (which need not be coprime to each other), a witness not divisible by `r`, with the same radius. Axiom file: `propext`, `Classical.choice`, `Quot.sound` only. Typechecked with Lean 4.35.0 and the pinned Mathlib.
+
+## Characters, the gcd limit and the pair bound (`ThreePrimesCharactersM40`)
+
+Article ThreePrimes. `continuous_one_iff`: `k -> k x` is continuous for the metric of one base `b >= 2` iff `x = a / b^N`. `continuous_iff`: under diagonal density the continuous characters of the joint metric are the sums of such numbers, modulo 1. `log_gcd_tendsto`: the limit of `log (gcd) / log^2 (1/delta)`. `pair_uniform_of_triples`: the bound independent of the modulus for two primes, from the three classical hypotheses of `MainM28` for triples with a large third prime. Axiom file: `propext`, `Classical.choice`, `Quot.sound` only. Computability statements are not formalized. Typechecked with Lean 4.35.0 and the pinned Mathlib.

@@ -12,8 +12,8 @@ Here `p = 2`, `q = 3`, `u = 3^6400`, `v = 2^10201`, and digit number `k` of the 
 * `joint_gmp_float_D1000000000000000_s80_t101_h124.json`: a 124 by 124 integer matrix (`basis`) whose rows
   lie in the congruence lattice of the digits 36 to 101 of the prime 2 and 23 to 80 of the prime 3 modulo `u`.
   SHA-256 `5aacc4b96613a5401a2757b85f942aa4e60018da878d862468d7c18c189e2358`. The matrix was found by
-  ChatGPT (OpenAI) with lattice reduction; the program which found it is not published here, and nothing
-  depends on how it was found.
+  ChatGPT (OpenAI) with lattice reduction; the program which found it is in `../../TwoPrimesII_supplement/matrix_search`,
+  and nothing depends on how it was found.
 * `Program.cs`, `basis124.csproj`: a checker which is independent of the search.
 * `run.txt`: its output.
 

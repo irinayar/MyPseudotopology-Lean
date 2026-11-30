@@ -1,0 +1,7 @@
+basis_certificates.json: 10 cases; digits, weights and scales follow the rule of the program; all LLL reduced (3/4)
+99-digit matrix: 209 recorded row additions applied to the parent give the stored matrix; parent hash agrees
+100-column matrix: 233 recorded row additions applied to the parent give the stored matrix; parent hash agrees
+unrefined weighted matrix: dimension 100; LLL reduced (3/4): yes
+joint_gmp_float_D1000000000000_s64_t81_h99.json: dimension 99; digits, weights and scales follow the rule of the program; LLL reduced (3/4): yes
+joint_gmp_float_D1000000000000000_s80_t101_h124.json: dimension 124; digits, weights and scales follow the rule of the program; LLL reduced (3/4): yes
+ALL CHECKS PASSED

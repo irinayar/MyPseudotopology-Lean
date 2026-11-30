@@ -11,7 +11,7 @@ dotnet build -c Release
 dotnet run -c Release --no-build -- certs
 ```
 
-The three JSON files are preserved byte for byte. Program.cs reconstructs digit weights and lengths and checks matrix row congruences and nonsingularity modulo a prime; the box theorem requires nonsingularity, not equality of the determinant with the modulus. It recomputes the rational energy envelopes, interval/radius counts, and weighted-top trial. The resonance table needs no data file. The displayed resonance contribution bounds are the bounds of this verifier; they are sharper than the earlier discovery-run bounds. The generating programs for the matrices are not included here. The old PENDING status inside the weighted-top JSON records its discovery-time status, not the outcome of the verifier.
+The three JSON files are preserved byte for byte. Program.cs reconstructs digit weights and lengths and checks matrix row congruences and nonsingularity modulo a prime; the box theorem requires nonsingularity, not equality of the determinant with the modulus. It recomputes the rational energy envelopes, interval/radius counts, and weighted-top trial. The resonance table needs no data file. The displayed resonance contribution bounds are the bounds of this verifier; they are sharper than the earlier discovery-run bounds. The programs which found the matrices are in `../matrix_search`. The old PENDING status inside the weighted-top JSON records its discovery-time status, not the outcome of the verifier.
 
 ## Numerical display and verification scope
 

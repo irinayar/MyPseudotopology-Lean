@@ -33,8 +33,9 @@ the program `programs/crtpq` (exact collision energy) and the certificate matrix
 | `programs/witness17` | explicit witnesses from the 124-dimensional matrix, with checks of the uniform bounds | the section on the short basis | floating inverse and rounding search; integer construction of the witnesses, residue and box checks, and the lines marked `exact`; the printed norms, logarithms and ratios are floating |
 | `programs/gencert` | the data file of the Lean module `TwoPrimesBasisData` from the matrix | formal verification | exact |
 
-The program which found the 124-dimensional matrix is not part of this supplement. Nothing here
-depends on how the matrix was found: its properties are checked.
+The programs which found the 124-dimensional matrix and the matrices of the later certificates are
+in `matrix_search`; the data and checker of the later certificates are in `sector_certificates`.
+Nothing depends on how a matrix was found: its properties are checked.
 
 ## Running
 

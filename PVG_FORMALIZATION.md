@@ -913,3 +913,18 @@ Sequences are indexed from `0` in Lean; the polynomial is evaluated at `k + 1`.
 No `sorry`; the theorems depend only on `propext`, `Classical.choice` and `Quot.sound`
 (`PVGThreeQuarticAxioms`). Built with Lean 4.35.0; the module and its imports were built, not the whole
 repository.
+
+## Quartic exponents with a square leading coefficient (`PVGThreeQuarticGeneral`, 30 November 2026)
+
+Sequences are indexed from `0` in Lean; the polynomial is evaluated at `k + 1`.
+
+* `eq_intCast_of_dint_pow_le`: a real number whose multiples by all powers of `2^w`, `w ≥ 1`, stay close
+  to integers is an integer.
+* `rig_iff_quartic_general`: if `L` is strictly increasing and
+  `L_k = (α k^2 + β k + γ)^2 + g k^2 + u k + v` for all large `k`, with `0 ≤ g < 2α`, then
+  `δ_k = 2^(-L_k)` is rigid exactly when `0 < g`, or `g = 0` and `0 < u`.
+* `rig_quartic_linear`: `k^4 + k` is rigid.
+
+No `sorry`; the theorems depend only on `propext`, `Classical.choice` and `Quot.sound`
+(`PVGThreeQuarticGeneralAxioms`). Built with Lean 4.35.0; the module and its imports were built, not the
+whole repository.

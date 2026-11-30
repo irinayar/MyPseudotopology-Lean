@@ -890,3 +890,5 @@ import LeanCheck.PVGThreeDensity
 import LeanCheck.PVGThreeDensityAxioms
 import LeanCheck.PVGThreeQuartic
 import LeanCheck.PVGThreeQuarticAxioms
+import LeanCheck.PVGThreeQuarticGeneral
+import LeanCheck.PVGThreeQuarticGeneralAxioms

@@ -5,6 +5,7 @@ import LeanCheck.PGFiveStrict
 import LeanCheck.PGFiveNonMetric
 import LeanCheck.PGFiveReflect
 import LeanCheck.PGFiveBohr
+import LeanCheck.PGFiveOneBohr
 
 /-! Axioms used by the PGfive modules. -/
 
@@ -80,3 +81,7 @@ import LeanCheck.PGFiveBohr
 #print axioms PG.BohrFive.eventually_const
 #print axioms PG.BohrFive.not_countably_generated_nhds
 #print axioms PG.BohrFive.not_countably_generated_vicinity
+#print axioms PG.OneBohrFive.kronecker
+#print axioms PG.OneBohrFive.dense_e
+#print axioms PG.OneBohrFive.exists_a
+#print axioms PG.OneBohrFive.one_bohr

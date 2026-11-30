@@ -900,3 +900,16 @@ Not formalized: the sharpness paragraph "The bound is the right one" after Theor
 No `sorry`; the theorems depend only on `propext`, `Classical.choice` and `Quot.sound`
 (`PVGThreeDensityAxioms`). Built with Lean 4.35.0; the module and its imports were built, not the whole
 repository.
+
+## Biquadratic exponents (`PVGThreeQuartic`, 30 November 2026)
+
+Sequences are indexed from `0` in Lean; the polynomial is evaluated at `k + 1`.
+
+* `card_conic_le`: `x^2 = D y^2 + C` has at most `4C + 2` solutions with `H ≤ y < 2H`.
+* `rig_iff_quartic`: if `L` is strictly increasing and `L_k = α^2 k^4 + a k^2 + b` for all large `k`, with
+  `α ≥ 1`, then `δ_k = 2^(-L_k)` is rigid exactly when `2α` does not divide `a`.
+* `rig_quartic_one`, `not_rig_quartic_two`: `k^4 + k^2` is rigid and `k^4 + 2k^2` is not.
+
+No `sorry`; the theorems depend only on `propext`, `Classical.choice` and `Quot.sound`
+(`PVGThreeQuarticAxioms`). Built with Lean 4.35.0; the module and its imports were built, not the whole
+repository.

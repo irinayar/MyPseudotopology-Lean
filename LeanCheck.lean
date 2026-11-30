@@ -750,6 +750,7 @@ import LeanCheck.PGFourSmall
 import LeanCheck.PGFourNormed
 import LeanCheck.PGFiveBelow
 import LeanCheck.PGFiveTall
+import LeanCheck.PGFiveQuot
 import LeanCheck.PGFourAxioms
 import LeanCheck.PVGTwoNoWitness
 import LeanCheck.PVGTwoNoWitnessAxioms

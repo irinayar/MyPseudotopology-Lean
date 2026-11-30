@@ -1,5 +1,6 @@
 import LeanCheck.PGFiveBelow
 import LeanCheck.PGFiveTall
+import LeanCheck.PGFiveQuot
 
 /-! Axioms used by the PGfive modules. -/
 
@@ -46,3 +47,15 @@ import LeanCheck.PGFiveTall
 #print axioms PG.TallFive.closed_half
 #print axioms PG.TallFive.sm_add
 #print axioms PG.TallFive.compact_discrete
+#print axioms PG.QuotFive.eq_of_precompact
+#print axioms PG.QuotFive.Metric.admissible
+#print axioms PG.QuotFive.Metric.differ
+#print axioms PG.QuotFive.Metric.lifts
+#print axioms PG.QuotFive.Metric.not_small_univ
+#print axioms PG.QuotFive.Bohr.admissible
+#print axioms PG.QuotFive.Bohr.countably_generated
+#print axioms PG.QuotFive.Bohr.differ
+#print axioms PG.QuotFive.Bohr.eventually_zero
+#print axioms PG.QuotFive.Bohr.lifts
+#print axioms PG.QuotFive.Metric.N_closed
+#print axioms PG.QuotFive.Bohr.N_closed

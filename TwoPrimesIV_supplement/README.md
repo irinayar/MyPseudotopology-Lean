@@ -20,6 +20,9 @@ I. Yaroshevskaya, *Digit Changes in Several Coprime Bases: Above and at the Crit
 | `first_article` | the energies for D = 20, 26, 30, 40 and the example with a large D | the appendix on the first article |
 | `first_article_check` | a separate check of the same appendix, with rigorous enclosures of the logarithms | the appendix on the first article |
 | `matrix_total` | the sum of `alpha_j` for the published 124-dimensional matrix of `../TwoPrimes_supplement/basis124` | the appendix on the second article |
+| `covering` | the first grid value which covers every target, and the window quantity `C_w` | the appendix on the first article |
+| `stage_model` | the heuristic model of how many stages of digits a count could reach | the appendix on the first article |
+| `exact_values` | five exact infima for the dual criterion | the appendix on the second article |
 
 `check_complete` and `check_up_to_400` were written independently of `three_bases`, with
 OpenAI's Codex and ChatGPT respectively. `first_article_check` was written independently of
@@ -78,6 +81,33 @@ fields `node` and `sourceSHA256` differ.
 `run.txt` is the output. The comparison with 11/20 and the congruences are exact. The program
 does not check that the matrix is non-singular; that is checked in `../TwoPrimes_supplement/basis124`.
 
+**`covering`** (.NET 9 SDK; Python 3 for the maxima):
+
+    dotnet run -c Release -- 14 2000000 0.5 full
+
+The arguments are `D`, the largest `X`, the fraction `eta` of the targets (`|t| <= eta X`) and any
+fourth word. The fourth word matters: without it the program stops counting pairs as soon as every
+target is covered, so `lambda_eff` and `Cwin` in that last row are then incomplete. `run.txt` is the
+output with the word `full`: `D` = 6, 8, 10, 12, 14 with the largest `X` = 2000000 and `D` = 16, 20
+with 40000000 (the large runs need a few hundred megabytes). Then
+
+    python maxima.py run.txt
+
+gives `maxima.txt`.
+
+**`stage_model`** (.NET 8 SDK or later with the .NET 8 runtime):
+
+    dotnet run -c Release -- 2 3 3.45 50 50 1
+
+The arguments are the two primes, `x`, the first and last `L` and the step. `run.txt` holds the runs
+for the table. This is a heuristic model, not a bound.
+
+**`exact_values`** (Python 3, standard library):
+
+    python dual_table.py
+
+`output.txt` is the output; all arithmetic is rational.
+
 ## What was run again
 
 * The .NET programs were rerun when they were added here.
@@ -87,3 +117,5 @@ does not check that the matrix is non-singular; that is checked in `../TwoPrimes
   in `235_400.json` the recorded `bound_widths` are long fractions, while the published program
   writes decimals.
 * The Node.js script is published as its author ran it and was not run again.
+* `covering`, `stage_model` and `exact_values` were run when they were added; the figures of the
+  article are those of the outputs here.

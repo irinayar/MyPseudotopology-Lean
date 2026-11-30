@@ -1,0 +1,5 @@
+weights (2, 3) ranges (1, 1) target 1 infimum 1/5
+weights (4, 6) ranges (1, 1) target 2 infimum 1/5
+weights (4, 6) ranges (1, 1) target 1 infimum 0
+weights (-3, 5) ranges (2, 1) target -1 infimum 2/11
+weights (1, 7) ranges (0, 1) target 1 infimum 0

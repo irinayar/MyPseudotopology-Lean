@@ -1,0 +1,6 @@
+D=8 max C_w - 1/lambda = 1.44 at X=51698 lambda=6.84
+D=10 max C_w - 1/lambda = 1.91 at X=33087 lambda=1.96
+D=12 max C_w - 1/lambda = 2.34 at X=41359 lambda=1.17
+D=14 max C_w - 1/lambda = 1.90 at X=64623 lambda=1.08
+D=16 max C_w - 1/lambda = 5.13 at X=33409558 lambda=2.29
+D=20 max C_w - 1/lambda = 5.57 at X=26727647 lambda=1.22

@@ -1,0 +1,12 @@
+== primes and x: 2 3 3.45
+L=50 levels(J>=1)=142 levels(J>=D)=83 certifiable stages=1 (0.7% of levels with J>=1, 1% of those with J>=D) stages with A<1: 66
+L=200 levels(J>=1)=567 levels(J>=D)=331 certifiable stages=6 (1.1% of levels with J>=1, 2% of those with J>=D) stages with A<1: 258
+L=350 levels(J>=1)=992 levels(J>=D)=579 certifiable stages=4 (0.4% of levels with J>=1, 1% of those with J>=D) stages with A<1: 454
+L=500 levels(J>=1)=1414 levels(J>=D)=827 certifiable stages=3 (0.2% of levels with J>=1, 0% of those with J>=D) stages with A<1: 649
+L=800 levels(J>=1)=2263 levels(J>=D)=1322 certifiable stages=0 (0.0% of levels with J>=1, 0% of those with J>=D) stages with A<1: 1037
+== primes and x: 5 7 1.7
+L=50 levels(J>=1)=71 levels(J>=D)=43 certifiable stages=9 (12.7% of levels with J>=1, 21% of those with J>=D) stages with A<1: 32
+L=200 levels(J>=1)=281 levels(J>=D)=167 certifiable stages=9 (3.2% of levels with J>=1, 5% of those with J>=D) stages with A<1: 133
+L=350 levels(J>=1)=490 levels(J>=D)=292 certifiable stages=8 (1.6% of levels with J>=1, 3% of those with J>=D) stages with A<1: 234
+L=500 levels(J>=1)=700 levels(J>=D)=415 certifiable stages=6 (0.9% of levels with J>=1, 1% of those with J>=D) stages with A<1: 341
+L=800 levels(J>=1)=1117 levels(J>=D)=664 certifiable stages=5 (0.4% of levels with J>=1, 1% of those with J>=D) stages with A<1: 545

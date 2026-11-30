@@ -876,3 +876,5 @@ import LeanCheck.ThreePrimesResidueM37
 import LeanCheck.ThreePrimesResidueM37Axioms
 import LeanCheck.ThreePrimesConsequencesM38
 import LeanCheck.ThreePrimesConsequencesM38Axioms
+import LeanCheck.ThreePrimesNondivM39
+import LeanCheck.ThreePrimesNondivM39Axioms

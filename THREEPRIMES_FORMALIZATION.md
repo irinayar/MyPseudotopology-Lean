@@ -119,3 +119,7 @@ Article ThreePrimes. Each module has an axiom-check file `…Axioms`.
 **Not formalized.** The description of the continuous characters of the metric, and every computability statement. The pair statement assumes density for two triples with auxiliary primes.
 
 **Checks.** No `sorry`; the axiom reports contain only `propext`, `Classical.choice`, `Quot.sound`. Typechecked with Lean 4.35.0 and the pinned Mathlib, from a fresh clone, file by file in dependency order (not a full `lake build`).
+
+## A coprime modulus which does not divide the witness (`ThreePrimesNondivM39`)
+
+Article ThreePrimes. `nondiv_witness_M39`: from a sparse set of shifts as in `DensityM13`, with `V = ⌊12 D² log (2·17^m·K)⌋`, `log r ≤ A0` and `r ≥ 2` coprime to the bases (which need not be coprime to each other), a witness not divisible by `r`, with the same radius. Axiom file: `propext`, `Classical.choice`, `Quot.sound` only. Typechecked with Lean 4.35.0 and the pinned Mathlib.

@@ -2,6 +2,7 @@ import LeanCheck.PGFiveBelow
 import LeanCheck.PGFiveTall
 import LeanCheck.PGFiveQuot
 import LeanCheck.PGFiveStrict
+import LeanCheck.PGFiveNonMetric
 
 /-! Axioms used by the PGfive modules. -/
 
@@ -66,3 +67,5 @@ import LeanCheck.PGFiveStrict
 #print axioms PG.StrictFive.second_strict
 #print axioms PG.StrictFive.first_strict
 #print axioms PG.StrictFive.not_pretopological
+#print axioms PG.NonMetricFive.second_strict_nonopen
+#print axioms PG.NonMetricFive.first_strict_kernel

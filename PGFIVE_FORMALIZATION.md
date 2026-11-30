@@ -51,3 +51,12 @@ The PG of a countably infinite subgroup `M` of a compact metrizable group `C`, w
 | `second_strict` | Some vicinity set of `0` contains no set which contains `0` and is open for the modification. |
 | `first_strict` | Some open set of the modification is no neighbourhood of `0` for the finest group topology receiving the convergent filters (`G` countable). |
 | `not_pretopological` | The vicinity filter does not converge to `0`. |
+
+## `PGFiveNonMetric` (30 November 2026)
+
+The PG of a countably infinite subgroup `M` of any compact Hausdorff group `C`, `G` countable, with `H` the closure of `M`.
+
+| Declaration | Statement |
+|---|---|
+| `second_strict_nonopen` | If `H` is not open, some vicinity set of `0` contains no set which contains `0` and is open for the modification. |
+| `first_strict_kernel` | If `H` contains the image of a point `x ≠ 0`, some open set of the modification is no neighbourhood of `0` for the topology induced from `C ⧸ H`. |

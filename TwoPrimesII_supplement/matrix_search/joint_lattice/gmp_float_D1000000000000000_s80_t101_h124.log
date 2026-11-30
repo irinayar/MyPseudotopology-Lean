@@ -1,0 +1,26 @@
+floating_GSO_precision_bits=11333
+swaps=10000 k=6 seconds=17.4451
+swaps=20000 k=25 seconds=36.454
+swaps=30000 k=29 seconds=55.683
+swaps=40000 k=36 seconds=74.4115
+swaps=50000 k=57 seconds=93.0203
+swaps=60000 k=48 seconds=111.968
+swaps=70000 k=56 seconds=129.737
+swaps=80000 k=70 seconds=146.947
+swaps=90000 k=49 seconds=164.413
+swaps=100000 k=69 seconds=182.837
+swaps=110000 k=43 seconds=201.553
+swaps=120000 k=68 seconds=220.595
+swaps=130000 k=47 seconds=241.13
+swaps=140000 k=76 seconds=260.078
+swaps=150000 k=47 seconds=279.258
+swaps=160000 k=97 seconds=296.807
+swaps=170000 k=91 seconds=314.289
+swaps=180000 k=59 seconds=330.875
+swaps=190000 k=47 seconds=348.952
+swaps=200000 k=108 seconds=368.331
+swaps=210000 k=98 seconds=386.943
+swaps=220000 k=36 seconds=405.131
+swaps=230000 k=106 seconds=426.109
+swaps=240000 k=33 seconds=445.037
+finished n=124 swaps=241262 reductions=5713991 loops=482516 seconds=447.629

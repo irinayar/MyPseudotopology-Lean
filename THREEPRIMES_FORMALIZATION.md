@@ -106,3 +106,16 @@ Article ThreePrimes. There is no module numbered 34. Each module has an axiom-ch
 **Not formalized.** Minkowski's second theorem; that the first ball vector is primitive in the lattice, the existence of the first independent ball element, and the passage from ball elements to complete vectors (`SecondM33`); the projection argument with Minkowski's first theorem beyond the core in `ThreePrimesSecondM7`; computability of constants; the classical theorems of transcendence theory.
 
 **Checks.** No `sorry`; the axiom reports contain at most `propext`, `Classical.choice`, `Quot.sound`. Typechecked with Lean 4.35.0 and the pinned Mathlib, file by file in dependency order (not a full `lake build`).
+
+## A prescribed remainder and the consequences for three bases (`ThreePrimesResidueM37`, `ConsequencesM38`)
+
+Article ThreePrimes. Each module has an axiom-check file `…Axioms`.
+
+| Module | Declarations | Statement and hypotheses |
+|---|---|---|
+| `ThreePrimesResidueM37` | `witness_residue_M37` (and `exists_four_res`, `no_character_M37`) | From a sparse set of shifts as in `DensityM13`, with `V = ⌊12 D² log (5·17^m·K·q)⌋`, `log q ≤ A0` and `q` coprime to the bases: for every integer `c` a witness `k ≡ c (mod q)` with the same radius. The axiom file derives the three-base form. |
+| `ThreePrimesConsequencesM38` | `uniform_avoidance`, `pair_uniform`, `sup_formula`, `residues`, `split`, `forced_dvd`, `valuations_iff`, `common_divisor_iff`, `closure_eq`, `log_forced`, `three_bases_uniform` | Diagonal density (`DiagDense`) is a hypothesis: a bound for the least ball element not divisible by `r` which does not depend on `r`; prescribed residues; split targets; for prime bases the forced divisor, valuation vectors, greatest common divisor and generated subgroup of a ball; the size of the forced exponent. For three pairwise coprime bases density is supplied by `diagonal_density` and its three classical hypotheses. The radius condition is the bound at every level, which for an integer is equivalent to the bound for the supremum. |
+
+**Not formalized.** The description of the continuous characters of the metric, and every computability statement. The pair statement assumes density for two triples with auxiliary primes.
+
+**Checks.** No `sorry`; the axiom reports contain only `propext`, `Classical.choice`, `Quot.sound`. Typechecked with Lean 4.35.0 and the pinned Mathlib, from a fresh clone, file by file in dependency order (not a full `lake build`).

@@ -872,3 +872,7 @@ import LeanCheck.PVGThreeLqcStrict
 import LeanCheck.PVGThreeNovemberAxioms
 import LeanCheck.PVGThreeShadowRate
 import LeanCheck.PVGThreeSqueeze
+import LeanCheck.ThreePrimesResidueM37
+import LeanCheck.ThreePrimesResidueM37Axioms
+import LeanCheck.ThreePrimesConsequencesM38
+import LeanCheck.ThreePrimesConsequencesM38Axioms

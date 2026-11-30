@@ -928,3 +928,12 @@ Sequences are indexed from `0` in Lean; the polynomial is evaluated at `k + 1`.
 No `sorry`; the theorems depend only on `propext`, `Classical.choice` and `Quot.sound`
 (`PVGThreeQuarticGeneralAxioms`). Built with Lean 4.35.0; the module and its imports were built, not the
 whole repository.
+
+## Non-square leading coefficient (`PVGThreePell`, 30 November 2026)
+
+* `not_rig_pell`: if `A` is a positive non-square, `r ≠ 0`, `L` is strictly increasing and
+  `L_k = (r k + s)^2 (A k^2 + 1) + c` for all large `k` (polynomial evaluated at `k + 1`), then
+  `δ_k = 2^(-L_k)` is not rigid.
+
+No `sorry`; only `propext`, `Classical.choice` and `Quot.sound` (`PVGThreePellAxioms`). Built with Lean
+4.35.0, the module and its imports only.

@@ -894,3 +894,5 @@ import LeanCheck.PVGThreeQuartic
 import LeanCheck.PVGThreeQuarticAxioms
 import LeanCheck.PVGThreeQuarticGeneral
 import LeanCheck.PVGThreeQuarticGeneralAxioms
+import LeanCheck.PVGThreePell
+import LeanCheck.PVGThreePellAxioms

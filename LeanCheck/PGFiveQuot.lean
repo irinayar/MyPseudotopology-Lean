@@ -9,7 +9,7 @@ the PG of the quotient topology and the image ideal.
 
 * `eq_of_precompact` : the two agree when every member of the ideal lies in a compact set;
 * `Metric.admissible`, `Metric.differ`, `Metric.lifts` : a countable group with a metrizable topology and an ideal,
-  where every convergent sequence of the quotient lifts but the two PGs differ (the ideal is not countably
+  where every convergent sequence of the quotient has a subsequence which lifts but the two PGs differ (the ideal is not countably
   generated);
 * `Bohr.admissible`, `Bohr.differ`, `Bohr.lifts`, `Bohr.countably_generated` : the same with a countably generated
   ideal and a topology which has no nontrivial convergent sequences in the quotient.

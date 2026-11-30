@@ -37,7 +37,7 @@ Final quotients of the PG of a topology and an ideal.
 | Declaration | Statement |
 |---|---|
 | `eq_of_precompact` | The final quotient is the PG of the quotient topology and the image ideal when every member of the ideal lies in a compact set. |
-| `Metric.admissible`, `Metric.differ`, `Metric.lifts` | A countable group with a metrizable topology: every convergent sequence of the quotient lifts, but the two PGs differ. |
+| `Metric.admissible`, `Metric.differ`, `Metric.lifts` | A countable group with a metrizable topology: every convergent sequence of the quotient has a subsequence which lifts, but the two PGs differ. |
 | `Bohr.admissible`, `Bohr.countably_generated`, `Bohr.differ`, `Bohr.eventually_zero`, `Bohr.lifts` | The same with a countably generated ideal and the topology of all characters. |
 
 Not formalized: that the ideal of the metrizable example is not countably generated and that the topology of the second example is not first countable (both follow from the sequence criterion, `PGFourQuotSeq`).

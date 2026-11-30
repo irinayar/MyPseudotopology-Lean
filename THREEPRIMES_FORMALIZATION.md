@@ -131,3 +131,14 @@ Article ThreePrimes. `continuous_one_iff`: `k -> k x` is continuous for the metr
 ## The energy criterion (`ThreePrimesEnergyM41`)
 
 Article ThreePrimes. `energy_generates`, `energy_core`, `energy_gcd`: if the collision energy `E_k` is below `T / (k m)^c`, then the points of the box generate the whole witness lattice (written in the integer coordinates `(s, j)` of `(s, D s - j q)`); hence for every non-unit `r` some `s` in the box is not divisible by `r`, and an integer dividing all `D s` of the box divides `D`. The identification of the moduli with the retained prime squares, the omitted coordinates and the passage to ball elements are not formalized. Axiom file: `propext`, `Classical.choice`, `Quot.sound` only. Typechecked with Lean 4.35.0 and the pinned Mathlib.
+
+## Staggered windows (`ThreePrimesStaggerM42`)
+
+Article ThreePrimes, `m + 1` chains with pairwise coprime bases. The windows of the different chains start at different places and end together.
+
+- `colour_lemma`: boundaries `w 0 < w 1 < ...` and at most `V` marked positions, each with one of `s` colours; there are `k <= V` and a bijection of the colours with the starts `w k, ..., w (k+s-1)` such that no colour has a position between its start and `w (k+s)`. The statement is existential: it does not say that `k` is least.
+- `recurrence`: the window identity.
+- `rigidity_M42`, `witness_of_density_M42`: the finite witness theorem with height `X >= exp (w (V+s)^2)`. The conditions on the constants are bundled in the structure `Good`; `c` is any common upper bound for the numbers `sqrt (log p_i)`.
+- `exists_root`, `diagonal_of_sparse_M42`: diagonal density if for every `D` there are sets of shifts with `K = (log X)^gamma` and `gamma * 12 D^2 log lam < 1`, where `1 < lam` and `sum_{j<s} lam^j = lam^s`. The existence of the sets is a hypothesis; for four or more chains it is not known.
+
+Axiom file: `propext`, `Classical.choice`, `Quot.sound` only. Typechecked with Lean 4.35.0 and the pinned Mathlib.

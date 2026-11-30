@@ -899,3 +899,5 @@ import LeanCheck.PVGThreeQuarticGeneral
 import LeanCheck.PVGThreeQuarticGeneralAxioms
 import LeanCheck.PVGThreePell
 import LeanCheck.PVGThreePellAxioms
+import LeanCheck.ThreePrimesStaggerM42
+import LeanCheck.ThreePrimesStaggerM42Axioms

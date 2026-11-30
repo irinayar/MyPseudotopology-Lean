@@ -95,3 +95,16 @@ maps to it by multiplication.
 
 Only the compactification part of the theorem of the article is formalized: the ultrafilter on `ℤ²` whose PG is that of
 `M` is not.
+
+## `PGFiveDense` (30 November 2026)
+
+`bZd` is the group of all additive maps from the torus (taken discrete) to the circle; `M` is the image of `ℤ^ι` under the
+automorphism induced by a permutation `p` as in the article.
+
+| Declaration | Statement |
+|---|---|
+| `dense_data` | `ℤ^ι` is dense, `M` is countable and dense, and they meet only in `0`. |
+| `D_coord` | `D(H J) = H (J ∪ p⁻¹ J)` for the elements `H J` supported in `J`. |
+| `three_filters`, `exists_cycle` | For the cycle of three points, some vicinity of `0` contains no open set about `0`, and some open set about `0` is no neighbourhood for the finest receiving group topology. |
+
+The chains of adherences of the following theorem of the article are not formalized.

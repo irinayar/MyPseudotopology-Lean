@@ -6,6 +6,7 @@ import LeanCheck.PGFiveNonMetric
 import LeanCheck.PGFiveReflect
 import LeanCheck.PGFiveBohr
 import LeanCheck.PGFiveOneBohr
+import LeanCheck.PGFiveDense
 
 /-! Axioms used by the PGfive modules. -/
 
@@ -85,3 +86,9 @@ import LeanCheck.PGFiveOneBohr
 #print axioms PG.OneBohrFive.dense_e
 #print axioms PG.OneBohrFive.exists_a
 #print axioms PG.OneBohrFive.one_bohr
+#print axioms PG.DenseFive.coeffs
+#print axioms PG.DenseFive.left_inverse
+#print axioms PG.DenseFive.dense_data
+#print axioms PG.DenseFive.D_coord
+#print axioms PG.DenseFive.three_filters
+#print axioms PG.DenseFive.exists_cycle

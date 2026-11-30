@@ -756,6 +756,7 @@ import LeanCheck.PGFiveNonMetric
 import LeanCheck.PGFiveReflect
 import LeanCheck.PGFiveBohr
 import LeanCheck.PGFiveOneBohr
+import LeanCheck.PGFiveDense
 import LeanCheck.PGFourAxioms
 import LeanCheck.PVGTwoNoWitness
 import LeanCheck.PVGTwoNoWitnessAxioms

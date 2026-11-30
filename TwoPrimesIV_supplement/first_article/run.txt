@@ -1,0 +1,11 @@
+D=20 (4,3) |A|=39 |B|=75 W=38 v/2=40.5 hull=7 E=4629 origin=2925 share=63.1886% E/Eq=3.77717 offorigin/Eq=1.39043 offorigin/offEq=1.92840
+D=20 (5,4) |A|=1989 |B|=16425 W=8126 v/2=9841.5 hull=81 E=254970797 origin=51701301 share=20.2773% E/Eq=1.24446 offorigin/Eq=0.99212 offorigin/offEq=1.02143
+D=26 (5,4) |A|=1053 |B|=9633 W=5592 v/2=9841.5 hull=41 E=43074411 origin=12621765 share=29.3022% E/Eq=2.46373 offorigin/Eq=1.74180 offorigin/offEq=1.89291
+D=30 (5,4) |A|=945 |B|=2465 W=5424 v/2=9841.5 hull=37 E=4288975 origin=2329425 share=54.3119% E/Eq=4.10331 offorigin/Eq=1.87472 offorigin/offEq=2.06988
+D=40 (5,4) |A|=175 |B|=1417 W=4044 v/2=9841.5 hull=17 E=283855 origin=247975 share=87.3597% E/Eq=16.29009 offorigin/Eq=2.05911 offorigin/offEq=2.45160
+s is the q-step: True; regular: True
+D*u<=X: True  D*v<=X: True  D*X<p^(N^2): True  D*X<q^(M^2): True
+U>=1: True  2U<s: True  k<=J_M: True
+J'=k: True  floor(X/s)=k-1: True
+lnD=179.0000 xS=2.325999 lnX/ln^2D=2.79372 margins 14665.87 1034.22  lnk=776.62  bits k=1121
+digits of k=338, of s=38538

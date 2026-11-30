@@ -30,6 +30,7 @@ I. Yaroshevskaya, *Digit Changes in Several Coprime Bases: Above and at the Crit
 | `model_scan` | the energy of the cluster model for `D = 20..400`, primes {2,3} and {2,7} | the appendix on the first article |
 | `exact_relations` | exact relations in the published 124-dimensional matrix and the resulting radius and range | the appendix on the second article |
 | `cutoff_checks` | the integer inequality at `D = 10^5, 10^10, 10^20`, which fails at `D = 100` | the appendix on the second article |
+| `two_certificates` | the exact values for the counterexample on multipliers, and a lower bound for `Gamma_D` at one constructed height of the primes {2,11} | the appendices on the second and the first article |
 
 The scripts of `sampled_targets` and `model_scan` build and call two programs of the supplement of
 the first article, `../TwoPrimes_supplement/programs/witness` and
@@ -171,6 +172,14 @@ the two primes are left out by `summary.py`. `summary.txt` is its output.
 `output.txt` is the output. The inequality is tested in exact integers; the two levels are floors of
 high-precision values whose distance from an integer is printed.
 
+**`two_certificates`** (Python 3, standard library):
+
+    python -I two_certificates.py
+
+`output.txt` is the output. The two fractions are exact. For `Gamma_D` one lattice vector, given in the program,
+stands in place of the first minimum, and the comparisons with 1.3486 and 1.35 are exact; the decimals are for
+display, and the check that `D` is the integer just above `e^100` uses decimal arithmetic with 120 digits.
+
 ## What was run again
 
 * The .NET programs were rerun when they were added here.
@@ -186,3 +195,4 @@ high-precision values whose distance from an integer is printed.
   `cutoff_checks` were run from this layout with the same results as the outputs here. For
   `model_scan` the script was run for `D = 20..40`, with the same lines as the full run, whose
   output is `run.txt`.
+* `two_certificates` was run from this layout with the same output as here.

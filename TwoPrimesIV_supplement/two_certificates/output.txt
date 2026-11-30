@@ -1,0 +1,9 @@
+coupled value 1253476405917/37667516615 = 33.27738376619815 | closed form agrees: True
+bound for the mean over an independent unit 10523661/7087021 = 1.484920250694897
+D = ceil(e^100): True
+admissible: True True | both top ranges at least D: True True
+gauge of the vector  0.000767016594696582 (an upper bound for the first minimum)
+A0 4099351.89769 | A_eff 581363.541872 | log A_eff 13.27313156 | gauge * A_eff 445.91548
+C_cont between 1.333333333333333 and 1.333333333333333
+lower bound for Gamma_D 1.34860289943249611611
+exceeds the quoted rational: True | exceeds 1.3486: True | below 1.35: True

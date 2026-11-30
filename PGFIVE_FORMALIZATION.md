@@ -41,3 +41,13 @@ Final quotients of the PG of a topology and an ideal.
 | `Bohr.admissible`, `Bohr.countably_generated`, `Bohr.differ`, `Bohr.eventually_zero`, `Bohr.lifts` | The same with a countably generated ideal and the topology of all characters. |
 
 Not formalized: that the ideal of the metrizable example is not countably generated and that the topology of the second example is not first countable (both follow from the sequence criterion, `PGFourQuotSeq`).
+
+## `PGFiveStrict` (29 November 2026)
+
+The PG of a countably infinite subgroup `M` of a compact metrizable group `C`, with `c g ∈ M` only for `g = 0`.
+
+| Declaration | Statement |
+|---|---|
+| `second_strict` | Some vicinity set of `0` contains no set which contains `0` and is open for the modification. |
+| `first_strict` | Some open set of the modification is no neighbourhood of `0` for the finest group topology receiving the convergent filters (`G` countable). |
+| `not_pretopological` | The vicinity filter does not converge to `0`. |

@@ -1,6 +1,7 @@
 import LeanCheck.PGFiveBelow
 import LeanCheck.PGFiveTall
 import LeanCheck.PGFiveQuot
+import LeanCheck.PGFiveStrict
 
 /-! Axioms used by the PGfive modules. -/
 
@@ -59,3 +60,9 @@ import LeanCheck.PGFiveQuot
 #print axioms PG.QuotFive.Bohr.lifts
 #print axioms PG.QuotFive.Metric.N_closed
 #print axioms PG.QuotFive.Bohr.N_closed
+#print axioms PG.StrictFive.mem_vicinity
+#print axioms PG.StrictFive.seq_to
+#print axioms PG.StrictFive.null_seq
+#print axioms PG.StrictFive.second_strict
+#print axioms PG.StrictFive.first_strict
+#print axioms PG.StrictFive.not_pretopological

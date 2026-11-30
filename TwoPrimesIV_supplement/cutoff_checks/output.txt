@@ -1,0 +1,4 @@
+D = 10^2  r = 9  s = 7  h = 11  margin of floors 0.39  u^20 > D^h (prod N)^20: False
+D = 10^5  r = 23  s = 19  h = 29  margin of floors 0.025  u^20 > D^h (prod N)^20: True
+D = 10^10  r = 47  s = 38  h = 58  margin of floors 0.0499  u^20 > D^h (prod N)^20: True
+D = 10^20  r = 95  s = 76  h = 117  margin of floors 0.0999  u^20 > D^h (prod N)^20: True

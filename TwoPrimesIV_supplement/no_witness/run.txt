@@ -1,0 +1,5 @@
+D=30 X=100000000000: 3236545 k with |k| <= X from the digit sums, failing the definition: 0
+t=-31330898862: witnesses=0
+t=38129073003: witnesses=0
+t=15081852751: witnesses=10
+t=50000000000: witnesses=9

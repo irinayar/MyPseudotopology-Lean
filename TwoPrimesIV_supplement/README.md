@@ -23,6 +23,17 @@ I. Yaroshevskaya, *Digit Changes in Several Coprime Bases: Above and at the Crit
 | `covering` | the first grid value which covers every target, and the window quantity `C_w` | the appendix on the first article |
 | `stage_model` | the heuristic model of how many stages of digits a count could reach | the appendix on the first article |
 | `exact_values` | five exact infima for the dual criterion | the appendix on the second article |
+| `sampled_targets` | 300 pseudo-random targets at each of twelve heights, and how many have no witness | the appendix on the first article |
+| `no_witness` | an independent check of two of those targets without a witness | the appendix on the first article |
+| `top_range_one` | the exact energy of the two balls for `D = 12` at heights where one top digit range is 1 | the appendix on the first article |
+| `lower_digit_sums` | the fluctuation of the four-term count of lower digit sums at pseudo-random points | the appendix on the first article |
+| `model_scan` | the energy of the cluster model for `D = 20..400`, primes {2,3} and {2,7} | the appendix on the first article |
+| `exact_relations` | exact relations in the published 124-dimensional matrix and the resulting radius and range | the appendix on the second article |
+| `cutoff_checks` | the integer inequality at `D = 10^5, 10^10, 10^20`, which fails at `D = 100` | the appendix on the second article |
+
+The scripts of `sampled_targets` and `model_scan` build and call two programs of the supplement of
+the first article, `../TwoPrimes_supplement/programs/witness` and
+`../TwoPrimes_supplement/programs/nonres`.
 
 `check_complete` and `check_up_to_400` were written independently of `three_bases`, with
 OpenAI's Codex and ChatGPT respectively. `first_article_check` was written independently of
@@ -108,6 +119,58 @@ for the table. This is a heuristic model, not a bound.
 
 `output.txt` is the output; all arithmetic is rational.
 
+**`sampled_targets`** (.NET 8 SDK or later; bash):
+
+    bash run.sh > run.txt
+
+Targets are drawn with the seed 17 in `[-X/2, X/2]`. For each target the program lists every
+witness with `|k| <= X`. A height with no missed target in the sample is not shown to cover all
+targets.
+
+**`no_witness`** (.NET 9 SDK):
+
+    dotnet run -c Release -- 30 100000000000 -31330898862 38129073003 15081852751 50000000000
+
+The candidates are generated from the digit sums of the ball of the prime 3 and every one is tested
+against the definition for both primes. The last two targets are controls which do have witnesses.
+
+**`top_range_one`** (.NET 9 SDK):
+
+    dotnet run -c Release -- 12 36312096 3583932 39000000
+
+Every `k` up to the height is tested against the definition. `run.txt` holds the lines of output;
+the last height is not in the article.
+
+**`lower_digit_sums`** (.NET 9 SDK; bash):
+
+    bash run.sh > run.txt
+
+The arguments of each case are `D`, the first prime and its level bound, the second prime and its
+level bound, the number of points (2000) and the seed (1). The lower sets are those of the levels
+below the bounds. Only the points with `R_0(z) > R_0(0)/2` are kept in the output. Counts are
+accumulated in floating point.
+
+**`model_scan`** (.NET 8 SDK or later; bash; Python 3):
+
+    bash run.sh                      # about a quarter of an hour
+    python -I summary.py run.txt
+
+Floating point, with long inner sums replaced by integrals. Values of `D` which are powers of one of
+the two primes are left out by `summary.py`. `summary.txt` is its output.
+
+**`exact_relations`** (Python 3, standard library):
+
+    python -I exact_relations.py ../../TwoPrimes_supplement/basis124/joint_gmp_float_D1000000000000000_s80_t101_h124.json
+
+`output.txt` is the output. All comparisons are exact; the decimals are for display.
+
+**`cutoff_checks`** (Python 3, standard library):
+
+    python -I cutoff_checks.py
+
+`output.txt` is the output. The inequality is tested in exact integers; the two levels are floors of
+high-precision values whose distance from an integer is printed.
+
 ## What was run again
 
 * The .NET programs were rerun when they were added here.
@@ -119,3 +182,7 @@ for the table. This is a heuristic model, not a bound.
 * The Node.js script is published as its author ran it and was not run again.
 * `covering`, `stage_model` and `exact_values` were run when they were added; the figures of the
   article are those of the outputs here.
+* `sampled_targets`, `no_witness`, `top_range_one`, `lower_digit_sums`, `exact_relations` and
+  `cutoff_checks` were run from this layout with the same results as the outputs here. For
+  `model_scan` the script was run for `D = 20..40`, with the same lines as the full run, whose
+  output is `run.txt`.

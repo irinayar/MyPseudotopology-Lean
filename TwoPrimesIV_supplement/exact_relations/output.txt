@@ -1,0 +1,14 @@
+sha256 5aacc4b96613a5401a2757b85f942aa4e60018da878d862468d7c18c189e2358
+keys ['D', 's', 't', 'h', 'Q', 'selected_digits', 'weights', 'scales', 'basis', 'widths', 'alpha', 'lower', 'upper', 'E', 'E_approx', 'epsilon_approx', 'max_alpha_approx', 'generator_seconds', 'generator', 'conclusion']
+file digits [{'prime': 2, 'j': 36, 'N': 4722367}, {'prime': 2, 'j': 37, 'N': 18889465}] ... [{'prime': 3, 'j': 79, 'N': 1618329633543645379572641222443721121671633341104648287467617}, {'prime': 3, 'j': 80, 'N': 14564966701892808416153771001993490095044700069941834587208549}]
+order 2 then 3 | exact zero rows 123 | other products [1]
+eta_R 1.10118786858339739315e-02
+90*eta_R < 1: True
+sigma 6.78172969578588486633e-03
+sigma fraction 8124558743041864732668225698060696792275 / 1198006866609620806942119886339736693154316
+sigma < 0.0068: True
+epsilon 2.71269187831435377376e-17
+epsilon < 2.72e-17: True
+A is the power of 2
+X bit length 10146 | X//12 >= 2^10142: True
+rank of the exact relations modulo 65537 : 123

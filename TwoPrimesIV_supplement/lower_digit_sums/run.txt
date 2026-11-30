@@ -1,0 +1,28 @@
+### 14 2 6 3 5
+N1=100.47 (topA J=36 w=65536; topB J=156 w=19683)
+D=14 |TA|=6935 |TB|=32865 hullA=2363936 hullB=3071928 supp=48285 Renv(0)=6.286E+009 levelsA=3 levelsB=3
+Neff=2.15E+002 sd^2*Neff=0.230 f in (0.5,1]: n=739 meanEnv=5.08E+009 mean ratio=0.99869 sd=3.268E-002 min=0.9408 max=1.0599 sd*sqrt(env)=2329.726
+### 20 2 6 3 5
+N1=47.39 (topA J=25 w=65536; topB J=109 w=19683)
+D=20 |TA|=1989 |TB|=16425 hullA=1641488 hullB=2146422 supp=12625 Renv(0)=1.852E+008 levelsA=3 levelsB=3
+Neff=4.71E+001 sd^2*Neff=2.274 f in (0.5,1]: n=740 meanEnv=1.50E+008 mean ratio=1.00568 sd=2.198E-001 min=0.6150 max=1.3755 sd*sqrt(env)=2689.684
+### 30 2 6 3 5
+N1=21.36 (topA J=17 w=65536; topB J=72 w=19683)
+D=30 |TA|=945 |TB|=2465 hullA=1116176 hullB=1417824 supp=5865 Renv(0)=1.411E+006 levelsA=3 levelsB=2
+Neff=4.35E+000 sd^2*Neff=2.091 f in (0.5,1]: n=736 meanEnv=1.14E+006 mean ratio=0.97570 sd=6.933E-001 min=0.0000 max=2.7090 sd*sqrt(env)=740.761
+### 20 2 6 7 4
+N1=297.83 (topA J=25 w=65536; topB J=840 w=2401)
+D=20 |TA|=1989 |TB|=58835 hullA=1641488 hullB=2016959 supp=12625 Renv(0)=2.474E+009 levelsA=3 levelsB=2
+Neff=1.10E+002 sd^2*Neff=0.001 f in (0.5,1]: n=733 meanEnv=2.00E+009 mean ratio=0.99610 sd=3.110E-003 min=0.9909 max=1.0044 sd*sqrt(env)=139.160
+### 30 2 6 7 4
+N1=134.65 (topA J=17 w=65536; topB J=560 w=2401)
+D=30 |TA|=945 |TB|=25783 hullA=1116176 hullB=1344637 supp=5865 Renv(0)=1.597E+008 levelsA=3 levelsB=2
+Neff=3.45E+001 sd^2*Neff=0.005 f in (0.5,1]: n=728 meanEnv=1.29E+008 mean ratio=0.99425 sd=1.174E-002 min=0.9750 max=1.0216 sd*sqrt(env)=133.537
+### 20 2 6 5 4
+N1=113.38 (topA J=25 w=65536; topB J=156 w=625)
+D=20 |TA|=1989 |TB|=4069 hullA=1641488 hullB=97530 supp=12625 Renv(0)=1.956E+007 levelsA=3 levelsB=2
+Neff=1.21E+001 sd^2*Neff=0.026 f in (0.5,1]: n=995 meanEnv=1.47E+007 mean ratio=0.98949 sd=4.612E-002 min=0.8890 max=1.1045 sd*sqrt(env)=177.116
+### 20 2 7 3 6
+N1=133.23 (topA J=102 w=33554432; topB J=984 w=43046721)
+D=20 |TA|=407745 |TB|=32340825 hullA=3424193552 hullB=42360119886 supp=5163625 Renv(0)=1.997E+015 levelsA=4 levelsB=4
+Neff=2.37E+003 sd^2*Neff=0.000 f in (0.5,1]: n=980 meanEnv=1.51E+015 mean ratio=0.99972 sd=1.864E-004 min=0.9992 max=1.0003 sd*sqrt(env)=7249.998

@@ -1,0 +1,3 @@
+pair {2,3}: regular D 374, with a combination 374, combinations 16091, above 2: 0, largest C 1.355 at D=89, fewest combinations 11
+pair {2,7}: regular D 375, with a combination 375, combinations 12042, above 2: 0, largest C 1.442 at D=86, fewest combinations 15
+unparsed lines: 0 []

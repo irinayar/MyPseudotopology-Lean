@@ -1,0 +1,12 @@
+D=20 X=40000000 targets=300 mean=0.77 var=4.71 min=0 zero=246 lnX/L^2=1.950
+D=20 X=100000000 targets=300 mean=4.93 var=19.48 min=0 zero=74 lnX/L^2=2.053
+D=20 X=250000000 targets=300 mean=10.74 var=15.45 min=0 zero=4 lnX/L^2=2.155
+D=20 X=600000000 targets=300 mean=26.46 var=15.14 min=16 zero=0 lnX/L^2=2.252
+D=30 X=3000000000 targets=300 mean=6.98 var=5.40 min=3 zero=0 lnX/L^2=1.886
+D=30 X=10000000000 targets=300 mean=7.47 var=5.30 min=3 zero=0 lnX/L^2=1.990
+D=30 X=30000000000 targets=300 mean=7.12 var=4.56 min=3 zero=0 lnX/L^2=2.085
+D=30 X=100000000000 targets=300 mean=5.92 var=13.48 min=0 zero=55 lnX/L^2=2.189
+D=30 X=300000000000 targets=300 mean=6.23 var=9.62 min=0 zero=32 lnX/L^2=2.284
+D=24 X=100000000 targets=300 mean=2.61 var=8.59 min=0 zero=114 lnX/L^2=1.824
+D=24 X=300000000 targets=300 mean=6.40 var=7.29 min=0 zero=4 lnX/L^2=1.933
+D=24 X=1000000000 targets=300 mean=22.71 var=18.51 min=12 zero=0 lnX/L^2=2.052

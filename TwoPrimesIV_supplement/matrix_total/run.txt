@@ -1,0 +1,3 @@
+h=124 rows=124 s=80 t=101 congruences=124 digit of 2 present=True
+20*sum <= 11 : True
+sum alpha ~ 0.526006766540

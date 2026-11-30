@@ -18,9 +18,12 @@ I. Yaroshevskaya, *Digit Changes in Several Coprime Bases: Above and at the Crit
 | `check_complete` | a separate program for the table, with exact enumeration ranges and enclosed logarithms, `2 <= Y <= 1200` | completeness of the counts in the table |
 | `check_up_to_400` | a second separate enumeration, `2 <= Y <= 400` | the paragraph "A computation" |
 | `first_article` | the energies for D = 20, 26, 30, 40 and the example with a large D | the appendix on the first article |
+| `first_article_check` | a separate check of the same appendix, with rigorous enclosures of the logarithms | the appendix on the first article |
+| `matrix_total` | the sum of `alpha_j` for the published 124-dimensional matrix of `../TwoPrimes_supplement/basis124` | the appendix on the second article |
 
 `check_complete` and `check_up_to_400` were written independently of `three_bases`, with
-OpenAI's Codex and ChatGPT respectively.
+OpenAI's Codex and ChatGPT respectively. `first_article_check` was written independently of
+`first_article`, with Codex.
 
 ## Running
 
@@ -59,5 +62,28 @@ The `.json` files are the recorded outputs. Counts are exact; the decimal values
 `run.txt` is the output. Energies and the inequalities between integers are exact; logarithms
 and the displayed ratios are in floating point.
 
-The two Python programs are published as their authors ran them; their recorded outputs were
-not regenerated when this folder was assembled. The two .NET programs were rerun then.
+**`first_article_check`** (Node.js; recorded with version 24). The last field of the output
+records the hash of a file `target.tex` beside the script, a copy of a draft of the article which
+is not published. Create any file of that name, for example an empty one, then:
+
+    node --max-old-space-size=512 verify.cjs
+
+The script writes `results.json`; the file here is the recorded output. On another copy the
+fields `node` and `sourceSHA256` differ.
+
+**`matrix_total`** (.NET 9 SDK):
+
+    dotnet run -c Release -- ../../TwoPrimes_supplement/basis124/joint_gmp_float_D1000000000000000_s80_t101_h124.json
+
+`run.txt` is the output. The comparison with 11/20 and the congruences are exact. The program
+does not check that the matrix is non-singular; that is checked in `../TwoPrimes_supplement/basis124`.
+
+## What was run again
+
+* The .NET programs were rerun when they were added here.
+* The two Python programs are published as their authors ran them. They were run again on
+  30 November 2026 with Python 3.13.17. `verify.py` gave the recorded output.
+  `critical_iv_check.py` gave the recorded counts and means in all four runs. The one difference:
+  in `235_400.json` the recorded `bound_widths` are long fractions, while the published program
+  writes decimals.
+* The Node.js script is published as its author ran it and was not run again.

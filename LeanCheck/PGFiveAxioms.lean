@@ -12,6 +12,7 @@ import LeanCheck.PGFiveRankOne
 import LeanCheck.PGFiveAdherence
 import LeanCheck.PGFiveElementary
 import LeanCheck.PGFiveUnbounded
+import LeanCheck.PGFiveBounded
 
 /-! Axioms used by the PGfive modules. -/
 
@@ -121,3 +122,13 @@ import LeanCheck.PGFiveUnbounded
 #print axioms PG.UnboundedFive.data_torsion
 #print axioms PG.UnboundedFive.unbounded
 #print axioms PG.UnboundedFive.unbounded_long_chains
+#print axioms PG.BoundedFive.nodense
+#print axioms PG.BoundedFive.exists_independent
+#print axioms PG.BoundedFive.exists_embedding
+#print axioms PG.BoundedFive.baer_sum
+#print axioms PG.BoundedFive.indepN
+#print axioms PG.BoundedFive.core
+#print axioms PG.BoundedFive.bounded
+#print axioms PG.BoundedFive.chains_of_formula
+#print axioms PG.BoundedFive.strong_of_condition
+#print axioms PG.BoundedFive.classification

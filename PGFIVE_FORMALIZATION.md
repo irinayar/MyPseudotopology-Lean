@@ -158,3 +158,14 @@ The compactification is `bℤ`; the witness is the set of the even terms of the 
 | `unbounded_long_chains` | For a suitable such `M` the iterates do not stop before any given countable ordinal, and the three filters at `0` are different. |
 
 Not formalized here: the case of bounded exponent.
+
+## `PGFiveBounded` (1 December 2026)
+
+| Declaration | Statement |
+|---|---|
+| `nodense` | If `n G` is finite and not zero, no dense subgroup of `bG` meets `G` only in `0`. |
+| `bounded` | If `G` is countable of exponent `N` and the groups `(N / p) G` are infinite, there are distinct `t k` such that for different free ultrafilters `p j` and points `x j` there is a countable dense `M` with `M ∩ G = 0` whose adherence of a set of terms `t_k`, `k ∈ I`, consists of these terms and of the `x j` with `I ∈ p j`. |
+| `classification` | For a countably infinite `G` there is a countable dense `M` with `M ∩ G = 0` exactly when every `n G` is zero or infinite, and then one with three different filters at `0` and chains of every countable length. |
+
+The proof of `bounded` uses no structure theorem for bounded groups: `G` contains a copy of the direct sum of
+countably many `ZMod N`, which is a direct summand because it is an injective `ZMod N`-module.

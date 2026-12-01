@@ -118,3 +118,13 @@ The chains of adherences of the following theorem of the article are not formali
 | `dense_data` | `ℤ²` and `M` are dense, `M` is countable, and they meet only in `0`. |
 | `D_line`, `mem_D_even` | The adherence of the first coordinate line is the set of points with even second coordinate, and the adherence of that set contains `(0, ±1)`. |
 | `three_filters` | The three filters at `0` of the PG of `M` are different. |
+
+## `PGFiveRankOne` (30 November 2026)
+
+The compactification is `bℤ`; the witness is the set of the even terms of the sequence `4 ^ (k²)`.
+
+| Declaration | Statement |
+|---|---|
+| `interp` | The multiples of a point of the circle by the terms can be prescribed asymptotically, with the point in any given interval. |
+| `indep` | The limits of the terms along distinct free ultrafilters are linearly independent from `ℤ`. |
+| `rank_one` | There is a countable dense subgroup `M` of `bℤ` with `M ∩ ℤ = 0`, a set whose adherence does not contain `0` while the adherence of the adherence does, and the three filters at `0` of the PG of `M` are different. |

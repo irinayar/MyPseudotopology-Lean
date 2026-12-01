@@ -758,6 +758,7 @@ import LeanCheck.PGFiveBohr
 import LeanCheck.PGFiveOneBohr
 import LeanCheck.PGFiveDense
 import LeanCheck.PGFiveRankTwo
+import LeanCheck.PGFiveRankOne
 import LeanCheck.PGFourAxioms
 import LeanCheck.PVGTwoNoWitness
 import LeanCheck.PVGTwoNoWitnessAxioms

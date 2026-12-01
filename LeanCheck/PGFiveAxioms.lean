@@ -8,6 +8,7 @@ import LeanCheck.PGFiveBohr
 import LeanCheck.PGFiveOneBohr
 import LeanCheck.PGFiveDense
 import LeanCheck.PGFiveRankTwo
+import LeanCheck.PGFiveRankOne
 
 /-! Axioms used by the PGfive modules. -/
 
@@ -98,3 +99,8 @@ import LeanCheck.PGFiveRankTwo
 #print axioms PG.RankTwoFive.D_line
 #print axioms PG.RankTwoFive.mem_D_even
 #print axioms PG.RankTwoFive.three_filters
+#print axioms PG.RankOneFive.interp
+#print axioms PG.RankOneFive.indep
+#print axioms PG.RankOneFive.kap_irr
+#print axioms PG.RankOneFive.exists_h
+#print axioms PG.RankOneFive.rank_one

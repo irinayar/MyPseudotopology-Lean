@@ -1,0 +1,3 @@
+import LeanCheck.ThreePrimesMultiplesM50
+
+#print axioms ThreePrimesMultiplesM50.multiples_M50

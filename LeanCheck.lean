@@ -927,3 +927,5 @@ import LeanCheck.TwoPrimesExactRelations
 import LeanCheck.ThreePrimesCoverM49
 import LeanCheck.ThreePrimesCoverM49Axioms
 import LeanCheck.TwoPrimesExactPrice
+import LeanCheck.ThreePrimesMultiplesM50
+import LeanCheck.ThreePrimesMultiplesM50Axioms

@@ -203,3 +203,11 @@ Article ThreePrimes, the criterion by covering and walking: if a large set of sh
 The sufficient set of shifts is a hypothesis; the module does not show that such sets exist, and the density statement drawn from the criterion is not formalized.
 
 Axiom file: `propext`, `Classical.choice`, `Quot.sound` only. Typechecked file by file with Lean 4.35.0 and the pinned Mathlib by the author of the module; not yet built independently.
+
+## Witnesses divisible by a given integer (`ThreePrimesMultiplesM50`)
+
+Article ThreePrimes, the proposition on witnesses divisible by a given integer.
+
+- `multiples_M50`: for `q > 0`, `m >= 2` and `J` with `m ^ (sum_i L i) <= J`, where `L i` is the largest `n` with `p i ^ n ^ 2 <= m * (q * J)`, there is `v` with `0 < v <= q * J`, `q ∣ v` and `Small (p i) (1 / m) v` for every chain. The bases are any integers at least 2. The bound `q ^ (1 + o(1))` of the article is not formalized.
+
+Axiom file: `propext`, `Classical.choice`, `Quot.sound` only. Typechecked file by file with Lean 4.35.0 and the pinned Mathlib by the author of the module; not yet built independently.

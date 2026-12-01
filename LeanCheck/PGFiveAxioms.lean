@@ -9,6 +9,7 @@ import LeanCheck.PGFiveOneBohr
 import LeanCheck.PGFiveDense
 import LeanCheck.PGFiveRankTwo
 import LeanCheck.PGFiveRankOne
+import LeanCheck.PGFiveAdherence
 
 /-! Axioms used by the PGfive modules. -/
 
@@ -104,3 +105,6 @@ import LeanCheck.PGFiveRankOne
 #print axioms PG.RankOneFive.kap_irr
 #print axioms PG.RankOneFive.exists_h
 #print axioms PG.RankOneFive.rank_one
+#print axioms PG.RankOneFive.adherence
+#print axioms PG.RankOneFive.tree
+#print axioms PG.RankOneFive.long_chains

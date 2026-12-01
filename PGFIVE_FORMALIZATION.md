@@ -128,3 +128,10 @@ The compactification is `bℤ`; the witness is the set of the even terms of the 
 | `interp` | The multiples of a point of the circle by the terms can be prescribed asymptotically, with the point in any given interval. |
 | `indep` | The limits of the terms along distinct free ultrafilters are linearly independent from `ℤ`. |
 | `rank_one` | There is a countable dense subgroup `M` of `bℤ` with `M ∩ ℤ = 0`, a set whose adherence does not contain `0` while the adherence of the adherence does, and the three filters at `0` of the PG of `M` are different. |
+
+## `PGFiveAdherence` (30 November 2026)
+
+| Declaration | Statement |
+|---|---|
+| `adherence` | For different free ultrafilters `p j` and integers `x j` there is a countable dense `M` in `bℤ` with `M ∩ ℤ = 0` whose adherence of a set of terms `n_k`, `k ∈ I`, consists of these terms and of the `x j` with `I ∈ p j`. |
+| `tree`, `long_chains` | For a suitable such `M`, for every countable ordinal `α` some set has different `α`-th and `(α+1)`-st iterates. |

@@ -135,3 +135,13 @@ The compactification is `bℤ`; the witness is the set of the even terms of the 
 |---|---|
 | `adherence` | For different free ultrafilters `p j` and integers `x j` there is a countable dense `M` in `bℤ` with `M ∩ ℤ = 0` whose adherence of a set of terms `n_k`, `k ∈ I`, consists of these terms and of the `x j` with `I ∈ p j`. |
 | `tree`, `long_chains` | For a suitable such `M`, for every countable ordinal `α` some set has different `α`-th and `(α+1)`-st iterates. |
+
+## `PGFiveElementary` (30 November 2026)
+
+`G` is the direct sum of countably many copies of `ZMod q`, `q` prime.
+
+| Declaration | Statement |
+|---|---|
+| `elementary` | For different free ultrafilters `p j` and points `x j` there is a countable dense `M` with `M ∩ G = 0` whose adherence of a set of basis vectors `t_k`, `k ∈ I`, consists of these vectors and of the `x j` with `I ∈ p j`. |
+| `elementary_long_chains` | For a suitable such `M` the iterates do not stop before any given countable ordinal, and the three filters at `0` are different. |
+| `sum_adherence` | The adherence of a product subgroup `M × N`, with `N` meeting the second group only in `0`, on a set in the first factor. |

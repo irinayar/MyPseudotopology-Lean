@@ -180,6 +180,16 @@ high-precision values whose distance from an integer is printed.
 stands in place of the first minimum, and the comparisons with 1.3486 and 1.35 are exact; the decimals are for
 display, and the check that `D` is the integer just above `e^100` uses decimal arithmetic with 120 digits.
 
+**`short_relations`** (Python 3, standard library):
+
+    python -I short_relations.py 2000
+
+`output.txt` is the output (about 3 minutes). For three sets of bases it takes the least value of
+`max |r_i|` over the relations `r1*P1 + r2*P2 + r3*P3 = 0` on every stretch of constant `P_i` with
+`5 < Y < 2000`, in exact integers, and checks it against an exhaustive search on the small stretches.
+The jumps are ordered with 60-digit decimal logarithms and the statistics use floating point. The
+figures concern finitely many heights and decide nothing about large `Y`.
+
 ## What was run again
 
 * The .NET programs were rerun when they were added here.
@@ -196,3 +206,5 @@ display, and the check that `D` is the integer just above `e^100` uses decimal a
   `model_scan` the script was run for `D = 20..40`, with the same lines as the full run, whose
   output is `run.txt`.
 * `two_certificates` was run from this layout with the same output as here.
+* `short_relations` was run from this layout with the output given here. It has not been repeated
+  with an independent program.

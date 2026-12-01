@@ -1,0 +1,15 @@
+bases (2, 3, 5): 5933 stretches; H agrees with exhaustive search on 17 small ones
+  delta 0.50: part of the heights 0.3693; largest theta for a in [125,250), [250,500), [500,1000): 0.023 0.014 0.007
+  delta 0.20: part of the heights 0.0693; largest theta for a in [125,250), [250,500), [500,1000): 0.096 0.090 0.067
+  delta 0.10: part of the heights 0.0217; largest theta for a in [125,250), [250,500), [500,1000): 0.200 0.223 0.103
+  delta 0.05: part of the heights 0.0062; largest theta for a in [125,250), [250,500), [500,1000): 0.485 0.407 0.310
+bases (3, 5, 7): 4080 stretches; H agrees with exhaustive search on 12 small ones
+  delta 0.50: part of the heights 0.4126; largest theta for a in [125,250), [250,500), [500,1000): 0.023 0.015 0.008
+  delta 0.20: part of the heights 0.0677; largest theta for a in [125,250), [250,500), [500,1000): 0.114 0.069 0.084
+  delta 0.10: part of the heights 0.0181; largest theta for a in [125,250), [250,500), [500,1000): 0.168 0.436 0.169
+  delta 0.05: part of the heights 0.0054; largest theta for a in [125,250), [250,500), [500,1000): 0.083 1.132 0.205
+bases (2, 5, 7): 5142 stretches; H agrees with exhaustive search on 14 small ones
+  delta 0.50: part of the heights 0.3920; largest theta for a in [125,250), [250,500), [500,1000): 0.020 0.017 0.009
+  delta 0.20: part of the heights 0.0612; largest theta for a in [125,250), [250,500), [500,1000): 0.164 0.073 0.069
+  delta 0.10: part of the heights 0.0143; largest theta for a in [125,250), [250,500), [500,1000): 0.332 0.773 0.242
+  delta 0.05: part of the heights 0.0040; largest theta for a in [125,250), [250,500), [500,1000): 0.141 1.115 1.118

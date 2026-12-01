@@ -211,3 +211,16 @@ Article ThreePrimes, the proposition on witnesses divisible by a given integer.
 - `multiples_M50`: for `q > 0`, `m >= 2` and `J` with `m ^ (sum_i L i) <= J`, where `L i` is the largest `n` with `p i ^ n ^ 2 <= m * (q * J)`, there is `v` with `0 < v <= q * J`, `q ∣ v` and `Small (p i) (1 / m) v` for every chain. The bases are any integers at least 2. The bound `q ^ (1 + o(1))` of the article is not formalized.
 
 Axiom file: `propext`, `Classical.choice`, `Quot.sound` only. Typechecked file by file with Lean 4.35.0 and the pinned Mathlib by the author of the module; not yet built independently.
+
+## The supremum form of the main statements (`ThreePrimesSupFormM51`)
+
+The articles write the metric as `P_p (k) = sup_{n >= 1} ‖k / p ^ (n ^ 2)‖` and state the main theorems as `P_{p_i} (k - b_i) < ε`. The modules `ThreePrimesMainM28` and `ThreePrimesEffMainM31` state them term by term. This module restates both with `P_p` itself, `LeanCheck.MixedPrime.Pn (LeanCheck.MixedPrime.sqScales p) k`, the supremum over the scales `p ^ n ^ 2`, `n >= 1`.
+
+- `Pn_sqScales_lt`: if every term `‖z / p ^ n ^ 2‖` is `< ε / 2`, then `Pn (sqScales p) z < ε`.
+- `term_lt_of_Pn_lt`: conversely, `Pn (sqScales p) z < ε` gives every term with `n >= 1` `< ε`.
+- `diagonal_density_P_M51`: the hypotheses of `diagonal_density` (`TwoLogForms`, `TwoTermSeparation`, `NotQuadratic`) give `k` with `Pn (sqScales (p i)) (k - b i) < ε` for `i = 0, 1, 2`.
+- `effective_density_P_M51`: the hypotheses of `effective_density` (`TwoLogForms`, `TwoTermSeparation`, `QuadForms`) give `C`, `κ` and, for all shifts, `k` with the same conclusion and the bound `|k - b 0| <= exp (C * log (2 + |b 1 - b 0| + |b 2 - b 0|) ^ κ)`.
+
+Both theorems apply the earlier ones to `ε / 2`; no new hypothesis is used.
+
+Axiom file: `propext`, `Classical.choice`, `Quot.sound` only. Typechecked with Lean 4.35.0 and the pinned Mathlib with the `lean` command by the author of the module; not yet built independently.

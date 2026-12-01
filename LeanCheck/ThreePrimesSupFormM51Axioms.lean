@@ -1,0 +1,6 @@
+import LeanCheck.ThreePrimesSupFormM51
+
+#print axioms ThreePrimesSupFormM51.Pn_sqScales_lt
+#print axioms ThreePrimesSupFormM51.term_lt_of_Pn_lt
+#print axioms ThreePrimesSupFormM51.diagonal_density_P_M51
+#print axioms ThreePrimesSupFormM51.effective_density_P_M51

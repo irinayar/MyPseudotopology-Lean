@@ -929,3 +929,7 @@ import LeanCheck.ThreePrimesCoverM49Axioms
 import LeanCheck.TwoPrimesExactPrice
 import LeanCheck.ThreePrimesMultiplesM50
 import LeanCheck.ThreePrimesMultiplesM50Axioms
+import LeanCheck.PVGThreeClusterBound
+import LeanCheck.PVGThreeClusterExample
+import LeanCheck.PVGThreeWindowExample
+import LeanCheck.PVGThreeClusterAxioms

@@ -937,3 +937,31 @@ whole repository.
 
 No `sorry`; only `propext`, `Classical.choice` and `Quot.sound` (`PVGThreePellAxioms`). Built with Lean
 4.35.0, the module and its imports only.
+
+## The cluster bound for other sequences, and two examples (`PVGThreeClusterBound`, `PVGThreeClusterExample`, `PVGThreeWindowExample`, 1 December 2026)
+
+Section 6.2 and Section 4.8 of `PVGthree.tex`.
+
+* `cluster_bound`: let `s` be a positive sequence with `s 0 ≥ 1`, `s (n+1) ≥ 4 s n` and `s (n+1) / s n → ∞`
+  (the normalization of the article: finitely many terms do not change the ideal), let `M i → ∞`, and suppose
+  that for every `C ≥ 1` and all large `i` at most `q` terms of `s` lie in `[M i / C, C i M i]`, in the form:
+  some finite set of at most `q` indices contains the index of every such term. Then for every finite set `F`
+  of nonzero reals, every `m` and `k`, for all large `i` at most `(#F + 1)^q` of the numbers `M i h`,
+  `1 ≤ h ≤ i`, have the form `t + ∑_{n ∈ E} c_n s_n` with `|t| ≤ m`, `#E ≤ k` and `c_n ∈ F`
+  (`GroupedPiece`).
+* `piece_subset`, `cluster_bound_piece`: the points of the piece `[-m,m] + a_1 S_s + ... + a_k S_s`
+  have that form with `F = coeffSet k a`, so the bound holds for the ideal.
+* `window_two_pow_sq`, `cluster_bound_two_pow_sq`: for `s n = 2^((n+1)^2)` and `M i = 2^(4 i^2)` the windows
+  hold at most one term (`q = 1`), so every piece meets `{M i h}` in at most `#F + 1` points (large `i`):
+  the bound of Theorem 8.11 of the full article, with another constant.
+* `Xset_superlacunary`, `cluster_example` (`PVGThreeClusterExample`): the set of the numbers `M_i t^j`,
+  `t ≥ 2`, `0 ≤ j ≤ t`, with `i = t^t` and `M_i = 2^(4 i^2)`, satisfies: for every `B` there is `N` with
+  `B x ≤ y` for all `x < y` in the set with `x ≥ N`; and it has at least `t + 1` points in `{M_i h : 1 ≤ h ≤ i}`.
+  So the growth of the quotients alone does not bound the clusters. The equivalence of the condition on pairs
+  with `s (n+1) / s n → ∞` for the increasing enumeration is not formalized.
+* `lex_oldServes`, `lex_not_kServes` (`PVGThreeWindowExample`): for `L 1 = 2` and `L k = 4^k + 4 k`
+  (`k ≥ 2`), every `n` serves `{1}` at width `1`, and no `n ≥ 2` `1`-serves it. The indices are those of the
+  article, not the shifted indices of `PVGThreeSqueeze`.
+
+No `sorry`; only `propext`, `Classical.choice` and `Quot.sound` (`PVGThreeClusterAxioms`). Built with Lean
+4.35.0, these modules (they import Mathlib only) and no other.

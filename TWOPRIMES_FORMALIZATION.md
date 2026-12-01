@@ -478,3 +478,10 @@ real `θ` with `‖θ‖ > 1/10`: some `J_j ‖w_j θ‖ ≥ c` or `J_* ‖u θ�
 `exact_range`: for prime-square digit weights of two primes with `h - 1` independent exact relations, every
 target `t` with `12 |t| ≤ ⌈H⌉`, `H = 4 S A_*/D`, has an integer `k` with `|k| < ⌈H⌉` whose distances at all
 levels, for `k` in the base `q` and `k - t` in the base `p`, are at most some `δ < 4S/D`.
+
+## TwoPrimesExactPrice (axioms: TwoPrimesAxioms44)
+
+Elementary, no hypothesis beyond the stated ones. For `h ≥ 2` weights `w` without a common divisor, positive
+`J` and `h - 1` independent integer rows `R` annihilating `w` with every `Σ_j |R_ij|/J_j ≤ η`:
+`√(Σ_j (J_j w_j)²) / Π_j J_j ≤ η^(h-1)` (`exact_price`). The determinant of the lattice of the vectors
+`(z_j/J_j)` with `Σ w_j z_j = 0` is not formalized.

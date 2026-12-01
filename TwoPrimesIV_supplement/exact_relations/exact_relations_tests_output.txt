@@ -1,0 +1,6 @@
+phase: 400 instances x grid, 2368 points with the premise, no violation; covolume identity exact in 400 cases
+bridge: 300 instances, 560872 phases away from the integers, no violation
+range: 48 instances (20 with radius below 1/2), 2160 targets, no violation
+dual gap bound: 281 instances, no violation
+exponent inequality: 15992 points for eight pairs, no violation; d >= 1 below c0
+five-point formula: agrees with the definition in four cases

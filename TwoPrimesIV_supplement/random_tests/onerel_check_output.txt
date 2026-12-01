@@ -1,0 +1,1 @@
+cases with |J| = 2: 14079 | with |J| >= 3: 65625 | all assertions passed

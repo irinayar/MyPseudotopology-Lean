@@ -1,0 +1,9 @@
+bases (2, 3, 5, 7) a x 1: part with H2 <= a e^(Y/3): 0.00000, intervals 0, largest v/u (u>=10) 0.000, largest v - 2u - const -inf (claim: <= 0)
+bases (2, 3, 5, 7) a x 3: part with H2 <= a e^(Y/3): 0.02305, intervals 7, largest v/u (u>=10) 1.047
+bases (2, 3, 5, 7) a x 6: part with H2 <= a e^(Y/3): 0.74236, intervals 106, largest v/u (u>=10) 1.208
+bases (3, 4, 5, 7) a x 1: part with H2 <= a e^(Y/3): 0.00000, intervals 0, largest v/u (u>=10) 0.000, largest v - 2u - const -inf (claim: <= 0)
+bases (3, 4, 5, 7) a x 3: part with H2 <= a e^(Y/3): 0.02569, intervals 7, largest v/u (u>=10) 1.047
+bases (3, 4, 5, 7) a x 6: part with H2 <= a e^(Y/3): 0.76381, intervals 78, largest v/u (u>=10) 1.198
+bases (2, 3, 7, 11) a x 1: part with H2 <= a e^(Y/3): 0.00000, intervals 0, largest v/u (u>=10) 0.000, largest v - 2u - const -inf (claim: <= 0)
+bases (2, 3, 7, 11) a x 3: part with H2 <= a e^(Y/3): 0.00625, intervals 2, largest v/u (u>=10) 1.023
+bases (2, 3, 7, 11) a x 6: part with H2 <= a e^(Y/3): 0.21845, intervals 84, largest v/u (u>=10) 1.069

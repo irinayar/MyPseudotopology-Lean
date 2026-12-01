@@ -190,6 +190,44 @@ display, and the check that `D` is the integer just above `e^100` uses decimal a
 The jumps are ordered with 60-digit decimal logarithms and the statistics use floating point. The
 figures concern finitely many heights and decide nothing about large `Y`.
 
+**`short_relations/short_relations_second.py`** (Python 3, standard library):
+
+    python -I short_relations_second.py 2000
+
+`output_second.txt` is the output (about 9 minutes). A second program for the same table, by the same author: the
+jumps are ordered as the integers `p^k`, the kernel basis comes from `x*P1 + y*P2 = 1`, and the lattice of rank 2
+is reduced directly in the max norm. Its twelve data lines and three stretch counts agree with `output.txt` of
+`short_relations`. It is not an independent repetition.
+
+**`random_tests`** (Python 3, standard library). Random exact tests of single steps used in the proofs of
+Propositions on short relations in Section 4 of the article. They try to falsify a step; they prove nothing.
+
+    python -I shape_check.py      (divisibility steps of the proposition on the shape of a short relation)
+    python -I onerel_check.py     (steps for one relation with several bases)
+    python -I minima_check.py     (linear algebra in the proposition on fewer than s-2 relations)
+    python -I pairs_check.py      (two disjoint pairs, and that g divides their lcm)
+    python -I gcd_identity.py     (g equals the product of gcd(P_k, G_k))
+    python -I dstar_check.py      (the number D* for pairwise coprime bases)
+
+`*_output.txt` is the output of each, with fixed random seeds.
+
+**`exact_relations/exact_relations_tests.py`** (Python 3, standard library):
+
+    python -I exact_relations_tests.py
+
+`exact_relations_tests_output.txt` is the output. Random exact tests which try to falsify the statements of the
+appendix on exact relations and two small additions; none found a violation. They prove nothing.
+
+**`minima_stress/minima_stress.py`** (Python 3, standard library):
+
+    python -I minima_stress.py 120
+
+`output.txt` is the output. It looks, for four bases and heights below 120, at the heights where the second
+successive minimum of the lattice of relations is below `a*e^(Y/3)`. The minima are found by trying small
+coefficients on an LLL-reduced basis, so the values are only upper bounds. At the constant `a` of the proposition
+there are no such heights in this range, so the run says nothing about the proposition; it is published for
+completeness.
+
 ## What was run again
 
 * The .NET programs were rerun when they were added here.
@@ -206,5 +244,7 @@ figures concern finitely many heights and decide nothing about large `Y`.
   `model_scan` the script was run for `D = 20..40`, with the same lines as the full run, whose
   output is `run.txt`.
 * `two_certificates` was run from this layout with the same output as here.
-* `short_relations` was run from this layout with the output given here. It has not been repeated
-  with an independent program.
+* `short_relations` was run from this layout with the output given here. A second program by the same author
+  (`short_relations_second.py`) gives the same data lines; it has not been repeated with an independent program.
+* The programs in `random_tests`, `exact_relations_tests.py`, `minima_stress` and `short_relations_second.py` were
+  run from this layout, with the outputs given here.

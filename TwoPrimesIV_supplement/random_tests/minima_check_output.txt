@@ -1,0 +1,1 @@
+trials 6000 | with all c_i but one equal 979 | all assertions passed

@@ -1,0 +1,1 @@
+cases 157913 | two disjoint pairs always, and g divides the lcm for every such choice

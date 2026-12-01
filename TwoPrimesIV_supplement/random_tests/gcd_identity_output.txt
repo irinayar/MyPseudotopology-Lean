@@ -1,0 +1,1 @@
+cases 114764 | g equals the product of gcd(P_k, G_k); ranks and lines as used

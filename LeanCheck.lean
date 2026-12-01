@@ -911,3 +911,5 @@ import LeanCheck.ThreePrimesCountM43
 import LeanCheck.ThreePrimesCountM43Axioms
 import LeanCheck.ThreePrimesRouteM44
 import LeanCheck.ThreePrimesRouteM44Axioms
+import LeanCheck.TwoPrimesInfOften
+import LeanCheck.TwoPrimesBlockRelation

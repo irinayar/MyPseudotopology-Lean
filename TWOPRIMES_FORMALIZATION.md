@@ -446,3 +446,17 @@ Three pairwise coprime bases at the ratio `3/2`, elementary, no hypothesis beyon
 For `Y ≥ 2 log p_i` there is `ξ` with an empty window `(Y, 3Y/2]` and truncations not all equal
 exactly when a certain non-zero integer vector `M` satisfies `∑ M_k P_k = 0` and explicit bounds
 (`small_relation_iff`), and then `M_k = (β_i - β_j) P_i P_j` (`relation_of_empty`).
+
+## TwoPrimesInfOften (axioms: TwoPrimesAxioms39)
+
+Three pairwise coprime bases at most `Pm`, elementary, no hypothesis beyond the stated ones. With
+`P_i(Y) = p_i^⌊Y / log p_i⌋`: if `0 ≤ a` and `2 Pm² a² < 1`, there are arbitrarily large `Y` at which every
+integer relation `r ≠ 0` with `∑ r_i P_i(Y) = 0` has an entry larger than `a exp(Y/2)` in modulus
+(`frequently_no_short_relation`).
+
+## TwoPrimesBlockRelation (axioms: TwoPrimesAxioms40)
+
+Any number `s ≥ 2` of pairwise coprime bases at most `Pm`, elementary. For `D ≠ 0`, `A > 0` and `0 ≤ L` with
+`L Pm < 1`: if `∑ t_i P_i(Y) = D` can be solved with `|t_i| ≤ L exp(Y/(s-1))` at every `Y` in
+`[A, sA/(s-1)]`, then for every `ε > 0` some `Y` in this block has a relation `r ≠ 0` with
+`|r_i| ≤ ((1 + Pm) L + ε) exp(Y/(s-1))` (`short_relation_in_block`).

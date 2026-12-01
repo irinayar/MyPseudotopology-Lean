@@ -1,0 +1,3 @@
+import LeanCheck.TwoPrimesBlockRelation
+
+#print axioms TwoPrimesBlockRelation.short_relation_in_block

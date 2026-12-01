@@ -902,3 +902,7 @@ import LeanCheck.PVGThreePell
 import LeanCheck.PVGThreePellAxioms
 import LeanCheck.ThreePrimesStaggerM42
 import LeanCheck.ThreePrimesStaggerM42Axioms
+import LeanCheck.ThreePrimesCountM43
+import LeanCheck.ThreePrimesCountM43Axioms
+import LeanCheck.ThreePrimesRouteM44
+import LeanCheck.ThreePrimesRouteM44Axioms

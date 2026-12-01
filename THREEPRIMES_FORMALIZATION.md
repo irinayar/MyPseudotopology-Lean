@@ -142,3 +142,27 @@ Article ThreePrimes, `m + 1` chains with pairwise coprime bases. The windows of 
 - `exists_root`, `diagonal_of_sparse_M42`: diagonal density if for every `D` there are sets of shifts with `K = (log X)^gamma` and `gamma * 12 D^2 log lam < 1`, where `1 < lam` and `sum_{j<s} lam^j = lam^s`. The existence of the sets is a hypothesis; for four or more chains it is not known.
 
 Axiom file: `propext`, `Classical.choice`, `Quot.sound` only. Typechecked with Lean 4.35.0 and the pinned Mathlib.
+
+## How many witnesses (`ThreePrimesCountM43`)
+
+Article ThreePrimes. A witness at radius `r` is an integer `k` with `Small (p i) r (k - b i)` for every chain `i`.
+
+- `count_upper_M43`: for pairwise coprime bases and `0 < r < 1/2`, `H` consecutive integers contain at most `2 exp(1/(2r))^s (2r)^(-s) H (2r)^(B sqrt (log H))` witnesses, `B = sqrt (sum 1/log p_i)`, `s` the number of chains.
+- `box_M43`: from one witness at radius `eta`, many witnesses at radius `eta + eps`.
+- `count_lower_M43`: if witnesses exist at every radius (hypothesis), then for every `c > A log (1/r)`, `A = sum 1/sqrt (log p_i)`, and all large `X` there are at least `X exp (-c sqrt (log X))` witnesses in `[1, X]`.
+- `count_lower_three_M43`: the same for three chains from the hypotheses of `diagonal_density` (M28).
+
+Axiom file: `propext`, `Classical.choice`, `Quot.sound` only. Typechecked with Lean 4.35.0 and the pinned Mathlib.
+
+## Statements of the binary-parent route (`ThreePrimesRouteM44`)
+
+Article ThreePrimes, appendix on the earlier route. Only the statements listed are formalized.
+
+- `witness_2027505`: `k = 2027505` has `Small 2 (1/5) (k - 1)`, `Small 3 (1/5) k` and `Small 5 (1/5) k`. `one_fails_M44`: `1` does not satisfy `Small 3 (1/5)`.
+- `exceptional_phase_M44`: a phase increment smaller than `eta / B` occurs exactly when `B` divides `v`.
+- `coarse_certificate_M44`: the lower bound for a full count by a coarse count and residual energies.
+- `selector_M44`, `selector_integer_M44`: the weighted selector bound and the integrality obstruction.
+- `sparse_fibres_M44`: a function supported on few points has a large prefix discrepancy.
+- `second_minimum_M44`: two vectors of the resonance lattice in a small box are proportional.
+
+Axiom file: `propext`, `Classical.choice`, `Quot.sound` only. Typechecked with Lean 4.35.0 and the pinned Mathlib.

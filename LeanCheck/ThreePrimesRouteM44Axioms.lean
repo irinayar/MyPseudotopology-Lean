@@ -1,0 +1,10 @@
+import LeanCheck.ThreePrimesRouteM44
+
+#print axioms ThreePrimesRouteM44.witness_2027505
+#print axioms ThreePrimesRouteM44.one_fails_M44
+#print axioms ThreePrimesRouteM44.exceptional_phase_M44
+#print axioms ThreePrimesRouteM44.coarse_certificate_M44
+#print axioms ThreePrimesRouteM44.selector_M44
+#print axioms ThreePrimesRouteM44.selector_integer_M44
+#print axioms ThreePrimesRouteM44.sparse_fibres_M44
+#print axioms ThreePrimesRouteM44.second_minimum_M44

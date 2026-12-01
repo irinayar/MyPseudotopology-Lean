@@ -763,6 +763,7 @@ import LeanCheck.PGFiveAdherence
 import LeanCheck.PGFiveElementary
 import LeanCheck.PGFiveUnbounded
 import LeanCheck.PGFiveBounded
+import LeanCheck.PGSixVicinity
 import LeanCheck.PGFourAxioms
 import LeanCheck.PVGTwoNoWitness
 import LeanCheck.PVGTwoNoWitnessAxioms

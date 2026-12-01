@@ -166,3 +166,29 @@ Article ThreePrimes, appendix on the earlier route. Only the statements listed a
 - `second_minimum_M44`: two vectors of the resonance lattice in a small box are proportional.
 
 Axiom file: `propext`, `Classical.choice`, `Quot.sound` only. Typechecked with Lean 4.35.0 and the pinned Mathlib.
+
+## Gaps between witnesses (`ThreePrimesGapsM45`)
+
+Article ThreePrimes.
+
+- `no_witness_M45`: with `q = p^(m^2)`, no `k` strictly between `b + r q` and `b + (1 - r) q` satisfies `Small p r (k - b)`.
+- `gap_M45`: for pairwise coprime bases, if witnesses exist at every radius (hypothesis) and `t > A log (1/r) - B log (1/(2r))`, `0 < t`, then for all large real `x` there is a witness in `(x, x exp (t sqrt (log x))]`.
+- `gap_three_M45`: the same for three chains from the hypotheses of `diagonal_density` (M28).
+
+## Coprimality is necessary; prescribed remainders (`ThreePrimesCoprimeM46`)
+
+- `eq_of_common_M46`: if a prime divides `p` and `q`, the targets `a`, `b` can be approximated to every accuracy exactly when `a = b`.
+- `separated_M46`: for non-coprime `p`, `q` and `a - b = 1`, no `k` is within `1 / max p q` of both.
+- `coprime_of_dense_M46`: if all integer target tuples can be approximated, the bases are pairwise coprime (necessity only).
+- `residue_of_dense_M46`: from density (hypothesis), a witness in a prescribed residue class modulo a number coprime to the bases.
+
+## Positive witnesses (`ThreePrimesPositiveM47`)
+
+- `positive_M47`: the box principle on the multiples of `D = prod p_i^(a_i^2)`: under the counting condition there is `v` with `H < v <= X` and `Small (p i) (1/m) v` for every chain. The bases are any integers at least 2. The level bound is written `Nat.sqrt (Nat.log (p i) (m X))`. Two hypotheses of the statement are not used by the proof (the compiler reports them). The asymptotic corollary of the article is not formalized.
+
+## The limit of the weight method (`ThreePrimesBarrierM48`)
+
+- `barrier_M48`: if `psi >= 0` is integrable with integral 1, `psi x >= 1/(c r)` for `|x| <= r`, and its cosine transform is non-negative at a frequency `xi != 0`, then `c >= 2 - 2 sin (2 pi xi r) / (2 pi xi r)`.
+- `barrier_atom_M48`: hence `c >= 2 - 2 sin x0 / x0` for every `x0 > 0`. Which `x0` minimizes `sin x / x` is not proved here, and the construction giving the upper bound is not formalized.
+
+Axiom files: `propext`, `Classical.choice`, `Quot.sound` only. Typechecked file by file with Lean 4.35.0 and the pinned Mathlib by the author of the modules; not yet built independently.

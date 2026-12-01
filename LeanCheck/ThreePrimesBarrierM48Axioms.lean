@@ -1,0 +1,4 @@
+import LeanCheck.ThreePrimesBarrierM48
+
+#print axioms ThreePrimesBarrierM48.barrier_M48
+#print axioms ThreePrimesBarrierM48.barrier_atom_M48

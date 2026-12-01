@@ -1,0 +1,6 @@
+import LeanCheck.ThreePrimesCoprimeM46
+
+#print axioms ThreePrimesCoprimeM46.eq_of_common_M46
+#print axioms ThreePrimesCoprimeM46.separated_M46
+#print axioms ThreePrimesCoprimeM46.coprime_of_dense_M46
+#print axioms ThreePrimesCoprimeM46.residue_of_dense_M46

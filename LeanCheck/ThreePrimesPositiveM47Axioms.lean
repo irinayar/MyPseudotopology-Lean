@@ -1,0 +1,3 @@
+import LeanCheck.ThreePrimesPositiveM47
+
+#print axioms ThreePrimesPositiveM47.positive_M47

@@ -913,3 +913,11 @@ import LeanCheck.ThreePrimesRouteM44
 import LeanCheck.ThreePrimesRouteM44Axioms
 import LeanCheck.TwoPrimesInfOften
 import LeanCheck.TwoPrimesBlockRelation
+import LeanCheck.ThreePrimesGapsM45
+import LeanCheck.ThreePrimesGapsM45Axioms
+import LeanCheck.ThreePrimesCoprimeM46
+import LeanCheck.ThreePrimesCoprimeM46Axioms
+import LeanCheck.ThreePrimesPositiveM47
+import LeanCheck.ThreePrimesPositiveM47Axioms
+import LeanCheck.ThreePrimesBarrierM48
+import LeanCheck.ThreePrimesBarrierM48Axioms

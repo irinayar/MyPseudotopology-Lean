@@ -447,7 +447,7 @@ For `Y ≥ 2 log p_i` there is `ξ` with an empty window `(Y, 3Y/2]` and truncat
 exactly when a certain non-zero integer vector `M` satisfies `∑ M_k P_k = 0` and explicit bounds
 (`small_relation_iff`), and then `M_k = (β_i - β_j) P_i P_j` (`relation_of_empty`).
 
-## TwoPrimesInfOften (axioms: TwoPrimesAxioms39)
+## TwoPrimesInfOften (axioms: TwoPrimesAxioms41)
 
 Three pairwise coprime bases at most `Pm`, elementary, no hypothesis beyond the stated ones. With
 `P_i(Y) = p_i^⌊Y / log p_i⌋`: if `0 ≤ a` and `2 Pm² a² < 1`, there are arbitrarily large `Y` at which every

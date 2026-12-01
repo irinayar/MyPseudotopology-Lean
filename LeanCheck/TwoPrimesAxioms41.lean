@@ -1,0 +1,3 @@
+import LeanCheck.TwoPrimesInfOften
+
+#print axioms TwoPrimesInfOften.frequently_no_short_relation

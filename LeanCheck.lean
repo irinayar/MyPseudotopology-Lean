@@ -921,3 +921,5 @@ import LeanCheck.ThreePrimesPositiveM47
 import LeanCheck.ThreePrimesPositiveM47Axioms
 import LeanCheck.ThreePrimesBarrierM48
 import LeanCheck.ThreePrimesBarrierM48Axioms
+import LeanCheck.TwoPrimesGaps
+import LeanCheck.TwoPrimesExactRelations

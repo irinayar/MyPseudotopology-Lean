@@ -460,3 +460,21 @@ Any number `s ≥ 2` of pairwise coprime bases at most `Pm`, elementary. For `D 
 `L Pm < 1`: if `∑ t_i P_i(Y) = D` can be solved with `|t_i| ≤ L exp(Y/(s-1))` at every `Y` in
 `[A, sA/(s-1)]`, then for every `ε > 0` some `Y` in this block has a relation `r ≠ 0` with
 `|r_i| ≤ ((1 + Pm) L + ε) exp(Y/(s-1))` (`short_relation_in_block`).
+
+## TwoPrimesGaps (axioms: TwoPrimesAxioms42)
+
+Three pairwise coprime bases at most `Pm`, elementary, notation as in `TwoPrimesInfOften`. If `0 ≤ a`,
+`2 Pm² a² < 1` and `0 ≤ A`, then some `Y` in `[A, 2A]` has no integer relation `r ≠ 0` with
+`∑ r_i P_i(Y) = 0` and all `|r_i| ≤ a exp(Y/2)` (`short_height_in_block`). No largeness of `A` is needed.
+
+## TwoPrimesExactRelations (axioms: TwoPrimesAxioms43)
+
+Elementary, no hypothesis beyond the stated ones.
+`exact_phase`: weights `w` without a common divisor, `h - 1` independent integer rows annihilating `w`,
+positive `J` with `c Σ_j |R_ij|/J_j < 1`: if every `J_j ‖w_j θ‖ < c`, there is an integer `z` with
+`J_j |w_j| |θ - z| < c` for every `j`.
+`bridge`: a non-singular integer matrix whose rows `d` satisfy `Σ d_j w_j ≡ 0 (mod u)` carries over to every
+real `θ` with `‖θ‖ > 1/10`: some `J_j ‖w_j θ‖ ≥ c` or `J_* ‖u θ‖ ≥ c`, under the stated size conditions.
+`exact_range`: for prime-square digit weights of two primes with `h - 1` independent exact relations, every
+target `t` with `12 |t| ≤ ⌈H⌉`, `H = 4 S A_*/D`, has an integer `k` with `|k| < ⌈H⌉` whose distances at all
+levels, for `k` in the base `q` and `k - t` in the base `p`, are at most some `δ < 4S/D`.

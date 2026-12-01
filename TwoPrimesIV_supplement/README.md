@@ -228,6 +228,18 @@ coefficients on an LLL-reduced basis, so the values are only upper bounds. At th
 there are no such heights in this range, so the run says nothing about the proposition; it is published for
 completeness.
 
+**`four_bases`** (Python 3, standard library):
+
+    python -I four_bases.py 600
+    python -I four_bases_selftest.py
+
+`output.txt` is the output of the first (about 7 minutes); the second compares the exact minimum with an
+exhaustive search for heights up to 10 (`selftest_output.txt`). For three sets of four bases it computes the
+least `max |r_i|` over the non-zero integer relations among the four powers on every stretch of constant
+`P_i` with `5 < Y < 600`, exactly (LLL basis, exact Gram-Schmidt, enumeration), and gives for several `delta`
+the part of the heights with `H(Y) < delta * exp(Y/3)` and the largest relative length of an interval without
+such a height. Finitely many heights; nothing is decided for large `Y`.
+
 ## What was run again
 
 * The .NET programs were rerun when they were added here.
@@ -246,5 +258,7 @@ completeness.
 * `two_certificates` was run from this layout with the same output as here.
 * `short_relations` was run from this layout with the output given here. A second program by the same author
   (`short_relations_second.py`) gives the same data lines; it has not been repeated with an independent program.
+* `four_bases.py` and its self test were run from this layout; the output of `four_bases.py` is that of a run
+  of the same file.
 * The programs in `random_tests`, `exact_relations_tests.py`, `minima_stress` and `short_relations_second.py` were
   run from this layout, with the outputs given here.

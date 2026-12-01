@@ -1,0 +1,15 @@
+bases (2, 3, 5, 7): 2075 stretches
+  delta 0.50: part of the heights 0.3740; largest theta for a in [37,75), [75,150), [150,300): 0.058 0.029 0.015
+  delta 0.30: part of the heights 0.0860; largest theta for a in [37,75), [75,150), [150,300): 0.156 0.238 0.067
+  delta 0.20: part of the heights 0.0252; largest theta for a in [37,75), [75,150), [150,300): 0.219 0.360 0.133
+  delta 0.10: part of the heights 0.0033; largest theta for a in [37,75), [75,150), [150,300): 0.000 1.103 1.240
+bases (3, 4, 5, 7): 1646 stretches
+  delta 0.50: part of the heights 0.4147; largest theta for a in [37,75), [75,150), [150,300): 0.049 0.029 0.024
+  delta 0.30: part of the heights 0.0928; largest theta for a in [37,75), [75,150), [150,300): 0.276 0.238 0.067
+  delta 0.20: part of the heights 0.0299; largest theta for a in [37,75), [75,150), [150,300): 0.219 0.606 0.115
+  delta 0.10: part of the heights 0.0039; largest theta for a in [37,75), [75,150), [150,300): 0.000 1.138 1.240
+bases (2, 3, 7, 11): 1954 stretches
+  delta 0.50: part of the heights 0.4018; largest theta for a in [37,75), [75,150), [150,300): 0.043 0.026 0.018
+  delta 0.30: part of the heights 0.0950; largest theta for a in [37,75), [75,150), [150,300): 0.136 0.048 0.089
+  delta 0.20: part of the heights 0.0255; largest theta for a in [37,75), [75,150), [150,300): 0.385 0.200 0.261
+  delta 0.10: part of the heights 0.0027; largest theta for a in [37,75), [75,150), [150,300): 6.141 0.000 0.000

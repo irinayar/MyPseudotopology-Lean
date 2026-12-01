@@ -145,3 +145,16 @@ The compactification is `bℤ`; the witness is the set of the even terms of the 
 | `elementary` | For different free ultrafilters `p j` and points `x j` there is a countable dense `M` with `M ∩ G = 0` whose adherence of a set of basis vectors `t_k`, `k ∈ I`, consists of these vectors and of the `x j` with `I ∈ p j`. |
 | `elementary_long_chains` | For a suitable such `M` the iterates do not stop before any given countable ordinal, and the three filters at `0` are different. |
 | `sum_adherence` | The adherence of a product subgroup `M × N`, with `N` meeting the second group only in `0`, on a set in the first factor. |
+
+## `PGFiveUnbounded` (1 December 2026)
+
+`G` is a countable abelian group, `X` its abstract character group and `bG` the group of all additive maps from
+`X` to the circle.
+
+| Declaration | Statement |
+|---|---|
+| `dense_of_ann` | A subgroup of the dual of an abstract abelian group is dense when only `0` is annihilated by it. |
+| `unbounded` | If `G` has unbounded exponent, there are distinct `t k` such that for different free ultrafilters `p j` and points `x j` there is a countable dense `M` with `M ∩ G = 0` whose adherence of a set of terms `t_k`, `k ∈ I`, consists of these terms and of the `x j` with `I ∈ p j`. |
+| `unbounded_long_chains` | For a suitable such `M` the iterates do not stop before any given countable ordinal, and the three filters at `0` are different. |
+
+Not formalized here: the case of bounded exponent.

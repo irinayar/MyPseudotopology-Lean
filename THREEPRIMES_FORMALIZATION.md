@@ -192,3 +192,14 @@ Article ThreePrimes.
 - `barrier_atom_M48`: hence `c >= 2 - 2 sin x0 / x0` for every `x0 > 0`. Which `x0` minimizes `sin x / x` is not proved here, and the construction giving the upper bound is not formalized.
 
 Axiom files: `propext`, `Classical.choice`, `Quot.sound` only. Typechecked file by file with Lean 4.35.0 and the pinned Mathlib by the author of the modules; not yet built independently.
+
+## Covering and walking (`ThreePrimesCoverM49`)
+
+Article ThreePrimes, the criterion by covering and walking: if a large set of shifts in `[-2Y, 2Y]^m` is realised with radius `eps` and witnesses of size at most `Y`, then every target `t` with `2 |t i| <= Y` is realised with radius `5 * 7^m * K * eps` and size `5 * 7^m * K * Y`. The height `Y` is an integer.
+
+- `cover_prime_M49`: for pairwise coprime bases at least 2, with any powers `p j ^ (n j ^ 2)` satisfying `1 / p j ^ (2 n j + 1) < eps` and `4 p j ^ (n j ^ 2) <= Y`. The bounds are stated level by level.
+- `cover_walk_M49`: the same for any pairwise coprime positive steps which are small for their chains.
+
+The sufficient set of shifts is a hypothesis; the module does not show that such sets exist, and the density statement drawn from the criterion is not formalized.
+
+Axiom file: `propext`, `Classical.choice`, `Quot.sound` only. Typechecked file by file with Lean 4.35.0 and the pinned Mathlib by the author of the module; not yet built independently.

@@ -923,3 +923,5 @@ import LeanCheck.ThreePrimesBarrierM48
 import LeanCheck.ThreePrimesBarrierM48Axioms
 import LeanCheck.TwoPrimesGaps
 import LeanCheck.TwoPrimesExactRelations
+import LeanCheck.ThreePrimesCoverM49
+import LeanCheck.ThreePrimesCoverM49Axioms

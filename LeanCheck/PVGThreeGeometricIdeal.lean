@@ -1,18 +1,18 @@
 import Mathlib
 
 /-!
-# PVGthree, Section 6.1: `𝒢_q = 𝒢_{q^r}`
+# PVGthree, Section 6.4: `𝒢_q = 𝒢_{q^r}`
 
 For a real `q` let `G_q = {0} ∪ {±q^n : n ≥ 0}`, and let `𝒢_q` be the family of the subsets of the pieces
 `[-m, m] + a_1 G_q + ⋯ + a_k G_q` (`m`, `k` natural numbers, `a_i` real).
 
 * `InIdeal q A` says that `A ∈ 𝒢_q`.
-* `ideal_pow_iff`: for a positive integer `r`, `A ∈ 𝒢_q ↔ A ∈ 𝒢_{q^r}`. This is part (c) of Theorem 6.1
+* `ideal_pow_iff`: for a positive integer `r`, `A ∈ 𝒢_q ↔ A ∈ 𝒢_{q^r}`. This is part (c) of Theorem 6.6
   of the article (there `q > 1`; the formal statement does not need it).
 * `ideal_pow_iff_gt`: the same, with the hypothesis `1 < q` of the article.
 * `Icc_inIdeal`: the family is not empty of sets: every bounded interval belongs to it.
 
-Not formalized: parts (a) and (b) of Theorem 6.1.
+Not formalized: parts (a) and (b) of Theorem 6.6.
 -/
 
 namespace PVG
@@ -81,7 +81,7 @@ theorem ideal_pow_iff {q : ℝ} {r : ℕ} (hr : 1 ≤ r) (A : Set ℝ) :
     obtain ⟨y, g, hy, hg, hx'⟩ := h x hx
     exact ⟨y, g, hy, fun i => Gq_pow_subset (hg i), hx'⟩
 
-/-- Theorem 6.1(c) of the article, with its hypothesis `1 < q`: `𝒢_q = 𝒢_{q^r}`. -/
+/-- Theorem 6.6(c) of the article, with its hypothesis `1 < q`: `𝒢_q = 𝒢_{q^r}`. -/
 theorem ideal_pow_iff_gt {q : ℝ} (_hq : 1 < q) {r : ℕ} (hr : 1 ≤ r) :
     {A : Set ℝ | InIdeal q A} = {A : Set ℝ | InIdeal (q ^ r) A} := by
   ext A

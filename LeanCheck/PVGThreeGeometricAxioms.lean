@@ -1,6 +1,6 @@
 import LeanCheck.PVGThreeGeometricIdeal
 
-/-! Axiom audit for the Section 6.1 addition of `PVGthree.tex`. -/
+/-! Axiom audit for the Section 6 addition of `PVGthree.tex` (Theorem 6.6(c)). -/
 
 #print axioms PVG.Three.ideal_pow_iff
 #print axioms PVG.Three.ideal_pow_iff_gt

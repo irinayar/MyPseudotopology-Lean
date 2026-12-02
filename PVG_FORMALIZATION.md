@@ -968,7 +968,7 @@ No `sorry`; only `propext`, `Classical.choice` and `Quot.sound` (`PVGThreeCluste
 
 ## The ideals of the geometric sequences (`PVGThreeGeometricIdeal`, 1 December 2026)
 
-Section 6.1 of `PVGthree.tex`, Theorem 6.1(c).
+Section 6.4 (geometric sequences) of `PVGthree.tex`, Theorem 6.6(c).
 
 * `Gq q = {0} ∪ {±q^n : n ≥ 0}`; `InIdeal q A` says that `A` is contained in a piece
   `[-m, m] + a_1 Gq q + ... + a_k Gq q` (`m`, `k` natural numbers, `a_i` real).
@@ -978,7 +978,7 @@ Section 6.1 of `PVGthree.tex`, Theorem 6.1(c).
   of families, with the hypothesis `1 < q` of the article (not needed for the proof).
 * `Icc_inIdeal`: every bounded interval is in the family, so the statement is not about an empty family.
 
-Not formalized: parts (a) and (b) of Theorem 6.1, and the rest of Section 6.
+Not formalized: parts (a) and (b) of Theorem 6.6, and the rest of Section 6.
 
 No `sorry`; only `propext`, `Classical.choice` and `Quot.sound` (`PVGThreeGeometricAxioms`). Built with Lean
 4.35.0, this module (it imports Mathlib only).

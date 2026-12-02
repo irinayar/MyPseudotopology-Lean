@@ -1,0 +1,11 @@
+import LeanCheck.ThreePrimesMultiplierM52
+
+#print axioms ThreePrimesMultiplierM52.disjoint_J
+#print axioms ThreePrimesMultiplierM52.card_J
+#print axioms ThreePrimesMultiplierM52.two_interval_sum
+#print axioms ThreePrimesMultiplierM52.two_interval_norm_le
+#print axioms ThreePrimesMultiplierM52.two_interval_norm_le_card
+#print axioms ThreePrimesMultiplierM52.norm_one_sub_exp
+#print axioms ThreePrimesMultiplierM52.two_interval_norm_le_sin
+#print axioms ThreePrimesMultiplierM52.telescope
+#print axioms ThreePrimesMultiplierM52.telescope_norm_le

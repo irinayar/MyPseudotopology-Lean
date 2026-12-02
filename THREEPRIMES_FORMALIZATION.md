@@ -224,3 +224,28 @@ The articles write the metric as `P_p (k) = sup_{n >= 1} ‖k / p ^ (n ^ 2)‖` 
 Both theorems apply the earlier ones to `ε / 2`; no new hypothesis is used.
 
 Axiom file: `propext`, `Classical.choice`, `Quot.sound` only. Typechecked with Lean 4.35.0 and the pinned Mathlib with the `lean` command by the author of the module; not yet built independently.
+
+## The two-interval multiplier and the multilevel expansion (`ThreePrimesMultiplierM52`)
+
+Finite parts of the statement on the multiplier `C(l) = sum_{t in J*} e(l Q t / m)` of the binary child blocks of the article ThreePrimes. For naturals `B`, `a` with `2 a + 1 <= B`, `J B a` is the union of the initial segment `{0, ..., a}` and the final segment `{B - a, ..., B - 1}`.
+
+- `card_J`, `disjoint_J`: the two segments are disjoint and `(J B a).card = 2 * a + 1`.
+- `two_interval_sum`: for `z ≠ 1`, `∑ t ∈ J B a, z ^ t = (1 - z ^ (a + 1)) / (1 - z) + z ^ (B - a) * (1 - z ^ a) / (1 - z)`.
+- `two_interval_norm_le`: for `‖z‖ = 1`, `z ≠ 1`, the modulus is at most `4 / ‖1 - z‖`; `two_interval_norm_le_card`: for `‖z‖ = 1` it is at most `2 a + 1`.
+- `norm_one_sub_exp`, `two_interval_norm_le_sin`: `‖1 - e(x)‖ = 2 |sin (π x)|`, and for `z = e(x)` with `sin (π x) ≠ 0` the modulus is at most `2 / |sin (π x)|`.
+- `telescope`: for any complex sequences `X C R` with `X j = C j * X (j - 1) + R j` for `N0 < j ≤ N`, `X N = (∏ j ∈ Ioc N0 N, C j) * X N0 + ∑ j ∈ Ioc N0 N, R j * ∏ k ∈ Ioc j N, C k`; `telescope_norm_le`: if moreover `‖C j‖ ≤ 1` there, `‖X N‖ ≤ ‖X N0‖ + ∑ j ∈ Ioc N0 N, ‖R j‖`.
+
+The identification of the sums with the actual sets `S_N`, the form `1 / ‖l Q / m‖` of the bound, and the arithmetic of the article are not formalized. Axiom file: `propext`, `Classical.choice`, `Quot.sound` only. Typechecked with Lean 4.35.0 and the pinned Mathlib with the `lean` command by the author of the module; not yet built independently.
+
+## Signed fibre identities and the dispersion identity (`ThreePrimesSignedFibresM53`)
+
+Finite identities behind the correlation decomposition of the signed sum of fibre transforms in the article ThreePrimes. Write `e x = Complex.exp (2 π i x)`.
+
+- `sq_norm_sum_split`: for a finite family `W`, `‖∑ W i‖ ^ 2 = ∑ ‖W i‖ ^ 2 + ∑ i, ∑ j ≠ i, (W i * conj (W j)).re`.
+- `sq_norm_sum_le_of_offdiag`: if the off-diagonal sum is at most `-(1 - ε) * ∑ ‖W i‖ ^ 2` then `‖∑ W i‖ ^ 2 ≤ ε * ∑ ‖W i‖ ^ 2`.
+- `gamma_identity`: if `∑ ‖W i‖ ^ 2 ≠ 0` then `‖∑ W i‖ ^ 2 = (1 + Γ) * ∑ ‖W i‖ ^ 2` and `-1 ≤ Γ` for `Γ` the off-diagonal sum divided by `∑ ‖W i‖ ^ 2`.
+- `collision_free_energy`, `no_cancellation_common_phase`: if every `W i` is `0` or of modulus `1`, `∑ ‖W i‖ ^ 2` is the number of non-zero entries; if the non-zero entries all equal one unit number `w`, `‖∑ W i‖` is that number.
+- `char_orthogonality`: for `Q > 0`, `(1 / Q) * ∑ k < Q, e (k (z - c) / Q) = if Q ∣ z - c then 1 else 0`.
+- `dispersion_identity_one`, `dispersion_identity`: for `Q`, `M > 0` and `W : ZMod Q → ZMod M → ℂ`, `∑ k, ∑ j, ‖∑ c, ∑ y, W c y * e (k c / Q + j y / M)‖ ^ 2 = Q * M * ∑ c, ∑ y, ‖W c y‖ ^ 2` (and the one-dimensional version).
+
+Not formalized: the Chinese remainder parametrization of the candidates, the factorization of the Fourier coefficients, the pairing and collapse identities, and the identification of the family `W` with the candidate sets. Axiom file: `propext`, `Classical.choice`, `Quot.sound` only. Typechecked with Lean 4.35.0 and the pinned Mathlib with the `lean` command by the author of the module; not yet built independently.

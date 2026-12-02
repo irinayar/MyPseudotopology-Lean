@@ -1,0 +1,10 @@
+import LeanCheck.ThreePrimesSignedFibresM53
+
+#print axioms ThreePrimesSignedFibresM53.sq_norm_sum_split
+#print axioms ThreePrimesSignedFibresM53.sq_norm_sum_le_of_offdiag
+#print axioms ThreePrimesSignedFibresM53.gamma_identity
+#print axioms ThreePrimesSignedFibresM53.collision_free_energy
+#print axioms ThreePrimesSignedFibresM53.no_cancellation_common_phase
+#print axioms ThreePrimesSignedFibresM53.char_orthogonality
+#print axioms ThreePrimesSignedFibresM53.dispersion_identity_one
+#print axioms ThreePrimesSignedFibresM53.dispersion_identity

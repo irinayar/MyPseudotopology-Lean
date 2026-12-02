@@ -931,6 +931,10 @@ import LeanCheck.ThreePrimesMultiplesM50
 import LeanCheck.ThreePrimesMultiplesM50Axioms
 import LeanCheck.ThreePrimesSupFormM51
 import LeanCheck.ThreePrimesSupFormM51Axioms
+import LeanCheck.ThreePrimesMultiplierM52
+import LeanCheck.ThreePrimesMultiplierM52Axioms
+import LeanCheck.ThreePrimesSignedFibresM53
+import LeanCheck.ThreePrimesSignedFibresM53Axioms
 import LeanCheck.PVGThreeClusterBound
 import LeanCheck.PVGThreeClusterExample
 import LeanCheck.PVGThreeWindowExample

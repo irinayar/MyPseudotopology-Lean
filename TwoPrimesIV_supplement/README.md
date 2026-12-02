@@ -289,6 +289,13 @@ unchanged) and prints, for the value `q` at the start of each stretch, the part 
 `Q = 1, 2, 3, 4, 6, 8` and `Q^2` times it, and the largest `q` in the blocks `[A, 2A]` against `sqrt(c N)`. Both are
 comparisons with a heuristic model; nothing is proved.
 
+    python -I compare_model.py random_model_unit_output.txt ../unit_target/output_D1.txt ../unit_target/output_D2.txt \
+        ../unit_target/output_D3.txt ../unit_target/output_D6.txt ../unit_target/output_D30.txt
+
+`compare_model_output.txt` is its output: for each `delta` the computed part of the heights with `q < delta` divided by the
+model part, for the 15 cases (three triples of bases, `D = 1, 2, 3, 6, 30`), with the smallest, the largest and the mean ratio.
+The model does not depend on `D`.
+
 ## What was run again
 
 * The .NET programs were rerun when they were added here.
@@ -312,6 +319,6 @@ comparisons with a heuristic model; nothing is proved.
 * `unit_target.py` and its self test were run from this layout; the outputs are those of runs of the same file.
 * `unit_target_four.py` and its self test were run from this layout; the outputs are those of runs of the same file.
 * `singleton_examples.py` was run from this layout; `output.txt` is the output of the same file.
-* `random_model_unit.py` and `tail_unit.py` were run from this layout; the outputs are those of runs of the same files.
+* `random_model_unit.py`, `tail_unit.py` and `compare_model.py` were run from this layout; the outputs are those of runs of the same files.
 * The programs in `random_tests`, `exact_relations_tests.py`, `minima_stress` and `short_relations_second.py` were
   run from this layout, with the outputs given here.

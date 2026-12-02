@@ -1,0 +1,18 @@
+p = 101, q = 10000000019, n = 5, m = 11, M = 100, D = 120810895044353150938886048668570711902
+  p, q prime: True True
+  n, m >= 3 and M >= 100: True
+  D >= max(100, 2 q^2): True
+  v >= 20 D u: True
+  D M v < min(q^(n^2), p^(m^2)): True
+  p^(2j-1) < D for j = 1..m-1 (Z = {0}): True
+  product of the three factors with |Z| = 1: 0.941472; 1 - 5/M = 0.950000; below 1 - 5/M: True
+  the bound (1+1/100)^-2 * 97/101 = 970000/1030301 = 0.941472 < 19/20: True
+p = 11, q = 214358891, n = 4, m = 11, M = 100, D = 61159090448414546292
+  p, q prime: True True
+  n, m >= 3 and M >= 100: True
+  D >= max(100, 2 q^2): True
+  v >= 20 D u: True
+  D M v < min(q^(n^2), p^(m^2)): True
+  p^(2j-1) < D for j = 1..m-1 (Z = {0}): True
+  product of the three factors with |Z| = 1: 0.941472; 1 - 5/M = 0.950000; below 1 - 5/M: True
+  the bound (1+1/100)^-2 * 97/101 = 970000/1030301 = 0.941472 < 19/20: True

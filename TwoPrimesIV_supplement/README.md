@@ -266,6 +266,15 @@ on every stretch of constant `P_i` with `5 < Y < 400` the least `max |t_i|` over
 the blocks `[A, 2A]` (`A = 8, ..., 128`) the largest and the smallest `q`. Finitely many heights; nothing is
 decided for large `Y`.
 
+**`singleton_examples`** (Python 3, standard library):
+
+    python -I singleton_examples.py
+
+`output.txt` is its output. For two choices of the primes `p, q`, the levels `n, m`, `M = 100` and `D`, it checks in
+exact integers the size conditions of the section on more top clusters of the second article, that every lower
+`p`-digit range is `{0}` (so `Z = {0}`), and that the product of the three factors in the lower bound
+`(1+2u/X)^-2 (1+1/(M|Z|))^-2 (1+4/(M-3))^-1` is below `1 - 5/M`. Regularity of `D` is not checked.
+
 ## What was run again
 
 * The .NET programs were rerun when they were added here.
@@ -288,5 +297,6 @@ decided for large `Y`.
   of the same file.
 * `unit_target.py` and its self test were run from this layout; the outputs are those of runs of the same file.
 * `unit_target_four.py` and its self test were run from this layout; the outputs are those of runs of the same file.
+* `singleton_examples.py` was run from this layout; `output.txt` is the output of the same file.
 * The programs in `random_tests`, `exact_relations_tests.py`, `minima_stress` and `short_relations_second.py` were
   run from this layout, with the outputs given here.

@@ -485,3 +485,13 @@ Elementary, no hypothesis beyond the stated ones. For `h ≥ 2` weights `w` with
 `J` and `h - 1` independent integer rows `R` annihilating `w` with every `Σ_j |R_ij|/J_j ≤ η`:
 `√(Σ_j (J_j w_j)²) / Π_j J_j ≤ η^(h-1)` (`exact_price`). The determinant of the lattice of the vectors
 `(z_j/J_j)` with `Σ w_j z_j = 0` is not formalized.
+
+## TwoPrimesGrid (axioms: TwoPrimesAxioms45)
+
+Elementary, no hypothesis beyond the stated ones. For pairwise coprime bases `p_i`, at least two of them, and
+`G = Π (p_i - 1)`: `gcd_i ((p_i - 1) p_i^(n_i))` divides `G` (`gridGcd_dvd`); for `p_i ≥ 2`, `2 G ≤ 2^L` and all
+`n_i ≥ L` it equals `D_* = gcd_i ((p_i - 1) p_i^L)` (`gridGcd_stable`); and no number `j / D_*` has a digit change,
+in any of the bases, at a place `k` with `k log p_i > L log P`, where `P` bounds the bases
+(`no_change_of_mem_grid`). This is the statement on the number `D_*` in part (a) and the first sentence of part
+(b) of the proposition on the smaller set of fractions. That the approximation theorem holds with `D_*^(-1) ℤ`,
+and the minimality of that set among closed sets, are not formalized.

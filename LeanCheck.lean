@@ -935,3 +935,5 @@ import LeanCheck.PVGThreeClusterBound
 import LeanCheck.PVGThreeClusterExample
 import LeanCheck.PVGThreeWindowExample
 import LeanCheck.PVGThreeClusterAxioms
+import LeanCheck.PVGThreeGeometricIdeal
+import LeanCheck.PVGThreeGeometricAxioms

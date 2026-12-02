@@ -1,0 +1,36 @@
+bases (2, 3, 5), D = 3: 3554 stretches
+  delta 0.50: part of the heights with q < delta: 0.7418
+  delta 0.20: part of the heights with q < delta: 0.1795
+  delta 0.10: part of the heights with q < delta: 0.0486
+  delta 0.05: part of the heights with q < delta: 0.0102
+  block [8,16]: 23 stretches, largest q 0.915, smallest q 0.18555
+  block [16,32]: 47 stretches, largest q 1.762, smallest q 0.10860
+  block [32,64]: 94 stretches, largest q 1.641, smallest q 0.08873
+  block [64,128]: 189 stretches, largest q 2.459, smallest q 0.06794
+  block [128,256]: 381 stretches, largest q 10.461, smallest q 0.03678
+  block [256,512]: 760 stretches, largest q 10.389, smallest q 0.01844
+  block [512,1024]: 1522 stretches, largest q 9.515, smallest q 0.00650
+bases (3, 5, 7), D = 3: 2444 stretches
+  delta 0.50: part of the heights with q < delta: 0.7981
+  delta 0.20: part of the heights with q < delta: 0.2176
+  delta 0.10: part of the heights with q < delta: 0.0581
+  delta 0.05: part of the heights with q < delta: 0.0159
+  block [8,16]: 15 stretches, largest q 1.445, smallest q 0.06122
+  block [16,32]: 32 stretches, largest q 0.754, smallest q 0.03795
+  block [32,64]: 64 stretches, largest q 3.750, smallest q 0.01263
+  block [64,128]: 130 stretches, largest q 1.283, smallest q 0.03804
+  block [128,256]: 262 stretches, largest q 11.471, smallest q 0.02051
+  block [256,512]: 523 stretches, largest q 6.758, smallest q 0.01184
+  block [512,1024]: 1046 stretches, largest q 7.967, smallest q 0.00472
+bases (2, 5, 7), D = 3: 3080 stretches
+  delta 0.50: part of the heights with q < delta: 0.7436
+  delta 0.20: part of the heights with q < delta: 0.1770
+  delta 0.10: part of the heights with q < delta: 0.0410
+  delta 0.05: part of the heights with q < delta: 0.0076
+  block [8,16]: 20 stretches, largest q 1.547, smallest q 0.16309
+  block [16,32]: 40 stretches, largest q 2.511, smallest q 0.10425
+  block [32,64]: 81 stretches, largest q 1.498, smallest q 0.07883
+  block [64,128]: 164 stretches, largest q 2.190, smallest q 0.02060
+  block [128,256]: 330 stretches, largest q 24.366, smallest q 0.02751
+  block [256,512]: 659 stretches, largest q 4.935, smallest q 0.03519
+  block [512,1024]: 1319 stretches, largest q 6.115, smallest q 0.00956

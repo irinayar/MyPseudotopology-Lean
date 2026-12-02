@@ -240,6 +240,19 @@ least `max |r_i|` over the non-zero integer relations among the four powers on e
 the part of the heights with `H(Y) < delta * exp(Y/3)` and the largest relative length of an interval without
 such a height. Finitely many heights; nothing is decided for large `Y`.
 
+**`unit_target`** (Python 3, standard library):
+
+    python -I unit_target.py 1200 6
+    python -I unit_target_selftest.py
+
+`output_D1.txt`, `output_D2.txt`, `output_D3.txt`, `output_D6.txt` and `output_D30.txt` are the outputs for the
+targets `D = 1, 2, 3, 6, 30` (about 45 seconds each); `selftest_output.txt` compares the exact minimum with an
+exhaustive search for small heights. For three sets of bases it computes, exactly, the least `max |t_i|` over the
+integer solutions of `t1*P1 + t2*P2 + t3*P3 = D` on every stretch of constant `P_i` with `5 < Y < 1200`, the ratio
+`q = m / exp(Y/2)`, the part of the heights with `q < delta`, and for the blocks `[A, 2A]` (`A = 8, ..., 512`) the
+largest and the smallest `q`. The criterion for the closed set `F` to be finite asks for a `D` with `q -> 0`.
+Finitely many heights; nothing is decided for large `Y`.
+
 ## What was run again
 
 * The .NET programs were rerun when they were added here.
@@ -260,5 +273,6 @@ such a height. Finitely many heights; nothing is decided for large `Y`.
   (`short_relations_second.py`) gives the same data lines; it has not been repeated with an independent program.
 * `four_bases.py` and its self test were run from this layout; the output of `four_bases.py` is that of a run
   of the same file.
+* `unit_target.py` and its self test were run from this layout; the outputs are those of runs of the same file.
 * The programs in `random_tests`, `exact_relations_tests.py`, `minima_stress` and `short_relations_second.py` were
   run from this layout, with the outputs given here.

@@ -2,10 +2,11 @@
 
 Usage: python -I compare_model.py random_model_unit_output.txt ../unit_target/output_D1.txt ../unit_target/output_D2.txt ...
 
-The first file is the output of random_model_unit.py (model part of the heights with q < delta for the three triples of
-bases); the others are outputs of unit_target.py for D = 1, 2, 3, 6, 30.  For each delta the program prints the
-computed part divided by the model part for every (bases, D), and the smallest, the largest and the mean of these
-ratios (15 cases).  A comparison only; nothing is proved.
+The first file is the output of random_model_unit.py or random_model_general.py (model part of the heights with q < delta
+for the sets of bases); the others are outputs of unit_target.py (three bases) or unit_target_four.py (four bases) for
+D = 1, 2, 3, 6, 30 or D = 1, 2, 6.  The sets of bases of the outputs must occur in the model file.  For each delta the
+program prints the computed part divided by the model part for every (bases, D), and the smallest, the largest and the
+mean of these ratios.  A comparison only; nothing is proved.
 """
 import re
 import sys
@@ -14,7 +15,7 @@ import sys
 def parse_model(path):
     out, cur = {}, None
     for line in open(path):
-        m = re.match(r"bases \((\d+, \d+, \d+)\): model", line)
+        m = re.match(r"bases \(([0-9, ]+)\): model", line)
         if m:
             cur = m.group(1)
             out[cur] = {}
@@ -28,7 +29,7 @@ def parse_model(path):
 def parse_computed(path):
     out, cur = {}, None
     for line in open(path):
-        m = re.match(r"bases \((\d+, \d+, \d+)\), D = (\d+):", line)
+        m = re.match(r"bases \(([0-9, ]+)\), D = (\d+):", line)
         if m:
             cur = (m.group(1), int(m.group(2)))
             out[cur] = {}

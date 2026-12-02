@@ -1,0 +1,31 @@
+self test passed
+bases (2, 3, 5): model part of the heights with q < delta
+  delta 0.50: 0.6914
+  delta 0.20: 0.1738
+  delta 0.10: 0.0467
+  delta 0.05: 0.0119
+bases (3, 5, 7): model part of the heights with q < delta
+  delta 0.50: 0.7378
+  delta 0.20: 0.1996
+  delta 0.10: 0.0545
+  delta 0.05: 0.0139
+bases (2, 5, 7): model part of the heights with q < delta
+  delta 0.50: 0.7094
+  delta 0.20: 0.1825
+  delta 0.10: 0.0493
+  delta 0.05: 0.0126
+bases (2, 3, 5, 7): model part of the heights with q < delta
+  delta 0.50: 0.6633
+  delta 0.20: 0.0683
+  delta 0.10: 0.0088
+  delta 0.05: 0.0011
+bases (3, 4, 5, 7): model part of the heights with q < delta
+  delta 0.50: 0.6917
+  delta 0.20: 0.0744
+  delta 0.10: 0.0096
+  delta 0.05: 0.0012
+bases (2, 3, 7, 11): model part of the heights with q < delta
+  delta 0.50: 0.6738
+  delta 0.20: 0.0703
+  delta 0.10: 0.0091
+  delta 0.05: 0.0011

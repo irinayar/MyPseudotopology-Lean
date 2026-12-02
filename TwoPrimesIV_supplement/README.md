@@ -296,6 +296,15 @@ comparisons with a heuristic model; nothing is proved.
 model part, for the 15 cases (three triples of bases, `D = 1, 2, 3, 6, 30`), with the smallest, the largest and the mean ratio.
 The model does not depend on `D`.
 
+    python -I random_model_general.py 1200 400
+    python -I compare_model.py random_model_general_output.txt ../unit_target_four/output_D1.txt \
+        ../unit_target_four/output_D2.txt ../unit_target_four/output_D6.txt
+
+`random_model_general_output.txt` is the model for three bases (the same numbers as `random_model_unit_output.txt`, from an
+independent formula for the section volume: the density at 0 of a sum of uniform variables) and for four bases (rank 3,
+`T = delta e^(Y/3)`, `5 < Y < 400`); `compare_model_four_output.txt` compares it with the output of `unit_target_four.py`
+(9 cases). For `delta = 0.1` and `0.05` the part of the heights is so small that it is a few units of `Y` or less.
+
 ## What was run again
 
 * The .NET programs were rerun when they were added here.
@@ -319,6 +328,6 @@ The model does not depend on `D`.
 * `unit_target.py` and its self test were run from this layout; the outputs are those of runs of the same file.
 * `unit_target_four.py` and its self test were run from this layout; the outputs are those of runs of the same file.
 * `singleton_examples.py` was run from this layout; `output.txt` is the output of the same file.
-* `random_model_unit.py`, `tail_unit.py` and `compare_model.py` were run from this layout; the outputs are those of runs of the same files.
+* `random_model_unit.py`, `random_model_general.py`, `tail_unit.py` and `compare_model.py` were run from this layout; the outputs are those of runs of the same files.
 * The programs in `random_tests`, `exact_relations_tests.py`, `minima_stress` and `short_relations_second.py` were
   run from this layout, with the outputs given here.

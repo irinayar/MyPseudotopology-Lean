@@ -1,0 +1,21 @@
+bases (2, 3, 5, 7): 1378 stretches, largest q 2.294
+  Q = 0.5: part with q > Q = 0.3687 (508)
+  Q = 1.0: part with q > Q = 0.0239 (33)
+  Q = 1.5: part with q > Q = 0.0051 (7)
+  Q = 2.0: part with q > Q = 0.0022 (3)
+  Q = 3.0: part with q > Q = 0.0000 (0)
+  Q = 4.0: part with q > Q = 0.0000 (0)
+bases (3, 4, 5, 7): 1093 stretches, largest q 2.294
+  Q = 0.5: part with q > Q = 0.3596 (393)
+  Q = 1.0: part with q > Q = 0.0247 (27)
+  Q = 1.5: part with q > Q = 0.0064 (7)
+  Q = 2.0: part with q > Q = 0.0018 (2)
+  Q = 3.0: part with q > Q = 0.0000 (0)
+  Q = 4.0: part with q > Q = 0.0000 (0)
+bases (2, 3, 7, 11): 1297 stretches, largest q 2.612
+  Q = 0.5: part with q > Q = 0.4048 (525)
+  Q = 1.0: part with q > Q = 0.0424 (55)
+  Q = 1.5: part with q > Q = 0.0069 (9)
+  Q = 2.0: part with q > Q = 0.0031 (4)
+  Q = 3.0: part with q > Q = 0.0000 (0)
+  Q = 4.0: part with q > Q = 0.0000 (0)

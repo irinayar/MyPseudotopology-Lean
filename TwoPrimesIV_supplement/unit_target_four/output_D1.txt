@@ -1,0 +1,30 @@
+bases (2, 3, 5, 7), D = 1: 1378 stretches
+  delta 0.50: part of the heights with q < delta: 0.7008
+  delta 0.20: part of the heights with q < delta: 0.0555
+  delta 0.10: part of the heights with q < delta: 0.0064
+  delta 0.05: part of the heights with q < delta: 0.0000
+  block [8,16]: 27 stretches, largest q 0.789, smallest q 0.14286
+  block [16,32]: 55 stretches, largest q 1.700, smallest q 0.18399
+  block [32,64]: 110 stretches, largest q 0.912, smallest q 0.07000
+  block [64,128]: 222 stretches, largest q 2.294, smallest q 0.14596
+  block [128,256]: 447 stretches, largest q 2.132, smallest q 0.08121
+bases (3, 4, 5, 7), D = 1: 1093 stretches
+  delta 0.50: part of the heights with q < delta: 0.7216
+  delta 0.20: part of the heights with q < delta: 0.0625
+  delta 0.10: part of the heights with q < delta: 0.0074
+  delta 0.05: part of the heights with q < delta: 0.0006
+  block [8,16]: 21 stretches, largest q 0.639, smallest q 0.14286
+  block [16,32]: 44 stretches, largest q 1.700, smallest q 0.18399
+  block [32,64]: 87 stretches, largest q 0.912, smallest q 0.12901
+  block [64,128]: 176 stretches, largest q 2.294, smallest q 0.03816
+  block [128,256]: 354 stretches, largest q 2.132, smallest q 0.07849
+bases (2, 3, 7, 11), D = 1: 1297 stretches
+  delta 0.50: part of the heights with q < delta: 0.6774
+  delta 0.20: part of the heights with q < delta: 0.0523
+  delta 0.10: part of the heights with q < delta: 0.0079
+  delta 0.05: part of the heights with q < delta: 0.0029
+  block [8,16]: 25 stretches, largest q 2.612, smallest q 0.21083
+  block [16,32]: 52 stretches, largest q 1.194, smallest q 0.18359
+  block [32,64]: 103 stretches, largest q 1.893, smallest q 0.12775
+  block [64,128]: 209 stretches, largest q 1.416, smallest q 0.03624
+  block [128,256]: 420 stretches, largest q 2.165, smallest q 0.11987

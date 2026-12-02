@@ -1,0 +1,1 @@
+self test: 48 cases, all agree with brute force

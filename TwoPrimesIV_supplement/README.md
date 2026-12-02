@@ -253,6 +253,19 @@ integer solutions of `t1*P1 + t2*P2 + t3*P3 = D` on every stretch of constant `P
 largest and the smallest `q`. The criterion for the closed set `F` to be finite asks for a `D` with `q -> 0`.
 Finitely many heights; nothing is decided for large `Y`.
 
+**`unit_target_four`** (Python 3, standard library):
+
+    python -I unit_target_four.py 400 6
+    python -I unit_target_four_selftest.py
+
+`output_D1.txt`, `output_D2.txt` and `output_D6.txt` are the outputs for the targets `D = 1, 2, 6` (about two
+minutes each); `selftest_output.txt` compares the exact minimum with an exhaustive search for small heights
+(48 cases). The same computation as `unit_target`, for the four-base sets `(2,3,5,7)`, `(3,4,5,7)`, `(2,3,7,11)`:
+on every stretch of constant `P_i` with `5 < Y < 400` the least `max |t_i|` over the integer solutions of
+`t1*P1 + ... + t4*P4 = D` (a lattice of rank 3), `q = m / exp(Y/3)`, the part of the heights with `q < delta`, and for
+the blocks `[A, 2A]` (`A = 8, ..., 128`) the largest and the smallest `q`. Finitely many heights; nothing is
+decided for large `Y`.
+
 ## What was run again
 
 * The .NET programs were rerun when they were added here.
@@ -274,5 +287,6 @@ Finitely many heights; nothing is decided for large `Y`.
 * `four_bases.py` and its self test were run from this layout; the output of `four_bases.py` is that of a run
   of the same file.
 * `unit_target.py` and its self test were run from this layout; the outputs are those of runs of the same file.
+* `unit_target_four.py` and its self test were run from this layout; the outputs are those of runs of the same file.
 * The programs in `random_tests`, `exact_relations_tests.py`, `minima_stress` and `short_relations_second.py` were
   run from this layout, with the outputs given here.

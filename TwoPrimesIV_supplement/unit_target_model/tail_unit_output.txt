@@ -1,0 +1,45 @@
+bases (2, 3, 5): 3554 stretches
+  Q = 1: part with q > Q = 0.0706 (251), Q^2 * part = 0.071
+  Q = 2: part with q > Q = 0.0208 (74), Q^2 * part = 0.083
+  Q = 3: part with q > Q = 0.0098 (35), Q^2 * part = 0.089
+  Q = 4: part with q > Q = 0.0056 (20), Q^2 * part = 0.090
+  Q = 6: part with q > Q = 0.0023 (8), Q^2 * part = 0.081
+  Q = 8: part with q > Q = 0.0008 (3), Q^2 * part = 0.054
+  pooled c_hat = 4 * part with q > 2 = 0.083
+  block [8,16]: N = 23, largest q 0.908, sqrt(c_hat N) 1.38
+  block [16,32]: N = 47, largest q 2.177, sqrt(c_hat N) 1.98
+  block [32,64]: N = 94, largest q 0.951, sqrt(c_hat N) 2.80
+  block [64,128]: N = 189, largest q 2.548, sqrt(c_hat N) 3.97
+  block [128,256]: N = 381, largest q 6.827, sqrt(c_hat N) 5.63
+  block [256,512]: N = 760, largest q 6.767, sqrt(c_hat N) 7.96
+  block [512,1024]: N = 1522, largest q 12.057, sqrt(c_hat N) 11.26
+bases (3, 5, 7): 2444 stretches
+  Q = 1: part with q > Q = 0.0565 (138), Q^2 * part = 0.056
+  Q = 2: part with q > Q = 0.0147 (36), Q^2 * part = 0.059
+  Q = 3: part with q > Q = 0.0065 (16), Q^2 * part = 0.059
+  Q = 4: part with q > Q = 0.0045 (11), Q^2 * part = 0.072
+  Q = 6: part with q > Q = 0.0020 (5), Q^2 * part = 0.074
+  Q = 8: part with q > Q = 0.0004 (1), Q^2 * part = 0.026
+  pooled c_hat = 4 * part with q > 2 = 0.059
+  block [8,16]: N = 15, largest q 1.686, sqrt(c_hat N) 0.94
+  block [16,32]: N = 32, largest q 0.781, sqrt(c_hat N) 1.37
+  block [32,64]: N = 64, largest q 2.654, sqrt(c_hat N) 1.94
+  block [64,128]: N = 130, largest q 1.173, sqrt(c_hat N) 2.77
+  block [128,256]: N = 262, largest q 6.463, sqrt(c_hat N) 3.93
+  block [256,512]: N = 523, largest q 6.869, sqrt(c_hat N) 5.55
+  block [512,1024]: N = 1046, largest q 8.568, sqrt(c_hat N) 7.85
+bases (2, 5, 7): 3080 stretches
+  Q = 1: part with q > Q = 0.0617 (190), Q^2 * part = 0.062
+  Q = 2: part with q > Q = 0.0179 (55), Q^2 * part = 0.071
+  Q = 3: part with q > Q = 0.0071 (22), Q^2 * part = 0.064
+  Q = 4: part with q > Q = 0.0036 (11), Q^2 * part = 0.057
+  Q = 6: part with q > Q = 0.0023 (7), Q^2 * part = 0.082
+  Q = 8: part with q > Q = 0.0019 (6), Q^2 * part = 0.125
+  pooled c_hat = 4 * part with q > 2 = 0.071
+  block [8,16]: N = 20, largest q 0.880, sqrt(c_hat N) 1.20
+  block [16,32]: N = 40, largest q 2.646, sqrt(c_hat N) 1.69
+  block [32,64]: N = 81, largest q 1.522, sqrt(c_hat N) 2.41
+  block [64,128]: N = 164, largest q 2.632, sqrt(c_hat N) 3.42
+  block [128,256]: N = 330, largest q 28.503, sqrt(c_hat N) 4.86
+  block [256,512]: N = 659, largest q 3.824, sqrt(c_hat N) 6.86
+  block [512,1024]: N = 1319, largest q 4.730, sqrt(c_hat N) 9.71

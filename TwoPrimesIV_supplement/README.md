@@ -275,6 +275,20 @@ exact integers the size conditions of the section on more top clusters of the se
 `p`-digit range is `{0}` (so `Z = {0}`), and that the product of the three factors in the lower bound
 `(1+2u/X)^-2 (1+1/(M|Z|))^-2 (1+4/(M-3))^-1` is below `1 - 5/M`. Regularity of `D` is not checked.
 
+**`unit_target_model`** (Python 3, standard library):
+
+    python -I random_model_unit.py 1200
+    python -I tail_unit.py ../unit_target/unit_target.py 1200
+
+`random_model_unit_output.txt` and `tail_unit_output.txt` are their outputs. The first computes, for the bases
+(2,3,5), (3,5,7), (2,5,7) and `D = 1`, the part of the heights `5 < Y < 1200` with `q < delta` that a random coset of the
+lattice of relations would give (the probability `1 - exp(-lambda)` that the coset meets the cube, with `lambda` the area
+of the plane section of the cube divided by the covolume `|P|`), to be compared with the same numbers in
+`../unit_target/output_D1.txt`. The second takes `unit_target.py` (its functions `stretches` and `least_solution`,
+unchanged) and prints, for the value `q` at the start of each stretch, the part of the stretches with `q > Q` for
+`Q = 1, 2, 3, 4, 6, 8` and `Q^2` times it, and the largest `q` in the blocks `[A, 2A]` against `sqrt(c N)`. Both are
+comparisons with a heuristic model; nothing is proved.
+
 ## What was run again
 
 * The .NET programs were rerun when they were added here.
@@ -298,5 +312,6 @@ exact integers the size conditions of the section on more top clusters of the se
 * `unit_target.py` and its self test were run from this layout; the outputs are those of runs of the same file.
 * `unit_target_four.py` and its self test were run from this layout; the outputs are those of runs of the same file.
 * `singleton_examples.py` was run from this layout; `output.txt` is the output of the same file.
+* `random_model_unit.py` and `tail_unit.py` were run from this layout; the outputs are those of runs of the same files.
 * The programs in `random_tests`, `exact_relations_tests.py`, `minima_stress` and `short_relations_second.py` were
   run from this layout, with the outputs given here.

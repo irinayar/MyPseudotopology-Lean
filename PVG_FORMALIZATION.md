@@ -982,3 +982,19 @@ Not formalized: parts (a) and (b) of Theorem 6.6, and the rest of Section 6.
 
 No `sorry`; only `propext`, `Classical.choice` and `Quot.sound` (`PVGThreeGeometricAxioms`). Built with Lean
 4.35.0, this module (it imports Mathlib only).
+
+## Rational ratio of the logarithms of the bases (`PVGThreeGeometricBases`, 1 December 2026)
+
+Section 6.4 of `PVGthree.tex`, Theorem 6.7, the implication "(c) ⇒ (b)".
+
+* `ideal_eq_of_rational_ratio`: if `p, q > 0` and `v * log p = u * log q` with positive integers `u`, `v`
+  (that is, `log p / log q = u / v`), then `InIdeal p A ↔ InIdeal q A` for every `A`. The proof puts
+  `r = exp (log q / v)`, so `q = r^v` and `p = r^u`, and applies `ideal_pow_iff` twice.
+  `ideal_family_eq_of_rational_ratio`: the same as an equality of families, with `1 < p`, `1 < q`.
+* From this the equality of the two PVGs follows (they are defined by `(τ_B, 𝒢_p)` and `(τ_B, 𝒢_q)`); the
+  PVGs themselves are not formalized.
+
+Not formalized: the converse of Theorem 6.7 (irrational ratio, no inclusion).
+
+No `sorry`; only `propext`, `Classical.choice` and `Quot.sound` (`PVGThreeGeometricAxioms`). Built with Lean
+4.35.0; the module imports `PVGThreeGeometricIdeal`.

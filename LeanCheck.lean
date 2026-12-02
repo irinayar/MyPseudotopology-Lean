@@ -937,3 +937,4 @@ import LeanCheck.PVGThreeWindowExample
 import LeanCheck.PVGThreeClusterAxioms
 import LeanCheck.PVGThreeGeometricIdeal
 import LeanCheck.PVGThreeGeometricAxioms
+import LeanCheck.PVGThreeGeometricBases

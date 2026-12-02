@@ -1,0 +1,34 @@
+predictions for the block [1024, 2048] (made before the computation of the block)
+  bases (2, 3, 5): N = 3045, median of largest q 19.1, 80 per cent range 10.5 to 49.0
+  bases (3, 5, 7): N = 2094, median of largest q 13.4, 80 per cent range 7.3 to 34.2
+  bases (2, 5, 7): N = 2639, median of largest q 16.4, 80 per cent range 9.0 to 42.2
+bases (2, 3, 5): N = 3045, largest q 7.569
+  Q = 1: Q^2 * part with q > Q = 0.051 (155)
+  Q = 2: Q^2 * part with q > Q = 0.037 (28)
+  Q = 3: Q^2 * part with q > Q = 0.021 (7)
+  Q = 4: Q^2 * part with q > Q = 0.032 (6)
+  Q = 6: Q^2 * part with q > Q = 0.012 (1)
+  delta 0.50: part of the heights with q < delta: 0.7634
+  delta 0.20: part of the heights with q < delta: 0.1876
+  delta 0.10: part of the heights with q < delta: 0.0600
+  delta 0.05: part of the heights with q < delta: 0.0157
+bases (3, 5, 7): N = 2094, largest q 10.575
+  Q = 1: Q^2 * part with q > Q = 0.059 (123)
+  Q = 2: Q^2 * part with q > Q = 0.050 (26)
+  Q = 3: Q^2 * part with q > Q = 0.056 (13)
+  Q = 4: Q^2 * part with q > Q = 0.076 (10)
+  Q = 6: Q^2 * part with q > Q = 0.086 (5)
+  delta 0.50: part of the heights with q < delta: 0.7910
+  delta 0.20: part of the heights with q < delta: 0.2151
+  delta 0.10: part of the heights with q < delta: 0.0496
+  delta 0.05: part of the heights with q < delta: 0.0127
+bases (2, 5, 7): N = 2639, largest q 24.740
+  Q = 1: Q^2 * part with q > Q = 0.057 (150)
+  Q = 2: Q^2 * part with q > Q = 0.064 (42)
+  Q = 3: Q^2 * part with q > Q = 0.061 (18)
+  Q = 4: Q^2 * part with q > Q = 0.079 (13)
+  Q = 6: Q^2 * part with q > Q = 0.095 (7)
+  delta 0.50: part of the heights with q < delta: 0.7687
+  delta 0.20: part of the heights with q < delta: 0.1859
+  delta 0.10: part of the heights with q < delta: 0.0467
+  delta 0.05: part of the heights with q < delta: 0.0071

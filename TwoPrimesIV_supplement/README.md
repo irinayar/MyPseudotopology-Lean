@@ -310,6 +310,12 @@ independent formula for the section volume: the density at 0 of a sum of uniform
 `tail_four_output.txt` is its output (about two minutes): for the value `q = m e^(-s/3)` at the start `s` of each stretch, four
 bases and `D = 1`, the part of the stretches with `q > Q` for `Q = 0.5, 1, 1.5, 2, 3, 4`. Finitely many heights; no exponent is claimed.
 
+    python -I holdout_unit.py ../unit_target/unit_target.py
+
+`holdout_unit_output.txt` is its output (about four minutes): a test of the tail heuristic for three bases on the block
+`[1024, 2048]`, which was not used for its constants. The predictions for the largest `q` are computed and printed first;
+then the block is computed with the functions of `unit_target.py`, unchanged.
+
 ## What was run again
 
 * The .NET programs were rerun when they were added here.
@@ -333,6 +339,6 @@ bases and `D = 1`, the part of the stretches with `q > Q` for `Q = 0.5, 1, 1.5, 
 * `unit_target.py` and its self test were run from this layout; the outputs are those of runs of the same file.
 * `unit_target_four.py` and its self test were run from this layout; the outputs are those of runs of the same file.
 * `singleton_examples.py` was run from this layout; `output.txt` is the output of the same file.
-* `random_model_unit.py`, `random_model_general.py`, `tail_unit.py`, `tail_four.py` and `compare_model.py` were run from this layout; the outputs are those of runs of the same files.
+* `random_model_unit.py`, `random_model_general.py`, `tail_unit.py`, `tail_four.py`, `holdout_unit.py` and `compare_model.py` were run from this layout; the outputs are those of runs of the same files.
 * The programs in `random_tests`, `exact_relations_tests.py`, `minima_stress` and `short_relations_second.py` were
   run from this layout, with the outputs given here.

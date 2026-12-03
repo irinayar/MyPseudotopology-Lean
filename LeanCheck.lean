@@ -945,3 +945,4 @@ import LeanCheck.PVGThreeGeometricBases
 import LeanCheck.TwoPrimesGrid
 import LeanCheck.TwoPrimesWindow
 import LeanCheck.PVGFourCommonTerms
+import LeanCheck.PVGFourSeparated

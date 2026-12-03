@@ -1014,3 +1014,16 @@ remark on exponents d >= 3.
 
 No `sorry`; only `propext`, `Classical.choice` and `Quot.sound` (printed at the end of the module).
 Built with Lean 4.35.0; the module imports Mathlib only.
+
+## Quadratic bases are separated (`PVGFourSeparated`, 2 December 2026)
+
+alpha > 0 quadratic irrational with conjugate beta, alpha + beta != 0; w(N,M) = M^2 - alpha^2 N^2.
+
+- `Quad.lower`: |w - b| >= c / N^2 for large N and all M with |w - b| < 1.
+- `Quad.separated`: for p, q > 1 and all b, K only finitely many (N, M) have
+  |w - b| <= K * max (p^(-2N)) (q^(-2M)).
+- `Quad.example`: alpha = 1 + sqrt 2.
+
+Not formalized: the independence of the limits and the statements on pseudotopologies.
+
+No `sorry`; only `propext`, `Classical.choice` and `Quot.sound`. Built with Lean 4.35.0; Mathlib only.

@@ -1,0 +1,4 @@
+import LeanCheck.TwoPrimesShortBlock
+
+#print axioms TwoPrimesShortBlock.no_small_solution
+#print axioms TwoPrimesShortBlock.short_relation_in_short_block

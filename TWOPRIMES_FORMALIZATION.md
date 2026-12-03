@@ -563,3 +563,16 @@ No hypothesis beyond the stated ones.
 - `two_points_not_in_arc`: with the notation of `TwoPrimesTwoWindow`, if `p^a q^b >= 2` and `M` is large
   enough for `d (p^a q^b - 1)`, then at some `V` between `N` and `M` the numbers `d x` and `d p^a q^b x`
   (`x = u / p^n`) do not both lie, modulo 1, in one arc of length less than `1 / (q + 1)`.
+
+## TwoPrimesShortBlock (axioms: TwoPrimesAxioms52)
+
+Both theorems take the theorem of Evertse on sums of S-units as the hypothesis `EvertseUpTo N M`
+(Corollary 1 of the 1984 paper, for at most `M = s + 1` terms and the primes which divide the product `N`
+of the bases).  That theorem itself is not formalized.
+
+- `no_small_solution`: for `s >= 2` bases `p_i >= 2` (coprimality is not used), `D != 0` and `eta > 0`, for all
+  large `Y` there are no integers `t_i` with `sum t_i P_i(Y) = D` and `|t_i| <= exp ((1/(s-1) - eta) Y)`.
+- `short_relation_in_short_block`: for pairwise coprime bases at most `Pm`, `D != 0`, `L >= 0`, `theta > 0` and all
+  large `A`: if the equation `sum t_i P_i(Y) = D` has a solution with `|t_i| <= L exp (Y/(s-1))` at every `Y` in
+  `[A, (1+theta) A]`, then for every `eps > 0` some `Y` there has a non-zero relation with all entries at most
+  `((1+Pm) L + eps) exp (Y/(s-1))`.

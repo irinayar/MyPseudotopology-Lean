@@ -1,0 +1,3 @@
+import LeanCheck.TwoPrimesTwoSpread
+
+#print axioms TwoPrimesTwoSpread.two_points_not_in_arc

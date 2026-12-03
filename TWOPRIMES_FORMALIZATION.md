@@ -555,3 +555,11 @@ No hypothesis beyond the stated ones.
 - `window_denominator`: for coprime bases `2 <= p < q`, `N >= 1`, `M >= N^2` and `d >= 1` with `p d <= M` there
   is `V` between `N` and `M` at which, with `n = log_p V`, `m = log_q V` (rounded down) and `u q^m = 1`
   modulo `p^n`, the number `d u / p^n` has a distance at least `1/(q+1)` from every integer.
+
+## TwoPrimesTwoSpread (axioms: TwoPrimesAxioms51)
+
+No hypothesis beyond the stated ones.
+
+- `two_points_not_in_arc`: with the notation of `TwoPrimesTwoWindow`, if `p^a q^b >= 2` and `M` is large
+  enough for `d (p^a q^b - 1)`, then at some `V` between `N` and `M` the numbers `d x` and `d p^a q^b x`
+  (`x = u / p^n`) do not both lie, modulo 1, in one arc of length less than `1 / (q + 1)`.

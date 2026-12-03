@@ -954,3 +954,4 @@ import LeanCheck.TwoPrimesTwoExact
 import LeanCheck.TwoPrimesTwoConverse
 import LeanCheck.TwoPrimesTwoGap
 import LeanCheck.TwoPrimesTwoWindow
+import LeanCheck.TwoPrimesTwoSpread

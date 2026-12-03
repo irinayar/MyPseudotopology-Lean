@@ -587,3 +587,12 @@ with `n, m -> infinity` for which `n log p - m log q` tends to a point of `I`.
 - `not_subset_arc`: for `d >= 1`, `eta > 0` and `I = [-log p - eta, log q + eta]`, the set `d * limitSet p q I`
   is not contained in a closed arc of length less than `1 / (q + 1)`.
 - `limitSet_infinite`: `limitSet p q [alpha, beta]` is infinite whenever `alpha < beta`.
+
+## TwoPrimesGapsBlock (axioms: TwoPrimesAxioms54)
+
+It takes the theorem of Evertse for three terms as the hypothesis `EvertseUpTo N 3` of `TwoPrimesShortBlock`,
+with `N` the product of the three bases.
+
+- `short_height_in_short_block`: for three pairwise coprime bases at most `Pm`, `a >= 0` with
+  `2 Pm^2 a^2 < 1`, every `theta > 0` and all large `A`, some `Y` in `[A, (1+theta) A]` has no non-zero relation
+  with all entries at most `a exp (Y/2)`.

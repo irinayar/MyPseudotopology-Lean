@@ -1,0 +1,3 @@
+import LeanCheck.TwoPrimesGapsBlock
+
+#print axioms TwoPrimesGapsBlock.short_height_in_short_block

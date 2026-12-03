@@ -998,3 +998,19 @@ Not formalized: the converse of Theorem 6.7 (irrational ratio, no inclusion).
 
 No `sorry`; only `propext`, `Classical.choice` and `Quot.sound` (`PVGThreeGeometricAxioms`). Built with Lean
 4.35.0; the module imports `PVGThreeGeometricIdeal`.
+
+## Common sets of the sequences p^(n^2) and q^(m^2) (`PVGFourCommonTerms`, 2 December 2026)
+
+Let p, q > 1, theta = log p / log q, alpha = sqrt theta.
+
+- `common_terms`: if theta = r/s with natural numbers r, s > 0, or if for every eps > 0 there are
+  arbitrarily large Q (with some P) with Q * |Q alpha - P| < eps, then there is a > 0 such that
+  |a p^(N^2) - q^(M^2)| <= 1 for arbitrarily large N and M.
+- `common_terms_of_dense`: the nested-interval step. `common_terms_of_well`: the irrational case.
+- `pell_large`: Pell equation solutions with both unknowns arbitrarily large.
+
+Not formalized: the ideals and pseudotopologies, the statements on measure and category, and the
+remark on exponents d >= 3.
+
+No `sorry`; only `propext`, `Classical.choice` and `Quot.sound` (printed at the end of the module).
+Built with Lean 4.35.0; the module imports Mathlib only.

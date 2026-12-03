@@ -956,3 +956,4 @@ import LeanCheck.TwoPrimesTwoGap
 import LeanCheck.TwoPrimesTwoWindow
 import LeanCheck.TwoPrimesTwoSpread
 import LeanCheck.TwoPrimesShortBlock
+import LeanCheck.TwoPrimesTwoLimits

@@ -576,3 +576,13 @@ of the bases).  That theorem itself is not formalized.
   large `A`: if the equation `sum t_i P_i(Y) = D` has a solution with `|t_i| <= L exp (Y/(s-1))` at every `Y` in
   `[A, (1+theta) A]`, then for every `eps > 0` some `Y` there has a non-zero relation with all entries at most
   `((1+Pm) L + eps) exp (Y/(s-1))`.
+
+## TwoPrimesTwoLimits (axioms: TwoPrimesAxioms53)
+
+No hypothesis beyond the stated ones.  For coprime `2 <= p < q`, `x p q n m` is the class modulo 1 of
+`u / p^n` with `u q^m = 1` modulo `p^n`, and `limitSet p q I` is the set of limits of `x p q n m` along pairs
+with `n, m -> infinity` for which `n log p - m log q` tends to a point of `I`.
+
+- `not_subset_arc`: for `d >= 1`, `eta > 0` and `I = [-log p - eta, log q + eta]`, the set `d * limitSet p q I`
+  is not contained in a closed arc of length less than `1 / (q + 1)`.
+- `limitSet_infinite`: `limitSet p q [alpha, beta]` is infinite whenever `alpha < beta`.

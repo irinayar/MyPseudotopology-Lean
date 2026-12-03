@@ -627,3 +627,15 @@ Any number `s >= 2` of pairwise coprime bases `l t >= 2`.  Let `lam0 > 1` with `
   holds with a number `lam`, `1 < lam < lam0`, in place of `lam0`.
 - That `lam` and `C` can be computed is not formalized.  The constants in the proof of the growth differ from
   those of a hand proof (the sum of `s` consecutive gaps is bounded by `s` times one gap).
+
+## TwoPrimesThreeRatio (axioms: TwoPrimesAxioms57)
+
+One cited theorem is the hypothesis `UnitBound S C`: for non-zero rationals `a, b` and `S`-units `x, y` with
+`a x + b y = 1`, `max (h x) (h y) < C max (h a) (h b) 1` with `h` the logarithmic height.  This is the theorem
+of Gyory and Yu (Acta Arithmetica 123 (2006), Theorem 1) over the rationals, which gives an explicit `C`.
+It is not formalized, and the explicit value of `C` is not part of the module.
+
+- `three_ratio`, `three_ratio_digits`: three pairwise coprime bases `l i >= 2`, `S` the primes of their product,
+  `C >= 0` with `UnitBound S C`, `P` any bound for the bases, `G` the product of the numbers `l i - 1`.  For every
+  real `xi` and every `Y >= 2 (C+1) log (2 G P)` with `xi` at distance at least `exp (-Y)` from `Z / G`, some
+  base has a digit change with position in `(Y, (2 - 1/(2 (C+1))) Y]`, and some base has a non-zero digit there.

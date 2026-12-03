@@ -568,7 +568,8 @@ No hypothesis beyond the stated ones.
 
 Both theorems take the theorem of Evertse on sums of S-units as the hypothesis `EvertseUpTo N M`
 (Corollary 1 of the 1984 paper, for at most `M = s + 1` terms and the primes which divide the product `N`
-of the bases).  That theorem itself is not formalized.
+of the bases).  That theorem itself is not formalized.  The hypothesis is meant for positive `N`, as here;
+for `N = 0` it would be false.
 
 - `no_small_solution`: for `s >= 2` bases `p_i >= 2` (coprimality is not used), `D != 0` and `eta > 0`, for all
   large `Y` there are no integers `t_i` with `sum t_i P_i(Y) = D` and `|t_i| <= exp ((1/(s-1) - eta) Y)`.

@@ -952,3 +952,4 @@ import LeanCheck.TwoPrimesTwoDichotomy
 import LeanCheck.PVGFourDimension
 import LeanCheck.TwoPrimesTwoExact
 import LeanCheck.TwoPrimesTwoConverse
+import LeanCheck.TwoPrimesTwoGap

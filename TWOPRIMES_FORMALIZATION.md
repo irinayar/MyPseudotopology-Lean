@@ -536,3 +536,14 @@ positive `nu` with `nu - theta q^m + phi p^n` an integer satisfies `theta + (1-p
 - `not_meagre_of_not_separating`: if the pair is not separating and every window `Λ p q [c,d]` (see
   TwoPrimesTwoDichotomy) is the whole circle, the irrational numbers with arbitrarily late intervals `(Y, 2Y]`
   without digit changes are not a meagre set.
+
+## TwoPrimesTwoGap (axioms: TwoPrimesAxioms49)
+
+One hypothesis beyond the stated ones: `EvertseHyp (p*q)`, Corollary 1 of J.-H. Evertse, On sums of S-units and
+linear recurrences, Compositio Math. 53 (1984), for sums of at most four terms and the primes dividing `pq`. It is
+not proved here.
+
+- `gap`: for coprime bases `p < q` and `g >= 0` there is `C` and for every `eps > 0` a `Y0` such that if
+  `Y0 <= Y1 < Y2`, the number is farther than `exp (g - 2 Y1)` from the fractions with denominator
+  `(p-1)(q-1)`, and neither base has a digit change with position in `(Y, 2Y - g]` for `Y = Y1, Y2`, then
+  `Y2 <= Y1 + C` or `Y1 / eps <= Y2`.

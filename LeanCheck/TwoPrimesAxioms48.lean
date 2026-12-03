@@ -1,0 +1,4 @@
+import LeanCheck.TwoPrimesTwoConverse
+
+#print axioms TwoPrimesTwoExact.change_of_separating
+#print axioms TwoPrimesTwoExact.not_meagre_of_not_separating

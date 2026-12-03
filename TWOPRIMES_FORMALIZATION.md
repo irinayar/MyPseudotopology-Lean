@@ -523,3 +523,16 @@ positions `k log l` of the places:
   `(Y, 2Y]` and an empty interval `(Y, 2Y - g]`.
 - `sparse`: if no `Λ I` has an interior point, then for every `g >= 0` the irrational numbers with arbitrarily late
   intervals `(Y, 2Y - g]` without digit changes form a nowhere dense set.
+
+## TwoPrimesTwoExact and TwoPrimesTwoConverse (axioms: TwoPrimesAxioms48)
+
+Elementary and topological; no hypothesis beyond the stated ones. For digits `d <= p-1`, `e <= q-1` put
+`theta = d/(p-1)`, `phi = e/(q-1)`. A pair of coprime bases `p < q` is `Separating` if for all large `n, m` every
+positive `nu` with `nu - theta q^m + phi p^n` an integer satisfies `theta + (1-phi)/q <= nu sqrt p` and
+`theta/p + (1-phi) <= nu sqrt q`.
+
+- `change_of_separating`: for a separating pair and an irrational number, one of the two bases has a digit change
+  with position in `(Y, 2Y]` for all large `Y`.
+- `not_meagre_of_not_separating`: if the pair is not separating and every window `Λ p q [c,d]` (see
+  TwoPrimesTwoDichotomy) is the whole circle, the irrational numbers with arbitrarily late intervals `(Y, 2Y]`
+  without digit changes are not a meagre set.

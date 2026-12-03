@@ -950,3 +950,5 @@ import LeanCheck.PVGFourDense
 import LeanCheck.TwoPrimesTwoBases
 import LeanCheck.TwoPrimesTwoDichotomy
 import LeanCheck.PVGFourDimension
+import LeanCheck.TwoPrimesTwoExact
+import LeanCheck.TwoPrimesTwoConverse

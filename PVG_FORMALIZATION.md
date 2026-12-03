@@ -1039,3 +1039,12 @@ theta = log p / log q irrational, alpha = sqrt theta not badly approximable.
 Not formalized: the statements on ideals and pseudotopologies.
 
 No `sorry`; only `propext`, `Classical.choice` and `Quot.sound`. Imports `PVGFourCommonTerms`.
+
+## Hausdorff dimension of the scaling parameters (`PVGFourDimension`, 2 December 2026)
+
+- `returns p q`: the r > 0 with |q^(m^2) - r p^(n^2)| < 1 for arbitrarily large n.
+- `dimH_returns`: for p, q > 1 this set has Hausdorff dimension 0.
+
+Not formalized: that the set of r with dense differences is a G-delta set and dense in an interval.
+
+No `sorry`; only `propext`, `Classical.choice` and `Quot.sound`. Built with Lean 4.35.0; Mathlib only.

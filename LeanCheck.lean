@@ -949,3 +949,4 @@ import LeanCheck.PVGFourSeparated
 import LeanCheck.PVGFourDense
 import LeanCheck.TwoPrimesTwoBases
 import LeanCheck.TwoPrimesTwoDichotomy
+import LeanCheck.PVGFourDimension

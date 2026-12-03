@@ -1,0 +1,3 @@
+import LeanCheck.TwoPrimesTwoWindow
+
+#print axioms TwoPrimesTwoWindow.window_denominator

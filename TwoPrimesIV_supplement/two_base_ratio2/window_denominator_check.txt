@@ -1,0 +1,9 @@
+p=2 q=3 N<=600: 5181328 cases of (N, d), no failure
+p=2 q=5 N<=400: 1529400 cases of (N, d), no failure
+p=3 q=4 N<=400: 1011978 cases of (N, d), no failure
+p=3 q=5 N<=400: 1019597 cases of (N, d), no failure
+p=2 q=7 N<=400: 1552428 cases of (N, d), no failure
+p=5 q=7 N<=400: 620954 cases of (N, d), no failure
+p=4 q=9 N<=400: 747642 cases of (N, d), no failure
+p=7 q=50 N<=400: 446182 cases of (N, d), no failure
+total 12109509

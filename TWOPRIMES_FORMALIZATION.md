@@ -547,3 +547,11 @@ not proved here.
   `Y0 <= Y1 < Y2`, the number is farther than `exp (g - 2 Y1)` from the fractions with denominator
   `(p-1)(q-1)`, and neither base has a digit change with position in `(Y, 2Y - g]` for `Y = Y1, Y2`, then
   `Y2 <= Y1 + C` or `Y1 / eps <= Y2`.
+
+## TwoPrimesTwoWindow (axioms: TwoPrimesAxioms50)
+
+No hypothesis beyond the stated ones.
+
+- `window_denominator`: for coprime bases `2 <= p < q`, `N >= 1`, `M >= N^2` and `d >= 1` with `p d <= M` there
+  is `V` between `N` and `M` at which, with `n = log_p V`, `m = log_q V` (rounded down) and `u q^m = 1`
+  modulo `p^n`, the number `d u / p^n` has a distance at least `1/(q+1)` from every integer.

@@ -1048,3 +1048,20 @@ No `sorry`; only `propext`, `Classical.choice` and `Quot.sound`. Imports `PVGFou
 Not formalized: that the set of r with dense differences is a G-delta set and dense in an interval.
 
 No `sorry`; only `propext`, `Classical.choice` and `Quot.sound`. Built with Lean 4.35.0; Mathlib only.
+
+## Splitting when the sum covers the integers (`PVGFourSplitting`, 3 December 2026)
+
+A and B are sets of reals with every integer of the form a + b.
+
+- `lift`: an integer-valued ultrafilter that tends to 0 in the Bohr compactification is
+  u1 + u2 - u3 - u4 with the four ui having one and the same ultrafilter.
+- `splits`: every ultrafilter on R that tends to 0 there is finer than the sum of two such
+  ultrafilters, concentrated near A+A-A-A and on B+B-B-B.
+- `common`: every point of closure e(C) and closure e(D) lies in the closure of e of an explicit
+  set close to both C and D.
+
+Assumed, not proved here: Bogolyubov's theorem for finite colourings of Z, stated as the
+definition `Bogolyubov` and taken as a hypothesis of the three statements.
+Not formalized: the statements on ideals and pseudotopologies.
+
+No `sorry`; only `propext`, `Classical.choice` and `Quot.sound`. Built with Lean 4.35.0; Mathlib only.

@@ -352,3 +352,9 @@ check of the formulas, not a proof.
 * `random_model_unit.py`, `random_model_general.py`, `tail_unit.py`, `tail_four.py`, `holdout_unit.py` and `compare_model.py` were run from this layout; the outputs are those of runs of the same files.
 * The programs in `random_tests`, `exact_relations_tests.py`, `minima_stress` and `short_relations_second.py` were
   run from this layout, with the outputs given here.
+
+**`two_base_ratio2`** (Python 3, standard library):
+
+    python -I change_free_intervals.py 300000
+
+Exact search for intervals (Y,2Y] without digit changes in two coprime bases; output in `output.txt`. A finite computation only.

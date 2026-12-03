@@ -316,6 +316,15 @@ bases and `D = 1`, the part of the stretches with `q > Q` for `Q = 0.5, 1, 1.5, 
 `[1024, 2048]`, which was not used for its constants. The predictions for the largest `q` are computed and printed first;
 then the block is computed with the functions of `unit_target.py`, unchanged.
 
+**`window_check`** (Python 3, standard library):
+
+    python -I window_check.py ../unit_target_four/unit_target_four.py
+
+`window_check_output.txt` is its output. On random heights for several sets of bases it checks, in exact integers, the two
+facts used by the proposition on short relations in windows: a relation carried to a later height is a relation there with
+the stated size, and `s-1` independent relations at a height have a product of maxima above `e^Y / ((s-1)! P)`. A sanity
+check of the formulas, not a proof.
+
 ## What was run again
 
 * The .NET programs were rerun when they were added here.
@@ -339,6 +348,7 @@ then the block is computed with the functions of `unit_target.py`, unchanged.
 * `unit_target.py` and its self test were run from this layout; the outputs are those of runs of the same file.
 * `unit_target_four.py` and its self test were run from this layout; the outputs are those of runs of the same file.
 * `singleton_examples.py` was run from this layout; `output.txt` is the output of the same file.
+* `window_check.py` was run from this layout; `window_check_output.txt` is the output of the same file.
 * `random_model_unit.py`, `random_model_general.py`, `tail_unit.py`, `tail_four.py`, `holdout_unit.py` and `compare_model.py` were run from this layout; the outputs are those of runs of the same files.
 * The programs in `random_tests`, `exact_relations_tests.py`, `minima_stress` and `short_relations_second.py` were
   run from this layout, with the outputs given here.

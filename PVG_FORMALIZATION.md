@@ -1027,3 +1027,15 @@ alpha > 0 quadratic irrational with conjugate beta, alpha + beta != 0; w(N,M) = 
 Not formalized: the independence of the limits and the statements on pseudotopologies.
 
 No `sorry`; only `propext`, `Classical.choice` and `Quot.sound`. Built with Lean 4.35.0; Mathlib only.
+
+## Dense differences of the two sequences (`PVGFourDense`, 2 December 2026)
+
+theta = log p / log q irrational, alpha = sqrt theta not badly approximable.
+
+- `targets_of_well`: for any targets h k and tolerances eps k > 0 there is one r > 0 with
+  |q^(m^2) - r p^(n^2) - h k| <= eps k for arbitrarily large m, n.
+- `dense_differences`: with a suitable r > 0 the numbers q^(m^2) - r p^(n^2) are dense in R.
+
+Not formalized: the statements on ideals and pseudotopologies.
+
+No `sorry`; only `propext`, `Classical.choice` and `Quot.sound`. Imports `PVGFourCommonTerms`.

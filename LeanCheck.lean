@@ -946,3 +946,4 @@ import LeanCheck.TwoPrimesGrid
 import LeanCheck.TwoPrimesWindow
 import LeanCheck.PVGFourCommonTerms
 import LeanCheck.PVGFourSeparated
+import LeanCheck.PVGFourDense

@@ -506,3 +506,20 @@ heights of `[z - Δ, z]`, each at most `a e^(y/(s-1))`, have linearly independen
 there are as many independent relations at `z`, each at most `a C e^(s(s-2)Δ/(s-1)) e^(z/(s-1))`, where `C`
 bounds the products `Π_(k≠i) p_k` (`window_independent`). This is the carrying step and part (a) of the
 proposition on short relations in windows. Its parts (b) and (c) are not formalized.
+
+## TwoPrimesTwoBases and TwoPrimesTwoDichotomy (axioms: TwoPrimesAxioms47)
+
+Elementary and topological; no hypothesis beyond the stated ones. For coprime bases `p < q`, a real number and
+positions `k log l` of the places:
+
+- `change_in_window`, `eventually_change`: if `h >= 1`, `p - 1` divides `h q^a`, `q - 1` divides `h p^b` and
+  `h (1 + 1/q) < sqrt p`, then for large `Y` (for irrational numbers) one of the two bases has a digit change with
+  position in `(Y, 2Y]`; `change_in_window` gives the explicit condition on `Y` and on the distance of the number
+  from the fractions with denominator `(p - 1)(q - 1)`. `change_two_three` is the case of the bases 2 and 3.
+- `all_or_nothing`: let `Λ I` be the set of limits of `q^(-m) mod p^n`, divided by `p^n`, along pairs with
+  `n log p - m log q` tending into `I`. If one `Λ I` with `I` compact has an interior point, every window of
+  positive length gives the whole circle.
+- `generic`: in that case generic numbers have, for every `g > 0` and arbitrarily large `Y`, no non-zero digit in
+  `(Y, 2Y]` and an empty interval `(Y, 2Y - g]`.
+- `sparse`: if no `Λ I` has an interior point, then for every `g >= 0` the irrational numbers with arbitrarily late
+  intervals `(Y, 2Y - g]` without digit changes form a nowhere dense set.

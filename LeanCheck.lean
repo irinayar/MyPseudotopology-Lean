@@ -947,3 +947,5 @@ import LeanCheck.TwoPrimesWindow
 import LeanCheck.PVGFourCommonTerms
 import LeanCheck.PVGFourSeparated
 import LeanCheck.PVGFourDense
+import LeanCheck.TwoPrimesTwoBases
+import LeanCheck.TwoPrimesTwoDichotomy

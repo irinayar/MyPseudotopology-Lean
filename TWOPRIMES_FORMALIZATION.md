@@ -495,3 +495,14 @@ in any of the bases, at a place `k` with `k log p_i > L log P`, where `P` bounds
 (`no_change_of_mem_grid`). This is the statement on the number `D_*` in part (a) and the first sentence of part
 (b) of the proposition on the smaller set of fractions. That the approximation theorem holds with `D_*^(-1) ℤ`,
 and the minimality of that set among closed sets, are not formalized.
+
+## TwoPrimesWindow (axioms: TwoPrimesAxioms46)
+
+Elementary, no hypothesis beyond the stated ones; coprimality of the bases is not used. For bases `p_i ≥ 2`,
+`s ≥ 2` and `P_i(y) = p_i^⌊y/log p_i⌋`: a relation `Σ r_i P_i(y) = 0` carried to a height `z ≥ y` by
+`r'_i = r_i Π_(k≠i) (P_k(z)/P_k(y))` is a relation at `z`, with the vector `(r_i P_i)` multiplied by a non-zero
+number (`carry_isRelation`, `carry_physical`); it has the stated size (`carry_bound`); and if relations at
+heights of `[z - Δ, z]`, each at most `a e^(y/(s-1))`, have linearly independent vectors `(r_i P_i(y))`, then
+there are as many independent relations at `z`, each at most `a C e^(s(s-2)Δ/(s-1)) e^(z/(s-1))`, where `C`
+bounds the products `Π_(k≠i) p_k` (`window_independent`). This is the carrying step and part (a) of the
+proposition on short relations in windows. Its parts (b) and (c) are not formalized.

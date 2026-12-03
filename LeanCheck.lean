@@ -943,3 +943,4 @@ import LeanCheck.PVGThreeGeometricIdeal
 import LeanCheck.PVGThreeGeometricAxioms
 import LeanCheck.PVGThreeGeometricBases
 import LeanCheck.TwoPrimesGrid
+import LeanCheck.TwoPrimesWindow

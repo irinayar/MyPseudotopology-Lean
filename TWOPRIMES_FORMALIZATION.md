@@ -596,3 +596,20 @@ with `N` the product of the three bases.
 - `short_height_in_short_block`: for three pairwise coprime bases at most `Pm`, `a >= 0` with
   `2 Pm^2 a^2 < 1`, every `theta > 0` and all large `A`, some `Y` in `[A, (1+theta) A]` has no non-zero relation
   with all entries at most `a exp (Y/2)`.
+
+## TwoPrimesBeyondGolden (axioms: TwoPrimesAxioms55)
+
+One cited theorem is the hypothesis `Matveev`: E. M. Matveev's lower bound for a non-zero linear form in three
+logarithms of positive rationals whose logarithms are linearly independent over the rationals, in the form
+quoted as Theorem 3.1 of Mignotte and Voutier, arXiv:2205.08899, where the size of the coefficients is measured
+against the first height.  It is not formalized.  The bound for two logarithms of coprime integers which is also
+needed is derived from it.
+
+- `bakerTwo_of_matveev`: for coprime `b, c >= 2` there is `kappa > 0` with
+  `|x log c + y log b| >= (e max (|x|, |y|))^(-kappa)` for all integers `x, y` not both `0`.
+- `beyond_golden`, `beyond_golden_DC`, `beyond_golden_NZ`: for coprime `p, q >= 2` there is `lam` with
+  `1 < lam < (1 + sqrt 5) / 2` such that for every `delta > 0` there is `C` with the following property.  For every
+  irrational `xi` at distance at least `delta` from `Z / ((p-1)(q-1))` and every `n >= 1`, the number of digit
+  changes among the first `n` digits in the base `p` plus that in the base `q` is at least
+  `log n / log lam - C`, and the same holds for the numbers of non-zero digits.  The statement that `lam` and `C`
+  can be computed is not formalized.

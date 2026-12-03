@@ -1,0 +1,6 @@
+import LeanCheck.TwoPrimesBeyondGolden
+
+#print axioms TwoPrimesBeyondGolden.bakerTwo_of_matveev
+#print axioms TwoPrimesBeyondGolden.beyond_golden
+#print axioms TwoPrimesBeyondGolden.beyond_golden_DC
+#print axioms TwoPrimesBeyondGolden.beyond_golden_NZ

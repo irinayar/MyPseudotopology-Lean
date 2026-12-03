@@ -613,3 +613,17 @@ needed is derived from it.
   changes among the first `n` digits in the base `p` plus that in the base `q` is at least
   `log n / log lam - C`, and the same holds for the numbers of non-zero digits.  The statement that `lam` and `C`
   can be computed is not formalized.
+
+## TwoPrimesSeveralGolden (axioms: TwoPrimesAxioms56)
+
+Any number `s >= 2` of pairwise coprime bases `l t >= 2`.  Let `lam0 > 1` with `lam0 ^ s = lam0 + 1`
+(`root_exists` gives it) and `G` the product of the numbers `l t - 1`.
+
+- `several_elem`, `several_elem_digits`: no hypothesis beyond these.  For every `delta > 0` there is `C` such
+  that for every irrational `xi` at distance at least `delta` from `Z / G` and every `n >= 1`, the sum over the
+  bases of the numbers of digit changes among the first `n` digits is at least `log n / log lam0 - C`, and the
+  same holds for the numbers of non-zero digits.
+- `several_golden`, `several_golden_digits`: with the hypothesis `Matveev` of `TwoPrimesBeyondGolden`, the same
+  holds with a number `lam`, `1 < lam < lam0`, in place of `lam0`.
+- That `lam` and `C` can be computed is not formalized.  The constants in the proof of the growth differ from
+  those of a hand proof (the sum of `s` consecutive gaps is bounded by `s` times one gap).

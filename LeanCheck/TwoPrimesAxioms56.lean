@@ -1,0 +1,8 @@
+import LeanCheck.TwoPrimesSeveralGolden
+
+#print axioms TwoPrimesSeveralGolden.small_next
+#print axioms TwoPrimesSeveralGolden.root_exists
+#print axioms TwoPrimesSeveralGolden.several_elem
+#print axioms TwoPrimesSeveralGolden.several_golden
+#print axioms TwoPrimesSeveralGolden.several_elem_digits
+#print axioms TwoPrimesSeveralGolden.several_golden_digits

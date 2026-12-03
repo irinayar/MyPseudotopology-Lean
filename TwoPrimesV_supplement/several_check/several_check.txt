@@ -1,0 +1,7 @@
+[2, 3] done; steps, identities so far: 6482 6482
+[3, 5] done; steps, identities so far: 11937 11937
+[2, 3, 5] done; steps, identities so far: 20954 19715
+[3, 4, 5] done; steps, identities so far: 29032 27099
+[2, 3, 5, 7] done; steps, identities so far: 40191 35432
+[2, 5, 7, 9, 11] done; steps, identities so far: 52161 43886
+all checks passed

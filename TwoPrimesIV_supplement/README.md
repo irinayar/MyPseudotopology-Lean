@@ -240,6 +240,9 @@ least `max |r_i|` over the non-zero integer relations among the four powers on e
 the part of the heights with `H(Y) < delta * exp(Y/3)` and the largest relative length of an interval without
 such a height. Finitely many heights; nothing is decided for large `Y`.
 
+A later check, `python -I four_bases_digits.py four_bases.py`, prints the shares of short heights to more
+digits and where the last interval ending in a short height begins; output in `four_bases_digits.txt`.
+
 **`unit_target`** (Python 3, standard library):
 
     python -I unit_target.py 1200 6

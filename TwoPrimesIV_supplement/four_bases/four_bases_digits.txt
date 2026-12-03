@@ -1,0 +1,12 @@
+(2, 3, 5, 7) 0.5 share 0.3740482 share/delta^3 2.99239 first 5.4931 last interval begins 600.000
+(2, 3, 5, 7) 0.3 share 0.0859625 share/delta^3 3.18380 first 5.4931 last interval begins 594.720
+(2, 3, 5, 7) 0.2 share 0.0252056 share/delta^3 3.15070 first 5.4931 last interval begins 591.255
+(2, 3, 5, 7) 0.1 share 0.0032588 share/delta^3 3.25882 first 5.4931 last interval begins 447.424
+(3, 4, 5, 7) 0.5 share 0.4146939 share/delta^3 3.31755 first 5.4931 last interval begins 600.000
+(3, 4, 5, 7) 0.3 share 0.0928047 share/delta^3 3.43721 first 5.4931 last interval begins 595.449
+(3, 4, 5, 7) 0.2 share 0.0298631 share/delta^3 3.73288 first 5.4931 last interval begins 591.557
+(3, 4, 5, 7) 0.1 share 0.0039446 share/delta^3 3.94464 first 5.4931 last interval begins 447.424
+(2, 3, 7, 11) 0.5 share 0.4018482 share/delta^3 3.21479 first 5.4931 last interval begins 599.572
+(2, 3, 7, 11) 0.3 share 0.0949500 share/delta^3 3.51667 first 5.4931 last interval begins 584.323
+(2, 3, 7, 11) 0.2 share 0.0255261 share/delta^3 3.19077 first 5.4931 last interval begins 579.471
+(2, 3, 7, 11) 0.1 share 0.0027292 share/delta^3 2.72924 first 5.4931 last interval begins 542.909

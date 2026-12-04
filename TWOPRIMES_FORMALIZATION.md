@@ -639,3 +639,21 @@ It is not formalized, and the explicit value of `C` is not part of the module.
   `C >= 0` with `UnitBound S C`, `P` any bound for the bases, `G` the product of the numbers `l i - 1`.  For every
   real `xi` and every `Y >= 2 (C+1) log (2 G P)` with `xi` at distance at least `exp (-Y)` from `Z / G`, some
   base has a digit change with position in `(Y, (2 - 1/(2 (C+1))) Y]`, and some base has a non-zero digit there.
+
+## TwoPrimesNoCommonPrime (axioms: TwoPrimesAxioms58)
+
+Bases `l t >= 2` which need not be coprime in pairs.  No theorem is assumed as a hypothesis.  `Lc l` is the
+least common multiple of the numbers `l t - 1`.
+
+- `count_lower`, `count_lower_digits`: `s >= 2` bases, no prime dividing all of them, `kappa > 1` with
+  `kappa^s = kappa^(s-1) + 1` (existence: `root_exists`).  For every `delta > 0` there is `C` such that for every
+  irrational `xi` at distance at least `delta` from `Z / Lc l` and every `n >= 1` the digit changes among the first
+  `n` places of all the bases number at least `log n / log kappa - C`, and so do the non-zero digits.  That `C`
+  can be computed is not formalized.
+- `residual_of_common_prime`: if one prime divides all the bases and `f` tends to infinity, then the real numbers
+  for which both sums are at most `f n` for arbitrarily large `n` form a residual set.
+- `merge_window`, `merge_window_digits`: `T` is a binary tree with bases at the leaves whose greatest common
+  divisor is `1`, `R` bounds the number `rho(A, B)` of each of its nodes, `P` bounds the bases.  For every real `xi`
+  and `Y >= 0` with `xi` at distance at least `exp (-Y)` from `Z / Lc l`, some base at a leaf has a digit change,
+  and some base a non-zero digit, with position in `(Y, R Y + log (2 P Lc l)]`.  The existence of such a tree,
+  the least cost `rho_*` and numerical examples are not formalized.

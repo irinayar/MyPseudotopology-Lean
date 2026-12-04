@@ -1104,3 +1104,20 @@ No `sorry`; only `propext`, `Classical.choice` and `Quot.sound`. Imports `PVGFou
 Not formalized: the statements on ideals and pseudotopologies.
 
 No `sorry`; only `propext`, `Classical.choice` and `Quot.sound`. Imports `PVGFourSplitting`.
+
+## PVGs on the line and the join theorems (`PVGFourStructures`, `PVGFourJoins`, 3 December 2026)
+
+The PVG statements themselves, not only the set-level arguments.
+
+- `Pvg`: pseudotopology on R (axioms (P1)-(P3)) with continuous addition and dilations;
+  `Pvg.Coarser`, `IsFinestCommonCoarsening`; `bohr`, `euclid`, `ofIdeal`.
+- `finest_eq_bohr_iff`: the finest PVG coarser than `ofIdeal I` and `ofIdeal J` is the Bohr
+  convergence if and only if R = A + B with A in I, B in J.
+- `not_euclid_of_unbounded`: a common unbounded member gives a filter that converges to 0 for both
+  PVGs and not in the Euclidean sense.
+- `join_quotients`, `join_geometric`, `join_two_three`, `join_interval_dense`,
+  `join_not_badly_approximable`, `refinement_quotients`: concrete sequences.
+- `not_join_bounded`: a case where the join is not Bohr (the statement is not empty).
+
+Properness of the ideals is not required and not proved. No `sorry`; only `propext`,
+`Classical.choice` and `Quot.sound`. Built with Lean 4.35.0 and Mathlib.

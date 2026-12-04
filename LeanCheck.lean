@@ -966,3 +966,5 @@ import LeanCheck.PVGFourQuotients
 import LeanCheck.PVGFourBogolyubov
 import LeanCheck.TwoPrimesNoCommonPrime
 import LeanCheck.PVGFourConverse
+import LeanCheck.PVGFourStructures
+import LeanCheck.PVGFourJoins

@@ -8,6 +8,7 @@ import LeanCheck.TwoPrimesTreeRatio
 #print axioms TwoPrimesTreeRatio.exact_ratio
 #print axioms TwoPrimesTreeRatio.products_rhoStar
 #print axioms TwoPrimesTreeRatio.example_6_10_15
+#print axioms TwoPrimesTreeRatio.never_empty_two_coprime
 #check @TwoPrimesTreeRatio.block_or_pair
 #check @TwoPrimesTreeRatio.tree_or_stable
 #check @TwoPrimesTreeRatio.minimax

@@ -14,6 +14,7 @@ bases and `rhoStar` the least number `R` for which there is a tree of merges wit
   leaves, or a partition into sets with a common prime and all `rho > t`.
 * `rhoStar_attained`, `one_lt_rhoStar`, `rhoStar_le_two`, `minimax`: the least cost exists, lies in `(1, 2]`
   and is the largest value of the least `rho` of two sets over such partitions.
+* `never_empty_two_coprime`: the case of two coprime bases, with the ratio `2`.
 * `window_at_rhoStar`, `never_empty_rhoStar`, `split_le_rhoStar`, `products_rhoStar`, `example_6_10_15`:
   the statements on the ratio in terms of `rhoStar`.
 
@@ -502,5 +503,17 @@ theorem example_6_10_15 : rhoStar ![15, 10, 6] = 1 + log 5 / log 15 := by
   have e2 : (![15, 10, 6] : Fin 3 → ℕ) 0 = 15 := rfl
   rw [e1, e2]
   norm_num
+
+/-- **Two coprime bases:** for a non-integer no late interval `(Y, 2 Y]` is empty. -/
+theorem never_empty_two_coprime (p q : ℕ) (hp : 2 ≤ p) (hq : 2 ≤ q) (hpq : Nat.Coprime p q) (ξ : ℝ)
+    (hξ : ∀ z : ℤ, ξ ≠ z) : ∃ Y0 : ℝ, ∀ Y : ℝ, Y0 ≤ Y → ¬ Empty ![p, q] ξ Y (2 * Y) := by
+  have hl : ∀ i : Fin 2, 2 ≤ (![p, q] : Fin 2 → ℕ) i := by
+    intro i
+    fin_cases i <;> simpa
+  refine never_empty_at ![p, q] hl (.node (.leaf 0) (.leaf 1)) ?_ 2 ⟨trivial, trivial, ?_⟩ ξ hξ
+  · change Nat.gcd ((![p, q] : Fin 2 → ℕ) 0) ((![p, q] : Fin 2 → ℕ) 1) = 1
+    simpa using hpq
+  · rw [rho_eq]
+    exact rhoS_le_two hl (leaves_ne _) (leaves_ne _)
 
 end TwoPrimesTreeRatio

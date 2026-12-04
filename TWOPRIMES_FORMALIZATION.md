@@ -687,4 +687,5 @@ merges whose leaves have no common prime (`Family l`: at least one base, all at 
 - `rhoStar_attained`, `one_lt_rhoStar`, `rhoStar_le_two`, `minimax`.
 - `window_at_rhoStar`, `never_empty_rhoStar`, `split_le_rhoStar`: the statements on the ratio with `rhoStar`.
 - `exact_ratio` (hypothesis `EvertseCor1` for its second part), `products_rhoStar`, `example_6_10_15`.
+- `never_empty_two_coprime`: for coprime `p, q` and a non-integer `xi`, `(Y, 2 Y]` is not empty for large `Y`.
 - The running of the greedy rule as an algorithm and the estimate with approximate values are not formalized.

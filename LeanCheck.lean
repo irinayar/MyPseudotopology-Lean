@@ -973,6 +973,7 @@ import LeanCheck.PVGFourJoins
 import LeanCheck.PVGFourHomomorphisms
 import LeanCheck.PVGFourComplements
 import LeanCheck.PVGFourCharacterized
+import LeanCheck.PVGFourReflexive
 import LeanCheck.TwoPrimesExactRatio
 import LeanCheck.TwoPrimesExactTree
 import LeanCheck.TwoPrimesTreeRatio

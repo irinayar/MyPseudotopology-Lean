@@ -1151,3 +1151,16 @@ Imports only Mathlib. `s` is any real sequence without zeros with `|s (n+1)| / |
 
 Not formalized: the statements on group topologies that follow. No `sorry`; only `propext`,
 `Classical.choice` and `Quot.sound`. Built with Lean 4.35.0.
+
+## Characters small on the points with small `y s n` (`PVGFourReflexive`, 4 December 2026)
+
+Imports only Mathlib. `s n` are positive integers with `s (n+1) = r n * s n`, `r n >= 8`, `r n` tending
+to infinity, and `s 0 >= 2`.
+
+- `characters`: an additive map into the circle with norm at most 1/4 whenever `|y| <= eta` and all
+  `||y s n|| <= eta` is `y -> t y` plus a finite integer combination of the limits of `y s n` along free
+  ultrafilters, where `t = t0 + sum m k s (k+1)`; the coefficients are bounded in terms of `s`, `r`, `eta`.
+- `polar_sequence`: the compactness argument that turns such bounds into quasi-convex neighbourhoods.
+
+Not formalized: the statements on group topologies and on reflexivity that follow. No `sorry`; only
+`propext`, `Classical.choice` and `Quot.sound`. Built with Lean 4.35.0.

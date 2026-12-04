@@ -32,3 +32,5 @@
 'PVGFour.Char.exists_far' depends on axioms: [propext, Classical.choice, Quot.sound]
 'PVGFour.Char.avoid' depends on axioms: [propext, Classical.choice, Quot.sound]
 'PVGFour.Char.characterized' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PVGFour.Reflexive.characters' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PVGFour.Reflexive.polar_sequence' depends on axioms: [propext, Classical.choice, Quot.sound]

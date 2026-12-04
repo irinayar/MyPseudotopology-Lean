@@ -30,7 +30,8 @@ noncomputable def common (S : Finset ℕ) : ℝ :=
 noncomputable def CS (S : Finset ℕ) : ℝ := (16 * ((S.card : ℝ) + 1)) ^ (2 * (S.card + 1 + 3)) * common S
 
 /-- **The theorem of Gyory and Yu over the rationals, as stated there** (a hypothesis): with `σ = |S| + 1` the
-factor `σ^(2σ+3.5) 2^(7σ+27) log (2σ)` and the maximum taken with `π`. -/
+factor `σ^(2σ+3.5) 2^(7σ+27) log (2σ)` and the maximum taken with `π`.  The theorem is about a non-empty
+set `S` of primes; the proposition is not claimed for other sets (for the empty set it is false). -/
 def GYOriginal (S : Finset ℕ) : Prop :=
   ∀ a b x y : ℚ, a ≠ 0 → b ≠ 0 → SUnit S x → SUnit S y → a * x + b * y = 1 →
     max (height x) (height y)

@@ -59,7 +59,7 @@ every `a T`, `a ∈ A`, is totally bounded for it.
 | When two of these topological groups are isomorphic | `PVGFourHomomorphisms` | `isomorphic_iff` |
 | `c(A) + c(B) ⊆ c(A + B)` (one step, not the transfinite iterates) | `PVGFourComplements` | `closure_add` |
 | Ultrafilters finer than a tail filter | `PVGFourComplements` | `tail_ultrafilter` |
-| A null sequence of positive numbers and `t → ∞`: a character and infinitely many `t` pairwise separated by it | `PVGFourComplements` | `separated_of_null` |
+| Positive `r k` decreasing to `0` and `t → ∞`: one scalar `θ` and an infinite subsequence of `t` whose differences `d` satisfy `‖θ r_k d‖ ≥ 1/16` in `ℝ/ℤ` for some `k` (which may depend on the pair) | `PVGFourComplements` | `separated_of_null` |
 | Finite fibres of a fixed combination of independent vectors | `PVGFourComplements` | `fibres_finite_iff` |
 
 Not formalized here: that total boundedness of `a T` is the same as the Bohr trace for the lacunary

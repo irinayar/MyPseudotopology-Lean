@@ -657,3 +657,21 @@ least common multiple of the numbers `l t - 1`.
   and `Y >= 0` with `xi` at distance at least `exp (-Y)` from `Z / Lc l`, some base at a leaf has a digit change,
   and some base a non-zero digit, with position in `(Y, R Y + log (2 P Lc l)]`.  The existence of such a tree,
   the least cost `rho_*` and numerical examples are not formalized.
+
+## TwoPrimesExactRatio, TwoPrimesExactTree (axioms: TwoPrimesAxioms59)
+
+Bases `l t >= 2` with no prime dividing all of them.  `lam l A` is the sum over the primes `r` of the bases of
+`min_(i in A) v_r(l i) / log (l i)` times `log r`.  `Empty l xi Y Z`: every place `k` of every base with position
+in `(Y, Z]` has `a_k = a_(k+1) = 0`.
+
+- `multiples_near`: if the points `t x`, `1 <= t <= K`, miss an arc, `x` is close to a fraction with a bounded
+  denominator.
+- `residual_of_split`: `A`, `B` cover the bases, each with a common prime, and `R < lam A + lam B`.  Then the
+  `xi` with arbitrarily large `Y` and `(Y, R Y]` empty form a residual set.  Hypothesis: `EvertseCor1`, the
+  theorem of Evertse (Compositio Math. 53 (1984), Corollary 1), which is not formalized.
+- `never_empty_at`: for a tree of merges with node numbers at most `R` and bases of greatest common divisor `1`,
+  and `xi` not an integer, `(Y, R Y]` is not empty for large `Y`.  No cited theorem.
+- `split_le`: such a tree has `R >= lam A + lam B` for every such `A`, `B`.
+- `products_exact`: for pairwise coprime increasing `q` and the bases `prod_(j != i) q j` there are a tree with
+  node numbers at most `1 + log (q last) / log (p 0)` and a split with exactly this value.
+- The least cost over all trees is not defined in Lean; the statements are for every tree.

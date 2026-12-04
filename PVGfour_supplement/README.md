@@ -22,15 +22,15 @@ in particular of two sequences. All declarations are in the namespace `PVGFour`.
 
 | Result | Module | Declaration |
 |---|---|---|
-| The finest PVG coarser than those of `I` and `J` is the Bohr convergence **if and only if** `ℝ = A + B` with `A ∈ I`, `B ∈ J` | `PVGFourStructures` | `finest_eq_bohr_iff` |
+| For ideals as above: the finest PVG coarser than those of `I` and `J` is the Bohr convergence **if and only if** `ℝ = A + B` with `A ∈ I`, `B ∈ J` | `PVGFourStructures` | `finest_eq_bohr_iff` |
 | A common unbounded member gives a filter converging for both and not in the Euclidean sense | `PVGFourStructures` | `not_euclid_of_unbounded` |
-| Sequences `s, t → ∞` whose quotients `t m / s n` are dense in an interval: the finest common coarsening is Bohr | `PVGFourJoins` | `join_quotients` |
+| Sequences `s, t → ∞`, `s n > 0`, whose quotients `t m / s n` are dense in an interval of positive numbers: the finest common coarsening is Bohr | `PVGFourJoins` | `join_quotients` |
 | The same sequences: the Euclidean convergence is not the coarsest common refinement | `PVGFourJoins` | `refinement_quotients` |
-| `p^n` and `q^n` with `log p / log q` irrational: Bohr | `PVGFourJoins` | `join_geometric` |
+| `p^n` and `q^n` with `p, q > 1` and `log p / log q` irrational: Bohr | `PVGFourJoins` | `join_geometric` |
 | The same sequences: the Euclidean convergence is not the coarsest common refinement | `PVGFourJoins` | `refinement_geometric` |
 | `2^n` and `3^n`: Bohr | `PVGFourJoins` | `join_two_three` |
-| `p^(n^2)`, `q^(m^2)` with `m^2 - θ n^2` dense in an interval (`θ = log p / log q`): Bohr | `PVGFourJoins` | `join_interval_dense` |
-| The same when `√θ` is irrational and not badly approximable | `PVGFourJoins` | `join_not_badly_approximable` |
+| `p^(n^2)`, `q^(m^2)` with `p, q > 1`, `p = q^θ`, and the numbers `m^2 - θ n^2` with `n, m` beyond any bound dense in an interval: Bohr | `PVGFourJoins` | `join_interval_dense` |
+| The same when `p = q^(α^2)` with `α > 0` irrational and not badly approximable (for every `ε > 0` there are arbitrarily large `Q` with `Q |Q α - P| < ε`) | `PVGFourJoins` | `join_not_badly_approximable` |
 | A case where the finest common coarsening is **not** Bohr (so the statement is not empty) | `PVGFourJoins` | `not_join_bounded` |
 | Bogolyubov's theorem for finite colourings of `ℤ` (classical, proved here) | `PVGFourBogolyubov` | `bogolyubov` |
 | Splitting of ultrafilters and the inclusion of closures when every integer is `a + b` | `PVGFourBogolyubov` | `splits_unconditional`, `common_unconditional` |
@@ -42,7 +42,8 @@ in particular of two sequences. All declarations are in the namespace `PVGFour`.
 | Quadratic `√θ`: an estimate from below for `m^2 - θ n^2 - b` | `PVGFourSeparated` | `Quad.lower`, `Quad.separated` |
 
 In the target theorems the `k`-th target is approximated with some `n, m > k`. Strictly increasing
-sequences follow by listing every target infinitely often; that step is not formalized.
+sequences follow by listing every pair of a target and a tolerance infinitely often; that step is
+not formalized.
 
 ## Not formalized
 
@@ -66,8 +67,12 @@ revision pinned in `lake-manifest.json`:
 `propext`, `Classical.choice` and `Quot.sound`. There is no `sorry`.
 
 What was run: each module was checked file by file with `lean` 4.35.0 against that Mathlib
-revision, also with the options of `lakefile.toml`, and `axioms.txt` was produced that way. The
-`lake` commands above were not run in a fresh clone.
+revision, also with the options of `lakefile.toml`, and `axioms.txt` was produced that way.
+
+In a separate check at commit `892ed1a` the modules above and what they import were built with
+`lake` from a fresh checkout, using the official Mathlib cache (a build that ran into time limits
+was resumed in the same checkout). It finished with style warnings only, and the output of
+`PVGfourAxioms.lean` agreed byte for byte with `axioms.txt`.
 
 A Lean proof verifies its formal statement. That a statement matches the mathematics it is meant
 to express still has to be read by a person.

@@ -689,3 +689,19 @@ merges whose leaves have no common prime (`Family l`: at least one base, all at 
 - `exact_ratio` (hypothesis `EvertseCor1` for its second part), `products_rhoStar`, `example_6_10_15`.
 - `never_empty_two_coprime`: for coprime `p, q` and a non-integer `xi`, `(Y, 2 Y]` is not empty for large `Y`.
 - The running of the greedy rule as an algorithm and the estimate with approximate values are not formalized.
+
+## TwoPrimesCompletions (axioms: TwoPrimesAxioms61)
+
+Statements which the earlier modules left out.
+
+- `count_lower_explicit`: the lower bound for bases with no common prime with the constant
+  `s + log (B / log m) / log kappa`, `B = max 1 (log (P / delta)) + log (2 P L)`, `m` at most every base,
+  `P` at least every base, `L` the least common multiple of the bases less one.
+- `Run`, `greedy_invariant`, `greedy_step_exists`, `greedy_reaches`, `greedy_optimal`: the rule which joins two
+  sets with least `rho`, as a procedure with any choice among ties.
+- `ApproxRun`, `approx_run`, `approx_final`: the rule with lower and upper bounds of width `eps`.
+- `finest`, `rhoStar_pairwise_coprime`, `early_stop_235`.
+- `pair_rho`, `pairs_6_10_15`, `rhoStar_6_10_21`, `decimals_6_10_15`, `decimals_6_10_21`, `kappa_decimals`.
+- `products_bounds`: two bounds for the least cost for products of numbers in `[Q, 2 Q]`.
+- `three_ratio_many`: `K + 1` marks in `(Y, R0^(K+1) Y]`, with the `S`-unit bound as a hypothesis (`UnitBound`).
+- The counts of arithmetic operations are not formalized.

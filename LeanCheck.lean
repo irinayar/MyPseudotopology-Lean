@@ -997,3 +997,8 @@ import LeanCheck.TwoPrimesAllHeights
 import LeanCheck.TwoPrimesAxioms66
 import LeanCheck.TwoPrimesDimension
 import LeanCheck.TwoPrimesAxioms67
+import LeanCheck.TwoPrimesLattice
+import LeanCheck.TwoPrimesFlagBlocks
+import LeanCheck.TwoPrimesCover
+import LeanCheck.TwoPrimesLowerDim
+import LeanCheck.TwoPrimesAxioms68

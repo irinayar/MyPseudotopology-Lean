@@ -818,3 +818,26 @@ the bases into `k >= 1` blocks, so for `E = E(R)`.
 
 Not formalized: the lower bounds for these dimensions (they use the mass transference principle) and the genericity
 statements, Theorems 6.11 (b) and 6.16 (b).
+
+## TwoPrimesLattice, TwoPrimesFlagBlocks, TwoPrimesCover, TwoPrimesLowerDim (axioms: TwoPrimesAxioms68)
+
+Genericity and the lower bounds for the dimensions: Theorems 6.11 (b), (c) and 6.16 (b), (c) of the article
+TwoPrimesV, for all bases and `R > 1`.  Hypotheses: the subspace theorem `SubspaceThm`, and for the dimensions the
+mass transference principle `MassTransference` of Beresnevich and Velani, stated for balls on the line and
+`r^d`, `0 < d < 1`.  Neither is proved here.
+
+- `covering`: a lattice `T Z^m` without non-zero points of maximum norm below `lam` is within
+  `C |det T| / lam^(m-1)` of every point.  The article takes this from Minkowski's second theorem; here it is
+  proved from the first one (successive minima and an ellipsoid).  No hypothesis.
+- `flag_blocks`: Lemma 6.12 for blocks of several bases.
+- `block_cover`: the covering step of the proof.
+- `generic_empty`: if `E > lambda` of all the bases, the numbers with arbitrarily late windows of zero digits,
+  farther than `P e^(-R Y)` from the common grid at the height `Y` (`farSet`), form a residual set.
+- `dim_far`: the irrational numbers of that set have dimension exactly `E / R`.
+- `dim_empty_eq_changes`, `dim_empty_eq_nonzero`: in every case the numbers with arbitrarily late windows without
+  changes (without non-zero digits) have dimension exactly `E / R`.
+
+Here `E` is the greatest element of `valuesE l R`, the numbers `sum of lambda over the blocks - (k - 1) R`.
+With these modules all parts of Theorems 6.11 and 6.16 and Lemma 6.12 are formalized, up to the stated hypotheses.
+The lower bound in Theorem 6.15 follows from that for empty windows, which its set contains; this step is not
+written out as a separate statement.

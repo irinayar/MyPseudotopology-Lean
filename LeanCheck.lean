@@ -962,3 +962,4 @@ import LeanCheck.PVGFourSplitting
 import LeanCheck.TwoPrimesBeyondGolden
 import LeanCheck.TwoPrimesSeveralGolden
 import LeanCheck.TwoPrimesThreeRatio
+import LeanCheck.PVGFourQuotients

@@ -1065,3 +1065,17 @@ definition `Bogolyubov` and taken as a hypothesis of the three statements.
 Not formalized: the statements on ideals and pseudotopologies.
 
 No `sorry`; only `propext`, `Classical.choice` and `Quot.sound`. Built with Lean 4.35.0; Mathlib only.
+
+## Dense quotients and geometric sequences (`PVGFourQuotients`, 3 December 2026)
+
+- `targets_of_quotients`: s, t positive and tending to infinity, quotients t m / s n dense in an
+  interval; then for all targets one r > 0 has |t m - r s n - h k| <= eps k for large n, m.
+- `cover_of_quotients`: some r > 0 has every real within 1 of a t m - r s n.
+- `geometric_cover`: this holds for s n = p^n, t m = q^m when log p / log q is irrational.
+- `geometric_splits`: for such p, q every ultrafilter on R that tends to 0 in the Bohr
+  compactification splits between sets built from the powers of p and of q.
+
+Assumed, not proved here: Bogolyubov's theorem (for `geometric_splits` only), as in
+`PVGFourSplitting`. Not formalized: the statements on ideals and pseudotopologies.
+
+No `sorry`; only `propext`, `Classical.choice` and `Quot.sound`. Imports `PVGFourSplitting`.

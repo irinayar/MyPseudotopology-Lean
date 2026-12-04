@@ -730,3 +730,36 @@ independent relations with entries at most `L`.
 - `block_theta` (`s >= 4`): the interval `[A, (s-2+theta) A]` for every `theta > 0` and all large `A`.
 - `block_three` (`s = 3`): `[A, 2 A]` for every `A >= 0`, from `TwoPrimesGaps`.
 - `frequently` (`s >= 3`): such heights are arbitrarily large, which is the statement on the upper limit.
+
+## TwoPrimesFlag, TwoPrimesCommonGrid, TwoPrimesCommonWindows, TwoPrimesMoreChanges, TwoPrimesManyForms, TwoPrimesManyProduct, TwoPrimesManyEstimate, TwoPrimesManyChanges, TwoPrimesManyDigits, TwoPrimesNoCommonMany (axioms: TwoPrimesAxioms64)
+
+The critical ratio for several bases, with the subspace theorem as a hypothesis.
+
+**The hypothesis.** `SubspaceThm S`: for a finite set `S` of primes, every number `k >= 2` of variables, `k`
+linearly independent rational linear forms at infinity and at each prime of `S`, and every `eps > 0`, the integer
+points with product of the absolute values of the forms below `max |z_i|^(-eps)` lie in finitely many proper
+subspaces.  It is the theorem of Schmidt and Schlickewei restricted to integer points and rational forms.  It is
+stated for `k >= 2` only: in one variable the same words would be false.  It is not proved here.
+
+`Above l R`: for every division of the bases into `k >= 2` blocks, the sum of the numbers `lambda` of the blocks
+minus `lambda` of all the bases is less than `(k - 1) R`; that is, `R` is above the critical ratio.
+`exists_above` shows that `R = 3` always is.
+
+**What is proved.**
+
+- `generic_span`, `form_bound`: the choice of a family with generic linear relations and the estimate the
+  subspace theorem gives on it.
+- `flag`: the lemma on partitions (Lemma 6.12 of the article TwoPrimesV) for the single bases.
+- `all_equal`, `window_changes`, `window_nonzero`: above the critical ratio, from a height on which does not
+  depend on the number, an empty window comes from the common grid (Theorem 6.16 (a)).
+- `more_marks`, `more_changes`, `more_nonzero`: at most `K` changes, or non-zero digits, in `(Y, R Y]` put the
+  number within `P e^(-beta Y)` of the common grid at the height `R Y` (Theorem 6.17; Theorem 6.13 when no prime
+  divides all the bases).
+- `many_changes_of_exponent`, `many_nonzero_of_exponent`, `dc_ratio_atTop`, `nz_ratio_atTop`: Corollary 6.18, with
+  the exponent hypothesis in the form `c q^(-mu) <= |xi - z/q|` for all `q >= 1`, `mu >= 0`, `mu lambda < 1`.
+- `gAll_eq_one`, `many_changes_irrational`, `many_nonzero_irrational`, `dc_ratio_irrational`,
+  `nz_ratio_irrational`: for bases with no prime dividing all of them, every irrational number (Theorem 6.11 (a)
+  and Corollary 6.14).
+
+**Not formalized.** Theorem 6.11 (b) and (c), Theorem 6.15, Theorem 6.16 (b) and (c) (genericity and Hausdorff
+dimensions), Lemma 6.12 for blocks of several bases, and the finite computations.

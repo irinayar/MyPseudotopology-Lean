@@ -974,3 +974,13 @@ import LeanCheck.TwoPrimesTreeRatio
 import LeanCheck.TwoPrimesCompletions
 import LeanCheck.TwoPrimesExplicit
 import LeanCheck.TwoPrimesMinima
+import LeanCheck.TwoPrimesFlag
+import LeanCheck.TwoPrimesCommonGrid
+import LeanCheck.TwoPrimesCommonWindows
+import LeanCheck.TwoPrimesMoreChanges
+import LeanCheck.TwoPrimesManyForms
+import LeanCheck.TwoPrimesManyProduct
+import LeanCheck.TwoPrimesManyEstimate
+import LeanCheck.TwoPrimesManyChanges
+import LeanCheck.TwoPrimesManyDigits
+import LeanCheck.TwoPrimesNoCommonMany

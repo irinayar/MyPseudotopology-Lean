@@ -984,3 +984,6 @@ import LeanCheck.TwoPrimesManyEstimate
 import LeanCheck.TwoPrimesManyChanges
 import LeanCheck.TwoPrimesManyDigits
 import LeanCheck.TwoPrimesNoCommonMany
+import LeanCheck.TwoPrimesEqualCuts
+import LeanCheck.TwoPrimesTailDigits
+import LeanCheck.TwoPrimesAxioms65

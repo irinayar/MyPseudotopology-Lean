@@ -763,3 +763,22 @@ minus `lambda` of all the bases is less than `(k - 1) R`; that is, `R` is above 
 
 **Not formalized.** Theorem 6.11 (b) and (c), Theorem 6.15, Theorem 6.16 (b) and (c) (genericity and Hausdorff
 dimensions), Lemma 6.12 for blocks of several bases, and the finite computations.
+
+## TwoPrimesEqualCuts, TwoPrimesTailDigits (axioms: TwoPrimesAxioms65)
+
+Numbers which are not very well approximable (Theorem 6.19 and Lemma 6.20 of the article TwoPrimesV), with the
+subspace theorem `SubspaceThm` as a hypothesis.
+
+- `equal_cuts`: above the critical ratio, at most `K` marks in `(Y, R Y]` force the approximations of all the bases,
+  cut at some height of that window, to be one and the same number.
+- `chain` (Lemma 6.20): if a high power of a prime divisor of the base divides an integer with small signed digits,
+  then it has many non-zero digits near the bottom.  Stated with the natural number `tau` in the place of the
+  article's constant, and with a separate top term `M p^n`.
+- `tail_marks`, `tail_changes`, `tail_nonzero`: if two bases are multiplicatively independent (`lamAll l < 1`) and
+  `c q^(-mu) <= |xi - z/q|` for all `q >= 1`, then for every `K` and all large `Y` the interval
+  `(Y/(4 max(mu,1)), R Y]` holds more than `K` changes, and more than `K` non-zero digits.
+- `tail_dc_ratio`, `tail_nz_ratio`: the numbers of changes and of non-zero digits among the first `n` digits,
+  divided by `log n`, tend to infinity.
+
+The two examples after Theorem 6.19, which show that its assumptions cannot be left out, are not part of these
+modules.

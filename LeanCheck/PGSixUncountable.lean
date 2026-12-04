@@ -15,6 +15,10 @@ import LeanCheck.PGFiveOneBohr
   open set containing `0`; every group topology all of whose neighbourhoods of `0` have this property is
   indiscrete; and some ultrafilter finer than the vicinity filter does not converge to `0`.
 
+* `continuum_le_card` : every subgroup meeting `e ℤ` only in `0` and meeting the closure of `e '' W` for every
+  infinite `W` has at least continuum many elements (`separate` : disjoint sets of powers of `10` have disjoint
+  closures).
+
 A Lean proof verifies its formal statement under its hypotheses; the correspondence with the article requires
 mathematical review.
 -/
@@ -424,6 +428,210 @@ theorem consequences (M : AddSubgroup bZ) (h0 : ∀ n : ℤ, e n ∈ M → n = 0
     refine ⟨q, fun A hA => hq1 (show Aᶜ.Finite from ((hv A).1 hA).2), fun h => h1 ?_⟩
     have : lam e q ∈ M := h
     rwa [hq2] at this
+
+/-! ### The subgroup cannot be smaller -/
+
+/-- Disjoint sets of powers of `10` have disjoint closures in `bZ`, and their closures miss `0`. -/
+theorem separate (A B : Set ℕ) (h : Disjoint A B) :
+    Disjoint (closure (e '' ((fun k : ℕ => (10 : ℤ) ^ k) '' A)))
+      (closure (e '' ((fun k : ℕ => (10 : ℤ) ^ k) '' B))) ∧
+      (0 : bZ) ∉ closure (e '' ((fun k : ℕ => (10 : ℤ) ^ k) '' A)) := by
+  classical
+  set d : ℕ → ℝ := fun j => 5 * (1 / 10) ^ (j + 1) with hd
+  set f : ℕ → ℝ := fun j => if j ∈ A then d j else 0 with hf
+  have d0 : ∀ j, 0 ≤ d j := fun j => by positivity
+  have f0 : ∀ j, 0 ≤ f j := fun j => by
+    simp only [hf]
+    split_ifs
+    exacts [d0 j, le_rfl]
+  have fd : ∀ j, f j ≤ d j := fun j => by
+    simp only [hf]
+    split_ifs
+    exacts [le_rfl, d0 j]
+  have geo : Summable fun i : ℕ => (1 / 10 : ℝ) ^ i := summable_geometric_of_lt_one (by norm_num) (by norm_num)
+  have dsum : Summable d := by
+    refine (geo.mul_left (5 * (1 / 10))).congr fun i => ?_
+    simp only [hd, pow_succ]
+    ring
+  have dval : ∑' i, d i = 5 / 9 := by
+    have : d = fun i => 5 * (1 / 10) * (1 / 10 : ℝ) ^ i := by
+      funext i
+      simp only [hd, pow_succ]
+      ring
+    rw [this, tsum_mul_left, tsum_geometric_of_lt_one (by norm_num) (by norm_num)]
+    norm_num
+  have fsum : Summable f := Summable.of_nonneg_of_le f0 fd dsum
+  set θ : ℝ := ∑' j, f j with hθ
+  set tail : ℕ → ℝ := fun k => ∑' i, if k + i ∈ A then d i else 0 with htail
+  have tsummable : ∀ k : ℕ, Summable fun i => if k + i ∈ A then d i else 0 := fun k =>
+    Summable.of_nonneg_of_le (fun i => by split_ifs; exacts [d0 i, le_rfl])
+      (fun i => by split_ifs; exacts [le_rfl, d0 i]) dsum
+  have shift : ∀ k : ℕ, ∃ z : ℤ, (10 : ℝ) ^ k * θ = z + tail k := by
+    intro k
+    have head : ∃ z : ℤ, (10 : ℝ) ^ k * (∑ j ∈ Finset.range k, f j) = z := by
+      have each : ∀ j ∈ Finset.range k, ∃ z : ℤ, (10 : ℝ) ^ k * f j = z := by
+        intro j hj
+        have hjk : j + 1 ≤ k := Finset.mem_range.1 hj
+        simp only [hf]
+        split_ifs with hjA
+        · refine ⟨5 * 10 ^ (k - (j + 1)), ?_⟩
+          have : (10 : ℝ) ^ k = 10 ^ (k - (j + 1)) * 10 ^ (j + 1) := by
+            rw [← pow_add, Nat.sub_add_cancel hjk]
+          rw [this]
+          simp only [hd, one_div, inv_pow]
+          push_cast
+          field_simp
+        · exact ⟨0, by simp⟩
+      choose! z hz using each
+      refine ⟨∑ j ∈ Finset.range k, z j, ?_⟩
+      rw [Finset.mul_sum]
+      push_cast
+      exact Finset.sum_congr rfl hz
+    obtain ⟨z, hz⟩ := head
+    refine ⟨z, ?_⟩
+    have hsplit := fsum.sum_add_tsum_nat_add k
+    rw [← hθ] at hsplit
+    rw [← hsplit, mul_add, hz, ← tsum_mul_left]
+    congr 1
+    refine tsum_congr fun i => ?_
+    simp only [hf, Nat.add_comm k i]
+    split_ifs
+    · simp only [hd, one_div, inv_pow]
+      rw [show i + k + 1 = (i + 1) + k by omega, pow_add (10 : ℝ) (i + 1) k]
+      field_simp
+    · exact mul_zero _
+  have inA : ∀ k ∈ A, tail k ∈ Icc (1 / 2 : ℝ) (3 / 5) := by
+    intro k hk
+    constructor
+    · have h1 := (tsummable k).le_tsum 0 (fun i _ => by split_ifs; exacts [d0 i, le_rfl])
+      simp only [add_zero, if_pos hk] at h1
+      have : d 0 = 1 / 2 := by simp only [hd]; norm_num
+      rw [this] at h1
+      exact h1
+    · have h1 : tail k ≤ ∑' i, d i :=
+        (tsummable k).tsum_le_tsum (fun i => by split_ifs; exacts [le_rfl, d0 i]) dsum
+      rw [dval] at h1
+      linarith
+  have outA : ∀ k ∉ A, tail k ∈ Icc (0 : ℝ) (1 / 10) := by
+    intro k hk
+    refine ⟨tsum_nonneg fun i => by split_ifs; exacts [d0 i, le_rfl], ?_⟩
+    have h1 : tail k = ∑' i, if k + (i + 1) ∈ A then d (i + 1) else 0 := by
+      simp only [htail]
+      rw [(tsummable k).tsum_eq_zero_add, add_zero, if_neg hk, zero_add]
+    have h2 : ∑' i, (if k + (i + 1) ∈ A then d (i + 1) else 0) ≤ ∑' i, d (i + 1) :=
+      (((summable_nat_add_iff 1).2 (tsummable k))).tsum_le_tsum
+        (fun i => by split_ifs; exacts [le_rfl, d0 _]) ((summable_nat_add_iff 1).2 dsum)
+    have h3 : ∑' i, d (i + 1) = 5 / 90 := by
+      have h4 := dsum.tsum_eq_zero_add
+      rw [dval] at h4
+      have : d 0 = 1 / 2 := by simp only [hd]; norm_num
+      rw [this] at h4
+      linarith
+    rw [h1]
+    linarith
+  set t : UnitAddCircle := (θ : UnitAddCircle) with ht
+  set ev : bZ → UnitAddCircle := fun x => (x : UnitAddCircle → UnitAddCircle) t with hev
+  have evc : Continuous ev := (continuous_apply t).comp continuous_subtype_val
+  set q : ℝ → UnitAddCircle := fun x => (x : UnitAddCircle) with hq
+  have qc : Continuous q := AddCircle.continuous_mk' (1 : ℝ)
+  set P : Set UnitAddCircle := q '' Icc (1 / 2 : ℝ) (3 / 5) with hP
+  set Q : Set UnitAddCircle := q '' Icc (0 : ℝ) (1 / 10) with hQ
+  have Pc : IsClosed P := (isCompact_Icc.image qc).isClosed
+  have Qc : IsClosed Q := (isCompact_Icc.image qc).isClosed
+  have PQ : Disjoint P Q := by
+    rw [Set.disjoint_left]
+    rintro _ ⟨a, ha, rfl⟩ ⟨b, hb, hab⟩
+    have h1 : ((a - b : ℝ) : UnitAddCircle) = 0 := by
+      rw [AddCircle.coe_sub]
+      exact sub_eq_zero.2 hab.symm
+    obtain ⟨n, hn⟩ := (AddCircle.coe_eq_zero_iff (1 : ℝ)).1 h1
+    rw [zsmul_eq_mul, mul_one] at hn
+    have h2 : (0 : ℝ) < n := by rw [hn]; linarith [ha.1, hb.2]
+    have h3 : (n : ℝ) < 1 := by rw [hn]; linarith [ha.2, hb.1]
+    have h4 : 0 < n := by exact_mod_cast h2
+    have h5 : n < 1 := by exact_mod_cast h3
+    omega
+  have val : ∀ k : ℕ, ev (e ((10 : ℤ) ^ k)) = q (tail k) := by
+    intro k
+    show ((10 : ℤ) ^ k) • t = q (tail k)
+    obtain ⟨z, hz⟩ := shift k
+    rw [ht, ← AddCircle.coe_zsmul, zsmul_eq_mul]
+    push_cast
+    rw [hz, AddCircle.coe_add]
+    have : ((z : ℝ) : UnitAddCircle) = 0 := (AddCircle.coe_eq_zero_iff (1 : ℝ)).2 ⟨z, by simp⟩
+    rw [this, zero_add]
+  have subP : closure (e '' ((fun k : ℕ => (10 : ℤ) ^ k) '' A)) ⊆ ev ⁻¹' P := by
+    refine closure_minimal ?_ (Pc.preimage evc)
+    rintro _ ⟨_, ⟨k, hk, rfl⟩, rfl⟩
+    rw [mem_preimage, val]
+    exact mem_image_of_mem q (inA k hk)
+  have subQ : closure (e '' ((fun k : ℕ => (10 : ℤ) ^ k) '' B)) ⊆ ev ⁻¹' Q := by
+    refine closure_minimal ?_ (Qc.preimage evc)
+    rintro _ ⟨_, ⟨k, hk, rfl⟩, rfl⟩
+    rw [mem_preimage, val]
+    exact mem_image_of_mem q (outA k (Set.disjoint_right.1 h hk))
+  refine ⟨(PQ.preimage ev).mono subP subQ, fun h0 => ?_⟩
+  have h1 : ev 0 ∈ P := subP h0
+  have h2 : ev 0 ∈ Q := ⟨0, ⟨le_rfl, by norm_num⟩, rfl⟩
+  exact Set.disjoint_left.1 PQ h1 h2
+
+theorem continuum_le_card (M : AddSubgroup bZ) (h0 : ∀ n : ℤ, e n ∈ M → n = 0)
+    (hM : ∀ W : Set ℤ, W.Infinite → ∃ m ∈ M, m ∈ closure (e '' W)) : 𝔠 ≤ #M := by
+  classical
+  -- continuum many infinite sets of numbers with finite pairwise intersections
+  set code : (ℕ → Bool) → ℕ → ℕ := fun f n => Encodable.encode ((List.range n).map f) with hcode
+  set A : (ℕ → Bool) → Set ℕ := fun f => range (code f) with hA
+  have len : ∀ f g n m, code f n = code g m → n = m ∧ ∀ i < n, f i = g i := by
+    intro f g n m h
+    have h1 : (List.range n).map f = (List.range m).map g := Encodable.encode_injective h
+    have h2 : n = m := by
+      have := congrArg List.length h1
+      simpa using this
+    subst h2
+    refine ⟨rfl, fun i hi => ?_⟩
+    exact List.map_inj_left.1 h1 i (List.mem_range.2 hi)
+  have Ainf : ∀ f, (A f).Infinite := fun f =>
+    infinite_range_of_injective fun n m h => (len f f n m h).1
+  have Afin : ∀ f g, f ≠ g → (A f ∩ A g).Finite := by
+    intro f g hfg
+    obtain ⟨i, hi⟩ := Function.ne_iff.1 hfg
+    refine ((finite_Iic i).image (code f)).subset ?_
+    rintro x ⟨⟨n, rfl⟩, ⟨m, hm⟩⟩
+    refine ⟨n, ?_, rfl⟩
+    by_contra hn
+    exact hi ((len f g n m hm.symm).2 i (not_le.1 hn))
+  set pw : ℕ → ℤ := fun k => (10 : ℤ) ^ k with hpw
+  have pwi : Function.Injective pw := fun a b h =>
+    pow_right_injective₀ (a := (10 : ℤ)) (by norm_num) (by norm_num) h
+  have pick : ∀ f : ℕ → Bool, ∃ m ∈ M, m ∈ closure (e '' (pw '' A f)) := fun f =>
+    hM _ ((Ainf f).image pwi.injOn)
+  choose m hmM hmc using pick
+  have notZ : ∀ f, ∀ n : ℤ, m f ≠ e n := by
+    intro f n h
+    have h1 : n = 0 := h0 n (h ▸ hmM f)
+    have h2 : m f = 0 := by rw [h, h1, map_zero]
+    exact (separate (A f) ∅ (disjoint_empty _)).2 (h2 ▸ hmc f)
+  have minj : Function.Injective m := by
+    intro f g hfg
+    by_contra hne
+    set F := A f ∩ A g with hF
+    have split : e '' (pw '' A f) = e '' (pw '' F) ∪ e '' (pw '' (A f \ F)) := by
+      rw [← image_union, ← image_union, union_sdiff_cancel (show F ⊆ A f from inter_subset_left)]
+    have h1 := hmc f
+    rw [split, closure_union] at h1
+    rcases h1 with h1 | h1
+    · rw [(((Afin f g hne).image pw).image e).isClosed.closure_eq] at h1
+      obtain ⟨n, -, hn⟩ := h1
+      exact notZ f n hn.symm
+    · have hd : Disjoint (A f \ F) (A g) :=
+        Set.disjoint_left.2 fun x hx hxg => hx.2 ⟨hx.1, hxg⟩
+      have h2 := hmc g
+      rw [← hfg] at h2
+      exact Set.disjoint_left.1 (separate _ _ hd).1 h1 h2
+  have h1 : #(ℕ → Bool) ≤ #M :=
+    mk_le_of_injective (f := fun f => (⟨m f, hmM f⟩ : M)) fun f g h => minj (congrArg Subtype.val h)
+  have h2 : #(ℕ → Bool) = 𝔠 := by simp
+  rwa [h2] at h1
 
 end UncountSix
 end PG

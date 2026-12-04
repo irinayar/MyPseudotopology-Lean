@@ -36,6 +36,7 @@ finite index case.
 |---|---|
 | `exists_group` | The Bohr compactification of `ℤ` has a subgroup `M` meeting `ℤ` only in `0` which meets the closure of every infinite set of integers. |
 | `consequences` | For every such `M`: the vicinity filter consists of the sets containing `0` with finite complement; an ultrafilter is finer than it exactly when it is the principal one of `0` or free; every member contains an open set around `0`; every group topology with this property is indiscrete; some ultrafilter finer than it does not converge to `0`. |
+| `continuum_le_card` | Such a subgroup (meeting `ℤ` only in `0` and the closure of every infinite set) has at least continuum many elements. |
 
 A group topology is coarser than the topological modification exactly when its neighbourhoods of `0` have the
 property used in `consequences`.

@@ -1,0 +1,8 @@
+chain lemma: 1120 expansions, 73951 steps, no violation
+common-grid numbers for the bases 6, 10: T = a / 2^h, non-zero digits in base 6 + base 10
+  h=50  smallest count seen 56  log2(h)=5.6
+  h=100  smallest count seen 113  log2(h)=6.6
+  h=200  smallest count seen 223  log2(h)=7.6
+  h=400  smallest count seen 449  log2(h)=8.6
+  h=800  smallest count seen 907  log2(h)=9.6
+  h=1600  smallest count seen 1796  log2(h)=10.6

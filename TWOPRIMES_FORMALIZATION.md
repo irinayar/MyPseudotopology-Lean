@@ -782,3 +782,6 @@ subspace theorem `SubspaceThm` as a hypothesis.
 
 The two examples after Theorem 6.19, which show that its assumptions cannot be left out, are not part of these
 modules.
+
+`equal_cuts` is Lemma 6.21 of the present text of the article (the cuts of all the bases are equal at some height).
+The extension of Theorem 6.19 to rationals whose denominators are composed of given primes is not formalized either.

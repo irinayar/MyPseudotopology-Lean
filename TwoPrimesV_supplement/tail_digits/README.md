@@ -7,3 +7,11 @@
 - `tail_check.txt`: the output of one run (random seed fixed).
 
 Finite tests; they are no part of a proof.
+
+- `audit_check.py` (Python 3; `python -I audit_check.py`; written in an independent audit): (1) checks exactly the
+  inequalities of the chain lemma on all signed expansions with four places in the bases 2 to 7, for every prime
+  divisor of the base; (2) checks exactly, for all words of five digits in the bases 2 to 7, the formulas for the
+  integer `(p-1) p^m T`, and for `p^m T` with non-zero digits, and that `m` is the least exponent.
+- `audit_check.txt`: its output.
+
+Finite tests too; they are no part of a proof.

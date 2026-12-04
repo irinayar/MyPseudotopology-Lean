@@ -1,0 +1,2 @@
+PASS signed expansion/prime pairs: 61428 triggered steps: 2646
+PASS digit words: 29007 cut/type pairs: 290070

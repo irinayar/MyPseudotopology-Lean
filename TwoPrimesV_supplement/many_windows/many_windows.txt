@@ -1,0 +1,36 @@
+6 10 4 0 DC n,N [1, 1] [2, 2] grid 180 atoms 44 sup 1/1000 bound 5/32 PASS witness None
+6 10 4 0 NZ n,N [1, 1] [2, 2] grid 4 atoms 2 sup 1/100 bound 5/32 PASS witness None
+6 10 4 1 DC n,N [1, 1] [2, 2] grid 180 atoms 276 sup 1/360 bound 5/32 PASS witness None
+6 10 4 1 NZ n,N [1, 1] [2, 2] grid 4 atoms 32 sup 1/9 bound 5/32 PASS witness None
+6 10 8 0 DC n,N [3, 2] [5, 4] grid 720 atoms 232 sup 1/100000 bound 5/2048 PASS witness None
+6 10 8 0 NZ n,N [3, 2] [5, 4] grid 16 atoms 4 sup 1/10000 bound 5/2048 PASS witness None
+6 10 8 1 DC n,N [3, 2] [5, 4] grid 720 atoms 944 sup 259/900000 bound 5/2048 PASS witness None
+6 10 8 1 NZ n,N [3, 2] [5, 4] grid 16 atoms 148 sup 301/10000 bound 5/2048 FAIL finite witness 665599/66355200
+6 10 12 0 DC n,N [4, 3] [8, 6] grid 2880 atoms 464 sup 1/10077696 bound 5/131072 PASS witness None
+6 10 12 0 NZ n,N [4, 3] [8, 6] grid 64 atoms 8 sup 1/1679616 bound 5/131072 PASS witness None
+6 10 12 1 DC n,N [4, 3] [8, 6] grid 2880 atoms 1648 sup 1/10000000 bound 5/131072 PASS witness None
+6 10 12 1 NZ n,N [4, 3] [8, 6] grid 64 atoms 64 sup 12313/1679616 bound 5/131072 FAIL finite witness 1664000011/165888000000
+2 4 4 0 DC n,N [4, 2] [7, 3] grid 192 atoms 32 sup 1/384 bound 1/16 PASS witness None
+2 4 4 0 NZ n,N [4, 2] [7, 3] grid 64 atoms 16 sup 1/128 bound 1/16 PASS witness None
+2 4 4 1 DC n,N [4, 2] [7, 3] grid 192 atoms 32 sup 1/384 bound 1/16 PASS witness None
+2 4 4 1 NZ n,N [4, 2] [7, 3] grid 64 atoms 32 sup 1/128 bound 1/16 PASS witness None
+2 4 8 0 DC n,N [8, 4] [14, 7] grid 49152 atoms 512 sup 1/98304 bound 1/1024 PASS witness None
+2 4 8 0 NZ n,N [8, 4] [14, 7] grid 16384 atoms 256 sup 1/32768 bound 1/1024 PASS witness None
+2 4 8 1 DC n,N [8, 4] [14, 7] grid 49152 atoms 1024 sup 1/98304 bound 1/1024 PASS witness None
+2 4 8 1 NZ n,N [8, 4] [14, 7] grid 16384 atoms 256 sup 1/32768 bound 1/1024 PASS witness None
+2 4 12 0 DC n,N [12, 6] [21, 10] grid 3145728 atoms 8192 sup 1/6291456 bound 1/65536 PASS witness None
+2 4 12 0 NZ n,N [12, 6] [21, 10] grid 1048576 atoms 4096 sup 1/2097152 bound 1/65536 PASS witness None
+2 4 12 1 DC n,N [12, 6] [21, 10] grid 3145728 atoms 8192 sup 1/6291456 bound 1/65536 PASS witness None
+2 4 12 1 NZ n,N [12, 6] [21, 10] grid 1048576 atoms 8192 sup 1/2097152 bound 1/65536 PASS witness None
+2 3 4 0 DC n,N [4, 2] [7, 4] grid 2 atoms 6 sup 29/486 bound 3/64 FAIL finite witness 56098883/127401984
+2 3 4 0 NZ n,N [4, 2] [7, 4] grid 1 atoms 3 sup 57/128 bound 3/64 FAIL finite witness 1050623/2359296
+2 3 4 1 DC n,N [4, 2] [7, 4] grid 2 atoms 52 sup 57/256 bound 3/64 FAIL finite witness 3669925/63700992
+2 3 4 1 NZ n,N [4, 2] [7, 4] grid 1 atoms 24 sup 37/81 bound 3/64 FAIL finite witness 34815/262144
+2 3 8 0 DC n,N [8, 5] [14, 8] grid 2 atoms 30 sup 7553/32768 bound 3/4096 FAIL finite witness 51638098973/1320903770112
+2 3 8 0 NZ n,N [8, 5] [14, 8] grid 1 atoms 13 sup 7553/16384 bound 3/4096 FAIL finite witness 255328243/3439853568
+2 3 8 1 DC n,N [8, 5] [14, 8] grid 2 atoms 390 sup 9533/39366 bound 3/4096 FAIL finite witness 262143/67108864
+2 3 8 1 NZ n,N [8, 5] [14, 8] grid 1 atoms 171 sup 3268/6561 bound 3/4096 FAIL finite witness 141311/33554432
+2 3 12 0 DC n,N [12, 7] [21, 13] grid 2 atoms 24 sup 905217/4194304 bound 3/262144 FAIL finite witness 2164810031243/40122452017152
+2 3 12 0 NZ n,N [12, 7] [21, 13] grid 1 atoms 10 sup 1105/4096 bound 3/262144 FAIL finite witness 506809569653/9393093476352
+2 3 12 1 DC n,N [12, 7] [21, 13] grid 2 atoms 528 sup 43984/177147 bound 3/262144 FAIL finite witness 300928182916231/41085390865563648
+2 3 12 1 NZ n,N [12, 7] [21, 13] grid 1 atoms 218 sup 1048097/2097152 bound 3/262144 FAIL finite witness 48981080413/13374150672384

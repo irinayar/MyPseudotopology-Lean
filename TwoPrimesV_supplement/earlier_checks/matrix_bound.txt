@@ -1,0 +1,8 @@
+sha256 5aacc4b96613a5401a2757b85f942aa4e60018da878d862468d7c18c189e2358
+rows 124 columns 124 zero dot products 123
+other rows (index, dot/Q, dot%Q) [(123, 1, 0)]
+gcd of weights 1 all J positive True
+rank of the zero rows mod 1009 123
+S = 8124558743041864732668225698060696792275/1198006866609620806942119886339736693154316 column 103 prime 3 j 60
+S < 68/10000: True  4S/D < 272/10^19: True
+A is 2^10201: True  bits of X 10146  X//12 >= 2^10142: True

@@ -15,3 +15,6 @@ tree of merges; see the README there.  It is not a proof.
 
 `gap_necessary_test/gap_exact.py`: a finite test of a necessary condition behind the gap theorem for two bases;
 see the README there.  It is not a proof.
+
+`earlier_checks/`: further checks of computations of the earlier article; see the README there.  They are not
+proofs.

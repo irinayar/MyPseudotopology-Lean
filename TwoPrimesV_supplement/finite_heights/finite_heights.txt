@@ -1,0 +1,758 @@
+[
+  {
+    "witness": null,
+    "bases": [
+      2,
+      3
+    ],
+    "m": 1,
+    "kind": "NZ",
+    "K": 0,
+    "intervals": 1,
+    "sup": "1/1024",
+    "cap": "3/512",
+    "ratio": "1/6",
+    "pass_finite": true
+  },
+  {
+    "witness": "83153/186624",
+    "bases": [
+      2,
+      3
+    ],
+    "m": 1,
+    "kind": "NZ",
+    "K": 1,
+    "intervals": 3,
+    "sup": "325/729",
+    "cap": "3/512",
+    "ratio": "166400/2187",
+    "pass_finite": false
+  },
+  {
+    "witness": "4235/497664",
+    "bases": [
+      2,
+      3
+    ],
+    "m": 1,
+    "kind": "NZ",
+    "K": 2,
+    "intervals": 33,
+    "sup": "481/1024",
+    "cap": "3/512",
+    "ratio": "481/6",
+    "pass_finite": false
+  },
+  {
+    "witness": null,
+    "bases": [
+      2,
+      3
+    ],
+    "m": 1,
+    "kind": "DC",
+    "K": 0,
+    "intervals": 4,
+    "sup": "1/2187",
+    "cap": "3/512",
+    "ratio": "512/6561",
+    "pass_finite": true
+  },
+  {
+    "witness": "3985061/8957952",
+    "bases": [
+      2,
+      3
+    ],
+    "m": 1,
+    "kind": "DC",
+    "K": 1,
+    "intervals": 10,
+    "sup": "113/2048",
+    "cap": "3/512",
+    "ratio": "113/12",
+    "pass_finite": false
+  },
+  {
+    "witness": "164297/2985984",
+    "bases": [
+      2,
+      3
+    ],
+    "m": 1,
+    "kind": "DC",
+    "K": 2,
+    "intervals": 72,
+    "sup": "19/81",
+    "cap": "3/512",
+    "ratio": "9728/243",
+    "pass_finite": false
+  },
+  {
+    "witness": null,
+    "bases": [
+      2,
+      3
+    ],
+    "m": 2,
+    "kind": "NZ",
+    "K": 0,
+    "intervals": 1,
+    "sup": "1/1048576",
+    "cap": "3/262144",
+    "ratio": "1/12",
+    "pass_finite": true
+  },
+  {
+    "witness": "37200883/272097792",
+    "bases": [
+      2,
+      3
+    ],
+    "m": 2,
+    "kind": "NZ",
+    "K": 1,
+    "intervals": 6,
+    "sup": "397313/1048576",
+    "cap": "3/262144",
+    "ratio": "397313/12",
+    "pass_finite": false
+  },
+  {
+    "witness": null,
+    "bases": [
+      2,
+      3
+    ],
+    "m": 2,
+    "kind": "DC",
+    "K": 0,
+    "intervals": 4,
+    "sup": "1/2097152",
+    "cap": "3/262144",
+    "ratio": "1/24",
+    "pass_finite": true
+  },
+  {
+    "witness": "1541164266451/6687075336192",
+    "bases": [
+      2,
+      3
+    ],
+    "m": 2,
+    "kind": "DC",
+    "K": 1,
+    "intervals": 10,
+    "sup": "483329/2097152",
+    "cap": "3/262144",
+    "ratio": "483329/24",
+    "pass_finite": false
+  },
+  {
+    "witness": null,
+    "bases": [
+      2,
+      3
+    ],
+    "m": 3,
+    "kind": "NZ",
+    "K": 0,
+    "intervals": 1,
+    "sup": "1/1073741824",
+    "cap": "3/134217728",
+    "ratio": "1/24",
+    "pass_finite": true
+  },
+  {
+    "witness": null,
+    "bases": [
+      2,
+      3
+    ],
+    "m": 3,
+    "kind": "NZ",
+    "K": 1,
+    "intervals": 3,
+    "sup": "1/387420489",
+    "cap": "3/134217728",
+    "ratio": "134217728/1162261467",
+    "pass_finite": true
+  },
+  {
+    "witness": null,
+    "bases": [
+      2,
+      3
+    ],
+    "m": 3,
+    "kind": "DC",
+    "K": 0,
+    "intervals": 4,
+    "sup": "1/2147483648",
+    "cap": "3/134217728",
+    "ratio": "1/48",
+    "pass_finite": true
+  },
+  {
+    "witness": null,
+    "bases": [
+      2,
+      3
+    ],
+    "m": 3,
+    "kind": "DC",
+    "K": 1,
+    "intervals": 8,
+    "sup": "1/1162261467",
+    "cap": "3/134217728",
+    "ratio": "134217728/3486784401",
+    "pass_finite": true
+  },
+  {
+    "witness": null,
+    "bases": [
+      2,
+      3,
+      5
+    ],
+    "m": 1,
+    "kind": "NZ",
+    "K": 0,
+    "intervals": 1,
+    "sup": "1/1024",
+    "cap": "5/512",
+    "ratio": "1/10",
+    "pass_finite": true
+  },
+  {
+    "witness": null,
+    "bases": [
+      2,
+      3,
+      5
+    ],
+    "m": 1,
+    "kind": "NZ",
+    "K": 1,
+    "intervals": 2,
+    "sup": "1/729",
+    "cap": "5/512",
+    "ratio": "512/3645",
+    "pass_finite": true
+  },
+  {
+    "witness": null,
+    "bases": [
+      2,
+      3,
+      5
+    ],
+    "m": 1,
+    "kind": "NZ",
+    "K": 2,
+    "intervals": 3,
+    "sup": "1/625",
+    "cap": "5/512",
+    "ratio": "512/3125",
+    "pass_finite": true
+  },
+  {
+    "witness": null,
+    "bases": [
+      2,
+      3,
+      5
+    ],
+    "m": 1,
+    "kind": "DC",
+    "K": 0,
+    "intervals": 4,
+    "sup": "1/3125",
+    "cap": "5/512",
+    "ratio": "512/15625",
+    "pass_finite": true
+  },
+  {
+    "witness": null,
+    "bases": [
+      2,
+      3,
+      5
+    ],
+    "m": 1,
+    "kind": "DC",
+    "K": 1,
+    "intervals": 8,
+    "sup": "1/2187",
+    "cap": "5/512",
+    "ratio": "512/10935",
+    "pass_finite": true
+  },
+  {
+    "witness": null,
+    "bases": [
+      2,
+      3,
+      5
+    ],
+    "m": 1,
+    "kind": "DC",
+    "K": 2,
+    "intervals": 14,
+    "sup": "1/2048",
+    "cap": "5/512",
+    "ratio": "1/20",
+    "pass_finite": true
+  },
+  {
+    "witness": null,
+    "bases": [
+      2,
+      3,
+      5
+    ],
+    "m": 2,
+    "kind": "NZ",
+    "K": 0,
+    "intervals": 1,
+    "sup": "1/1048576",
+    "cap": "5/262144",
+    "ratio": "1/20",
+    "pass_finite": true
+  },
+  {
+    "witness": null,
+    "bases": [
+      2,
+      3,
+      5
+    ],
+    "m": 2,
+    "kind": "NZ",
+    "K": 1,
+    "intervals": 2,
+    "sup": "1/531441",
+    "cap": "5/262144",
+    "ratio": "262144/2657205",
+    "pass_finite": true
+  },
+  {
+    "witness": null,
+    "bases": [
+      2,
+      3,
+      5
+    ],
+    "m": 2,
+    "kind": "DC",
+    "K": 0,
+    "intervals": 4,
+    "sup": "1/2097152",
+    "cap": "5/262144",
+    "ratio": "1/40",
+    "pass_finite": true
+  },
+  {
+    "witness": null,
+    "bases": [
+      2,
+      3,
+      5
+    ],
+    "m": 2,
+    "kind": "DC",
+    "K": 1,
+    "intervals": 8,
+    "sup": "1/1953125",
+    "cap": "5/262144",
+    "ratio": "262144/9765625",
+    "pass_finite": true
+  },
+  {
+    "witness": null,
+    "bases": [
+      2,
+      3,
+      5
+    ],
+    "m": 3,
+    "kind": "NZ",
+    "K": 0,
+    "intervals": 1,
+    "sup": "1/1073741824",
+    "cap": "5/134217728",
+    "ratio": "1/40",
+    "pass_finite": true
+  },
+  {
+    "witness": null,
+    "bases": [
+      2,
+      3,
+      5
+    ],
+    "m": 3,
+    "kind": "NZ",
+    "K": 1,
+    "intervals": 3,
+    "sup": "1/387420489",
+    "cap": "5/134217728",
+    "ratio": "134217728/1937102445",
+    "pass_finite": true
+  },
+  {
+    "witness": null,
+    "bases": [
+      2,
+      3,
+      5
+    ],
+    "m": 3,
+    "kind": "DC",
+    "K": 0,
+    "intervals": 4,
+    "sup": "1/2147483648",
+    "cap": "5/134217728",
+    "ratio": "1/80",
+    "pass_finite": true
+  },
+  {
+    "witness": null,
+    "bases": [
+      2,
+      3,
+      5
+    ],
+    "m": 3,
+    "kind": "DC",
+    "K": 1,
+    "intervals": 8,
+    "sup": "1/1220703125",
+    "cap": "5/134217728",
+    "ratio": "134217728/6103515625",
+    "pass_finite": true
+  },
+  {
+    "witness": null,
+    "bases": [
+      6,
+      10,
+      21
+    ],
+    "m": 1,
+    "kind": "NZ",
+    "K": 0,
+    "intervals": 1,
+    "sup": "1/1000",
+    "cap": "21/512",
+    "ratio": "64/2625",
+    "pass_finite": true
+  },
+  {
+    "witness": null,
+    "bases": [
+      6,
+      10,
+      21
+    ],
+    "m": 1,
+    "kind": "NZ",
+    "K": 1,
+    "intervals": 3,
+    "sup": "1/441",
+    "cap": "21/512",
+    "ratio": "512/9261",
+    "pass_finite": true
+  },
+  {
+    "witness": "1001/2000",
+    "bases": [
+      6,
+      10,
+      21
+    ],
+    "m": 1,
+    "kind": "NZ",
+    "K": 2,
+    "intervals": 8,
+    "sup": "1/2",
+    "cap": "21/512",
+    "ratio": "256/21",
+    "pass_finite": false
+  },
+  {
+    "witness": null,
+    "bases": [
+      6,
+      10,
+      21
+    ],
+    "m": 1,
+    "kind": "DC",
+    "K": 0,
+    "intervals": 20,
+    "sup": "1/10000",
+    "cap": "21/512",
+    "ratio": "32/13125",
+    "pass_finite": true
+  },
+  {
+    "witness": null,
+    "bases": [
+      6,
+      10,
+      21
+    ],
+    "m": 1,
+    "kind": "DC",
+    "K": 1,
+    "intervals": 64,
+    "sup": "1/9261",
+    "cap": "21/512",
+    "ratio": "512/194481",
+    "pass_finite": true
+  },
+  {
+    "witness": null,
+    "bases": [
+      6,
+      10,
+      21
+    ],
+    "m": 1,
+    "kind": "DC",
+    "K": 2,
+    "intervals": 262,
+    "sup": "1/1296",
+    "cap": "21/512",
+    "ratio": "32/1701",
+    "pass_finite": true
+  },
+  {
+    "witness": null,
+    "bases": [
+      6,
+      10,
+      21
+    ],
+    "m": 2,
+    "kind": "NZ",
+    "K": 0,
+    "intervals": 1,
+    "sup": "1/1000000",
+    "cap": "21/262144",
+    "ratio": "4096/328125",
+    "pass_finite": true
+  },
+  {
+    "witness": null,
+    "bases": [
+      6,
+      10,
+      21
+    ],
+    "m": 2,
+    "kind": "NZ",
+    "K": 1,
+    "intervals": 4,
+    "sup": "1/279936",
+    "cap": "21/262144",
+    "ratio": "2048/45927",
+    "pass_finite": true
+  },
+  {
+    "witness": null,
+    "bases": [
+      6,
+      10,
+      21
+    ],
+    "m": 2,
+    "kind": "DC",
+    "K": 0,
+    "intervals": 88,
+    "sup": "1/10000000",
+    "cap": "21/262144",
+    "ratio": "2048/1640625",
+    "pass_finite": true
+  },
+  {
+    "witness": null,
+    "bases": [
+      6,
+      10,
+      21
+    ],
+    "m": 2,
+    "kind": "DC",
+    "K": 1,
+    "intervals": 386,
+    "sup": "1/4084101",
+    "cap": "21/262144",
+    "ratio": "262144/85766121",
+    "pass_finite": true
+  },
+  {
+    "witness": null,
+    "bases": [
+      6,
+      10,
+      15
+    ],
+    "m": 1,
+    "kind": "NZ",
+    "K": 0,
+    "intervals": 1,
+    "sup": "1/1000",
+    "cap": "15/512",
+    "ratio": "64/1875",
+    "pass_finite": true
+  },
+  {
+    "witness": "1001/2000",
+    "bases": [
+      6,
+      10,
+      15
+    ],
+    "m": 1,
+    "kind": "NZ",
+    "K": 1,
+    "intervals": 7,
+    "sup": "1/2",
+    "cap": "15/512",
+    "ratio": "256/15",
+    "pass_finite": false
+  },
+  {
+    "witness": "341/2000",
+    "bases": [
+      6,
+      10,
+      15
+    ],
+    "m": 1,
+    "kind": "NZ",
+    "K": 2,
+    "intervals": 29,
+    "sup": "1/2",
+    "cap": "15/512",
+    "ratio": "256/15",
+    "pass_finite": false
+  },
+  {
+    "witness": null,
+    "bases": [
+      6,
+      10,
+      15
+    ],
+    "m": 1,
+    "kind": "DC",
+    "K": 0,
+    "intervals": 52,
+    "sup": "1/10000",
+    "cap": "15/512",
+    "ratio": "32/9375",
+    "pass_finite": true
+  },
+  {
+    "witness": null,
+    "bases": [
+      6,
+      10,
+      15
+    ],
+    "m": 1,
+    "kind": "DC",
+    "K": 1,
+    "intervals": 164,
+    "sup": "1/3375",
+    "cap": "15/512",
+    "ratio": "512/50625",
+    "pass_finite": true
+  },
+  {
+    "witness": null,
+    "bases": [
+      6,
+      10,
+      15
+    ],
+    "m": 1,
+    "kind": "DC",
+    "K": 2,
+    "intervals": 458,
+    "sup": "1/1296",
+    "cap": "15/512",
+    "ratio": "32/1215",
+    "pass_finite": true
+  },
+  {
+    "witness": null,
+    "bases": [
+      6,
+      10,
+      15
+    ],
+    "m": 2,
+    "kind": "NZ",
+    "K": 0,
+    "intervals": 1,
+    "sup": "1/1000000",
+    "cap": "15/262144",
+    "ratio": "4096/234375",
+    "pass_finite": true
+  },
+  {
+    "witness": null,
+    "bases": [
+      6,
+      10,
+      15
+    ],
+    "m": 2,
+    "kind": "NZ",
+    "K": 1,
+    "intervals": 2,
+    "sup": "1/759375",
+    "cap": "15/262144",
+    "ratio": "262144/11390625",
+    "pass_finite": true
+  },
+  {
+    "witness": null,
+    "bases": [
+      6,
+      10,
+      15
+    ],
+    "m": 2,
+    "kind": "DC",
+    "K": 0,
+    "intervals": 148,
+    "sup": "1/11390625",
+    "cap": "15/262144",
+    "ratio": "262144/170859375",
+    "pass_finite": true
+  },
+  {
+    "witness": null,
+    "bases": [
+      6,
+      10,
+      15
+    ],
+    "m": 2,
+    "kind": "DC",
+    "K": 1,
+    "intervals": 328,
+    "sup": "1/10000000",
+    "cap": "15/262144",
+    "ratio": "2048/1171875",
+    "pass_finite": true
+  }
+]
+controls 54
+cases 48 finite passes 39 finite failures 9

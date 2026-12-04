@@ -1,0 +1,1 @@
+cases=57; threshold_runs=561; stable_states=16081; interval_runs=171; drops=3; PASS

@@ -1084,7 +1084,7 @@ No `sorry`; only `propext`, `Classical.choice` and `Quot.sound`. Imports `PVGFou
 
 A classical theorem, proved here so that the earlier modules need no hypothesis.
 
-- `finite_bogolyubov`: in `ZMod N`, a set of density d has at most 2 / d^2 frequencies such that
+- `finite_bogolyubov`: in `ZMod N`, a set of density d has K frequencies, for any integer K >= 2 / d^2, such that
   every x on which the characters at these have nonnegative real part lies in A + A - A - A.
 - `bogolyubov`: the statement `Bogolyubov` of `PVGFourSplitting`.
 - `splits_unconditional`, `common_unconditional`, `geometric_splits_unconditional`: the results of
@@ -1093,3 +1093,14 @@ A classical theorem, proved here so that the earlier modules need no hypothesis.
 Not formalized: the statements on ideals and pseudotopologies.
 
 No `sorry`; only `propext`, `Classical.choice` and `Quot.sound`. Imports `PVGFourQuotients`.
+
+## Converse of the splitting theorem, set level (`PVGFourConverse`, 3 December 2026)
+
+- `bohr_cover`: finitely many translates of a Bohr neighbourhood of 0 cover R.
+- `sum_of_splits`: I, J families of sets closed under finite unions, I under translations; if every
+  ultrafilter that tends to 0 in the Bohr compactification contains a set A + B with A in I and
+  B in J, then some such set is R.
+
+Not formalized: the statements on ideals and pseudotopologies.
+
+No `sorry`; only `propext`, `Classical.choice` and `Quot.sound`. Imports `PVGFourSplitting`.

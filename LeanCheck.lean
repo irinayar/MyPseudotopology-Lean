@@ -965,3 +965,4 @@ import LeanCheck.TwoPrimesThreeRatio
 import LeanCheck.PVGFourQuotients
 import LeanCheck.PVGFourBogolyubov
 import LeanCheck.TwoPrimesNoCommonPrime
+import LeanCheck.PVGFourConverse

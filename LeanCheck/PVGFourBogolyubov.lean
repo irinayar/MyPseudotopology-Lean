@@ -6,7 +6,7 @@ import LeanCheck.PVGFourQuotients
 `PVGFourSplitting` took the statement `Bogolyubov` as a hypothesis. Here it is proved
 (it is a classical theorem of Bogolyubov, not a new one):
 
-* `finite_bogolyubov`: in `ZMod N`, for a set `A` of density `δ` there are at most `2 / δ²`
+* `finite_bogolyubov`: in `ZMod N`, for a set `A` of density `δ` there are `K` (any integer `K ≥ 2 / δ²`)
   frequencies such that every `x` on whose products with them the character has nonnegative real
   part lies in `A + A - A - A`.
 * `bogolyubov`: the statement `Bogolyubov`, by passing to the integers with an ultrafilter.

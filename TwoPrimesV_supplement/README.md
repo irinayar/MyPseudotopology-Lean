@@ -12,3 +12,6 @@ Output in `several_check.txt`. It is a test of the algebra, not a proof.
 
 `merge_tree_controls/verify.py`: a test, on made-up integer vectors, of the statements on the least cost of a
 tree of merges; see the README there.  It is not a proof.
+
+`gap_necessary_test/gap_exact.py`: a finite test of a necessary condition behind the gap theorem for two bases;
+see the README there.  It is not a proof.

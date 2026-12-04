@@ -675,3 +675,16 @@ in `(Y, Z]` has `a_k = a_(k+1) = 0`.
 - `products_exact`: for pairwise coprime increasing `q` and the bases `prod_(j != i) q j` there are a tree with
   node numbers at most `1 + log (q last) / log (p 0)` and a split with exactly this value.
 - The least cost over all trees is not defined in Lean; the statements are for every tree.
+
+## TwoPrimesTreeRatio (axioms: TwoPrimesAxioms60)
+
+`rhoS l A B` is the number of two sets of bases; `rhoStar l` is the least bound for the node numbers of a tree of
+merges whose leaves have no common prime (`Family l`: at least one base, all at least 2, no prime dividing all).
+
+- `block_or_pair`, `partition_le`: the lower bound given by a partition into sets with a common prime.
+- `tree_or_stable`: for every `t`, a tree with node numbers at most `t`, or such a partition with all `rho > t`.
+- `closure_unique`: a partition made by trees with node numbers at most `t` and with all `rho > t` is unique.
+- `rhoStar_attained`, `one_lt_rhoStar`, `rhoStar_le_two`, `minimax`.
+- `window_at_rhoStar`, `never_empty_rhoStar`, `split_le_rhoStar`: the statements on the ratio with `rhoStar`.
+- `exact_ratio` (hypothesis `EvertseCor1` for its second part), `products_rhoStar`, `example_6_10_15`.
+- The running of the greedy rule as an algorithm and the estimate with approximate values are not formalized.

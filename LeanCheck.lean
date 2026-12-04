@@ -970,3 +970,4 @@ import LeanCheck.PVGFourStructures
 import LeanCheck.PVGFourJoins
 import LeanCheck.TwoPrimesExactRatio
 import LeanCheck.TwoPrimesExactTree
+import LeanCheck.TwoPrimesTreeRatio

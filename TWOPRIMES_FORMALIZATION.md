@@ -785,3 +785,19 @@ modules.
 
 `equal_cuts` is Lemma 6.21 of the present text of the article (the cuts of all the bases are equal at some height).
 The extension of Theorem 6.19 to rationals whose denominators are composed of given primes is not formalized either.
+
+## TwoPrimesAllHeights (axioms: TwoPrimesAxioms66)
+
+A bound of order `log n` for all large `n` (Theorem 6.22 of the article TwoPrimesV).  **No theorem is assumed.**
+
+- `chain_real`: the lemma on expansions with a real constant `tau`.
+- `marks_of_common`: a number which is a cut of all the bases has at least `log log(denominator) / log tau - C` marks.
+- `empty_equal`: for two multiplicatively independent bases (`lamAll l < 1`) and `R > 2 - lambda`, an empty window
+  makes the two cuts at its beginning equal.
+- `all_heights_changes`, `all_heights_nonzero`: if `exp(-M (log h)^A) <= |xi - z/h|` for all `z` and all `h >= h0`,
+  `A >= 1`, `M > 0`, then the numbers of digit changes, and of non-zero digits, of the two bases among the first `n`
+  places are together at least `log n / (A log tau + log R) - C` for all `n >= 1`.  `tau` is any real number above
+  `1` with `log l <= (tau - 1) v_r(l) log r` for the bases `l` and their prime divisors `r`.
+
+That the constant `C` can be computed is not part of the formal statements.  The reduction of the article's question
+on bases with a common factor (Proposition 6.23) is not formalized.

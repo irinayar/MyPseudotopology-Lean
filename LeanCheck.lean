@@ -764,8 +764,6 @@ import LeanCheck.PGFiveElementary
 import LeanCheck.PGFiveUnbounded
 import LeanCheck.PGFiveBounded
 import LeanCheck.PGSixVicinity
-import LeanCheck.PGSixSemigroup
-import LeanCheck.PGSixUncountable
 import LeanCheck.PGFourAxioms
 import LeanCheck.PVGTwoNoWitness
 import LeanCheck.PVGTwoNoWitnessAxioms
@@ -970,8 +968,6 @@ import LeanCheck.TwoPrimesNoCommonPrime
 import LeanCheck.PVGFourConverse
 import LeanCheck.PVGFourStructures
 import LeanCheck.PVGFourJoins
-import LeanCheck.PVGFourHomomorphisms
-import LeanCheck.PVGFourComplements
 import LeanCheck.TwoPrimesExactRatio
 import LeanCheck.TwoPrimesExactTree
 import LeanCheck.TwoPrimesTreeRatio
@@ -991,3 +987,5 @@ import LeanCheck.TwoPrimesNoCommonMany
 import LeanCheck.TwoPrimesEqualCuts
 import LeanCheck.TwoPrimesTailDigits
 import LeanCheck.TwoPrimesAxioms65
+import LeanCheck.TwoPrimesAllHeights
+import LeanCheck.TwoPrimesAxioms66

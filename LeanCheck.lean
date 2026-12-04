@@ -968,6 +968,8 @@ import LeanCheck.TwoPrimesNoCommonPrime
 import LeanCheck.PVGFourConverse
 import LeanCheck.PVGFourStructures
 import LeanCheck.PVGFourJoins
+import LeanCheck.PVGFourHomomorphisms
+import LeanCheck.PVGFourComplements
 import LeanCheck.TwoPrimesExactRatio
 import LeanCheck.TwoPrimesExactTree
 import LeanCheck.TwoPrimesTreeRatio

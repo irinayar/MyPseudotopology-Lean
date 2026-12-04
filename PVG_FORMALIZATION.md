@@ -1121,3 +1121,20 @@ The PVG statements themselves, not only the set-level arguments.
 
 Properness of the ideals is not required and not proved. No `sorry`; only `propext`,
 `Classical.choice` and `Quot.sound`. Built with Lean 4.35.0 and Mathlib.
+
+## Finest serving topologies and further statements (`PVGFourHomomorphisms`, `PVGFourComplements`, 4 December 2026)
+
+Both modules import only Mathlib.
+
+- `finest_serves`: for any set `T`, if a set of coefficients can be served, the topology generated
+  by all serving topologies serves it.
+- `homomorphisms`, `homomorphisms_closed`: the continuous homomorphisms between two such finest
+  topologies are the multiplications by the `c` with `c A` inside the totally bounded coefficients
+  of the second one.
+- `isomorphic_iff`: when two of these groups are isomorphic.
+- `eq_mul_of_continuous`: a homomorphism continuous from the usual to the Bohr topology is linear.
+- `closure_add`, `tail_ultrafilter`, `separated_of_null`, `fibres_finite_iff`: further statements.
+
+Not formalized: that total boundedness of `a T` is the Bohr trace for the lacunary set; that a
+countable group of coefficients is exactly the set of totally bounded coefficients of its finest
+topology. No `sorry`; only `propext`, `Classical.choice` and `Quot.sound`. Built with Lean 4.35.0.

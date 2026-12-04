@@ -705,3 +705,16 @@ Statements which the earlier modules left out.
 - `products_bounds`: two bounds for the least cost for products of numbers in `[Q, 2 Q]`.
 - `three_ratio_many`: `K + 1` marks in `(Y, R0^(K+1) Y]`, with the `S`-unit bound as a hypothesis (`UnitBound`).
 - The counts of arithmetic operations are not formalized.
+
+## TwoPrimesExplicit (axioms: TwoPrimesAxioms62)
+
+- `GYOriginal`, `gy_unitBound`, `three_ratio_gy`: the theorem of Gyory and Yu over the rationals in its original
+  form (`sigma = |S| + 1`, factor `sigma^(2 sigma + 3.5) 2^(7 sigma + 27) log (2 sigma)`, maximum with `pi`) as a
+  hypothesis implies the bound with `1` and `C_S = (16 sigma)^(2 (sigma + 3)) P_S (1 + ln* R_S / ln* P_S) R_S`
+  when `|S| >= 3`, and with it the ratio below two for three pairwise coprime bases.
+- `several_elem_explicit`: the elementary bound for pairwise coprime bases with its constant.
+- `several_golden_explicit` (hypothesis `Matveev`): `mu` and `T0` depend only on the bases, and the constant of
+  the bound is an explicit expression in them and the lower bound for the distance.  Values of `mu` and `T0` are
+  not computed.
+- `window_explicit`, `never_empty_explicit`, `two_coprime_explicit`: explicit heights.
+- `third_join_235`.

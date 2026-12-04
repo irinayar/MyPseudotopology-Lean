@@ -972,3 +972,4 @@ import LeanCheck.TwoPrimesExactRatio
 import LeanCheck.TwoPrimesExactTree
 import LeanCheck.TwoPrimesTreeRatio
 import LeanCheck.TwoPrimesCompletions
+import LeanCheck.TwoPrimesExplicit

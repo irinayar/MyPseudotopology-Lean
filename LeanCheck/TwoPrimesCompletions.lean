@@ -513,11 +513,15 @@ theorem greedy_optimal {l : Fin s → ℕ} (hF : Family l) {P : Finset (Finset (
 
 /-! ## The rule with approximate values -/
 
-/-- The rule with the upper bounds `up`, carrying the largest least lower bound `L` and the largest chosen
-upper bound `U`. -/
+/-- The rule with the upper bounds `up`, after at least one step, carrying the largest over the steps of the
+least lower bound, `L`, and the largest chosen upper bound, `U`. -/
 inductive ApproxRun (l : Fin s → ℕ) (lo up : Finset (Fin s) → Finset (Fin s) → ℝ) :
     Finset (Finset (Fin s)) → ℝ → ℝ → Prop
-  | start : ApproxRun l lo up (singles s) 0 0
+  | first {a : ℝ} {A B : Finset (Fin s)} : (∀ C ∈ singles s, Common l C) → A ∈ singles s →
+      B ∈ singles s → A ≠ B → (∀ C ∈ singles s, ∀ D ∈ singles s, C ≠ D → up A B ≤ up C D) →
+      (∀ C ∈ singles s, ∀ D ∈ singles s, C ≠ D → a ≤ lo C D) →
+      (∃ C ∈ singles s, ∃ D ∈ singles s, C ≠ D ∧ lo C D = a) →
+      ApproxRun l lo up (join (singles s) A B) a (up A B)
   | step {P : Finset (Finset (Fin s))} {L U a : ℝ} {A B : Finset (Fin s)} : ApproxRun l lo up P L U →
       (∀ C ∈ P, Common l C) → A ∈ P → B ∈ P → A ≠ B → (∀ C ∈ P, ∀ D ∈ P, C ≠ D → up A B ≤ up C D) →
       (∀ C ∈ P, ∀ D ∈ P, C ≠ D → a ≤ lo C D) → (∃ C ∈ P, ∃ D ∈ P, C ≠ D ∧ lo C D = a) →
@@ -530,9 +534,14 @@ theorem approx_run {l : Fin s → ℕ} (hF : Family l) {lo up : Finset (Fin s) �
     (hw : ∀ A B, up A B - lo A B ≤ ε) {P : Finset (Finset (Fin s))} {L U : ℝ}
     (hP : ApproxRun l lo up P L U) : L ≤ rhoStar l ∧ U ≤ L + ε ∧ Made l U P ∧ Covers P := by
   induction hP with
-  | start =>
-    have h1 := one_lt_rhoStar hF
-    exact ⟨by linarith, by linarith, made_singles _ _, covers_singles⟩
+  | @first a A B hbad hA hB hne hmin ha hex =>
+    have hale : a ≤ rhoStar l := least_pair_le hF covers_singles hbad ha hlo
+    obtain ⟨C, hC, D, hD, hCD, e⟩ := hex
+    have h1 : up A B ≤ a + ε := by
+      have h2 := hmin C hC D hD hCD
+      have h3 := hw C D
+      linarith
+    exact ⟨hale, h1, made_join (made_singles _ _) hA hB (hup A B), covers_join covers_singles _ _⟩
   | @step P L U a A B _ hbad hA hB hne hmin ha hex ih =>
     obtain ⟨i1, i2, i3, i4⟩ := ih
     have hale : a ≤ rhoStar l := least_pair_le hF i4 hbad ha hlo
@@ -557,6 +566,43 @@ theorem approx_final {l : Fin s → ℕ} (hF : Family l) {lo up : Finset (Fin s)
   obtain ⟨T, hT, hcost⟩ := h3 A hA
   have hG : T.gcdOf l = 1 := (gcd_one_iff l T).2 (by rw [hT]; exact hc)
   exact ⟨T, hT, hcost, h1, rhoStar_le hF T hG hcost, h2⟩
+
+/-- The least value of `lo` over the pairs of different sets, when there is such a pair. -/
+lemma exists_least (lo : Finset (Fin s) → Finset (Fin s) → ℝ) {P : Finset (Finset (Fin s))}
+    {A B : Finset (Fin s)} (hA : A ∈ P) (hB : B ∈ P) (hne : A ≠ B) :
+    ∃ a : ℝ, (∀ C ∈ P, ∀ D ∈ P, C ≠ D → a ≤ lo C D) ∧ ∃ C ∈ P, ∃ D ∈ P, C ≠ D ∧ lo C D = a := by
+  classical
+  set Q : Finset (Finset (Fin s) × Finset (Fin s)) := (P ×ˢ P).filter fun p => p.1 ≠ p.2 with hQ
+  have hQne : Q.Nonempty := ⟨(A, B), by
+    rw [hQ, mem_filter, mem_product]; exact ⟨⟨hA, hB⟩, hne⟩⟩
+  obtain ⟨p, hp, hmin⟩ := exists_min_image Q (fun p => lo p.1 p.2) hQne
+  rw [hQ, mem_filter, mem_product] at hp
+  exact ⟨lo p.1 p.2, fun C hC D hD h => hmin (C, D) (by
+    rw [hQ, mem_filter, mem_product]; exact ⟨⟨hC, hD⟩, h⟩), p.1, hp.1.1, p.2, hp.1.2, hp.2, rfl⟩
+
+/-- **The rule with bounds reaches a set without a common prime.** -/
+theorem approx_reaches {l : Fin s → ℕ} (hF : Family l) (lo up : Finset (Fin s) → Finset (Fin s) → ℝ) :
+    ∃ P L U, ApproxRun l lo up P L U ∧ ∃ A ∈ P, ¬ Common l A := by
+  have main : ∀ n : ℕ, ∀ P L U, P.card = n → ApproxRun l lo up P L U → Covers P →
+      ∃ P L U, ApproxRun l lo up P L U ∧ ∃ A ∈ P, ¬ Common l A := by
+    intro n
+    induction n using Nat.strong_induction_on with
+    | _ n ih =>
+      intro P L U hn hP hcov
+      by_cases hbad : ∀ C ∈ P, Common l C
+      · obtain ⟨A, hA, B, hB, hne, hmin, hlt⟩ := greedy_step_exists hF up hcov hbad
+        obtain ⟨a, ha, hex⟩ := exists_least lo hA hB hne
+        exact ih _ (hn ▸ hlt) _ _ _ rfl (.step hP hbad hA hB hne hmin ha hex) (covers_join hcov _ _)
+      · push Not at hbad
+        exact ⟨P, L, U, hP, hbad⟩
+  have hbad : ∀ C ∈ singles s, Common l C := by
+    intro C hC
+    obtain ⟨i, -, rfl⟩ := mem_image.1 hC
+    obtain ⟨r, hr, hd⟩ := Nat.exists_prime_and_dvd (show l i ≠ 1 by have := hF.two i; omega)
+    exact ⟨r, hr, fun k hk => by rw [mem_singleton] at hk; rw [hk]; exact hd⟩
+  obtain ⟨A, hA, B, hB, hne, hmin, -⟩ := greedy_step_exists hF up covers_singles hbad
+  obtain ⟨a, ha, hex⟩ := exists_least lo hA hB hne
+  exact main _ _ _ _ rfl (.first hbad hA hB hne hmin ha hex) (covers_join covers_singles _ _)
 
 /-! ## The closure by a threshold -/
 
@@ -743,17 +789,18 @@ theorem pairs_6_10_15 :
       (by norm_num) (by norm_num) (by norm_num) rfl rfl (by decide)]
     simp
 
-set_option exponentiation.threshold 2000 in
+set_option exponentiation.threshold 20000 in
 -- exact comparisons of powers
 /-- The decimals quoted for the bases `6, 10, 15`. -/
 theorem decimals_6_10_15 :
     (1.405 < 1 + log 3 / log 15 ∧ 1 + log 3 / log 15 < 1.406) ∧
-    (1.594 < 1 + log 5 / log 15 ∧ 1 + log 5 / log 15 < 1.5944) ∧
+    (1.5943 < 1 + log 5 / log 15 ∧ 1 + log 5 / log 15 < 1.5944) ∧
     (1.698 < 1 + log 5 / log 10 ∧ 1 + log 5 / log 10 < 1.699) := by
   have a1 := lt_log_ratio (a := 15) (b := 3) (p := 81) (q := 200) (by norm_num) (by norm_num) (by norm_num)
   have a2 := log_ratio_lt (a := 15) (b := 3) (p := 203) (q := 500) (by norm_num) (by norm_num)
     (by norm_num) (by norm_num)
-  have b1 := lt_log_ratio (a := 15) (b := 5) (p := 297) (q := 500) (by norm_num) (by norm_num) (by norm_num)
+  have b1 := lt_log_ratio (a := 15) (b := 5) (p := 5943) (q := 10000) (by norm_num) (by norm_num)
+    (by norm_num)
   have b2 := log_ratio_lt (a := 15) (b := 5) (p := 743) (q := 1250) (by norm_num) (by norm_num)
     (by norm_num) (by norm_num)
   have c1 := lt_log_ratio (a := 10) (b := 5) (p := 349) (q := 500) (by norm_num) (by norm_num) (by norm_num)

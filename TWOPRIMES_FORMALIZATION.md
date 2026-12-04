@@ -699,7 +699,8 @@ Statements which the earlier modules left out.
   `P` at least every base, `L` the least common multiple of the bases less one.
 - `Run`, `greedy_invariant`, `greedy_step_exists`, `greedy_reaches`, `greedy_optimal`: the rule which joins two
   sets with least `rho`, as a procedure with any choice among ties.
-- `ApproxRun`, `approx_run`, `approx_final`: the rule with lower and upper bounds of width `eps`.
+- `ApproxRun`, `approx_run`, `approx_final`, `approx_reaches`: the rule with lower and upper bounds of width `eps`;
+  `L` is the largest over the steps of the least lower bound (the first step starts it).
 - `finest`, `rhoStar_pairwise_coprime`, `early_stop_235`.
 - `pair_rho`, `pairs_6_10_15`, `rhoStar_6_10_21`, `decimals_6_10_15`, `decimals_6_10_21`, `kappa_decimals`.
 - `products_bounds`: two bounds for the least cost for products of numbers in `[Q, 2 Q]`.

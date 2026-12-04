@@ -5,6 +5,7 @@ import LeanCheck.TwoPrimesCompletions
 #print axioms TwoPrimesCompletions.greedy_reaches
 #print axioms TwoPrimesCompletions.greedy_optimal
 #print axioms TwoPrimesCompletions.approx_final
+#print axioms TwoPrimesCompletions.approx_reaches
 #print axioms TwoPrimesCompletions.finest
 #print axioms TwoPrimesCompletions.pair_rho
 #print axioms TwoPrimesCompletions.rhoStar_pairwise_coprime

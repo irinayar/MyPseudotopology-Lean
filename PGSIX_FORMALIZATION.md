@@ -13,3 +13,30 @@ hypotheses.
 
 Not formalized: the existence of such a sequence in every infinite-dimensional dual (the theorem of Josefson
 and Nissenzweig).
+
+## `PGSixSemigroup` (4 December 2026)
+
+The vicinity filter `V` at `0` and the ultrafilters finer than it; `+` is the sum of `βG`.
+
+| Declaration | Statement |
+|---|---|
+| `nbhds_iff_uniform` | For a filter whose members contain `0`: every member contains an open set around `0` exactly when for every `A` in `V` there is `B` in `V` with `A - x` in `V` for all `x` in `B`. |
+| `semigroup_of_nbhds` | In that case the ultrafilters finer than `V` are closed under sums. |
+| `add_mem_finer` | If the null ultrafilters are closed under sums, `q + r` is finer than `V` for `q` finer than `V` and `r` null. |
+| `lam_add`, `mem_vicU_iff` | For `ξ_M`: limits of sums of ultrafilters; the members of the vicinity filter. |
+| `finiteIndex` | If `H = {g | c g ∈ M}` has finite index and the closures of the cosets of `H` outside `M` miss `M`: the vicinity filter is the filter of the sets containing `H`, the ultrafilters finer than it are closed under sums, and `H` is open. |
+| `not_semigroup_metrizable` | For a metrizable compactification and a countably infinite `M` meeting `G` only in `0`: some null `p` and some `q` finer than `V` have `p + q` not finer than `V`. |
+
+Not formalized: the necessity of the coset condition, the non-metrizable case, and the group topology filter in the
+finite index case.
+
+## `PGSixUncountable` (4 December 2026)
+
+| Declaration | Statement |
+|---|---|
+| `exists_group` | The Bohr compactification of `ℤ` has a subgroup `M` meeting `ℤ` only in `0` which meets the closure of every infinite set of integers. |
+| `consequences` | For every such `M`: the vicinity filter consists of the sets containing `0` with finite complement; an ultrafilter is finer than it exactly when it is the principal one of `0` or free; every member contains an open set around `0`; every group topology with this property is indiscrete; some ultrafilter finer than it does not converge to `0`. |
+
+A group topology is coarser than the topological modification exactly when its neighbourhoods of `0` have the
+property used in `consequences`.
+

@@ -764,6 +764,8 @@ import LeanCheck.PGFiveElementary
 import LeanCheck.PGFiveUnbounded
 import LeanCheck.PGFiveBounded
 import LeanCheck.PGSixVicinity
+import LeanCheck.PGSixSemigroup
+import LeanCheck.PGSixUncountable
 import LeanCheck.PGFourAxioms
 import LeanCheck.PVGTwoNoWitness
 import LeanCheck.PVGTwoNoWitnessAxioms

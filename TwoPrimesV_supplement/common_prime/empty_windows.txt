@@ -1,0 +1,16 @@
+digit controls: 20000
+bases [6, 10, 14]  lambda_c=0.2626  T=1.3687
+  R=1.15 (below T)  E(R)=0.700 | Y=8: grid 8, other 1904 | Y=10: grid 8, other 1144 | Y=12: grid 16, other 10848 | Y=14: grid 32, other 121376
+  R=1.25 (below T)  E(R)=0.500 | Y=8: grid 8, other 328 | Y=10: grid 8, other 216 | Y=12: grid 16, other 640 | Y=14: grid 32, other 5280
+  R=1.50 (above T)  E(R)=0.263 | Y=8: grid 8, other 0 | Y=10: grid 8, other 0 | Y=12: grid 16, other 0 | Y=14: grid 32, other 0
+  R=1.70 (above T)  E(R)=0.263 | Y=8: grid 8, other 0 | Y=10: grid 8, other 0 | Y=12: grid 16, other 0 | Y=14: grid 32, other 0
+  R=1.90 (above T)  E(R)=0.263 | Y=8: grid 8, other 0 | Y=10: grid 8, other 0 | Y=12: grid 16, other 0 | Y=14: grid 32, other 0
+bases [6, 10]  lambda_c=0.3010  T=1.6990
+  R=1.40 (below T)  E(R)=0.600 | Y=8: grid 8, other 152 | Y=10: grid 16, other 336 | Y=12: grid 32, other 896 | Y=14: grid 64, other 7360
+  R=1.60 (below T)  E(R)=0.400 | Y=8: grid 8, other 8 | Y=10: grid 16, other 96 | Y=12: grid 32, other 96 | Y=14: grid 64, other 384
+  R=1.85 (above T)  E(R)=0.301 | Y=8: grid 8, other 0 | Y=10: grid 16, other 0 | Y=12: grid 32, other 0 | Y=14: grid 64, other 0
+  R=2.00 (above T)  E(R)=0.301 | Y=8: grid 8, other 0 | Y=10: grid 16, other 0 | Y=12: grid 32, other 0 | Y=14: grid 64, other 0
+bases [6, 15, 21]  lambda_c=0.3608  T=1.3196
+  R=1.20 (below T)  E(R)=0.600 | Y=8: grid 9, other 9 | Y=10: grid 27, other 1161 | Y=12: grid 27, other 324 | Y=14: grid 81, other 2187
+  R=1.55 (above T)  E(R)=0.361 | Y=8: grid 9, other 0 | Y=10: grid 27, other 0 | Y=12: grid 27, other 0 | Y=14: grid 81, other 0
+  R=1.80 (above T)  E(R)=0.361 | Y=8: grid 9, other 0 | Y=10: grid 27, other 0 | Y=12: grid 27, other 0 | Y=14: grid 81, other 0

@@ -18,3 +18,6 @@ see the README there.  It is not a proof.
 
 `earlier_checks/`: further checks of computations of the earlier article; see the README there.  They are not
 proofs.
+
+`second_certificates/`: a second computation of the three low-conductor certificates of the second article,
+and a finite block test; see the README there.

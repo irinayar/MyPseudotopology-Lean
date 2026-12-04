@@ -29,3 +29,6 @@
 'PVGFour.Compl.tail_ultrafilter' depends on axioms: [propext, Classical.choice, Quot.sound]
 'PVGFour.Compl.separated_of_null' depends on axioms: [propext, Classical.choice, Quot.sound]
 'PVGFour.Compl.fibres_finite_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PVGFour.Char.exists_far' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PVGFour.Char.avoid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PVGFour.Char.characterized' depends on axioms: [propext, Classical.choice, Quot.sound]

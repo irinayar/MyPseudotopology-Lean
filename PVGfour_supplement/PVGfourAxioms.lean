@@ -5,6 +5,7 @@ import LeanCheck.PVGFourDimension
 import LeanCheck.PVGFourJoins
 import LeanCheck.PVGFourHomomorphisms
 import LeanCheck.PVGFourComplements
+import LeanCheck.PVGFourCharacterized
 
 /-!
 Prints the axioms used by the main declarations listed in `PVGfour_supplement/README.md`.
@@ -47,3 +48,7 @@ open PVGFour
 #print axioms PVGFour.Compl.tail_ultrafilter
 #print axioms PVGFour.Compl.separated_of_null
 #print axioms PVGFour.Compl.fibres_finite_iff
+
+#print axioms PVGFour.Char.exists_far
+#print axioms PVGFour.Char.avoid
+#print axioms PVGFour.Char.characterized

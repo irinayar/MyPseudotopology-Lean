@@ -16,3 +16,5 @@ import LeanCheck.PGSixUncountable
 #print axioms PG.UncountSix.exists_group
 #print axioms PG.UncountSix.consequences
 #print axioms PG.UncountSix.continuum_le_card
+#print axioms PG.SemiSix.not_semigroup_metrizable_small
+#print axioms PG.UncountSix.continuum_le_inter

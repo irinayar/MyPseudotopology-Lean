@@ -21,9 +21,10 @@ For `ξ_M` (`C` compact Hausdorff, `c : G →+ C`, `N` the ultrafilters with lim
 * `finiteIndex` : if `H = {g | c g ∈ M}` has finite index and no coset `c g + closure (c '' H)` with `c g ∉ M`
   meets `M`, then the vicinity filter is the filter of the sets containing `H`, the ultrafilters finer than it are
   closed under sums and `H` is open;
-* `not_semigroup_metrizable` : if `C` is metrizable, `c` is injective with dense image, `M` is countably infinite
-  and meets `c '' G` only in `0`, there are `p` converging to `0` and `q` finer than the vicinity filter with
-  `p + q` not finer than it.
+* `not_semigroup_metrizable` : if `C` is metrizable, `c` is injective with dense image, `M` meets `c '' G` only
+  in `0` and the closure of `M` is not contained in `M + c '' G`, there are `p` converging to `0` and `q` finer
+  than the vicinity filter with `p + q` not finer than it;
+* `not_semigroup_metrizable_small` : this holds when `M` is infinite of cardinality less than the continuum.
 
 The necessity of the coset condition and the non-metrizable case use Haar measure and are not formalized.
 
@@ -273,12 +274,16 @@ theorem exists_inj_seq {X : Type} [TopologicalSpace X] [FirstCountableTopology X
     exact hU.antitone (mono.id_le n) (hf n).1
 
 theorem not_semigroup_metrizable [Countable G] [TopologicalSpace.MetrizableSpace C]
-    (hc : Function.Injective c) (hd : DenseRange c) (hMc : (M : Set C).Countable) (hMi : (M : Set C).Infinite)
+    (hc : Function.Injective c) (hd : DenseRange c)
+    (hne : ¬ closure (M : Set C) ⊆ (M : Set C) + range c)
     (hM : ∀ g : G, c g ∈ M → g = 0) :
     ∃ p ∈ null c M, ∃ q : Ultrafilter G, (q : Filter G) ≤ vicU (null c M) ∧
       ¬ ((p + q : Ultrafilter G) : Filter G) ≤ vicU (null c M) := by
   classical
   letI : MetricSpace C := TopologicalSpace.metrizableSpaceMetric C
+  have hMi : (M : Set C).Infinite := fun hfin => hne (by
+    rw [hfin.isClosed.closure_eq]
+    exact fun m hm => ⟨m, hm, 0, ⟨0, map_zero c⟩, add_zero m⟩)
   haveI : Infinite C := Set.infinite_univ_iff.1 (hMi.mono (subset_univ _))
   -- infinitely many points of `c '' G` near every point
   have dense_inf : ∀ z : C, ∀ U ∈ 𝓝 z, (U ∩ range c).Infinite := by
@@ -295,30 +300,7 @@ theorem not_semigroup_metrizable [Countable G] [TopologicalSpace.MetrizableSpace
     obtain ⟨w, hw, x, hx⟩ := mem_closure_iff.1 (hd y) _ h2 ⟨hy.1, hy.2⟩
     exact hw.1.2 ⟨⟨hw.1.1, x, hx⟩, hw.2⟩
   -- the point `h` of the closure of `M`
-  set Hc := M.topologicalClosure with hHc
-  have hHclosed : IsClosed (Hc : Set C) := M.isClosed_topologicalClosure
-  haveI : CompactSpace Hc := isCompact_iff_compactSpace.1 hHclosed.isCompact
-  haveI : Infinite Hc := by
-    have : (Hc : Set C).Infinite := hMi.mono M.le_topologicalClosure
-    exact this.to_subtype
-  have hcount : ((M : Set C) + range c).Countable := by
-    have : (M : Set C) + range c = image2 (· + ·) (M : Set C) (range c) := rfl
-    rw [this]
-    exact hMc.image2 (countable_range c) _
-  obtain ⟨h, hhH, hhS⟩ : ∃ h : C, h ∈ Hc ∧ h ∉ (M : Set C) + range c := by
-    set S : Set Hc := Subtype.val ⁻¹' ((M : Set C) + range c) with hS
-    have Sc : S.Countable := hcount.preimage Subtype.val_injective
-    have hdense : Dense (⋂ s ∈ S, ({s}ᶜ : Set Hc)) := by
-      refine dense_biInter_of_isOpen (fun s _ => isClosed_singleton.isOpen_compl) Sc fun s _ => ?_
-      haveI := neBot_nhdsNE s
-      exact dense_compl_singleton s
-    obtain ⟨x, hx⟩ := hdense.nonempty
-    refine ⟨x.1, x.2, fun hxS => ?_⟩
-    have := mem_iInter₂.1 hx x hxS
-    exact this rfl
-  have hcl : h ∈ closure (M : Set C) := by
-    rw [← M.topologicalClosure_coe]
-    exact hhH
+  obtain ⟨h, hcl, hhS⟩ := not_subset.1 hne
   obtain ⟨hi, hiM, hit⟩ := mem_closure_iff_seq_limit.1 hcl
   -- the sequence `a`
   have ha : ∃ a : ℕ → G, Function.Injective a ∧ (∀ j, a j ≠ 0) ∧ Tendsto (fun j => c (a j)) atTop (𝓝 0) := by
@@ -497,6 +479,39 @@ theorem not_semigroup_metrizable [Countable G] [TopologicalSpace.MetrizableSpace
   have h5 : {k | a j + b i k ∈ Yᶜ} ∈ w := hi1
   obtain ⟨k, hk⟩ := Ultrafilter.nonempty_of_mem h5
   exact hk ⟨i, j, k, hi2, rfl⟩
+
+/-- The hypothesis of `not_semigroup_metrizable` holds for an infinite subgroup of cardinality less than the
+continuum. -/
+theorem not_semigroup_metrizable_small [Countable G] [TopologicalSpace.MetrizableSpace C]
+    (hc : Function.Injective c) (hd : DenseRange c) (hMi : (M : Set C).Infinite)
+    (hMs : Cardinal.mk M < Cardinal.continuum) (hM : ∀ g : G, c g ∈ M → g = 0) :
+    ∃ p ∈ null c M, ∃ q : Ultrafilter G, (q : Filter G) ≤ vicU (null c M) ∧
+      ¬ ((p + q : Ultrafilter G) : Filter G) ≤ vicU (null c M) := by
+  refine not_semigroup_metrizable c M hc hd (fun hsub => ?_) hM
+  letI : MetricSpace C := TopologicalSpace.metrizableSpaceMetric C
+  set Hc := M.topologicalClosure with hHc
+  have hHclosed : IsClosed (Hc : Set C) := M.isClosed_topologicalClosure
+  haveI : CompactSpace Hc := isCompact_iff_compactSpace.1 hHclosed.isCompact
+  haveI : Infinite Hc := (hMi.mono M.le_topologicalClosure : (Hc : Set C).Infinite).to_subtype
+  have perf : Perfect (univ : Set Hc) := by
+    refine ⟨isClosed_univ, fun x _ => ?_⟩
+    haveI := neBot_nhdsNE x
+    show (𝓝[≠] x ⊓ 𝓟 univ).NeBot
+    rwa [principal_univ, inf_top_eq]
+  obtain ⟨f, -, -, finj⟩ := perf.exists_nat_bool_injection univ_nonempty
+  have big : Cardinal.continuum ≤ Cardinal.mk Hc := by
+    have h1 := Cardinal.mk_le_of_injective finj
+    simpa using h1
+  have count : (range c).Countable := countable_range c
+  have small : Cardinal.mk ((M : Set C) + range c : Set C) < Cardinal.continuum := by
+    have h1 : Cardinal.mk ((M : Set C) + range c : Set C) ≤ Cardinal.mk M * Cardinal.mk (range c) :=
+      Cardinal.mk_image2_le
+    refine lt_of_le_of_lt h1 (Cardinal.mul_lt_of_lt Cardinal.aleph0_le_continuum hMs ?_)
+    exact lt_of_le_of_lt count.le_aleph0 Cardinal.aleph0_lt_continuum
+  have h2 : Cardinal.mk Hc ≤ Cardinal.mk ((M : Set C) + range c : Set C) := by
+    refine Cardinal.mk_le_mk_of_subset (s := (Hc : Set C)) fun x hx => hsub ?_
+    rwa [← M.topologicalClosure_coe]
+  exact absurd (lt_of_le_of_lt (le_trans big h2) small) (lt_irrefl _)
 
 end SemiSix
 end PG

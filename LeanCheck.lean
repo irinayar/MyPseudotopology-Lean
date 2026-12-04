@@ -963,3 +963,4 @@ import LeanCheck.TwoPrimesBeyondGolden
 import LeanCheck.TwoPrimesSeveralGolden
 import LeanCheck.TwoPrimesThreeRatio
 import LeanCheck.PVGFourQuotients
+import LeanCheck.PVGFourBogolyubov

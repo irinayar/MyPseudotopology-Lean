@@ -1079,3 +1079,17 @@ Assumed, not proved here: Bogolyubov's theorem (for `geometric_splits` only), as
 `PVGFourSplitting`. Not formalized: the statements on ideals and pseudotopologies.
 
 No `sorry`; only `propext`, `Classical.choice` and `Quot.sound`. Imports `PVGFourSplitting`.
+
+## Bogolyubov's theorem for finite colourings of Z (`PVGFourBogolyubov`, 3 December 2026)
+
+A classical theorem, proved here so that the earlier modules need no hypothesis.
+
+- `finite_bogolyubov`: in `ZMod N`, a set of density d has at most 2 / d^2 frequencies such that
+  every x on which the characters at these have nonnegative real part lies in A + A - A - A.
+- `bogolyubov`: the statement `Bogolyubov` of `PVGFourSplitting`.
+- `splits_unconditional`, `common_unconditional`, `geometric_splits_unconditional`: the results of
+  `PVGFourSplitting` and `PVGFourQuotients` without the hypothesis.
+
+Not formalized: the statements on ideals and pseudotopologies.
+
+No `sorry`; only `propext`, `Classical.choice` and `Quot.sound`. Imports `PVGFourQuotients`.

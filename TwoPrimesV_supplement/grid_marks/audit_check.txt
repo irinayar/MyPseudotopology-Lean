@@ -1,0 +1,2 @@
+constant-tail words 72079 strict valuation-chain checks 1760 maximal-tail carry controls 10311
+binary patterns 32766 admissible rational counting controls 97091

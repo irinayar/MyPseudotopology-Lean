@@ -7,7 +7,7 @@ import LeanCheck.TwoPrimesNoCommonMany
 For two multiplicatively independent bases and an irrational `ξ` with
 `|ξ - z/h| ≥ exp(-M (log h)^A)` for all large `h`, the numbers of digit changes, and of non-zero
 digits, of the two bases among the first `n` places are together at least
-`log n / (A log τ + log R) - C` for every `n ≥ 1` (`all_heights_changes`,
+`log n / max(A log τ, log R) - C` for every `n ≥ 1` (`all_heights_changes`,
 `all_heights_nonzero`).  This is Theorem 6.22 of the article.  **No theorem is assumed.**
 
 `marks_of_common` is the statement that a number which is a cut of all the bases has at least
@@ -696,7 +696,7 @@ theorem all_heights_marks (l : Fin 2 → ℕ) (hl : ∀ t, 2 ≤ l t) (hind : la
     (δ : Fin 2 → ℕ → ℤ) (hδ : ∀ i j, 1 ≤ j → |δ i j| < (l i : ℤ))
     (hstep : ∀ i j, 1 ≤ j → α i j - α i (j - 1) = (δ i j : ℚ) / ((w i : ℚ) * (l i : ℚ) ^ j))
     (hbase : ∀ i, ∃ M : ℤ, α i 0 = (M : ℚ) / (w i : ℚ)) :
-    ∃ C : ℝ, ∀ n : ℕ, 1 ≤ n → log n / (A * log τ + log R) - C ≤
+    ∃ C : ℝ, ∀ n : ℕ, 1 ≤ n → log n / max (A * log τ) (log R) - C ≤
       ∑ i, (((Icc 1 n).filter (fun k => δ i k ≠ 0)).card : ℝ) := by
   classical
   have hlc1 : lamAll l ≤ 1 := hind.le
@@ -706,8 +706,8 @@ theorem all_heights_marks (l : Fin 2 → ℕ) (hl : ∀ t, 2 ≤ l t) (hind : la
   have hlτ : 0 < log τ := log_pos hτ1
   have hA0 : 0 < A := lt_of_lt_of_le one_pos hA
   have hAτ : 0 < A * log τ := mul_pos hA0 hlτ
-  set D : ℝ := A * log τ + log R with hD
-  have hD0 : 0 < D := by rw [hD]; linarith
+  set D : ℝ := max (A * log τ) (log R) with hD
+  have hD0 : 0 < D := lt_of_lt_of_le hlR (le_max_right _ _)
   have hlog : ∀ i, 0 < log (l i) := fun i =>
     log_pos (by exact_mod_cast (show 1 < l i by have := hl i; omega))
   obtain ⟨C1, Q1, hmc⟩ := marks_of_common l hl two_pos hind τ hτ1 hτ w hw0 hwP
@@ -814,7 +814,7 @@ theorem all_heights_marks (l : Fin 2 → ℕ) (hl : ∀ t, 2 ≤ l t) (hind : la
     have e : log Y / (A * log τ) - (C1 + log M / (A * log τ)) = (log Y - log M) / A / log τ - C1 := by
       rw [div_div, sub_div]; ring
     rw [e]; linarith
-  -- all large `n`
+  -- all large `n`: add the marks before the last empty window and one mark per later window
   set lm : ℝ := min (log (l 0)) (log (l 1)) with hlm
   have hlm0 : 0 < lm := lt_min (hlog 0) (hlog 1)
   have hlml : ∀ i, lm ≤ log (l i) := by
@@ -822,163 +822,192 @@ theorem all_heights_marks (l : Fin 2 → ℕ) (hl : ∀ t, 2 ≤ l t) (hind : la
     fin_cases i
     · exact min_le_left _ _
     · exact min_le_right _ _
-  set θ : ℝ := A * log τ / D with hθ
-  have hθ0 : 0 < θ := div_pos hAτ hD0
-  set X1 : ℝ := max (max (Y1 ^ (1 / θ)) 1) 0 with hX1
-  set K : ℝ := |log lm| / D + 2 + (C1 + log M / (A * log τ)) with hK
-  -- for large `n`
+  set Cc : ℝ := C1 + log M / (A * log τ) with hCc
+  set j0 : ℕ := ⌈log Y1 / log R⌉₊ with hj0
+  set K : ℝ := |log lm| / D + 2 + (j0 : ℝ) + |Cc| with hK
+  set X1 : ℝ := max (R ^ j0) 1 with hX1
   have large : ∀ n : ℕ, X1 / lm ≤ n → 1 ≤ n →
-      log n / D - (|log lm| / D + 2 + |C1 + log M / (A * log τ)|) ≤
-        ∑ i, (((Icc 1 n).filter (fun k => δ i k ≠ 0)).card : ℝ) := by
+      log n / D - K ≤ ∑ i, (((Icc 1 n).filter (fun k => δ i k ≠ 0)).card : ℝ) := by
     intro n hn hn1
     set X : ℝ := (n : ℝ) * lm with hX
     have hX1X : X1 ≤ X := by
       rw [div_le_iff₀ hlm0] at hn
       exact hn
-    have hX1' : 1 ≤ X := le_trans (le_trans (le_max_right _ _) (le_max_left _ _)) hX1X
+    have hX1' : 1 ≤ X := le_trans (le_max_right _ _) hX1X
     have hX0 : 0 < X := lt_of_lt_of_le one_pos hX1'
     have hlX : 0 ≤ log X := log_nonneg hX1'
     have hnR : (0 : ℝ) < n := by exact_mod_cast hn1
     have hlXn : log X = log n + log lm := log_mul hnR.ne' hlm0.ne'
-    have hmain : log X / D - 2 - |C1 + log M / (A * log τ)| ≤
-        ∑ i, (((Icc 1 n).filter (fun k => δ i k ≠ 0)).card : ℝ) := by
-      have hplace : ∀ (i : Fin 2) (Z : ℝ), 0 ≤ Z → Z ≤ X → ⌊Z / log (l i)⌋₊ ≤ n := by
-        intro i Z hZ0 hZ
-        have h1 : Z / log (l i) ≤ n := by
-          rw [div_le_iff₀ (hlog i)]
-          exact le_trans hZ (mul_le_mul_of_nonneg_left (hlml i) (Nat.cast_nonneg _))
-        exact Nat.floor_le_of_le h1
-      set j0 : ℕ := ⌈θ * log X / log R⌉₊ with hj0
-      set j1 : ℕ := ⌊log X / log R⌋₊ with hj1
-      have hcount : (1 - θ) * log X / log R - 2 ≤ ((j1 - j0 : ℕ) : ℝ) := by
-        have h1 : (j0 : ℝ) < θ * log X / log R + 1 :=
-          Nat.ceil_lt_add_one (div_nonneg (mul_nonneg hθ0.le hlX) hlR.le)
-        have h2 : log X / log R < (j1 : ℝ) + 1 := Nat.lt_floor_add_one _
-        have h3 : (j1 : ℝ) - (j0 : ℝ) ≤ ((j1 - j0 : ℕ) : ℝ) := by
-          have h4 : j1 ≤ (j1 - j0) + j0 := by omega
-          have h5 : (j1 : ℝ) ≤ ((j1 - j0 : ℕ) : ℝ) + (j0 : ℝ) := by exact_mod_cast h4
-          linarith
-        have e : (1 - θ) * log X / log R = log X / log R - θ * log X / log R := by ring
-        linarith
-      have e1 : (1 - θ) * log X / log R = log X / D := by
-        have h1 : 1 - θ = log R / D := by
-          rw [hθ, eq_div_iff hD0.ne', sub_mul, div_mul_cancel₀ _ hD0.ne', hD]; ring
-        rw [h1]
-        have := hlR.ne'
-        have := hD0.ne'
-        field_simp
-      have hpowlow : ∀ j, j0 ≤ j → X ^ θ ≤ R ^ j := by
-        intro j hj
-        have h1 : θ * log X / log R ≤ (j : ℝ) :=
-          le_trans (Nat.le_ceil _) (by exact_mod_cast hj)
-        rw [div_le_iff₀ hlR] at h1
-        rw [← exp_log (rpow_pos_of_pos hX0 θ), ← exp_log (pow_pos hR0 j), log_rpow hX0, log_pow]
-        exact exp_le_exp.2 h1
-      have hpowhigh : ∀ j, j < j1 → R ^ (j + 1) ≤ X := by
-        intro j hj
-        have h1 : ((j + 1 : ℕ) : ℝ) ≤ log X / log R :=
-          le_trans (by exact_mod_cast hj) (Nat.floor_le (div_nonneg hlX hlR.le))
-        rw [le_div_iff₀ hlR] at h1
-        rw [← exp_log (pow_pos hR0 (j + 1)), log_pow, ← exp_log hX0]
-        exact exp_le_exp.2 h1
-      by_cases hall : ∀ j ∈ Finset.Ico j0 j1, ∃ i : Fin 2, ∃ k : ℕ,
-          R ^ j < (k : ℝ) * log (l i) ∧ (k : ℝ) * log (l i) ≤ R ^ (j + 1) ∧ δ i k ≠ 0
-      · choose f g hg1 hg2 hg3 using hall
-        set Mk : Finset ((_ : Fin 2) × ℕ) :=
-          univ.sigma (fun i => (Icc 1 n).filter (fun k => δ i k ≠ 0)) with hMk
-        have hmaps : ∀ j ∈ (Finset.Ico j0 j1).attach,
-            (⟨f j.1 j.2, g j.1 j.2⟩ : (_ : Fin 2) × ℕ) ∈ Mk := by
-          intro j _
-          have hj := Finset.mem_Ico.1 j.2
-          have h1 := hg1 j.1 j.2
-          have h2 := hg2 j.1 j.2
-          have hk1 : 1 ≤ g j.1 j.2 := by
-            rcases Nat.eq_zero_or_pos (g j.1 j.2) with h5 | h5
-            · rw [h5, Nat.cast_zero, zero_mul] at h1
-              exact absurd h1 (not_lt.2 (pow_nonneg hR0.le _))
-            · exact h5
-          have hkn : g j.1 j.2 ≤ n := by
-            have h3 : (g j.1 j.2 : ℝ) * log (l (f j.1 j.2)) ≤ X := h2.trans (hpowhigh j.1 hj.2)
-            have h4 : (g j.1 j.2 : ℝ) * lm ≤ (n : ℝ) * lm :=
-              le_trans (mul_le_mul_of_nonneg_left (hlml _) (Nat.cast_nonneg _)) h3
-            exact_mod_cast le_of_mul_le_mul_right h4 hlm0
-          exact mem_sigma.2 ⟨mem_univ _, mem_filter.2 ⟨Finset.mem_Icc.2 ⟨hk1, hkn⟩, hg3 j.1 j.2⟩⟩
-        have hinj : Set.InjOn (fun j : {j // j ∈ Finset.Ico j0 j1} =>
-            (⟨f j.1 j.2, g j.1 j.2⟩ : (_ : Fin 2) × ℕ)) ((Finset.Ico j0 j1).attach : Set _) := by
-          intro a _ b _ hab
-          have hmono : ∀ x y : {j // j ∈ Finset.Ico j0 j1}, x.1 < y.1 →
-              (g x.1 x.2 : ℝ) * log (l (f x.1 x.2)) < (g y.1 y.2 : ℝ) * log (l (f y.1 y.2)) := by
-            intro x y hxy
-            exact lt_of_le_of_lt (hg2 x.1 x.2)
-              (lt_of_le_of_lt (pow_le_pow_right₀ hR1.le hxy) (hg1 y.1 y.2))
-          have hval : (g a.1 a.2 : ℝ) * log (l (f a.1 a.2))
-              = (g b.1 b.2 : ℝ) * log (l (f b.1 b.2)) :=
-            congrArg (fun p : (_ : Fin 2) × ℕ => (p.2 : ℝ) * log (l p.1)) hab
-          rcases lt_trichotomy a.1 b.1 with h | h | h
-          · exact absurd hval (hmono a b h).ne
-          · exact Subtype.ext h
-          · exact absurd hval (hmono b a h).ne'
-        have hle := card_le_card_of_injOn _ hmaps hinj
-        rw [card_attach, Nat.card_Ico, hMk, card_sigma] at hle
-        have hle' : ((j1 - j0 : ℕ) : ℝ) ≤
-            ∑ i, (((Icc 1 n).filter (fun k => δ i k ≠ 0)).card : ℝ) := by exact_mod_cast hle
-        have := abs_nonneg (C1 + log M / (A * log τ))
-        linarith
-      · push Not at hall
-        obtain ⟨j, hj, hemp⟩ := hall
-        have hj' := Finset.mem_Ico.1 hj
+    have hplace : ∀ (i : Fin 2) (Z : ℝ), 0 ≤ Z → Z ≤ X → ⌊Z / log (l i)⌋₊ ≤ n := by
+      intro i Z hZ0 hZ
+      have h1 : Z / log (l i) ≤ n := by
+        rw [div_le_iff₀ (hlog i)]
+        exact le_trans hZ (mul_le_mul_of_nonneg_left (hlml i) (Nat.cast_nonneg _))
+      exact Nat.floor_le_of_le h1
+    set J : ℕ := ⌊log X / log R⌋₊ with hJ
+    have hj0J : j0 ≤ J := by
+      refine Nat.le_floor ?_
+      rw [le_div_iff₀ hlR]
+      have h1 := log_le_log (pow_pos hR0 j0) (le_trans (le_max_left _ _) hX1X)
+      rwa [log_pow] at h1
+    have hJlow : log X / log R < (J : ℝ) + 1 := Nat.lt_floor_add_one _
+    have hpowlow : ∀ j, j0 ≤ j → Y1 ≤ R ^ j := by
+      intro j hj
+      have h1 : log Y1 / log R ≤ (j : ℝ) := le_trans (Nat.le_ceil _) (by exact_mod_cast hj)
+      rw [div_le_iff₀ hlR] at h1
+      have hY10 : 0 < Y1 := lt_of_lt_of_le one_pos (le_max_right _ _)
+      rw [← exp_log hY10, ← exp_log (pow_pos hR0 j), log_pow]
+      exact exp_le_exp.2 h1
+    have hpowhigh : ∀ j, j < J → R ^ (j + 1) ≤ X := by
+      intro j hj
+      have h1 : ((j + 1 : ℕ) : ℝ) ≤ log X / log R :=
+        le_trans (by exact_mod_cast hj) (Nat.floor_le (div_nonneg hlX hlR.le))
+      rw [le_div_iff₀ hlR] at h1
+      rw [← exp_log (pow_pos hR0 (j + 1)), log_pow, ← exp_log hX0]
+      exact exp_le_exp.2 h1
+    set Mk : Finset ((_ : Fin 2) × ℕ) :=
+      univ.sigma (fun i => (Icc 1 n).filter (fun k => δ i k ≠ 0)) with hMk
+    have hMkc : (Mk.card : ℝ) = ∑ i, (((Icc 1 n).filter (fun k => δ i k ≠ 0)).card : ℝ) := by
+      rw [hMk, card_sigma, Nat.cast_sum]
+    set Occ : ℕ → Prop := fun j => ∃ i : Fin 2, ∃ k : ℕ,
+      R ^ j < (k : ℝ) * log (l i) ∧ (k : ℝ) * log (l i) ≤ R ^ (j + 1) ∧ δ i k ≠ 0 with hOcc
+    have hwindows : ∀ a, (∀ j ∈ Finset.Ico a J, Occ j) →
+        ∃ G ⊆ Mk, G.card = J - a ∧ ∀ p ∈ G, R ^ a < (p.2 : ℝ) * log (l p.1) := by
+      intro a hall
+      choose f g hg1 hg2 hg3 using hall
+      set φ : {j // j ∈ Finset.Ico a J} → (_ : Fin 2) × ℕ := fun j => ⟨f j.1 j.2, g j.1 j.2⟩ with hφ
+      have hinj : Function.Injective φ := by
+        intro x y hxy
+        have hmono : ∀ x y : {j // j ∈ Finset.Ico a J}, x.1 < y.1 →
+            (g x.1 x.2 : ℝ) * log (l (f x.1 x.2)) < (g y.1 y.2 : ℝ) * log (l (f y.1 y.2)) := by
+          intro x y hxy
+          exact lt_of_le_of_lt (hg2 x.1 x.2)
+            (lt_of_le_of_lt (pow_le_pow_right₀ hR1.le hxy) (hg1 y.1 y.2))
+        have hval : (g x.1 x.2 : ℝ) * log (l (f x.1 x.2))
+            = (g y.1 y.2 : ℝ) * log (l (f y.1 y.2)) :=
+          congrArg (fun p : (_ : Fin 2) × ℕ => (p.2 : ℝ) * log (l p.1)) hxy
+        rcases lt_trichotomy x.1 y.1 with h | h | h
+        · exact absurd hval (hmono x y h).ne
+        · exact Subtype.ext h
+        · exact absurd hval (hmono y x h).ne'
+      refine ⟨(Finset.Ico a J).attach.image φ, fun p hp => ?_, ?_, fun p hp => ?_⟩
+      · obtain ⟨j, _, rfl⟩ := mem_image.1 hp
+        have hj := Finset.mem_Ico.1 j.2
+        have h1 := hg1 j.1 j.2
+        have h2 := hg2 j.1 j.2
+        have hk1 : 1 ≤ g j.1 j.2 := by
+          rcases Nat.eq_zero_or_pos (g j.1 j.2) with h5 | h5
+          · rw [h5, Nat.cast_zero, zero_mul] at h1
+            exact absurd h1 (not_lt.2 (pow_nonneg hR0.le _))
+          · exact h5
+        have hkn : g j.1 j.2 ≤ n := by
+          have h3 : (g j.1 j.2 : ℝ) * log (l (f j.1 j.2)) ≤ X := h2.trans (hpowhigh j.1 hj.2)
+          have h4 : (g j.1 j.2 : ℝ) * lm ≤ (n : ℝ) * lm :=
+            le_trans (mul_le_mul_of_nonneg_left (hlml _) (Nat.cast_nonneg _)) h3
+          exact_mod_cast le_of_mul_le_mul_right h4 hlm0
+        exact mem_sigma.2 ⟨mem_univ _, mem_filter.2 ⟨Finset.mem_Icc.2 ⟨hk1, hkn⟩, hg3 j.1 j.2⟩⟩
+      · rw [card_image_of_injective _ hinj, card_attach, Nat.card_Ico]
+      · obtain ⟨j, _, rfl⟩ := mem_image.1 hp
+        exact lt_of_le_of_lt (pow_le_pow_right₀ hR1.le (Finset.mem_Ico.1 j.2).1) (hg1 j.1 j.2)
+    have hmain : log X / D - 2 - (j0 : ℝ) - |Cc| ≤ (Mk.card : ℝ) := by
+      set Em : Finset ℕ := (Finset.Ico j0 J).filter (fun j => ¬ Occ j) with hEm
+      have habs := abs_nonneg Cc
+      have hj00 : (0 : ℝ) ≤ j0 := Nat.cast_nonneg _
+      by_cases hE : Em.Nonempty
+      · set j := Em.max' hE with hj
+        have hjm := mem_filter.1 (Em.max'_mem hE)
+        obtain ⟨hj1, hj2⟩ := Finset.mem_Ico.1 hjm.1
+        have hlater : ∀ k ∈ Finset.Ico (j + 1) J, Occ k := by
+          intro k hk
+          obtain ⟨hk1, hk2⟩ := Finset.mem_Ico.1 hk
+          by_contra h
+          have h1 : k ∈ Em := mem_filter.2 ⟨Finset.mem_Ico.2 ⟨by omega, hk2⟩, h⟩
+          have h2 := Em.le_max' k h1
+          omega
+        obtain ⟨G, hGs, hGc, hGp⟩ := hwindows (j + 1) hlater
         set Y : ℝ := R ^ j with hYd
-        have hXθ : X ^ θ ≤ Y := hpowlow j hj'.1
-        have hY1Y : Y1 ≤ Y := by
-          refine le_trans ?_ hXθ
-          have h1 : Y1 ^ (1 / θ) ≤ X :=
-            le_trans (le_trans (le_max_left _ _) (le_max_left _ _)) hX1X
-          have hY10 : 0 ≤ Y1 := le_trans zero_le_one (le_max_right _ _)
-          have h2 := rpow_le_rpow (rpow_nonneg hY10 _) h1 hθ0.le
-          rwa [← rpow_mul hY10, one_div_mul_cancel hθ0.ne', rpow_one] at h2
+        have hY1Y : Y1 ≤ Y := hpowlow j hj1
         have hY0 : 0 < Y := pow_pos hR0 j
+        have hY1le : 1 ≤ Y := le_trans (le_max_right _ _) hY1Y
         have hRY : R * Y = R ^ (j + 1) := by rw [hYd, pow_succ']
-        have h3 := key Y hY1Y (fun i k h1 h2 => hemp i k h1 (hRY ▸ h2))
-        have hYX : Y ≤ X := le_trans (pow_le_pow_right₀ hR1.le (Nat.le_succ j)) (hpowhigh j hj'.2)
-        have hsum : ∑ i, (((Icc 1 ⌊Y / log (l i)⌋₊).filter (fun k => δ i k ≠ 0)).card : ℝ)
-            ≤ ∑ i, (((Icc 1 n).filter (fun k => δ i k ≠ 0)).card : ℝ) := by
-          refine sum_le_sum fun i _ => ?_
-          exact_mod_cast card_le_card (filter_subset_filter _
-            (Finset.Icc_subset_Icc_right (hplace i Y hY0.le hYX)))
-        have h4 : θ * log X ≤ log Y := by
-          have h5 := log_le_log (rpow_pos_of_pos hX0 θ) hXθ
-          rwa [log_rpow hX0] at h5
-        have h6 : log X / D ≤ log Y / (A * log τ) := by
-          have e : log X / D = θ * log X / (A * log τ) := by
-            rw [hθ]
-            have := hD0.ne'
-            have := hlτ.ne'
-            have := hA0.ne'
-            field_simp
-          rw [e]
-          exact div_le_div_of_nonneg_right h4 hAτ.le
-        have := le_abs_self (C1 + log M / (A * log τ))
+        have h3 := key Y hY1Y (fun i k h1 h2 => by
+          by_contra h
+          exact hjm.2 ⟨i, k, h1, hRY ▸ h2, h⟩)
+        have hYX : Y ≤ X := le_trans (pow_le_pow_right₀ hR1.le (Nat.le_succ j)) (hpowhigh j hj2)
+        set H : Finset ((_ : Fin 2) × ℕ) :=
+          univ.sigma (fun i => (Icc 1 ⌊Y / log (l i)⌋₊).filter (fun k => δ i k ≠ 0)) with hH
+        have hHs : H ⊆ Mk := by
+          intro p hp
+          obtain ⟨h1, h2⟩ := mem_sigma.1 hp
+          exact mem_sigma.2 ⟨h1, filter_subset_filter _
+            (Finset.Icc_subset_Icc_right (hplace p.1 Y hY0.le hYX)) h2⟩
+        have hdisj : Disjoint H G := by
+          rw [Finset.disjoint_left]
+          intro p hpH hpG
+          obtain ⟨_, h4⟩ := mem_sigma.1 hpH
+          have h5 := (Finset.mem_Icc.1 (mem_filter.1 h4).1).2
+          have h6 : (p.2 : ℝ) * log (l p.1) ≤ Y :=
+            (le_div_iff₀ (hlog _)).1 (le_trans (by exact_mod_cast h5)
+              (Nat.floor_le (div_nonneg hY0.le (hlog _).le)))
+          have h7 := hGp p hpG
+          have h8 : Y ≤ R ^ (j + 1) := pow_le_pow_right₀ hR1.le (Nat.le_succ j)
+          linarith
+        have h4 : H.card + G.card ≤ Mk.card := by
+          rw [← card_union_of_disjoint hdisj]
+          exact card_le_card (union_subset hHs hGs)
+        have hHc : (H.card : ℝ)
+            = ∑ i, (((Icc 1 ⌊Y / log (l i)⌋₊).filter (fun k => δ i k ≠ 0)).card : ℝ) := by
+          rw [hH, card_sigma, Nat.cast_sum]
+        have h5 : (H.card : ℝ) + (G.card : ℝ) ≤ (Mk.card : ℝ) := by exact_mod_cast h4
+        have h6 : (G.card : ℝ) = (J : ℝ) - (j : ℝ) - 1 := by
+          rw [hGc, Nat.cast_sub (show j + 1 ≤ J by omega)]
+          push_cast
+          ring
+        have hlY : log Y = (j : ℝ) * log R := by rw [hYd, log_pow]
+        have hlY0 : 0 ≤ log Y := log_nonneg hY1le
+        have hlYX : log Y ≤ log X := log_le_log hY0 hYX
+        have h7 : (log X - log Y) / D ≤ (log X - log Y) / log R :=
+          div_le_div_of_nonneg_left (by linarith) hlR (le_max_right _ _)
+        have h8 : log Y / D ≤ log Y / (A * log τ) :=
+          div_le_div_of_nonneg_left hlY0 hAτ (le_max_left _ _)
+        have h9 : (log X - log Y) / log R = log X / log R - (j : ℝ) := by
+          rw [sub_div, hlY, mul_div_cancel_right₀ _ hlR.ne']
+        have h10 : log X / D = (log X - log Y) / D + log Y / D := by
+          rw [← add_div, sub_add_cancel]
+        have h11 := le_abs_self Cc
         linarith
+      · have hall : ∀ k ∈ Finset.Ico j0 J, Occ k := by
+          intro k hk
+          by_contra h
+          exact hE ⟨k, mem_filter.2 ⟨hk, h⟩⟩
+        obtain ⟨G, hGs, hGc, _⟩ := hwindows j0 hall
+        have h1 : (G.card : ℝ) ≤ (Mk.card : ℝ) := by exact_mod_cast card_le_card hGs
+        have h2 : (G.card : ℝ) = (J : ℝ) - (j0 : ℝ) := by rw [hGc, Nat.cast_sub hj0J]
+        have h3 : log X / D ≤ log X / log R :=
+          div_le_div_of_nonneg_left hlX hlR (le_max_right _ _)
+        linarith
+    rw [hMkc] at hmain
     have h7 : log n / D - |log lm| / D ≤ log X / D := by
       rw [← sub_div, hlXn]
       refine div_le_div_of_nonneg_right ?_ hD0.le
       have := neg_abs_le (log lm)
       linarith
+    rw [hK]
     linarith
   -- small `n` are absorbed by the constant
   set N1 : ℕ := ⌈X1 / lm⌉₊ with hN1
-  refine ⟨max (|log lm| / D + 2 + |C1 + log M / (A * log τ)|) (log (N1 + 1) / D), fun n hn => ?_⟩
+  refine ⟨max K (log (N1 + 1) / D), fun n hn => ?_⟩
   have hsum0 : (0 : ℝ) ≤ ∑ i, (((Icc 1 n).filter (fun k => δ i k ≠ 0)).card : ℝ) :=
     sum_nonneg fun _ _ => Nat.cast_nonneg _
   by_cases hbig : X1 / lm ≤ n
   · have h1 := large n hbig hn
-    have h2 := le_max_left (|log lm| / D + 2 + |C1 + log M / (A * log τ)|) (log (N1 + 1) / D)
+    have h2 := le_max_left K (log (N1 + 1) / D)
     linarith
   · have h1 : (n : ℝ) ≤ (N1 : ℝ) + 1 :=
       le_trans (le_of_lt (not_le.1 hbig)) (le_trans (Nat.le_ceil _) (le_add_of_nonneg_right zero_le_one))
     have h2 : log n / D ≤ log (N1 + 1) / D :=
       div_le_div_of_nonneg_right (log_le_log (by exact_mod_cast hn) h1) hD0.le
-    have h3 := le_max_right (|log lm| / D + 2 + |C1 + log M / (A * log τ)|) (log (N1 + 1) / D)
+    have h3 := le_max_right K (log (N1 + 1) / D)
     linarith
 
 /-- **Theorem 6.22, digit changes.** -/
@@ -989,7 +1018,7 @@ theorem all_heights_changes (l : Fin 2 → ℕ) (hl : ∀ t, 2 ≤ l t) (hind : 
     (ξ : ℝ) (hξ : Irrational ξ) (A M : ℝ) (hA : 1 ≤ A) (hM : 0 < M) (h0 : ℕ)
     (happ : ∀ h : ℕ, h0 ≤ h → ∀ z : ℤ, exp (-(M * (log h) ^ A)) ≤ |ξ - (z : ℝ) / (h : ℝ)|) :
     ∃ C : ℝ, ∀ n : ℕ, 1 ≤ n →
-      log n / (A * log τ + log R) - C ≤ ∑ i, (DC (l i) ξ n : ℝ) := by
+      log n / max (A * log τ) (log R) - C ≤ ∑ i, (DC (l i) ξ n : ℝ) := by
   have hwb : ∀ i, l i - 1 ≠ 0 := fun i => by have := hl i; omega
   have hcast : ∀ i, ((l i - 1 : ℕ) : ℚ) = (l i : ℚ) - 1 := fun i => by
     rw [Nat.cast_sub (by have := hl i; omega), Nat.cast_one]
@@ -1029,7 +1058,7 @@ theorem all_heights_nonzero (l : Fin 2 → ℕ) (hl : ∀ t, 2 ≤ l t) (hind : 
     (ξ : ℝ) (hξ : Irrational ξ) (A M : ℝ) (hA : 1 ≤ A) (hM : 0 < M) (h0 : ℕ)
     (happ : ∀ h : ℕ, h0 ≤ h → ∀ z : ℤ, exp (-(M * (log h) ^ A)) ≤ |ξ - (z : ℝ) / (h : ℝ)|) :
     ∃ C : ℝ, ∀ n : ℕ, 1 ≤ n →
-      log n / (A * log τ + log R) - C ≤ ∑ i, (NZ (l i) ξ n : ℝ) := by
+      log n / max (A * log τ) (log R) - C ≤ ∑ i, (NZ (l i) ξ n : ℝ) := by
   have hlat : ∀ (i : Fin 2) (n : ℕ), InLat (1 * l i ^ n) (alphaNZ (l i) ξ n) := by
     intro i n
     refine ⟨⌊ξ * (l i : ℝ) ^ n⌋, ?_⟩

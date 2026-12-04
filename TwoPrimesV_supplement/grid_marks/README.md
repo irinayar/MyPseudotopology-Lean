@@ -7,3 +7,9 @@
 - `grid_marks.txt`: its output.
 
 Finite computations; they are no part of a proof.
+
+- `audit_check.py` (Python 3; `python -I audit_check.py`; written in an independent audit): checks exactly, in the
+  bases 2 to 8, that the least exponent of a constant-tail rational is the place of its last change, the chain
+  inequalities for its integer, and that passing to the usual expansion adds at most two changes; and a counting
+  inequality on all patterns of up to 14 occupied or empty windows.
+- `audit_check.txt`: its output.

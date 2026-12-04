@@ -503,7 +503,7 @@ theorem flag_blocks {m : ℕ} (l : Fin s → ℕ) (hl : ∀ t, 2 ≤ l t) (hs : 
     (hne : ∀ n, ∃ u v, γ n u ≠ γ n v)
     (hrel : ∀ c : Fin m → ℚ, (∃ᶠ n in atTop, ∑ u, c u * γ n u = 0) → ∑ u, c u = 0) :
     ∃ M : Set ℕ, M.Infinite ∧ ∃ k : ℕ, 2 ≤ k ∧ k ≤ m ∧ ∃ f : Fin s → Fin k,
-      Function.Surjective f ∧
+      Function.Surjective f ∧ (∀ i j, a i = a j → f i = f j) ∧
         ∀ ε : ℝ, 0 < ε → ∀ᶠ n in atTop, n ∈ M →
           exp (-ε * Y n) ≤ Γ n * Mm n ^ (k - 1) * exp ((∑ t, lamB l f t) * Y n) := by
   classical
@@ -528,10 +528,10 @@ theorem flag_blocks {m : ℕ} (l : Fin s → ℕ) (hl : ∀ t, 2 ≤ l t) (hs : 
     exact h1
   obtain ⟨M, hMi, k, hk, f, hf, hsame, hb⟩ := flag_same l hl hs hST L hL Y hY
     (fun n i => γ n (a i)) hlat Γ Mm C (fun n i => hΓ n _) (fun n i j => hM n _ _) hC hne' hrel'
-  refine ⟨M, hMi, k, hk, ?_, f, hf, hb⟩
   choose r hr using ha
   have hfa : ∀ i, f i = f (r (a i)) := fun i =>
     hsame i (r (a i)) fun n => by rw [hr]
+  refine ⟨M, hMi, k, hk, ?_, f, hf, fun i j h => by rw [hfa i, hfa j, h], hb⟩
   have hsurj : Function.Surjective fun u => f (r u) := by
     intro t
     obtain ⟨i, hi⟩ := hf t

@@ -565,7 +565,7 @@ theorem block_cover (l : Fin s → ℕ) (hl : ∀ t, 2 ≤ l t) (hs : 2 ≤ s)
         linarith
       obtain ⟨u, v, huv⟩ := (hN k (Nat.le_add_left _ _)).1
       exact huv (by rw [hzero u, hzero v])
-    obtain ⟨M, hMi, k, hk2, hkm, f, hf, hbound⟩ := flag_blocks l hl hs0 hST a ha 1 one_ne_zero Y'
+    obtain ⟨M, hMi, k, hk2, hkm, f, hf, _, hbound⟩ := flag_blocks l hl hs0 hST a ha 1 one_ne_zero Y'
       hY't (fun n => γ (n + N)) (fun n i => hlat (n + N) i) (fun n => Γ (n + N))
       (fun n => Mm (n + N)) 1 (fun n => hΓb (n + N)) (fun n => hMmb (n + N)) hΓC
       (fun n => (hN (n + N) (Nat.le_add_left _ _)).1) hrel

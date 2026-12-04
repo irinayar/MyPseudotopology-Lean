@@ -994,3 +994,5 @@ import LeanCheck.TwoPrimesTailDigits
 import LeanCheck.TwoPrimesAxioms65
 import LeanCheck.TwoPrimesAllHeights
 import LeanCheck.TwoPrimesAxioms66
+import LeanCheck.TwoPrimesDimension
+import LeanCheck.TwoPrimesAxioms67

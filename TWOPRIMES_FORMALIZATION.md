@@ -801,3 +801,20 @@ A bound of order `log n` for all large `n` (Theorem 6.22 of the article TwoPrime
 
 That the constant `C` can be computed is not part of the formal statements.  The reduction of the article's question
 on bases with a common factor (Proposition 6.23) is not formalized.
+
+## TwoPrimesDimension (axioms: TwoPrimesAxioms67)
+
+The upper bounds for the Hausdorff dimensions in Theorems 6.11 (c), 6.15 and 6.16 (c) of the article TwoPrimesV,
+for all bases and every `R > 1`, with the subspace theorem `SubspaceThm` as a hypothesis.  The bound is
+`ENNReal.ofReal (E / R)` for any `E` with `sum of lambda over the blocks - (k - 1) R <= E` for every division of
+the bases into `k >= 1` blocks, so for `E = E(R)`.
+
+- `dimH_le_of_covers`: coverings by `C e^(a M)` intervals of radius `D e^(-b M)` give dimension at most `a / b`.
+- `separated`: two families of approximations whose entries differ little have first entries which are equal or
+  `e^(-(E + eta) Y)` apart.
+- `dim_few_changes`, `dim_few_nonzero`: the set of the numbers with, for every `eps > 0`, arbitrarily late windows
+  `(Y, R Y]` holding at most `eps Y` changes (non-zero digits).  This is the set `Z` of Theorem 6.15.
+- `dim_empty_changes`, `dim_empty_nonzero`: arbitrarily late empty windows.
+
+Not formalized: the lower bounds for these dimensions (they use the mass transference principle) and the genericity
+statements, Theorems 6.11 (b) and 6.16 (b).

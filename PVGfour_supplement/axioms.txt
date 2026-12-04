@@ -7,6 +7,7 @@
 'PVGFour.join_interval_dense' depends on axioms: [propext, Classical.choice, Quot.sound]
 'PVGFour.join_not_badly_approximable' depends on axioms: [propext, Classical.choice, Quot.sound]
 'PVGFour.refinement_quotients' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PVGFour.refinement_geometric' depends on axioms: [propext, Classical.choice, Quot.sound]
 'PVGFour.bogolyubov' depends on axioms: [propext, Classical.choice, Quot.sound]
 'PVGFour.splits_unconditional' depends on axioms: [propext, Classical.choice, Quot.sound]
 'PVGFour.common_unconditional' depends on axioms: [propext, Classical.choice, Quot.sound]

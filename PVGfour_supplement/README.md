@@ -27,6 +27,7 @@ in particular of two sequences. All declarations are in the namespace `PVGFour`.
 | Sequences `s, t → ∞` whose quotients `t m / s n` are dense in an interval: the finest common coarsening is Bohr | `PVGFourJoins` | `join_quotients` |
 | The same sequences: the Euclidean convergence is not the coarsest common refinement | `PVGFourJoins` | `refinement_quotients` |
 | `p^n` and `q^n` with `log p / log q` irrational: Bohr | `PVGFourJoins` | `join_geometric` |
+| The same sequences: the Euclidean convergence is not the coarsest common refinement | `PVGFourJoins` | `refinement_geometric` |
 | `2^n` and `3^n`: Bohr | `PVGFourJoins` | `join_two_three` |
 | `p^(n^2)`, `q^(m^2)` with `m^2 - θ n^2` dense in an interval (`θ = log p / log q`): Bohr | `PVGFourJoins` | `join_interval_dense` |
 | The same when `√θ` is irrational and not badly approximable | `PVGFourJoins` | `join_not_badly_approximable` |

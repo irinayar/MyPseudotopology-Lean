@@ -22,6 +22,7 @@ open PVGFour
 #print axioms PVGFour.join_interval_dense
 #print axioms PVGFour.join_not_badly_approximable
 #print axioms PVGFour.refinement_quotients
+#print axioms PVGFour.refinement_geometric
 #print axioms PVGFour.bogolyubov
 #print axioms PVGFour.splits_unconditional
 #print axioms PVGFour.common_unconditional

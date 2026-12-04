@@ -264,6 +264,40 @@ theorem refinement_quotients {s t : ℕ → ℝ} (hs : Tendsto s atTop atTop)
     rw [sub_zero] at h
     exact ⟨t m, ⟨n, m, rfl, h⟩, lt_of_lt_of_le (hM m hm.le) (le_abs_self _)⟩
 
+/-- Two geometric sequences with irrational quotient of logarithms: the Euclidean convergence is
+not the coarsest common refinement. -/
+theorem refinement_geometric {p q : ℝ} (hp : 1 < p) (hq : 1 < q)
+    (hθ : Irrational (Real.log p / Real.log q)) :
+    ∃ F : Filter ℝ, F.NeBot ∧ (ofIdeal (genAdm fun n => p ^ n)).conv F 0 ∧
+      (ofIdeal (genAdm fun m => q ^ m)).conv F 0 ∧ ¬ euclid.conv F 0 := by
+  have hq0 : 0 < q := lt_trans one_pos hq
+  have hp0 : 0 < p := lt_trans one_pos hp
+  have hLq : 0 < Real.log q := Real.log_pos hq
+  have hLp : 0 < Real.log p := Real.log_pos hp
+  set θ : ℝ := Real.log p / Real.log q with hθdef
+  have hθ0 : 0 < θ := div_pos hLp hLq
+  have hpθ : p = q ^ θ := by
+    rw [Real.rpow_def_of_pos hq0, hθdef, mul_div_cancel₀ _ hLq.ne', Real.exp_log hp0]
+  refine refinement_quotients (s := fun n => p ^ n) (t := fun m => q ^ m) (u := 1) (v := 2)
+    (tendsto_pow_atTop_atTop_of_one_lt hp) (tendsto_pow_atTop_atTop_of_one_lt hq)
+    (fun n => pow_pos hp0 n) one_pos one_lt_two ?_
+  intro c d hc hcd _
+  have hc0 : 0 < c := lt_of_lt_of_le one_pos hc
+  have hlog : Real.logb q c < Real.logb q d := Real.logb_lt_logb hq hc0 hcd
+  obtain ⟨n, m, h1, h2⟩ := dense_nat_combination hθ hθ0 _ _ hlog
+  refine ⟨n, m, ?_⟩
+  have hquot : q ^ m / p ^ n = q ^ ((m : ℝ) - n * θ) := by
+    rw [Real.rpow_sub hq0, Real.rpow_natCast, mul_comm, Real.rpow_mul hq0.le, ← hpθ,
+      Real.rpow_natCast]
+  show q ^ m / p ^ n ∈ Set.Ioo c d
+  rw [hquot]
+  have hd0 : 0 < d := lt_trans hc0 hcd
+  constructor
+  · have := (Real.rpow_lt_rpow_left_iff hq).2 h1
+    rwa [Real.rpow_logb hq0 hq.ne' hc0] at this
+  · have := (Real.rpow_lt_rpow_left_iff hq).2 h2
+    rwa [Real.rpow_logb hq0 hq.ne' hd0] at this
+
 /-! ### A check that the statement is not empty -/
 
 /-- The ideal of the bounded sets, given as the sets inside some interval. -/
@@ -311,4 +345,5 @@ end PVGFour
 #print axioms PVGFour.join_quotients
 #print axioms PVGFour.join_interval_dense
 #print axioms PVGFour.refinement_quotients
+#print axioms PVGFour.refinement_geometric
 #print axioms PVGFour.not_join_bounded

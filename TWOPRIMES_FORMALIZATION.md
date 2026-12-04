@@ -719,3 +719,14 @@ Statements which the earlier modules left out.
   not computed.
 - `window_explicit`, `never_empty_explicit`, `two_coprime_explicit`: explicit heights.
 - `third_join_235`.
+
+## TwoPrimesMinima (axioms: TwoPrimesAxioms63)
+
+Proposition `prop:minima` of TwoPrimesIV (heights without `s - 2` short relations among the powers) with the
+explicit value stated after it.  No theorem is assumed.  `Short p Y L` says that there are `s - 2` linearly
+independent relations with entries at most `L`.
+
+- `block_explicit` (`s >= 4`): the interval `[A, (s-1) A]`, for every `A` above the two explicit bounds.
+- `block_theta` (`s >= 4`): the interval `[A, (s-2+theta) A]` for every `theta > 0` and all large `A`.
+- `block_three` (`s = 3`): `[A, 2 A]` for every `A >= 0`, from `TwoPrimesGaps`.
+- `frequently` (`s >= 3`): such heights are arbitrarily large, which is the statement on the upper limit.

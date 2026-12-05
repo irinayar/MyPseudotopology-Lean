@@ -1074,3 +1074,7 @@ import LeanCheck.ThreePrimesSigmaM64
 import LeanCheck.ThreePrimesSigmaM64Axioms
 import LeanCheck.PVGFiveSparseNormal
 import LeanCheck.PVGFiveSparseNormalAxioms
+import LeanCheck.ThreePrimesHolderM65
+import LeanCheck.ThreePrimesHolderM65Axioms
+import LeanCheck.ThreePrimesPointwiseM66
+import LeanCheck.ThreePrimesPointwiseM66Axioms

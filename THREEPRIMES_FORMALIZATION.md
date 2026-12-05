@@ -291,3 +291,30 @@ Same notation as above, targets `0`. Let `σ(r)` be the supremum over `u >= 1/2`
 This enlarges the constant of `ThreePrimesAllModuliM55` and `ThreePrimesSharpRangeM59`; the exponent `3/2` is the same. No constant is claimed to be sharp, and nothing about novelty. One base only. No hypothesis from the literature is assumed.
 
 Axiom file: `propext`, `Classical.choice`, `Quot.sound` only. Typechecked with Lean 4.35.0 and the pinned Mathlib with the `lean` command by the author of the module; not yet built independently.
+
+## Hölder's inequality over groups of levels (`ThreePrimesHolderM65`)
+
+Same notation as above: one base `p`, the ball of depth `N`, a modulus `q` prime to `p`. A group is a set of consecutive levels `a < j <= b` with `p ^ (b ^ 2 - a ^ 2) >= q`.
+
+- `digit_inj`: inside a group the balanced mixed-radix digits of a frequency determine it modulo `q`.
+- `holder_bound`: if the factor of every level is at most `ρ` away from `0`, then with `P` disjoint groups of total length `n` the sum over the frequencies of the squared products is at most `(1 + 10 ρ ^ (2 P - 2) / r ^ 2) ^ (n / P)`.
+- `holder_E`, `holder_count`: the resulting bound for the distance from uniformity of the residues of the ball.
+- `power_decay`, `power_decay_zero`: for `log_p q <= C N ^ (2 - δ)`, `0 < δ <= 1`, the distance is at most `C' exp (-c' N ^ δ)`.
+- `log_limit`, `log_limit_sigma`: the distance tends to `0` uniformly for `log_p q <= c N ^ 2 / log N`, with `c < 2 log (1 / ρ)`; for targets `0` every `c < 2 log (1 / σ(r))`.
+
+## Every residue class of the ball (`ThreePrimesPointwiseM66`)
+
+The same argument with the first powers of the factors bounds each class separately. Write `Δ = max_z |q #{x in ball : x ≡ z mod q} / #ball - 1|`.
+
+- `holder_sup`: with `2 P` groups, the sum over the frequencies of the products of the absolute values is at most `(1 + 10 ρ ^ (2 P - 2) / r ^ 2) ^ (n / (2 P))`.
+- `sandwich`: the ball lies between two sets with independent top digits and radii `r - ε`, `r + ε`, where `ε = 1 / p ^ (2 m + 1)`.
+- `pointwise_count`: an explicit bound for `Δ`.
+- `pointwise_limit`, `pointwise_zero`: `Δ -> 0` uniformly for `log_p q <= c N ^ 2 / log N` with some `c > 0` (any `c < log (1 / ρ)` for a family of targets with block factor `ρ`).
+- `pointwise_power`: for `log_p q <= C N ^ (2 - δ)`, `Δ <= C' exp (-c' N ^ δ)`.
+- `pointwise_comparable`: for every `η > 0` there is `c > 0` with `Δ <= exp (η N) - 1` for all large `N` and `log_p q <= c N ^ 2`.
+- `set_count`: the same relative error for any set of classes.
+- `family_zero`, `family_targets`: the hypotheses hold for targets `0` with every `0 < r < 1/2`, and for arbitrary targets when `1 < 2 r p`.
+
+One base only; no constant is claimed to be sharp, and nothing is claimed about novelty. The consequences for several bases are not stated in these modules. No hypothesis from the literature is assumed.
+
+Axiom files: `propext`, `Classical.choice`, `Quot.sound` only. Typechecked with Lean 4.35.0 and the pinned Mathlib with the `lean` command by the author of the modules; not yet built independently.

@@ -1,0 +1,15 @@
+import LeanCheck.ThreePrimesPointwiseM66
+#print axioms ThreePrimesPointwiseM66.holder_sup
+#print axioms ThreePrimesPointwiseM66.class_inversion
+#print axioms ThreePrimesPointwiseM66.class_close
+#print axioms ThreePrimesPointwiseM66.class_ext
+#print axioms ThreePrimesPointwiseM66.sandwich
+#print axioms ThreePrimesPointwiseM66.card_ratio
+#print axioms ThreePrimesPointwiseM66.pointwise_count
+#print axioms ThreePrimesPointwiseM66.pointwise_comparable
+#print axioms ThreePrimesPointwiseM66.pointwise_limit
+#print axioms ThreePrimesPointwiseM66.family_zero
+#print axioms ThreePrimesPointwiseM66.family_targets
+#print axioms ThreePrimesPointwiseM66.pointwise_zero
+#print axioms ThreePrimesPointwiseM66.pointwise_power
+#print axioms ThreePrimesPointwiseM66.set_count

@@ -74,6 +74,12 @@ Here `s` is any real sequence without zeros with `|s (n+1)| / |s n| → ∞`.
 
 In this table `s n` are integers, each dividing the next, with quotients at least 8 and tending to infinity.
 
+| Statement | Module | Declaration |
+| --- | --- | --- |
+| The same for finitely many coefficients linearly independent over the rationals, with ultrafilters that may be principal | `PVGFourCountable` | `characters` |
+
+Here `s n > 0` is any monotone real sequence with `s n / s (n+1) → 0`.
+
 Not formalized here: that total boundedness of `a T` is the same as the Bohr trace for the lacunary
 set, and that for a countable group `A` the finest serving topology makes `a T` totally bounded
 only for `a ∈ A`. The ring statements for countable subrings use the latter.
@@ -94,7 +100,7 @@ revision pinned in `lake-manifest.json`:
 
     lake exe cache get
     lake build LeanCheck.PVGFourJoins LeanCheck.PVGFourDimension LeanCheck.PVGFourSeparated
-    lake build LeanCheck.PVGFourHomomorphisms LeanCheck.PVGFourComplements LeanCheck.PVGFourCharacterized LeanCheck.PVGFourReflexive
+    lake build LeanCheck.PVGFourHomomorphisms LeanCheck.PVGFourComplements LeanCheck.PVGFourCharacterized LeanCheck.PVGFourReflexive LeanCheck.PVGFourCountable
     lake env lean PVGfour_supplement/PVGfourAxioms.lean
 
 `axioms.txt` is the output of the last command's file: every listed declaration depends only on
@@ -107,8 +113,8 @@ In a separate check at commit `892ed1a` the modules above and what they import w
 `lake` from a fresh checkout, using the official Mathlib cache (a build that ran into time limits
 was resumed in the same checkout). It finished with style warnings only, and the output of
 `PVGfourAxioms.lean` agreed byte for byte with `axioms.txt`. That check was made before the
-modules `PVGFourHomomorphisms`, `PVGFourComplements`, `PVGFourCharacterized` and `PVGFourReflexive`
-were added; these four were checked file by file only.
+modules `PVGFourHomomorphisms`, `PVGFourComplements`, `PVGFourCharacterized`, `PVGFourReflexive` and
+`PVGFourCountable` were added; these five were checked file by file only.
 
 A Lean proof verifies its formal statement. That a statement matches the mathematics it is meant
 to express still has to be read by a person.

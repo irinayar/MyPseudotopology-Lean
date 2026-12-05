@@ -1164,3 +1164,18 @@ to infinity, and `s 0 >= 2`.
 
 Not formalized: the statements on group topologies and on reflexivity that follow. No `sorry`; only
 `propext`, `Classical.choice` and `Quot.sound`. Built with Lean 4.35.0.
+
+## Characters small near zero for finitely many coefficients (`PVGFourCountable`, 4 December 2026)
+
+Imports `PVGKronecker` and `PVGFourReflexive`. `b 0, ..., b d` are real numbers linearly independent
+over the rationals; `s n > 0` is monotone with `s n / s (n+1)` tending to 0.
+
+- `characters`: an additive map `g` into the circle with `||g y|| <= 1/8` whenever `|y| <= eta` and all
+  `||b i * y * s n|| <= eta` is `y -> t y` plus a finite integer combination of the limits of
+  `b i * y * s n` along ultrafilters (free or principal); `t` and the coefficients are bounded in terms
+  of `eta`, `b` and `s`.
+- `approximation`, `kronecker_bounded`, `small_character`: the steps it uses.
+
+This extends the case of rationally dependent coefficients in `PVGFourReflexive.characters`. Not
+formalized: the statements on group topologies and on reflexivity that follow. No `sorry`; only
+`propext`, `Classical.choice` and `Quot.sound`. Built with Lean 4.35.0.

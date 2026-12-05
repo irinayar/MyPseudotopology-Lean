@@ -7,6 +7,7 @@ import LeanCheck.PVGFourHomomorphisms
 import LeanCheck.PVGFourComplements
 import LeanCheck.PVGFourCharacterized
 import LeanCheck.PVGFourReflexive
+import LeanCheck.PVGFourCountable
 
 /-!
 Prints the axioms used by the main declarations listed in `PVGfour_supplement/README.md`.
@@ -56,3 +57,8 @@ open PVGFour
 
 #print axioms PVGFour.Reflexive.characters
 #print axioms PVGFour.Reflexive.polar_sequence
+
+#print axioms PVGFour.Countable.kronecker_bounded
+#print axioms PVGFour.Countable.approximation
+#print axioms PVGFour.Countable.small_character
+#print axioms PVGFour.Countable.characters

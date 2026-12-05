@@ -34,3 +34,7 @@
 'PVGFour.Char.characterized' depends on axioms: [propext, Classical.choice, Quot.sound]
 'PVGFour.Reflexive.characters' depends on axioms: [propext, Classical.choice, Quot.sound]
 'PVGFour.Reflexive.polar_sequence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PVGFour.Countable.kronecker_bounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PVGFour.Countable.approximation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PVGFour.Countable.small_character' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PVGFour.Countable.characters' depends on axioms: [propext, Classical.choice, Quot.sound]

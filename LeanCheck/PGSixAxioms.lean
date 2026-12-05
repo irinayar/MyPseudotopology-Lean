@@ -4,6 +4,7 @@ import LeanCheck.PGSixUncountable
 import LeanCheck.PGSixMetric
 import LeanCheck.PGSixSmall
 import LeanCheck.PGSixSmallSemi
+import LeanCheck.PGSixWhich
 
 /-! Axioms used by the PGsix modules. -/
 
@@ -32,3 +33,9 @@ import LeanCheck.PGSixSmallSemi
 #print axioms PG.SmallSix.not_semigroup_small_finite
 #print axioms PG.SmallSix.not_semigroup_countable_infinite
 #print axioms PG.SmallSix.not_semigroup_countable_finite
+#print axioms PG.WhichSix.condition_of_meets
+#print axioms PG.WhichSix.meets_of_condition
+#print axioms PG.WhichSix.which_groups
+#print axioms PG.WhichSix.consequences
+#print axioms PG.WhichSix.continuum_le_closure_prime
+#print axioms PG.WhichSix.exists_dense_character

@@ -75,3 +75,15 @@ No countability is assumed on the compact group.
 Not formalized: that a set of cardinality below `non(null)` is null, and that fewer than `cov(meagre)` nowhere
 dense sets do not cover a compact metrizable group without isolated points. These enter as hypotheses.
 
+## `PGSixWhich` (5 December 2026)
+
+`bG` is the Bohr compactification of an abelian group `G`.
+
+| Declaration | Statement |
+|---|---|
+| `condition_of_meets` | If a subgroup `M` of `bG` meets `G` only in `0` and meets the closure of every infinite subset of `G`, then `G` has prime exponent, or `{g \| ng = 0}` is finite for every `n` other than `0`. |
+| `exists_dense_character` | If `G` is countable and every such set is finite, every infinite subset of `G` has dense image in the circle under some character. |
+| `continuum_le_closure_prime` | In a group of prime exponent the closure in `bG` of an infinite subset has at least continuum many points. |
+| `meets_of_condition` | For countable `G` the converse of `condition_of_meets` holds; if `G` is infinite, the subgroup constructed has exactly continuum many elements. |
+| `which_groups` | The equivalence, for countable `G`. |
+| `consequences` | For such a subgroup of an infinite `G`: the vicinity filter consists of the sets containing `0` with finite complement; an ultrafilter is finer than it exactly when it is the principal one of `0` or free; these are closed under sums; every member contains an open set around `0`; every group topology with this property is indiscrete; some ultrafilter finer than it does not converge to `0`. |

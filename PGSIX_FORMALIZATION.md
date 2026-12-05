@@ -87,3 +87,9 @@ dense sets do not cover a compact metrizable group without isolated points. Thes
 | `meets_of_condition` | For countable `G` the converse of `condition_of_meets` holds; if `G` is infinite, the subgroup constructed has exactly continuum many elements. |
 | `which_groups` | The equivalence, for countable `G`. |
 | `consequences` | For such a subgroup of an infinite `G`: the vicinity filter consists of the sets containing `0` with finite complement; an ultrafilter is finer than it exactly when it is the principal one of `0` or free; these are closed under sums; every member contains an open set around `0`; every group topology with this property is indiscrete; some ultrafilter finer than it does not converge to `0`. |
+| `closure_countable_le` | The closure in `bG` of a countably infinite subset has at most `2^c` points. |
+| `card_le_closure`, `card_le_of_meets` | For every infinite `G`, a subgroup as in `condition_of_meets` forces `#G <= #(closure W)` for every infinite `W`, hence `#G <= 2^c`. |
+| `torsion_finite` | If `G` has finitely many elements of order dividing `k`, so does `bG`. |
+| `meets_general` | The converse of `condition_of_meets` for `#G <= 2^c`, assuming that the closures in `bG` of the countably infinite subsets of `G` have at least `2^c` points. |
+
+Not formalized: that these closures have `2^c` points (a theorem of van Douwen); it enters `meets_general` as a hypothesis.

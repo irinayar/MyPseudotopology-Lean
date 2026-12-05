@@ -39,3 +39,8 @@ import LeanCheck.PGSixWhich
 #print axioms PG.WhichSix.consequences
 #print axioms PG.WhichSix.continuum_le_closure_prime
 #print axioms PG.WhichSix.exists_dense_character
+#print axioms PG.WhichSix.closure_countable_le
+#print axioms PG.WhichSix.card_le_closure
+#print axioms PG.WhichSix.card_le_of_meets
+#print axioms PG.WhichSix.torsion_finite
+#print axioms PG.WhichSix.meets_general

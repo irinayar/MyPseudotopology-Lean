@@ -12,7 +12,11 @@ circles over all characters, and `e : G →+ bohr G` the embedding.
   infinite `W`, then `G` has prime exponent or `{g | n • g = 0}` is finite for every `n ≠ 0`;
 * `meets_of_condition` : for countable `G` the converse holds, and for infinite `G` the subgroup constructed has
   continuum many elements (`which_groups` states the equivalence);
-* `consequences` : for such an `M` on a countably infinite `G`: the vicinity filter consists of the sets that
+* `card_le_of_meets` : for every infinite `G` such a subgroup forces `#G ≤ 2 ^ continuum`;
+* `torsion_finite` : if `G` has finitely many elements of order dividing `k`, so does `bohr G`;
+* `meets_general` : the converse for `#G ≤ 2 ^ continuum`, assuming that the closures in `bohr G` of the countably
+  infinite subsets have at least `2 ^ continuum` points (van Douwen's theorem, not formalized);
+* `consequences` : for such an `M` on an infinite `G`: the vicinity filter consists of the sets that
   contain `0` and have a finite complement; an ultrafilter is finer than it exactly when it is `pure 0` or free;
   these are closed under sums; every member of the vicinity filter contains an open set containing `0`; every group topology with that
   property is indiscrete; some ultrafilter finer than the vicinity filter does not converge to `0`.
@@ -414,35 +418,34 @@ theorem exists_dense_character [Countable G] (hfin : ∀ n : ℕ, n ≠ 0 → {g
 /-! ### Sufficiency -/
 
 /-- A transfinite choice of generators. -/
-theorem transfinite {A I : Type} [AddCommGroup A] (c : G →+ A) (cinj : Function.Injective c) (hI : #I ≤ 𝔠)
-    (T : I → Set A)
-    (pick : ∀ (i : I) (S : Set A), #S < 𝔠 → (∀ n, c n ∈ AddSubgroup.closure S → n = 0) →
+theorem transfinite {A I : Type} [AddCommGroup A] (c : G →+ A) (cinj : Function.Injective c)
+    (κ : Cardinal.{0}) (hκ : ℵ₀ < κ) (hI : #I ≤ κ) (T : I → Set A)
+    (pick : ∀ (i : I) (S : Set A), #S < κ → (∀ n, c n ∈ AddSubgroup.closure S → n = 0) →
       ∃ x ∈ T i, x ∉ S ∧ ∀ n, c n ∈ AddSubgroup.closure (insert x S) → n = 0) :
     ∃ x : I → A, Function.Injective x ∧ (∀ n, c n ∈ AddSubgroup.closure (range x) → n = 0) ∧
       ∀ i, x i ∈ T i := by
   classical
   have c0 : ∀ n, c n = 0 → n = 0 := fun n h => cinj (by rw [h, map_zero])
-  have pick' : ∀ (i : I) (S : Set A), #S < 𝔠 →
+  have pick' : ∀ (i : I) (S : Set A), #S < κ →
       ∃ x ∈ T i, (∀ n, c n ∈ AddSubgroup.closure S → n = 0) →
         x ∉ S ∧ ∀ n, c n ∈ AddSubgroup.closure (insert x S) → n = 0 := by
     intro i S hS
     by_cases h : ∀ n, c n ∈ AddSubgroup.closure S → n = 0
     · obtain ⟨x, hx, h'⟩ := pick i S hS h
       exact ⟨x, hx, fun _ => h'⟩
-    · have e0 : #(∅ : Set A) < 𝔠 := by
-        exact lt_of_le_of_lt mk_le_aleph0 aleph0_lt_continuum
+    · have e0 : #(∅ : Set A) < κ := lt_of_le_of_lt mk_le_aleph0 hκ
       obtain ⟨x, hx, -⟩ := pick i ∅ e0 (fun n hn => by
         rw [AddSubgroup.closure_empty, AddSubgroup.mem_bot] at hn
         exact c0 n hn)
       exact ⟨x, hx, fun h' => absurd h' h⟩
   obtain ⟨r, wo, hr⟩ := exists_ord_eq I
   haveI := wo
-  have pred : ∀ α : I, #{β // r β α} < 𝔠 := by
+  have pred : ∀ α : I, #{β // r β α} < κ := by
     intro α
     have h1 := card_typein_lt (r := r) α hr
     rw [Ordinal.card_typein] at h1
     exact lt_of_lt_of_le h1 hI
-  have rng : ∀ (α : I) (g : ∀ β, r β α → A), #(range fun β : {β // r β α} => g β.1 β.2) < 𝔠 := fun α g =>
+  have rng : ∀ (α : I) (g : ∀ β, r β α → A), #(range fun β : {β // r β α} => g β.1 β.2) < κ := fun α g =>
     lt_of_le_of_lt mk_range_le (pred α)
   let x : I → A := wo.wf.fix fun α g =>
     Classical.choose (pick' α (range fun β : {β // r β α} => g β.1 β.2) (rng α g))
@@ -777,7 +780,7 @@ theorem meets_of_condition [Countable G]
     rcases h with ⟨p, pp, hp⟩ | hfin
     · exact pick_prime p pp hp W.1 W.2 S hS inv
     · exact pick_finite hfin W.1 W.2 S hS inv
-  obtain ⟨x, xinj, h0, hxT⟩ := transfinite (e (G := G)) e_injective Ic
+  obtain ⟨x, xinj, h0, hxT⟩ := transfinite (e (G := G)) e_injective 𝔠 aleph0_lt_continuum Ic
     (fun W : {W : Set G // W.Infinite} => closure (e '' W.1)) step
   refine ⟨AddSubgroup.closure (range x), h0,
     fun W hW => ⟨x ⟨W, hW⟩, AddSubgroup.subset_closure (mem_range_self _), hxT ⟨W, hW⟩⟩, fun _ => ?_⟩
@@ -914,6 +917,341 @@ theorem consequences [Infinite G] (M : AddSubgroup (bohr G)) (h0 : ∀ g : G, e 
     refine ⟨q, fun A hA => hq1 (show Aᶜ.Finite from ((hv A).1 hA).2), fun h => h1 ?_⟩
     have : lam e q ∈ M := h
     rwa [hq2] at this
+
+/-! ### Groups of arbitrary cardinality -/
+
+/-- The elements of the compactification are additive in the character. -/
+theorem val_add (x : bohr G) (a b : G →+ UnitAddCircle) : x.1 (a + b) = x.1 a + x.1 b := by
+  have h : ∀ y : bohr G, y ∈ closure (range (e (G := G))) → y.1 (a + b) = y.1 a + y.1 b := by
+    intro y hy
+    have h1 : closure (range (e (G := G))) ⊆ {y : bohr G | y.1 (a + b) = y.1 a + y.1 b} := by
+      refine closure_minimal ?_ (isClosed_eq ((continuous_apply _).comp continuous_subtype_val)
+        (((continuous_apply a).comp continuous_subtype_val).add ((continuous_apply b).comp continuous_subtype_val)))
+      rintro _ ⟨g, rfl⟩
+      rfl
+    exact h1 hy
+  exact h x (dense_e x)
+
+/-- A closure of a countably infinite set has at most `2 ^ continuum` points. -/
+theorem closure_countable_le (W : Set G) (hW : W.Infinite) (hc : W.Countable) :
+    #(closure (e '' W)) ≤ 2 ^ 𝔠 := by
+  classical
+  haveI := hc.to_subtype
+  haveI := hW.to_subtype
+  obtain ⟨_⟩ := nonempty_denumerable W
+  set w : ℕ → G := fun n => ((Denumerable.eqv W).symm n).1 with hw
+  have rw' : range w = W := by
+    ext y
+    constructor
+    · rintro ⟨n, rfl⟩
+      exact ((Denumerable.eqv W).symm n).2
+    · intro hy
+      exact ⟨Denumerable.eqv W ⟨y, hy⟩, by simp [hw]⟩
+  have lim : ∀ x : closure (e '' W), ∃ U : Ultrafilter ℕ, Tendsto (fun n => e (w n)) U (𝓝 x.1) := by
+    intro x
+    have h1 : (comap (fun n => e (w n)) (𝓝 x.1)).NeBot := by
+      refine comap_neBot fun s hs => ?_
+      obtain ⟨y, hys, g, hg, hgy⟩ := mem_closure_iff_nhds.1 x.2 s hs
+      rw [← rw'] at hg
+      obtain ⟨n, rfl⟩ := hg
+      exact ⟨n, show e (w n) ∈ s by rw [hgy]; exact hys⟩
+    haveI := h1
+    exact ⟨Ultrafilter.of (comap (fun n => e (w n)) (𝓝 x.1)), tendsto_comap.mono_left (Ultrafilter.of_le _)⟩
+  choose U hU using lim
+  have inj : Function.Injective U := by
+    intro x y h
+    exact Subtype.ext (tendsto_nhds_unique (hU x) (h ▸ hU y))
+  refine le_trans (mk_le_of_injective inj) ?_
+  have h2 : Function.Injective fun V : Ultrafilter ℕ => (V : Filter ℕ).sets :=
+    fun a b h => Ultrafilter.coe_injective (Filter.filter_eq h)
+  refine le_trans (mk_le_of_injective h2) (le_of_eq ?_)
+  rw [mk_set, mk_set, mk_nat, two_power_aleph0]
+
+/-- Necessity of the bound on the cardinality of `G`. -/
+theorem card_le_closure (M : AddSubgroup (bohr G)) (h0 : ∀ g : G, e g ∈ M → g = 0)
+    (hM : ∀ W : Set G, W.Infinite → ∃ m ∈ M, m ∈ closure (e '' W)) (W : Set G) (hW : W.Infinite) :
+    #G ≤ #(closure (e '' W)) := by
+  have pick : ∀ g : G, ∃ m ∈ M, m - e g ∈ closure (e '' W) := by
+    intro g
+    obtain ⟨m, hm, hcl⟩ := hM _ (hW.image (add_right_injective g).injOn)
+    refine ⟨m, hm, ?_⟩
+    refine map_mem_closure (f := fun y : bohr G => y - e g) (continuous_id.sub continuous_const) hcl ?_
+    rintro _ ⟨_, ⟨w, hw, rfl⟩, rfl⟩
+    refine ⟨w, hw, ?_⟩
+    show e w = e (g + w) - e g
+    rw [map_add, add_sub_cancel_left]
+  choose m hmM hmc using pick
+  refine mk_le_of_injective (f := fun g => (⟨m g - e g, hmc g⟩ : closure (e '' W))) fun g h hgh => ?_
+  have h1 : m g - e g = m h - e h := congrArg Subtype.val hgh
+  have h2 : e (g - h) = m g - m h := by
+    rw [map_sub]
+    have : m g = m h - e h + e g := by rw [← h1, sub_add_cancel]
+    rw [this]
+    abel
+  exact sub_eq_zero.1 (h0 _ (h2 ▸ M.sub_mem (hmM g) (hmM h)))
+
+theorem card_le_of_meets [Infinite G] (M : AddSubgroup (bohr G)) (h0 : ∀ g : G, e g ∈ M → g = 0)
+    (hM : ∀ W : Set G, W.Infinite → ∃ m ∈ M, m ∈ closure (e '' W)) : #G ≤ 2 ^ 𝔠 := by
+  set W := range (Infinite.natEmbedding G) with hW
+  have Wi : W.Infinite := infinite_range_of_injective (Infinite.natEmbedding G).injective
+  exact le_trans (card_le_closure M h0 hM W Wi) (closure_countable_le W Wi (countable_range _))
+
+/-- A subgroup of `G` is closed in the Bohr topology. -/
+theorem mem_of_e_mem_closure (H : AddSubgroup G) (g : G) (hg : e g ∈ closure (e '' (H : Set G))) : g ∈ H := by
+  by_contra h
+  have h1 : (QuotientAddGroup.mk g : G ⧸ H) ≠ 0 := fun h1 => h ((QuotientAddGroup.eq_zero_iff g).1 h1)
+  obtain ⟨d, hd⟩ := CharacterModule.exists_character_apply_ne_zero_of_ne_zero h1
+  set χ : G →+ UnitAddCircle :=
+    PG.Bohr.ratCircle.comp ((d : (G ⧸ H) →+ AddCircle (1 : ℚ)).comp (QuotientAddGroup.mk' H)) with hχ
+  have h2 : closure (e '' (H : Set G)) ⊆ {y : bohr G | y.1 χ = 0} := by
+    refine closure_minimal ?_ (isClosed_eq ((continuous_apply χ).comp continuous_subtype_val) continuous_const)
+    rintro _ ⟨a, ha, rfl⟩
+    show χ a = 0
+    have : (QuotientAddGroup.mk a : G ⧸ H) = 0 := (QuotientAddGroup.eq_zero_iff a).2 ha
+    change PG.Bohr.ratCircle ((d : (G ⧸ H) →+ AddCircle (1 : ℚ)) (QuotientAddGroup.mk a)) = 0
+    rw [this, map_zero, map_zero]
+  have h3 : χ g = 0 := h2 hg
+  exact hd (PG.Bohr.ratCircle_injective (by rw [map_zero]; exact h3))
+
+/-- If `G` has finitely many elements of order dividing `k`, then so does the compactification. -/
+theorem torsion_finite (k : ℕ) (hk : k ≠ 0) (hfin : {g : G | k • g = 0}.Finite) :
+    {x : bohr G | k • x = 0}.Finite := by
+  classical
+  set F : AddSubgroup G := (nsmulAddMonoidHom k : G →+ G).ker with hF
+  haveI : Finite F := hfin.to_subtype
+  -- homomorphisms of the finite group `F` to the circle
+  haveI : Finite (F →+ UnitAddCircle) := by
+    haveI : Fact ((0 : ℝ) < 1) := ⟨one_pos⟩
+    haveI : Fintype F := Fintype.ofFinite F
+    have tors := AddCircle.finite_torsion (p := (1 : ℝ)) (Fintype.card_pos : 0 < Fintype.card F)
+    haveI := tors.to_subtype
+    refine Finite.of_injective (β := F → {u : UnitAddCircle | Fintype.card F • u = 0})
+      (fun f a => ⟨f a, by
+        show Fintype.card F • f a = 0
+        rw [← map_nsmul, card_nsmul_eq_zero, map_zero]⟩) fun f g h => ?_
+    exact AddMonoidHom.ext fun a => congrArg Subtype.val (congrFun h a)
+  haveI : Finite ((F →+ UnitAddCircle) →+ UnitAddCircle) → True := fun _ => trivial
+  set r : (G →+ UnitAddCircle) → (F →+ UnitAddCircle) := fun χ => χ.comp F.subtype with hr
+  -- a character trivial on `F` is `k` times a character
+  have factor : ∀ χ : G →+ UnitAddCircle, r χ = 0 → ∃ ψ : G →+ UnitAddCircle, χ = k • ψ := by
+    intro χ hχ
+    set f : G →+ G := nsmulAddMonoidHom k with hf
+    have hker : f.ker ≤ χ.ker := fun a ha => by
+      have := DFunLike.congr_fun hχ (⟨a, ha⟩ : F)
+      exact this
+    set χ' : f.range →+ UnitAddCircle :=
+      (QuotientAddGroup.lift f.ker χ hker).comp (QuotientAddGroup.quotientKerEquivRange f).symm.toAddMonoidHom
+      with hχ'
+    obtain ⟨ψ, hψ⟩ := (Module.Baer.of_divisible UnitAddCircle).extension_property
+      f.range.subtype.toIntLinearMap Subtype.val_injective χ'.toIntLinearMap
+    refine ⟨ψ.toAddMonoidHom, AddMonoidHom.ext fun a => ?_⟩
+    have h1 := LinearMap.congr_fun hψ ⟨f a, a, rfl⟩
+    have h2 : (QuotientAddGroup.quotientKerEquivRange f).symm ⟨f a, a, rfl⟩ = QuotientAddGroup.mk a := by
+      rw [AddEquiv.symm_apply_eq]
+      rfl
+    have h3 : χ' ⟨f a, a, rfl⟩ = χ a := by
+      simp only [hχ', AddMonoidHom.comp_apply, AddEquiv.toAddMonoidHom_eq_coe, AddMonoidHom.coe_coe, h2]
+      rfl
+    have h4 : ψ (k • a) = χ a := h1.trans h3
+    show χ a = k • ψ a
+    rw [← h4, map_nsmul]
+  have inv : ∀ x : bohr G, k • x = 0 → ∀ χ χ' : G →+ UnitAddCircle, r χ = r χ' → x.1 χ = x.1 χ' := by
+    intro x hx χ χ' h
+    have h1 : r (χ - χ') = 0 := by
+      refine AddMonoidHom.ext fun a => ?_
+      have := DFunLike.congr_fun h a
+      show χ a - χ' a = 0
+      exact sub_eq_zero.2 this
+    obtain ⟨ψ, hψ⟩ := factor _ h1
+    let xh : (G →+ UnitAddCircle) →+ UnitAddCircle := AddMonoidHom.mk' x.1 (val_add x)
+    have h2 : xh (χ - χ') = 0 := by
+      rw [hψ, map_nsmul]
+      exact congrFun (congrArg (fun y : bohr G => y.1) hx) ψ
+    rw [map_sub] at h2
+    exact sub_eq_zero.1 h2
+  -- so such an `x` is determined by a function on the finite set of characters of `F`
+  have sec : ∀ φ : range r, ∃ χ, r χ = φ.1 := fun φ => φ.2
+  choose s hs using sec
+  haveI : Finite {u : UnitAddCircle | k • u = 0} := by
+    haveI : Fact ((0 : ℝ) < 1) := ⟨one_pos⟩
+    exact (AddCircle.finite_torsion (p := (1 : ℝ)) (Nat.pos_of_ne_zero hk)).to_subtype
+  have key : ∀ x : bohr G, k • x = 0 → ∀ χ, k • x.1 χ = 0 := fun x hx χ =>
+    congrFun (congrArg (fun y : bohr G => y.1) hx) χ
+  refine Set.finite_coe_iff.1 (Finite.of_injective
+    (β := range r → {u : UnitAddCircle | k • u = 0})
+    (fun x φ => ⟨x.1.1 (s φ), key x.1 x.2 (s φ)⟩) fun x y h => ?_)
+  refine Subtype.ext (Subtype.ext (funext fun χ => ?_))
+  have h1 : x.1.1 (s ⟨r χ, χ, rfl⟩) = y.1.1 (s ⟨r χ, χ, rfl⟩) :=
+    congrArg Subtype.val (congrFun h ⟨r χ, χ, rfl⟩)
+  rw [inv x.1 x.2 χ _ (hs ⟨r χ, χ, rfl⟩).symm, inv y.1 y.2 χ _ (hs ⟨r χ, χ, rfl⟩).symm]
+  exact h1
+
+/-- The step of the construction for a group of arbitrary cardinality. -/
+theorem pick_general
+    (big : ∀ W : Set G, W.Infinite → W.Countable → 2 ^ 𝔠 ≤ #(closure (e '' W)))
+    (h : (∃ p : ℕ, p.Prime ∧ ∀ g : G, p • g = 0) ∨ ∀ n : ℕ, n ≠ 0 → {g : G | n • g = 0}.Finite)
+    (W : Set G) (hW : W.Infinite) (hc : W.Countable) (S : Set (bohr G)) (hS : #S < 2 ^ 𝔠)
+    (inv : ∀ n : G, e n ∈ AddSubgroup.closure S → n = 0) :
+    ∃ x ∈ closure (e '' W), x ∉ S ∧ ∀ n : G, e n ∈ AddSubgroup.closure (insert x S) → n = 0 := by
+  classical
+  have big0 : ℵ₀ < (2 : Cardinal.{0}) ^ 𝔠 := lt_trans aleph0_lt_continuum (cantor 𝔠)
+  set H : AddSubgroup G := AddSubgroup.closure W with hH
+  have Hc : (H : Set G).Countable := by
+    haveI := hc.to_subtype
+    have h1 : #(AddSubgroup.closure W) ≤ ℵ₀ :=
+      le_trans (card_closure_le W) (max_le le_rfl mk_le_aleph0)
+    exact le_aleph0_iff_set_countable.1 h1
+  set K : AddSubgroup (bohr G) := (H.map e).topologicalClosure with hK
+  have Kcl : (K : Set (bohr G)) = closure (e '' (H : Set G)) := rfl
+  have WK : closure (e '' W) ⊆ K := by
+    rw [Kcl]
+    exact closure_mono (image_mono AddSubgroup.subset_closure)
+  set Y : Set (bohr G) := {y | y ∈ K ∧ ∃ g : G, ∃ a ∈ AddSubgroup.closure S, y = e g + a} with hY
+  have Ys : #Y < 2 ^ 𝔠 := by
+    have hA : #(AddSubgroup.closure S) < 2 ^ 𝔠 := lt_of_le_of_lt (card_closure_le S) (max_lt big0 hS)
+    have one : ∀ a : AddSubgroup.closure S, #{y : bohr G | y ∈ K ∧ ∃ g : G, y = e g + (a : bohr G)} ≤ ℵ₀ := by
+      intro a
+      refine le_aleph0_iff_set_countable.2 ?_
+      by_cases hne : {y : bohr G | y ∈ K ∧ ∃ g : G, y = e g + (a : bohr G)}.Nonempty
+      · obtain ⟨y0, h0, g0, hg0⟩ := hne
+        refine (Hc.image fun d => y0 + e d).mono ?_
+        rintro y ⟨hy, g, hg⟩
+        have h1 : y - y0 = e (g - g0) := by
+          rw [map_sub, hg, hg0]
+          abel
+        have h2 : g - g0 ∈ H := by
+          refine mem_of_e_mem_closure H _ ?_
+          rw [← h1, ← Kcl]
+          exact K.sub_mem hy h0
+        refine ⟨g - g0, h2, ?_⟩
+        show y0 + e (g - g0) = y
+        rw [← h1, add_sub_cancel]
+      · rw [not_nonempty_iff_eq_empty] at hne
+        rw [hne]
+        exact countable_empty
+    have h1 : Y ⊆ ⋃ a : AddSubgroup.closure S, {y : bohr G | y ∈ K ∧ ∃ g : G, y = e g + (a : bohr G)} := by
+      rintro y ⟨hy, g, a, ha, hga⟩
+      exact mem_iUnion.2 ⟨⟨a, ha⟩, hy, g, hga⟩
+    refine lt_of_le_of_lt (le_trans (mk_le_mk_of_subset h1) (mk_iUnion_le _)) ?_
+    exact mul_lt_of_lt big0.le hA (lt_of_le_of_lt (ciSup_le' one) big0)
+  have xS : ∀ x ∈ closure (e '' W), x ∉ Y → x ∉ S := fun x hx hxY hxS =>
+    hxY ⟨WK hx, 0, x, AddSubgroup.subset_closure hxS, by rw [map_zero, zero_add]⟩
+  have conclude : ∀ x ∈ closure (e '' W), ∀ (n : G) (l : ℤ) (a : bohr G), a ∈ AddSubgroup.closure S →
+      l • x + a = e n → l ≠ 0 → l.natAbs • x ∈ Y := by
+    intro x hx n l a ha hab _
+    have h1 : l • x = e n - a := eq_sub_of_add_eq hab
+    refine ⟨K.nsmul_mem (WK hx) _, ?_⟩
+    rcases Int.natAbs_eq l with h | h
+    · refine ⟨n, -a, neg_mem ha, ?_⟩
+      rw [← natCast_zsmul, ← h, h1, sub_eq_add_neg]
+    · refine ⟨-n, a, ha, ?_⟩
+      have h2 : ((l.natAbs : ℤ)) = -l := by omega
+      rw [← natCast_zsmul, h2, neg_zsmul, h1, map_neg]
+      abel
+  rcases h with ⟨p, pp, hp⟩ | hfin
+  · obtain ⟨x, hx, hxY⟩ : ∃ x ∈ closure (e '' W), x ∉ Y := by
+      by_contra h
+      push Not at h
+      have h1 : #(closure (e '' W)) ≤ #Y := mk_le_mk_of_subset fun x hx => h x hx
+      exact lt_irrefl _ (lt_of_le_of_lt (le_trans (big W hW hc) h1) Ys)
+    have px : p • x = 0 := by
+      have h1 : x ∈ closure (e '' (univ : Set G)) := by
+        rw [image_univ]
+        exact dense_e x
+      have h2 := nsmul_const p x univ 0 (fun g _ => by rw [hp g, hp 0]) h1
+      rwa [map_zero, nsmul_zero] at h2
+    refine ⟨x, hx, xS x hx hxY, fun n hn => ?_⟩
+    rw [Set.insert_eq, AddSubgroup.closure_union] at hn
+    obtain ⟨b, hb, a, ha, hab⟩ := AddSubgroup.mem_sup.1 hn
+    obtain ⟨l, rfl⟩ := AddSubgroup.mem_closure_singleton.1 hb
+    have pxz : (p : ℤ) • x = 0 := by rw [natCast_zsmul]; exact px
+    by_cases hl : (p : ℤ) ∣ l
+    · obtain ⟨m, hm⟩ := hl
+      have h1 : l • x = 0 := by rw [hm, mul_comm, mul_zsmul, pxz, smul_zero]
+      rw [h1, zero_add] at hab
+      exact inv n (hab ▸ ha)
+    exfalso
+    have cop : IsCoprime l (p : ℤ) :=
+      ((Nat.prime_iff_prime_int.1 pp).coprime_iff_not_dvd.2 hl).symm
+    obtain ⟨u, v, huv⟩ := cop
+    have h1 : l • x = e n - a := eq_sub_of_add_eq hab
+    have h2 : x = e (u • n) + -(u • a) := by
+      have h3 : x = u • (l • x) + v • ((p : ℤ) • x) := by
+        have h4 : l * u + (p : ℤ) * v = 1 := by rw [← huv]; ring
+        rw [← mul_zsmul', ← mul_zsmul', ← add_zsmul, h4, one_zsmul]
+      rw [pxz, smul_zero, add_zero, h1, smul_sub] at h3
+      rw [map_zsmul, ← sub_eq_add_neg]
+      exact h3
+    exact hxY ⟨WK hx, u • n, -(u • a), neg_mem (zsmul_mem ha u), h2⟩
+  · set E : Set (bohr G) := ⋃ q : ℕ × Y, {x | q.1 ≠ 0 ∧ q.1 • x = (q.2 : bohr G)} with hE
+    have Es : #E < 2 ^ 𝔠 := by
+      have one : ∀ q : ℕ × Y, #{x : bohr G | q.1 ≠ 0 ∧ q.1 • x = (q.2 : bohr G)} ≤ ℵ₀ := by
+        intro q
+        refine le_of_lt (Set.Finite.lt_aleph0 ?_)
+        by_cases hne : {x : bohr G | q.1 ≠ 0 ∧ q.1 • x = (q.2 : bohr G)}.Nonempty
+        · obtain ⟨x0, h0, hx0⟩ := hne
+          have tors := torsion_finite q.1 h0 (hfin q.1 h0)
+          refine (tors.image fun u => x0 + u).subset fun x hx => ⟨x - x0, ?_, add_sub_cancel _ _⟩
+          show q.1 • (x - x0) = 0
+          rw [nsmul_sub, hx.2, hx0, sub_self]
+        · rw [not_nonempty_iff_eq_empty] at hne
+          rw [hne]
+          exact finite_empty
+      refine lt_of_le_of_lt (mk_iUnion_le _) (mul_lt_of_lt big0.le ?_ (lt_of_le_of_lt (ciSup_le' one) big0))
+      rw [mk_prod, lift_id, lift_id]
+      exact mul_lt_of_lt big0.le (lt_of_le_of_lt mk_le_aleph0 big0) Ys
+    obtain ⟨x, hx, hxE⟩ : ∃ x ∈ closure (e '' W), x ∉ E := by
+      by_contra h
+      push Not at h
+      have h1 : #(closure (e '' W)) ≤ #E := mk_le_mk_of_subset fun x hx => h x hx
+      exact lt_irrefl _ (lt_of_le_of_lt (le_trans (big W hW hc) h1) Es)
+    have hxY : x ∉ Y := fun h1 =>
+      hxE (mem_iUnion.2 ⟨(1, ⟨x, h1⟩), one_ne_zero, one_nsmul x⟩)
+    refine ⟨x, hx, xS x hx hxY, fun n hn => ?_⟩
+    rw [Set.insert_eq, AddSubgroup.closure_union] at hn
+    obtain ⟨b, hb, a, ha, hab⟩ := AddSubgroup.mem_sup.1 hn
+    obtain ⟨l, rfl⟩ := AddSubgroup.mem_closure_singleton.1 hb
+    by_cases hl : l = 0
+    · subst hl
+      rw [zero_smul, zero_add] at hab
+      exact inv n (hab ▸ ha)
+    exfalso
+    have h1 := conclude x hx n l a ha hab hl
+    exact hxE (mem_iUnion.2 ⟨(l.natAbs, ⟨_, h1⟩), Int.natAbs_ne_zero.2 hl, rfl⟩)
+
+/-- The converse for a group of arbitrary cardinality, given that the closures of the countably infinite
+subsets have `2 ^ continuum` points (a theorem of van Douwen, not proved here). -/
+theorem meets_general
+    (big : ∀ W : Set G, W.Infinite → W.Countable → 2 ^ 𝔠 ≤ #(closure (e '' W)))
+    (hG : #G ≤ 2 ^ 𝔠)
+    (h : (∃ p : ℕ, p.Prime ∧ ∀ g : G, p • g = 0) ∨ ∀ n : ℕ, n ≠ 0 → {g : G | n • g = 0}.Finite) :
+    ∃ M : AddSubgroup (bohr G), (∀ g : G, e g ∈ M → g = 0) ∧
+      ∀ W : Set G, W.Infinite → ∃ m ∈ M, m ∈ closure (e '' W) := by
+  have big0 : ℵ₀ < (2 : Cardinal.{0}) ^ 𝔠 := lt_trans aleph0_lt_continuum (cantor 𝔠)
+  set I := {W : Set G // W.Infinite ∧ W.Countable} with hI
+  have Ic : #I ≤ 2 ^ 𝔠 := by
+    have enum : ∀ W : I, ∃ f : ℕ → G, range f = W.1 := by
+      intro W
+      obtain ⟨f, hf⟩ := W.2.2.exists_eq_range W.2.1.nonempty
+      exact ⟨f, hf.symm⟩
+    choose f hf using enum
+    have inj : Function.Injective f := fun a b hab => Subtype.ext (by rw [← hf a, ← hf b, hab])
+    refine le_trans (mk_le_of_injective inj) ?_
+    rw [mk_arrow, lift_id, lift_id, mk_nat]
+    refine le_trans (power_le_power_right hG) (le_of_eq ?_)
+    rw [← power_mul, continuum_mul_aleph0]
+  obtain ⟨x, -, h0, hxT⟩ := transfinite (e (G := G)) e_injective (2 ^ 𝔠) big0 Ic
+    (fun W : I => closure (e '' W.1))
+    (fun W S hS inv => pick_general big h W.1 W.2.1 W.2.2 S hS inv)
+  refine ⟨AddSubgroup.closure (range x), h0, fun W hW => ?_⟩
+  set V : Set G := range fun n => (hW.natEmbedding W n).1 with hV
+  have Vi : V.Infinite :=
+    infinite_range_of_injective (Subtype.val_injective.comp (hW.natEmbedding W).injective)
+  have VW : V ⊆ W := by
+    rintro _ ⟨n, rfl⟩
+    exact (hW.natEmbedding W n).2
+  refine ⟨x ⟨V, Vi, countable_range _⟩, AddSubgroup.subset_closure (mem_range_self _), ?_⟩
+  exact closure_mono (image_mono VW) (hxT ⟨V, Vi, countable_range _⟩)
 
 end WhichSix
 end PG

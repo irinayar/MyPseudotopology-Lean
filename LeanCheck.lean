@@ -1039,3 +1039,5 @@ import LeanCheck.TwoPrimesAxioms69
 import LeanCheck.TwoPrimesCountedDigits
 import LeanCheck.TwoPrimesAxioms70
 import LeanCheck.PVGFiveFinest
+import LeanCheck.PVGFiveServing
+import LeanCheck.PVGFiveContinuum

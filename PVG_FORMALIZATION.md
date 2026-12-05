@@ -1212,3 +1212,21 @@ Imports `PVGFourDuality`, same `s`, `alpha`, `A`. `delta k` is a real sequence w
 
 Not formalized: that this induced topology is the finest one serving `A`; the equivalence with bounded
 sets for `A = 0`. No `sorry`; only `propext`, `Classical.choice` and `Quot.sound`. Built with Lean 4.35.0.
+
+## The finest topology for countably many coefficients (`PVGFiveFinest`, 4 December 2026)
+
+Imports `PVGIndependence` and `PVGFourDuality`. `s n > 0` with `s n / s (n+1)` tending to 0, and
+`alpha` enumerates a countable additive subgroup `A` of the line. `Coh s alpha` is the union of the
+compact sets of characters with the coherent topology.
+
+- `coarser_than_gammaA`: let `X` be a topological abelian group and `j : R ->+ X` continuous, such that
+  every character `x -> x y` of the line factors continuously through `j`, and the images of all sets
+  `alpha i * S` are totally bounded. Then `j` is continuous for the topology that `x -> e x` induces on
+  the line from `Coh s alpha`. For `X` the line with a group topology between the Bohr and the
+  Euclidean one, this says that the topology is coarser than the induced one.
+- `gammaA_admissible`: for monotone `s` and `A` not zero, `Coh s alpha` is a topological group and
+  the induced topology satisfies these three conditions itself.
+
+Not formalized: that total boundedness of `a S` is the same as agreeing with the Bohr topology on
+`[-1,1] + a S - a S`; that the induced topology differs from the Bohr topology; the sets `r S` with `r`
+outside `A`. No `sorry`; only `propext`, `Classical.choice` and `Quot.sound`. Built with Lean 4.35.0.

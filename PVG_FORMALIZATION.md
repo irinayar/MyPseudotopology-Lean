@@ -1263,3 +1263,9 @@ is not continuous, so `gamA` is not a vector group topology. Only `propext`, `Cl
 `vicinity_ne_nhds_IS` and `vicinity_ne_nhds_IZ`: some member of the vicinity filter at 0 contains no set
 that is open around 0 for the topological modification, for the ideal with real and with integer
 coefficients. Only `propext`, `Classical.choice` and `Quot.sound`.
+
+## The adherence is not idempotent (`PVGFiveAdherence`, 5 December 2026)
+
+`adherence_not_idempotent_IS` and `adherence_not_idempotent_IZ`: for the lacunary PVG and for the
+lacunary group, `0` is not adherent to a certain set but is adherent to its adherence. Only `propext`,
+`Classical.choice` and `Quot.sound`.

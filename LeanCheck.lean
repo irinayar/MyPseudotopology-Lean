@@ -1055,3 +1055,4 @@ import LeanCheck.ThreePrimesLimitsM58Axioms
 import LeanCheck.ThreePrimesSharpRangeM59
 import LeanCheck.ThreePrimesSharpRangeM59Axioms
 import LeanCheck.PVGFiveVicinity
+import LeanCheck.PVGFiveAdherence

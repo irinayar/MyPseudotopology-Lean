@@ -1,0 +1,4 @@
+import LeanCheck.ThreePrimesDepthsM57
+#print axioms ThreePrimesDepthsM57.density_lower
+#print axioms ThreePrimesDepthsM57.filters_depths
+#print axioms ThreePrimesDepthsM57.filters_little_o

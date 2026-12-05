@@ -1,0 +1,11 @@
+import LeanCheck.ThreePrimesSegmentsM56
+#print axioms ThreePrimesSegmentsM56.abs_count_sub_le
+#print axioms ThreePrimesSegmentsM56.segment_step
+#print axioms ThreePrimesSegmentsM56.segment_step_eight
+#print axioms ThreePrimesSegmentsM56.seg_exp
+#print axioms ThreePrimesSegmentsM56.seg_exp_zero
+#print axioms ThreePrimesSegmentsM56.seg_exp_targets
+#print axioms ThreePrimesSegmentsM56.seg_tendsto
+#print axioms ThreePrimesSegmentsM56.filters_interval
+#print axioms ThreePrimesSegmentsM56.filters_period
+#print axioms ThreePrimesSegmentsM56.every_modulus

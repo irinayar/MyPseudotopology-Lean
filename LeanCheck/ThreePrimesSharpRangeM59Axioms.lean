@@ -1,0 +1,3 @@
+import LeanCheck.ThreePrimesSharpRangeM59
+#print axioms ThreePrimesSharpRangeM59.prod_T
+#print axioms ThreePrimesSharpRangeM59.sqrt_decay_sharp

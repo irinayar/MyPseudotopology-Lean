@@ -249,3 +249,18 @@ Finite identities behind the correlation decomposition of the signed sum of fibr
 - `dispersion_identity_one`, `dispersion_identity`: for `Q`, `M > 0` and `W : ZMod Q → ZMod M → ℂ`, `∑ k, ∑ j, ‖∑ c, ∑ y, W c y * e (k c / Q + j y / M)‖ ^ 2 = Q * M * ∑ c, ∑ y, ‖W c y‖ ^ 2` (and the one-dimensional version).
 
 Not formalized: the Chinese remainder parametrization of the candidates, the factorization of the Fourier coefficients, the pairing and collapse identities, and the identification of the family `W` with the candidate sets. Axiom file: `propext`, `Classical.choice`, `Quot.sound` only. Typechecked with Lean 4.35.0 and the pinned Mathlib with the `lean` command by the author of the module; not yet built independently.
+
+## The ball of one base: equidistribution of residues (`ThreePrimesAllBlocksM54` to `ThreePrimesSharpRangeM59`)
+
+Notation. Fix an integer `p >= 2`, a radius `0 < r < 1/2` and a target `θ j` at every level. `ball θ r p n` is the set of integers `0 <= x < p ^ n ^ 2` with `‖x / p ^ j ^ 2 - θ j‖ < r` for `1 <= j <= n`, and `E F q` is the `ℓ¹` distance from uniform of the residues modulo `q` of a uniform element of the finite set `F`. Level `j` has `T p j = p ^ (2 j - 1)` possible digits.
+
+- `ThreePrimesAllBlocksM54`: a bound for the character sum over one block (`dirichlet_bound`, `block_factor`); a nonzero frequency modulo `q` prime to `p` cannot be resonant on many consecutive levels (`exists_resonance_free`); `E` of the whole ball is at most an end-term error plus `ρ ^ G` times a collision term (`allBlocks`, `allBlocks_zero`, `allBlocks_targets`); `mem_ball_iff` identifies the recursively defined ball with the set above.
+- `ThreePrimesAllModuliM55`: exponential decay of `E` for all `q <= p ^ (α N)` prime to `p`; `E <= C exp (-c sqrt N)` for `log_p q <= c0 N ^ (3/2)` with `c0 ^ 2 < 2 log (1/ρ) / (5 log (1/r))`; `E -> 0` if `log q_N = o(N ^ (3/2))`. Targets `0`, and arbitrary targets when `1 < 2 r p`, with constants chosen before the targets in the two decay statements.
+- `ThreePrimesSegmentsM56`: the worst initial segment satisfies `D (m+1) <= (2 r T E m + 4 D m) / (2 r T - 2)` when `1 < r T`, hence the same ranges of moduli; the count of the elements of the ball in an interval which pass two further tests to coprime bases `b`, `c`; the law modulo `(q1, q2)` with `q1 ∣ p ^ m ^ 2` is close to a product.
+- `ThreePrimesDepthsM57`: for `b`, `c` coprime to each other and to `p` there is `ε > 0` such that on a whole period the count with further depths up to `ε N ^ (2/3)` is asymptotic to the main term; the same for depths `o(N ^ (2/3))`.
+- `ThreePrimesLimitsM58`: moduli at which the ball with targets `0` stays biased. For `q = p ^ K ^ 2 - 1` with `N >= K` and `2 K ^ 2 - N ^ 2 -> ∞` the mean of `e (h X / q)` tends to `sin (2 π h r) / (2 π h r)`; when `2 K ^ 2 + 1 = L ^ 2`, `N >= L` and `3 K ^ 2 - N ^ 2 -> ∞` it tends to a product of two such factors; consequently `E` stays away from `0` at the first moduli.
+- `ThreePrimesSharpRangeM59`: the second statement of `ThreePrimesAllModuliM55` for the larger range `c0 ^ 2 < 2 log (1/ρ) / log (1/r)`; the form of the proof was proposed by ChatGPT.
+
+These are statements about one base (with two further bases only in the counting statements named above). Nothing is claimed about the three balls at comparable depths, and nothing about novelty. No hypothesis from the literature is assumed.
+
+Each module has an axiom file; `propext`, `Classical.choice`, `Quot.sound` only. Typechecked with Lean 4.35.0 and the pinned Mathlib with the `lean` command by the author of the modules; not yet built independently.

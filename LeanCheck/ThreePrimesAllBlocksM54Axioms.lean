@@ -1,0 +1,9 @@
+import LeanCheck.ThreePrimesAllBlocksM54
+#print axioms ThreePrimesAllBlocksM54.dirichlet_bound
+#print axioms ThreePrimesAllBlocksM54.block_factor
+#print axioms ThreePrimesAllBlocksM54.exists_resonance_free
+#print axioms ThreePrimesAllBlocksM54.dist_ball_step
+#print axioms ThreePrimesAllBlocksM54.allBlocks
+#print axioms ThreePrimesAllBlocksM54.allBlocks_zero
+#print axioms ThreePrimesAllBlocksM54.allBlocks_targets
+#print axioms ThreePrimesAllBlocksM54.mem_ball_iff

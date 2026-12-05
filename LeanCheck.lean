@@ -1042,3 +1042,15 @@ import LeanCheck.PVGFiveFinest
 import LeanCheck.PVGFiveServing
 import LeanCheck.PVGFiveContinuum
 import LeanCheck.PVGFiveVector
+import LeanCheck.ThreePrimesAllBlocksM54
+import LeanCheck.ThreePrimesAllBlocksM54Axioms
+import LeanCheck.ThreePrimesAllModuliM55
+import LeanCheck.ThreePrimesAllModuliM55Axioms
+import LeanCheck.ThreePrimesSegmentsM56
+import LeanCheck.ThreePrimesSegmentsM56Axioms
+import LeanCheck.ThreePrimesDepthsM57
+import LeanCheck.ThreePrimesDepthsM57Axioms
+import LeanCheck.ThreePrimesLimitsM58
+import LeanCheck.ThreePrimesLimitsM58Axioms
+import LeanCheck.ThreePrimesSharpRangeM59
+import LeanCheck.ThreePrimesSharpRangeM59Axioms

@@ -1,0 +1,11 @@
+import LeanCheck.ThreePrimesAllModuliM55
+#print axioms ThreePrimesAllModuliM55.exp_decay_zero
+#print axioms ThreePrimesAllModuliM55.exp_decay_targets
+#print axioms ThreePrimesAllModuliM55.sqrt_decay_zero
+#print axioms ThreePrimesAllModuliM55.sqrt_decay_targets
+#print axioms ThreePrimesAllModuliM55.tendsto_zero_zero
+#print axioms ThreePrimesAllModuliM55.tendsto_zero_targets
+#print axioms ThreePrimesAllModuliM55.Params.exp_decay
+#print axioms ThreePrimesAllModuliM55.Params.large_bound
+#print axioms ThreePrimesAllModuliM55.Params.sqrt_decay
+#print axioms ThreePrimesAllModuliM55.Block.tendsto_uniform

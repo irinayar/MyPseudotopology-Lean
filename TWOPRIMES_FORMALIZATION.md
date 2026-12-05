@@ -865,3 +865,8 @@ formalized.
 
 Differences from the article: the statements do not say that `C`, `c` or the place can be computed.
 Not formalized: Corollary 6.27, the statements on signed digits, and the case of one base.
+
+## TwoPrimesCountedDigits (axioms: TwoPrimesAxioms70)
+
+- `counted_dc`, `counted_nz`: Theorem 6.25 of the article TwoPrimesV for digit changes and for non-zero
+  digits, with `IntervalThm` as a hypothesis and without the statement that `C` can be computed.

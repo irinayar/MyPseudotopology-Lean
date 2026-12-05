@@ -1034,3 +1034,5 @@ import LeanCheck.TwoPrimesCountOutside
 import LeanCheck.TwoPrimesCounted
 import LeanCheck.TwoPrimesRate
 import LeanCheck.TwoPrimesAxioms69
+import LeanCheck.TwoPrimesCountedDigits
+import LeanCheck.TwoPrimesAxioms70

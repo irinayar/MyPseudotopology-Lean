@@ -10,7 +10,8 @@ Theorem*, arXiv:1008.2340), over the rationals and for integer points:
 * the forms have coefficients which are quotients of integers of size at most `B`, with
   `B ≥ max(k, 2)`;
 * the exceptional subspace of that theorem is given by integer equations `A z = 0` with entries at
-  most `B ^ 16 ^ k` (from the bound `h(T) ≤ (max h(L)) ^ 4 ^ k` and Minkowski's theorem);
+  most `B ^ 16 ^ k` (the Plücker coordinates of `T` give such equations, with
+  `h(T) ≤ (max h(L)) ^ 4 ^ k`);
 * the lower end `max(H^(1/R), k^(1/δ))` of the intervals and the factor `Δ^(1/k)` are absorbed in
   one explicit height `B ^ (4 k² (k (|S|+3))^k / δ)`;
 * the factors of the twisted height at the primes outside `S` are at most `1` for integer points,

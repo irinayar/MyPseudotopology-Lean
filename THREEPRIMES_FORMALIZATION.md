@@ -277,3 +277,17 @@ Same notation as in the previous section; `D n` is the worst `ℓ¹` distance fr
 No record computation is formalized. These are elementary statements, nearly all about one base. Nothing is claimed about the three balls at comparable depths, and nothing about novelty. Some of the statements of the last module were proposed by ChatGPT. No hypothesis from the literature is assumed.
 
 Each module has an axiom file; `propext`, `Classical.choice`, `Quot.sound` only. Typechecked with Lean 4.35.0 and the pinned Mathlib with the `lean` command by the author of the modules; not yet built independently.
+
+## A larger constant for moduli up to `p ^ (c0 N ^ (3/2))` (`ThreePrimesSigmaM64`)
+
+Same notation as above, targets `0`. Let `σ(r)` be the supremum over `u >= 1/2` of `|sin (π r u) / (π r u) * cos (π (1 - r) u)|`.
+
+- `sigma_pos`, `sigma_lt_one`: `0 < σ(r) < 1` for `0 < r < 1/2`.
+- `block_sigma`: for every `ρ > σ(r)` and all large levels `j`, the mean of the character over the digits of one block has modulus at most `ρ` at every `x` with `‖x‖ >= 1 / (2 p ^ (2 j - 1))`.
+- `prod_runs`: a product bound over consecutive runs of different lengths.
+- `sigma_decay`: if `c0 > 0` and `c0 ^ 2 < 4 log (1 / σ(r)) / log (1 / (2 r))`, there are `C, c > 0` with `E <= C exp (-c sqrt N)` for all `N` and all `q` prime to `p` with `log_p q <= c0 N ^ (3/2)`.
+- `targets_decay`: the same for arbitrary targets with `1 < 2 r p`, with `(1 + cos (π r / 8)) / 2` in place of `σ(r)`; `decay_of_factor` is the common argument.
+
+This enlarges the constant of `ThreePrimesAllModuliM55` and `ThreePrimesSharpRangeM59`; the exponent `3/2` is the same. No constant is claimed to be sharp, and nothing about novelty. One base only. No hypothesis from the literature is assumed.
+
+Axiom file: `propext`, `Classical.choice`, `Quot.sound` only. Typechecked with Lean 4.35.0 and the pinned Mathlib with the `lean` command by the author of the module; not yet built independently.

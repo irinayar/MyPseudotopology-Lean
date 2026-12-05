@@ -52,3 +52,9 @@ requires mathematical review.
 
 `LeanCheck/PVGFiveVector.lean`: `Serving.mul_continuous_iff` (`x -> c x` is continuous for `gamA`
 exactly when `c A` is contained in `A`) and `Serving.not_all_mul_continuous`.
+
+## The vicinity filter
+
+`LeanCheck/PVGFiveVicinity.lean`: `PVG.Lac.vicinity_ne_nhds_IS` (lacunary PVG) and
+`PVG.Lac.vicinity_ne_nhds_IZ` (integer coefficients): the vicinity filter at 0 is not the
+neighbourhood filter of the topological modification.

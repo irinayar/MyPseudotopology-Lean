@@ -1257,3 +1257,9 @@ No `sorry`; only `propext`, `Classical.choice` and `Quot.sound`. Built with Lean
 exactly when `c A` is contained in `A`. `not_all_mul_continuous`: for `A` not zero some multiplication
 is not continuous, so `gamA` is not a vector group topology. Only `propext`, `Classical.choice` and
 `Quot.sound`.
+
+## The vicinity filter of the lacunary PVG and group (`PVGFiveVicinity`, 5 December 2026)
+
+`vicinity_ne_nhds_IS` and `vicinity_ne_nhds_IZ`: some member of the vicinity filter at 0 contains no set
+that is open around 0 for the topological modification, for the ideal with real and with integer
+coefficients. Only `propext`, `Classical.choice` and `Quot.sound`.

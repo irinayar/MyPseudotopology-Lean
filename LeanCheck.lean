@@ -1078,3 +1078,5 @@ import LeanCheck.ThreePrimesHolderM65
 import LeanCheck.ThreePrimesHolderM65Axioms
 import LeanCheck.ThreePrimesPointwiseM66
 import LeanCheck.ThreePrimesPointwiseM66Axioms
+import LeanCheck.ThreePrimesIntervalsM67
+import LeanCheck.ThreePrimesIntervalsM67Axioms

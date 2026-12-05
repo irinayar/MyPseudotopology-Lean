@@ -1,0 +1,4 @@
+import LeanCheck.ThreePrimesIntervalsM67
+#print axioms ThreePrimesIntervalsM67.interval_classes
+#print axioms ThreePrimesIntervalsM67.cls_blk
+#print axioms ThreePrimesIntervalsM67.blk_disjoint

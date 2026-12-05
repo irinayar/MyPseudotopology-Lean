@@ -318,3 +318,13 @@ The same argument with the first powers of the factors bounds each class separat
 One base only; no constant is claimed to be sharp, and nothing is claimed about novelty. The consequences for several bases are not stated in these modules. No hypothesis from the literature is assumed.
 
 Axiom files: `propext`, `Classical.choice`, `Quot.sound` only. Typechecked with Lean 4.35.0 and the pinned Mathlib with the `lean` command by the author of the modules; not yet built independently.
+
+## Every residue class on intervals (`ThreePrimesIntervalsM67`)
+
+Same notation as for `ThreePrimesPointwiseM66`.
+
+- `interval_classes`: suppose every residue class modulo `q` of the ball of depth `n` has relative error at most `Δ`, and an interval `[lo, hi)` contains `k >= 1` complete blocks `Q t + [0, Q)`, `Q = p ^ (n ^ 2)`, with `t` in the window of radius `r - 1 / p ^ (2 n + 1)`, where `k` counts all such blocks. Then every residue class of the ball of depth `n + 1` inside the interval has relative error at most `Δ + 8 (1 + Δ) / k`. No coprimality is used.
+
+The constant `8` is not claimed to be sharp. The consequences for intervals of positive proportion and for several bases are not stated in this module.
+
+Axiom file: `propext`, `Classical.choice`, `Quot.sound` only. Typechecked with Lean 4.35.0 and the pinned Mathlib with the `lean` command by the author of the module; not yet built independently.

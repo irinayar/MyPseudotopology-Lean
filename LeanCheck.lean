@@ -977,6 +977,7 @@ import LeanCheck.PVGFourCharacterized
 import LeanCheck.PVGFourReflexive
 import LeanCheck.PVGFourCountable
 import LeanCheck.PVGFourDuality
+import LeanCheck.PVGFourRigid
 import LeanCheck.TwoPrimesExactRatio
 import LeanCheck.TwoPrimesExactTree
 import LeanCheck.TwoPrimesTreeRatio

@@ -9,6 +9,7 @@ import LeanCheck.PVGFourCharacterized
 import LeanCheck.PVGFourReflexive
 import LeanCheck.PVGFourCountable
 import LeanCheck.PVGFourDuality
+import LeanCheck.PVGFourRigid
 
 /-!
 Prints the axioms used by the main declarations listed in `PVGfour_supplement/README.md`.
@@ -69,3 +70,7 @@ open PVGFour
 #print axioms PVGFour.Duality.isEmbedding_Coh
 #print axioms PVGFour.Duality.character_Coh
 #print axioms PVGFour.Duality.isEmbedding_Rnu
+
+#print axioms PVGFour.Rigid.baire_compact_complete
+#print axioms PVGFour.Rigid.isCompact_scaled
+#print axioms PVGFour.Rigid.not_rigid

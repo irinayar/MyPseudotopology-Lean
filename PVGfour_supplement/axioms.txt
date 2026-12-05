@@ -43,3 +43,6 @@
 'PVGFour.Duality.isEmbedding_Coh' depends on axioms: [propext, Classical.choice, Quot.sound]
 'PVGFour.Duality.character_Coh' depends on axioms: [propext, Classical.choice, Quot.sound]
 'PVGFour.Duality.isEmbedding_Rnu' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PVGFour.Rigid.baire_compact_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PVGFour.Rigid.isCompact_scaled' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PVGFour.Rigid.not_rigid' depends on axioms: [propext, Classical.choice, Quot.sound]

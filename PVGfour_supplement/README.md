@@ -90,6 +90,11 @@ Here `s n > 0` is any monotone real sequence with `s n / s (n+1) → 0`.
 
 The same `s n` as in the previous table, and `A` a countable additive subgroup other than 0.
 
+| Statement | Module | Declaration |
+| --- | --- | --- |
+| No sequence `delta` whose coefficients contain `A` satisfies the condition of rigidity for the topology that `G_A` induces on the line | `PVGFourRigid` | `not_rigid` |
+| That topology makes the sets `a S`, `a` in `A`, relatively compact | `PVGFourRigid` | `isCompact_scaled` |
+
 Not formalized here: that total boundedness of `a T` is the same as the Bohr trace for the lacunary
 set, and that for a countable group `A` the finest serving topology makes `a T` totally bounded
 only for `a ∈ A`. The ring statements for countable subrings use the latter.
@@ -110,7 +115,7 @@ revision pinned in `lake-manifest.json`:
 
     lake exe cache get
     lake build LeanCheck.PVGFourJoins LeanCheck.PVGFourDimension LeanCheck.PVGFourSeparated
-    lake build LeanCheck.PVGFourHomomorphisms LeanCheck.PVGFourComplements LeanCheck.PVGFourCharacterized LeanCheck.PVGFourReflexive LeanCheck.PVGFourCountable LeanCheck.PVGFourDuality
+    lake build LeanCheck.PVGFourHomomorphisms LeanCheck.PVGFourComplements LeanCheck.PVGFourCharacterized LeanCheck.PVGFourReflexive LeanCheck.PVGFourCountable LeanCheck.PVGFourDuality LeanCheck.PVGFourRigid
     lake env lean PVGfour_supplement/PVGfourAxioms.lean
 
 `axioms.txt` is the output of the last command's file: every listed declaration depends only on
@@ -124,7 +129,7 @@ In a separate check at commit `892ed1a` the modules above and what they import w
 was resumed in the same checkout). It finished with style warnings only, and the output of
 `PVGfourAxioms.lean` agreed byte for byte with `axioms.txt`. That check was made before the
 modules `PVGFourHomomorphisms`, `PVGFourComplements`, `PVGFourCharacterized`, `PVGFourReflexive`,
-`PVGFourCountable` and `PVGFourDuality` were added; these six were checked file by file only.
+`PVGFourCountable`, `PVGFourDuality` and `PVGFourRigid` were added; these seven were checked file by file only.
 
 A Lean proof verifies its formal statement. That a statement matches the mathematics it is meant
 to express still has to be read by a person.

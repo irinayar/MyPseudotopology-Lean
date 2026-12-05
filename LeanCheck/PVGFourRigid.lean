@@ -11,7 +11,8 @@ and `δ k → 0` with `A ⊆ A(δ)`, that is, `‖α i * δ k * s n‖ → 0` as
 set `F` such that every `x` with all `‖δ k * x‖ ≤ ε` has `e (x - f) ∈ O` for some `f ∈ F`. So the topology that
 `e` induces on `ℝ` from `G_A` violates the condition in the definition of rigidity.
 
-`isCompact_scaled` records that this induced topology makes the sets `a S`, `a ∈ A`, relatively compact.
+`isCompact_scaled` records that the images in `G_A` of the sets `a S`, `a ∈ A`, lie in compact subsets of `G_A`;
+so these sets are totally bounded for the induced topology on `ℝ` (they are not relatively compact in `ℝ`).
 
 A Lean proof verifies its formal statement under its hypotheses; the correspondence with the article requires mathematical review.
 -/

@@ -1206,7 +1206,8 @@ Imports `PVGFourDuality`, same `s`, `alpha`, `A`. `delta k` is a real sequence w
 - `not_rigid`: it is not true that for every neighbourhood `O` of 0 in the coherent group there are
   `eps > 0` and a finite `F` such that every `x` with all `||delta k * x|| <= eps` has `e (x - f)` in `O`
   for some `f` in `F`. So the topology induced on the line violates the condition defining rigidity.
-- `isCompact_scaled`: that topology makes the sets `a S`, `a` in `A`, relatively compact.
+- `isCompact_scaled`: the images in the coherent group of the sets `a S`, `a` in `A`, lie in compact
+  subsets of it; so these sets are totally bounded for the induced topology on the line.
 - `baire_compact_complete`: a Baire theorem for closed subsets of a compact times a complete metric space.
 
 Not formalized: that this induced topology is the finest one serving `A`; the equivalence with bounded

@@ -93,7 +93,7 @@ The same `s n` as in the previous table, and `A` a countable additive subgroup o
 | Statement | Module | Declaration |
 | --- | --- | --- |
 | No sequence `delta` whose coefficients contain `A` satisfies the condition of rigidity for the topology that `G_A` induces on the line | `PVGFourRigid` | `not_rigid` |
-| That topology makes the sets `a S`, `a` in `A`, relatively compact | `PVGFourRigid` | `isCompact_scaled` |
+| The images in `G_A` of the sets `a S`, `a` in `A`, lie in compact subsets of `G_A`, so these sets are totally bounded for that topology | `PVGFourRigid` | `isCompact_scaled` |
 
 Not formalized here: that total boundedness of `a T` is the same as the Bohr trace for the lacunary
 set, and that for a countable group `A` the finest serving topology makes `a T` totally bounded

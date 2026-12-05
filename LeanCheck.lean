@@ -767,6 +767,8 @@ import LeanCheck.PGSixVicinity
 import LeanCheck.PGSixSemigroup
 import LeanCheck.PGSixUncountable
 import LeanCheck.PGSixMetric
+import LeanCheck.PGSixSmall
+import LeanCheck.PGSixSmallSemi
 import LeanCheck.PGFourAxioms
 import LeanCheck.PVGTwoNoWitness
 import LeanCheck.PVGTwoNoWitnessAxioms

@@ -59,3 +59,19 @@ Not formalized: the description of the topological modification by a subgroup in
 explicit example in the Cantor group, and the count showing that the subgroup of `bohr_example` has index at
 least three in the sense of `not_semigroup_index_three`.
 
+## `PGSixSmall` and `PGSixSmallSemi` (4 December 2026)
+
+No countability is assumed on the compact group.
+
+| Declaration | Statement |
+|---|---|
+| `haar_average` | In a compact group with a dense countably enumerated subgroup, the averages over the points `∑ kᵢ eᵢ`, `kᵢ < N`, tend to the Haar integral. |
+| `null_holes` | For a null set `E` of a compact metrizable quotient, countable or not, and weights converging to Haar measure: points of positive weight whose images have closure missing `E` and whose closure contains a given fibre. |
+| `not_semigroup_small_infinite` | If a metrizable quotient makes the image of `M` infinite, null and of cardinality below the continuum, and the elements of `G` whose image lies in it have infinite index: the ultrafilters finer than the vicinity filter are not closed under sums. |
+| `not_semigroup_small_finite` | The finite index case, with the covering property of the quotient as a hypothesis. |
+| `not_semigroup_countable_infinite` | `M` countably infinite with `M ∩ G` of infinite index. |
+| `not_semigroup_countable_finite` | `M` countable, `M ∩ G` of finite index and a coset of its closure outside `M ∩ G` meeting `M`. |
+
+Not formalized: that a set of cardinality below `non(null)` is null, and that fewer than `cov(meagre)` nowhere
+dense sets do not cover a compact metrizable group without isolated points. These enter as hypotheses.
+

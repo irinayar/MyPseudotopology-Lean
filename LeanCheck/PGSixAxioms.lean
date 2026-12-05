@@ -1,6 +1,7 @@
 import LeanCheck.PGSixVicinity
 import LeanCheck.PGSixSemigroup
 import LeanCheck.PGSixUncountable
+import LeanCheck.PGSixMetric
 
 /-! Axioms used by the PGsix modules. -/
 
@@ -18,3 +19,8 @@ import LeanCheck.PGSixUncountable
 #print axioms PG.UncountSix.continuum_le_card
 #print axioms PG.SemiSix.not_semigroup_metrizable_small
 #print axioms PG.UncountSix.continuum_le_inter
+#print axioms PG.MetricSix.closed_semigroup
+#print axioms PG.MetricSix.not_semigroup_infinite_index
+#print axioms PG.MetricSix.not_semigroup_index_three
+#print axioms PG.MetricSix.index_two
+#print axioms PG.MetricSix.bohr_example

@@ -43,3 +43,19 @@ finite index case.
 A group topology is coarser than the topological modification exactly when its neighbourhoods of `0` have the
 property used in `consequences`.
 
+## `PGSixMetric` (4 December 2026)
+
+No countability is assumed on `M`. `H = M ∩ G`, `D` is the closure of `H`.
+
+| Declaration | Statement |
+|---|---|
+| `closed_semigroup` | If `M` is closed, the ultrafilters finer than the vicinity filter are closed under sums. |
+| `not_semigroup_infinite_index` | Metrizable `C`, `M` not closed, `H` of infinite index: they are not closed under sums. |
+| `not_semigroup_index_three` | Metrizable `C`, `H` of finite index, `g ∉ H`, the coset `g + D` meets `M`, and some `h ∈ D` has neither `h` nor `h + g` in `M`: the same conclusion. |
+| `index_two` | `H` of finite index, `g ∉ H`, `g + D` meets `M`, and every `d ∈ D` has `d` or `d + g` in `M`: they are closed under sums, but some member of the vicinity filter is not a neighbourhood of `0` for the topological modification. |
+| `bohr_example` | In the Bohr compactification of `ℤ`, for `k ≥ 2`: a subgroup `M` with `M ∩ ℤ = kℤ` such that `1 + D` meets `M`, the finer ultrafilters are closed under sums and the modification is indiscrete. |
+
+Not formalized: the description of the topological modification by a subgroup in the index two case, the
+explicit example in the Cantor group, and the count showing that the subgroup of `bohr_example` has index at
+least three in the sense of `not_semigroup_index_three`.
+

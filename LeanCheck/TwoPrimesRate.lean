@@ -453,6 +453,23 @@ lemma rate_atTop (l : Fin s → ℕ) (hl : ∀ t, 2 ≤ l t) (hs : 0 < s) (m : F
   field_simp
   ring
 
+/-- A number which is the cut of every base at one height lies in the common grid above it. -/
+lemma grid_of_cuts (l : Fin s → ℕ) (hl : ∀ t, 2 ≤ l t) (hs0 : 0 < s) (L : ℕ) (hL : L ≠ 0)
+    (c Z : ℝ) (hcZ : c ≤ Z) (α : Fin s → ℕ → ℚ) (hLat : ∀ i n, InLat (L * l i ^ n) (α i n))
+    (T : ℚ) (hT : ∀ i, α i ⌊c / log (l i)⌋₊ = T) :
+    ∃ z : ℤ, (T : ℝ) = (z : ℝ) / ((L : ℝ) * gAll l Z) := by
+  have hne : (univ : Finset (Fin s)).Nonempty := ⟨⟨0, hs0⟩, mem_univ _⟩
+  have h1 : InLat (L * gAll l c) T :=
+    common_inLat hs0 L c fun i => by rw [← hT i]; exact hLat i _
+  obtain ⟨z, hz⟩ := h1.mono (mul_dvd_mul_left L (gAll_dvd_mono hl hcZ))
+  refine ⟨z, ?_⟩
+  have hden : (L : ℝ) * gAll l Z ≠ 0 :=
+    mul_ne_zero (by exact_mod_cast hL) (by exact_mod_cast (gcdA_pos hl univ hne Z).ne')
+  rw [eq_div_iff hden]
+  have := congrArg (fun q : ℚ => (q : ℝ)) hz
+  push_cast at this
+  exact this
+
 /-- **Corollary 6.26**, digit changes. -/
 theorem dc_rate (l : Fin s → ℕ) (hl : ∀ t, 2 ≤ l t) (hs : 2 ≤ s)
     (hIT : IntervalThm (primes l)) (hg : (univ : Finset (Fin s)).gcd l = 1) :
@@ -495,7 +512,8 @@ theorem dc_rate (l : Fin s → ℕ) (hl : ∀ t, 2 ≤ l t) (hs : 2 ≤ s)
   obtain ⟨ys, hys, hmain⟩ := hc K
   refine ⟨ys, hys, fun Y hY1 hYlow hout F hF hall => ?_⟩
   have hY0 : 0 ≤ Y := le_trans zero_le_one (le_trans (le_max_right _ _) hY1)
-  obtain ⟨z, hz⟩ := hmain Y hYlow hout ξ (fun i => alphaDC (l i) ξ) (fun i => approxDC (hl i) ξ)
+  obtain ⟨c, _, hcR, T, hT, hz⟩ := hmain Y hYlow hout ξ (fun i => alphaDC (l i) ξ)
+    (fun i => approxDC (hl i) ξ)
     (fun i n => inLat_approx l hl i (approxDC (hl i) ξ) n) F hF (by
       intro i j h1 h4 h0
       have hj : 1 ≤ j := by
@@ -505,7 +523,9 @@ theorem dc_rate (l : Fin s → ℕ) (hl : ∀ t, 2 ≤ l t) (hs : 2 ≤ s)
         · exact h5
       refine hall i j h1 h4 fun heq => h0 ?_
       rw [alphaDC_sub (hl i) ξ hj, ← heq, sub_self, Int.cast_zero, zero_div])
-  rw [gAll_eq_one hg, Nat.cast_one, mul_one] at hz
+  obtain ⟨z, hzT⟩ := grid_of_cuts l hl hs0 (Lc l) (Lc_ne_zero l hl) c (3 * Y) hcR
+    (fun i => alphaDC (l i) ξ) (fun i n => inLat_approx l hl i (approxDC (hl i) ξ) n) T hT
+  rw [hzT, gAll_eq_one hg, Nat.cast_one, mul_one] at hz
   exact absurd (le_trans (hd z) hz) (not_le.2 (h2 Y (le_trans (le_max_left _ _) hY1)))
 
 /-- **Corollary 6.26**, non-zero digits. -/
@@ -556,7 +576,8 @@ theorem nz_rate (l : Fin s → ℕ) (hl : ∀ t, 2 ≤ l t) (hs : 2 ≤ s)
       pow_ne_zero _ (by exact_mod_cast (show l i ≠ 0 by have := hl i; omega))
     simp only [alphaNZ, one_mul, Nat.cast_pow]
     rw [div_mul_cancel₀ _ h0]
-  obtain ⟨z, hz⟩ := hmain Y hYlow hout ξ (fun i => alphaNZ (l i) ξ) (fun i => approxNZ (hl i) ξ)
+  obtain ⟨c, _, hcR, T, hT, hz⟩ := hmain Y hYlow hout ξ (fun i => alphaNZ (l i) ξ)
+    (fun i => approxNZ (hl i) ξ)
     hlat F hF (by
       intro i j h1 h4 h0
       have hj : 1 ≤ j := by
@@ -566,7 +587,9 @@ theorem nz_rate (l : Fin s → ℕ) (hl : ∀ t, 2 ≤ l t) (hs : 2 ≤ s)
         · exact h5
       refine hall i j h1 h4 fun heq => h0 ?_
       rw [alphaNZ_sub (hl i) ξ hj, heq, Int.cast_zero, zero_div])
-  rw [gAll_eq_one hg, Nat.cast_one] at hz
+  obtain ⟨z, hzT⟩ := grid_of_cuts l hl hs0 1 one_ne_zero c (3 * Y) hcR
+    (fun i => alphaNZ (l i) ξ) hlat T hT
+  rw [hzT, gAll_eq_one hg, Nat.cast_one] at hz
   have h5 := hd z
   rw [Nat.cast_one] at h5
   rw [mul_one] at hz

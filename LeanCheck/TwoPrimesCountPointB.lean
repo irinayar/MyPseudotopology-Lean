@@ -24,7 +24,9 @@ lemma mkPoint {s : ℕ} (l : Fin s → ℕ) (hl : ∀ t, 2 ≤ l t) (hs0 : 0 < s
     (hLat : ∀ i n, InLat (L * l i ^ n) (α i n)) (F : Finset (Fin s × ℕ)) (hF : F.card ≤ K)
     (hFm : ∀ (i : Fin s) (j : ℕ), Y < (j : ℝ) * log (l i) → (j : ℝ) * log (l i) ≤ R * Y →
       α i j - α i (j - 1) ≠ 0 → (i, j) ∈ F)
-    (hfar : ∀ z : ℤ, P * exp (-(β * Y)) < |ξ - (z : ℝ) / ((L : ℝ) * gAll l (R * Y))|) :
+    (hfar : ∀ c : ℝ, Y ≤ c → c ≤ R * Y →
+      (∀ i, α i ⌊c / log (l i)⌋₊ = α i0 ⌊c / log (l i0)⌋₊) →
+      ¬ |ξ - (α i0 ⌊c / log (l i0)⌋₊ : ℝ)| ≤ P * exp (-(β * Y))) :
     ∃ (hh : Fin (K + 1)) (g : Fin (hh : ℕ) → Fin s × (Finset.Icc (-(En : ℤ)) En))
       (pt : Point l L P C2 lc R δ0 ρ (fun t => (g t).1)
         (fun t => (((g t).2.1 : ℤ) : ℚ) / ((l (g t).1 : ℚ) - 1)) i0 Y),
@@ -282,27 +284,14 @@ lemma mkPoint {s : ℕ} (l : Fin s → ℕ) (hl : ∀ t, 2 ≤ l t) (hs0 : 0 < s
   have hTne : ∃ i, Tv i ≠ Tv i0 := by
     by_contra hall
     push Not at hall
-    have h1 : InLat (L * gAll l c1) (Tv i0) :=
-      common_inLat hs0 L c1 fun i => by
-        rw [← hall i]; exact hLat i (m1 i)
+    have hYc1 : Y ≤ c1 :=
+      le_trans hc0a (le_trans (le_add_of_nonneg_right hw0.le) hsep)
     have hc1R : c1 ≤ R * Y := le_trans (le_add_of_nonneg_right hw0.le) hc1u
-    have h2 : InLat (L * gAll l (R * Y)) (Tv i0) :=
-      h1.mono (mul_dvd_mul_left L (gAll_dvd_mono hl hc1R))
-    obtain ⟨z, hz⟩ := h2
-    have hden : (L : ℝ) * gAll l (R * Y) ≠ 0 :=
-      mul_ne_zero hLR.ne' (by exact_mod_cast (gcdA_pos hl univ hne (R * Y)).ne')
-    have e1 : (z : ℝ) / ((L : ℝ) * gAll l (R * Y)) = (Tv i0 : ℝ) := by
-      rw [div_eq_iff hden]
-      have := congrArg (fun q : ℚ => (q : ℝ)) hz
-      push_cast at this
-      exact this.symm
-    have h3 := hfar z
-    rw [e1] at h3
-    have h4 : |ξ - (Tv i0 : ℝ)| ≤ P * exp (-(β * Y)) := by
-      refine (hTc i0).trans (mul_le_mul_of_nonneg_left (exp_le_exp.2 ?_) hP0)
-      have h5 : β * Y ≤ (R - δ0) * Y := mul_le_mul_of_nonneg_right (by linarith) hY0.le
-      linarith
-    exact absurd h3 (not_lt.2 h4)
+    refine hfar c1 hYc1 hc1R (fun i => hall i) ?_
+    change |ξ - (Tv i0 : ℝ)| ≤ P * exp (-(β * Y))
+    refine (hTc i0).trans (mul_le_mul_of_nonneg_left (exp_le_exp.2 ?_) hP0)
+    have h5 : β * Y ≤ (R - δ0) * Y := mul_le_mul_of_nonneg_right (by linarith) hY0.le
+    linarith
   set v : Fin (s + (hh : ℕ)) → ℤ := Fin.append x y with hv
   have hvx : ∀ i, v (Fin.castAdd (hh : ℕ) i) = x i := fun i => by
     simp only [hv, Fin.append_left]

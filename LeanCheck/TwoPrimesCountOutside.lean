@@ -48,10 +48,15 @@ lemma outside_K {s : ℕ} (l : Fin s → ℕ) (hl : ∀ t, 2 ≤ l t) (hs0 : 0 <
     (hLat : ∀ i n, InLat (L * l i ^ n) (α i n)) (F : Finset (Fin s × ℕ)) (hF : F.card ≤ K)
     (hFm : ∀ (i : Fin s) (j : ℕ), Y < (j : ℝ) * log (l i) → (j : ℝ) * log (l i) ≤ R * Y →
       α i j - α i (j - 1) ≠ 0 → (i, j) ∈ F) :
-    ∃ z : ℤ, |ξ - (z : ℝ) / ((L : ℝ) * gAll l (R * Y))| ≤ P * exp (-(β * Y)) := by
+    ∃ c : ℝ, Y ≤ c ∧ c ≤ R * Y ∧
+      (∀ i, α i ⌊c / log (l i)⌋₊ = α i0 ⌊c / log (l i0)⌋₊) ∧
+      |ξ - (α i0 ⌊c / log (l i0)⌋₊ : ℝ)| ≤ P * exp (-(β * Y)) := by
   classical
   by_contra hcon
-  push Not at hcon
+  have hfar : ∀ c : ℝ, Y ≤ c → c ≤ R * Y →
+      (∀ i, α i ⌊c / log (l i)⌋₊ = α i0 ⌊c / log (l i0)⌋₊) →
+      ¬ |ξ - (α i0 ⌊c / log (l i0)⌋₊ : ℝ)| ≤ P * exp (-(β * Y)) :=
+    fun c h1 h2 h3 h4 => hcon ⟨c, h1, h2, h3, h4⟩
   have hKR : (0 : ℝ) ≤ K := Nat.cast_nonneg _
   have hk21 : 1 ≤ k2 := by rw [hk2]; linarith
   -- sizes of `Y`
@@ -69,7 +74,7 @@ lemma outside_K {s : ℕ} (l : Fin s → ℕ) (hl : ∀ t, 2 ≤ l t) (hs0 : 0 <
       (exp_le_exp.2 (mul_le_mul_of_nonneg_right hcTCf (sq_nonneg k2)))
   obtain ⟨hh, g', pt, hint, hsize⟩ :=
     mkPoint l hl hs0 L hL R β P hP hP0 δ0 ρ C0 lc C2 C9 Kc hδ0pos hδ2 hδ3 hR K En hEn hρ hne
-      hlc hC0 hC2 hC9def hKc hKc1 i0 Y hY0 hYKc ξ α hApp hLat F hF hFm hcon
+      hlc hC0 hC2 hC9def hKc hKc1 i0 Y hY0 hYKc ξ α hApp hLat F hF hFm hfar
   obtain ⟨tv, htype⟩ := mkType l (fun t => (g' t).1)
     (fun t => (((g' t).2.1 : ℤ) : ℚ) / ((l (g' t).1 : ℚ) - 1)) μ C9 Y hY0 hμ0 hμ1 hC90 Bk hBk
     pt.v hint hsize

@@ -856,12 +856,12 @@ formalized.
   bounded entries. No hypothesis.
 - `step` (`TwoPrimesCountMain`): one step of the descent of subspaces, with the sizes of its equations.
 - `counted` (`TwoPrimesCounted`): for `R` above the critical ratio, `beta < R` and every `K` there are at most
-  `exp(C (K+2) log (K+2))` numbers `y` such that, for `Y >= exp(C (K+2)^2)` outside all `[y, C (K+2)^3 y)`, every
-  `xi` with at most `K` marks in `(Y, R Y]` is within `P exp(-beta Y)` of the common grid at the height `R Y`.
+  `exp(C (K+2) log (K+2))` numbers `y` such that, for `Y >= exp(C (K+2)^2)` outside all `[y, C (K+2)^3 y)`, for
+  every `xi` with at most `K` marks in `(Y, R Y]` there is `c` in `[Y, R Y]` at which the cuts of all the bases
+  are one number `T`, with `|xi - T| <= P exp(-beta Y)`.
 - `dc_rate`, `nz_rate` (`TwoPrimesRate`): if no prime divides all the bases and `xi` is irrational, the digit
   changes (non-zero digits) of all the bases up to the place `n` number at least
   `c log n log log n / log log log n` from some place on, with `c > 0` depending on the bases only.
 
-Differences from the article: the conclusion of `counted` is closeness to the common grid, not that the cuts of
-all the bases at some height are equal. The statements do not say that `C`, `c` or the place can be computed.
+Differences from the article: the statements do not say that `C`, `c` or the place can be computed.
 Not formalized: Corollary 6.27, the statements on signed digits, and the case of one base.

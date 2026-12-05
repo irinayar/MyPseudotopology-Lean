@@ -4,10 +4,10 @@ import LeanCheck.TwoPrimesCountOutside
 /-!
 # TwoPrimes: the exceptional heights, counted (Theorem 6.25 of the article)
 
-`counted`: if `R` is above the critical ratio, then for every `K` the heights `Y` at which some real
-number with at most `K` marks in `(Y, RY]` is farther than `P exp(-βY)` from the common grid at the
-height `RY` lie below `exp(C (K+2)^2)` or in at most `exp(C (K+2) log (K+2))` intervals
-`[y, C (K+2)^3 y)`.
+`counted`: if `R` is above the critical ratio, then for every `K` there are heights `exp(C (K+2)^2)`
+and at most `exp(C (K+2) log (K+2))` intervals `[y, C (K+2)^3 y)` outside which every real number
+with at most `K` marks in `(Y, RY]` has a height `c` in `[Y, RY]` at which the cuts of all the bases
+are equal and within `P exp(-βY)` of it.
 
 The interval form of the quantitative subspace theorem is the **hypothesis** `IntervalThm`.
 -/
@@ -32,7 +32,8 @@ theorem counted (l : Fin s → ℕ) (hl : ∀ t, 2 ≤ l t) (hs : 2 ≤ s)
           ∀ F : Finset (Fin s × ℕ), F.card ≤ K →
             (∀ (i : Fin s) (j : ℕ), Y < (j : ℝ) * log (l i) → (j : ℝ) * log (l i) ≤ R * Y →
               α i j - α i (j - 1) ≠ 0 → (i, j) ∈ F) →
-            ∃ z : ℤ, |ξ - (z : ℝ) / ((L : ℝ) * gAll l (R * Y))| ≤ P * exp (-(β * Y)) := by
+            ∃ c : ℝ, Y ≤ c ∧ c ≤ R * Y ∧ ∃ T : ℚ,
+              (∀ i, α i ⌊c / log (l i)⌋₊ = T) ∧ |ξ - (T : ℝ)| ≤ P * exp (-(β * Y)) := by
   classical
   have hs0 : 0 < s := by omega
   have hne : (univ : Finset (Fin s)).Nonempty := ⟨⟨0, hs0⟩, mem_univ _⟩
@@ -162,6 +163,11 @@ theorem counted (l : Fin s → ℕ) (hl : ∀ t, 2 ≤ l t) (hs : 2 ≤ s)
   · exact count_K l K N p En Bk δ0 C9 M μ ρ k2 a1 cΩ cm a2 cD Cf hs0 hsR hpdef hδ0pos hδC hC90
       hM1 hμ hμ0 hρ hk2 hN ha1 hcΩ hcm ha2 hBk hcD hcDCf zsf hc
   · intro Y hY hout ξ α hApp hLat F hF hFm
+    suffices h : ∃ c : ℝ, Y ≤ c ∧ c ≤ R * Y ∧
+        (∀ i, α i ⌊c / log (l i)⌋₊ = α i0 ⌊c / log (l i0)⌋₊) ∧
+        |ξ - (α i0 ⌊c / log (l i0)⌋₊ : ℝ)| ≤ P * exp (-(β * Y)) by
+      obtain ⟨c, h1, h2, h3, h4⟩ := h
+      exact ⟨c, h1, h2, _, h3, h4⟩
     refine outside_K l hl hs0 L hL R β P hP hP0 δ0 ρ C0 lc C2 C9 Kc hδ0pos hδ2 hδ3 hR K En hEn
       hρ hne hlc hC0 hC2 hC9def hKc hKc1 i0 hsR p N Bc B0 Bk μ k2 a1 cΩ cT Cf hk2 hN hB0 hB02
       hcT ha1 hcΩ hμ0 hμ1 hC90 hBk hCfpos hcTCf hKcCf hcΩCf _ seqf zsf h0 ?_ hz0 hrun Y hY hout

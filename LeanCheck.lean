@@ -1068,3 +1068,4 @@ import LeanCheck.PVGFiveSparse
 import LeanCheck.PVGFiveSparseGroup
 import LeanCheck.PVGFiveSparseCof
 import LeanCheck.PVGFiveSparseAxioms
+import LeanCheck.PVGFiveSparseSquare

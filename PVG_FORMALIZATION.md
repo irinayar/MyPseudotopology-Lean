@@ -1280,3 +1280,6 @@ filter of the modification and that of the group topology are different; the adh
 idempotent. For real coefficients: `a S` is in the ideal with coefficients in a subgroup `A` exactly
 when `a` is in `A`, and no family of fewer than continuum many members is cofinal. Only `propext`,
 `Classical.choice` and `Quot.sound`.
+
+`PVGFiveSparseSquare`: `fast_square`: the numbers `2^(n^2)`, `n >= 1`, satisfy the hypotheses of
+`PVGFiveSparse`.

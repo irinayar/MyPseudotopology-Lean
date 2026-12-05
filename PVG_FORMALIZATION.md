@@ -1179,3 +1179,21 @@ over the rationals; `s n > 0` is monotone with `s n / s (n+1)` tending to 0.
 This extends the case of rationally dependent coefficients in `PVGFourReflexive.characters`. Not
 formalized: the statements on group topologies and on reflexivity that follow. No `sorry`; only
 `propext`, `Classical.choice` and `Quot.sound`. Built with Lean 4.35.0.
+
+## Local quasi-convexity and reflexivity for countably many coefficients (`PVGFourDuality`, 4 December 2026)
+
+Imports `PVGFourCountable`. `s n > 0` is monotone with `s n / s (n+1)` tending to 0, and `alpha`
+enumerates a countable additive subgroup `A` of the reals, `A` not zero. The module defines the compact
+sets `C m`, their union with the coherent topology (`Coh`), and the line with the topology given by the
+conditions on `alpha i * y * s n` (`Rnu`).
+
+- `continuous_iff_mem`: the continuous characters of `Rnu` are exactly the elements of the union.
+- `quasi_convex`: `Coh` is locally quasi-convex.
+- `isEmbedding_Coh`: the topology of `Coh` is the compact-open topology of the characters of `Rnu`.
+- `character_Coh`: the continuous characters of `Coh` are exactly the evaluations at real numbers.
+- `isEmbedding_Rnu`: the topology of `Rnu` is the compact-open topology of the characters of `Coh`.
+
+Together these say that `Coh` and `Rnu` are the character groups of each other with the canonical maps.
+Not formalized: that the topology induced on the line from `Coh` is the finest group topology serving
+`A`, and its description by single sequences. No `sorry`; only `propext`, `Classical.choice` and
+`Quot.sound`. Built with Lean 4.35.0.

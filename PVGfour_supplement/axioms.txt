@@ -38,3 +38,8 @@
 'PVGFour.Countable.approximation' depends on axioms: [propext, Classical.choice, Quot.sound]
 'PVGFour.Countable.small_character' depends on axioms: [propext, Classical.choice, Quot.sound]
 'PVGFour.Countable.characters' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PVGFour.Duality.continuous_iff_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PVGFour.Duality.quasi_convex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PVGFour.Duality.isEmbedding_Coh' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PVGFour.Duality.character_Coh' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PVGFour.Duality.isEmbedding_Rnu' depends on axioms: [propext, Classical.choice, Quot.sound]

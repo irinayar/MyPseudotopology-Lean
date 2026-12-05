@@ -8,6 +8,7 @@ import LeanCheck.PVGFourComplements
 import LeanCheck.PVGFourCharacterized
 import LeanCheck.PVGFourReflexive
 import LeanCheck.PVGFourCountable
+import LeanCheck.PVGFourDuality
 
 /-!
 Prints the axioms used by the main declarations listed in `PVGfour_supplement/README.md`.
@@ -62,3 +63,9 @@ open PVGFour
 #print axioms PVGFour.Countable.approximation
 #print axioms PVGFour.Countable.small_character
 #print axioms PVGFour.Countable.characters
+
+#print axioms PVGFour.Duality.continuous_iff_mem
+#print axioms PVGFour.Duality.quasi_convex
+#print axioms PVGFour.Duality.isEmbedding_Coh
+#print axioms PVGFour.Duality.character_Coh
+#print axioms PVGFour.Duality.isEmbedding_Rnu

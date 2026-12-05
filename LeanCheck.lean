@@ -1041,3 +1041,4 @@ import LeanCheck.TwoPrimesAxioms70
 import LeanCheck.PVGFiveFinest
 import LeanCheck.PVGFiveServing
 import LeanCheck.PVGFiveContinuum
+import LeanCheck.PVGFiveVector

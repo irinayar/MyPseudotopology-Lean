@@ -1250,3 +1250,10 @@ topology induced from the union of compact sets of characters.
   neighbourhoods, never form a subbase at `0`.
 
 No `sorry`; only `propext`, `Classical.choice` and `Quot.sound`. Built with Lean 4.35.0.
+
+## Which multiplications are continuous (`PVGFiveVector`, 5 December 2026)
+
+`mul_continuous_iff`: `x -> c x` is continuous for the topology `gamA` of a countable subgroup `A`
+exactly when `c A` is contained in `A`. `not_all_mul_continuous`: for `A` not zero some multiplication
+is not continuous, so `gamA` is not a vector group topology. Only `propext`, `Classical.choice` and
+`Quot.sound`.

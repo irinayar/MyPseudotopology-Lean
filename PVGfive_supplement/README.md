@@ -47,3 +47,8 @@ All declarations above use only `propext`, `Classical.choice` and `Quot.sound`.
 
 A Lean proof verifies its formal statement under its hypotheses; the correspondence with the article
 requires mathematical review.
+
+## Multiplications
+
+`LeanCheck/PVGFiveVector.lean`: `Serving.mul_continuous_iff` (`x -> c x` is continuous for `gamA`
+exactly when `c A` is contained in `A`) and `Serving.not_all_mul_continuous`.

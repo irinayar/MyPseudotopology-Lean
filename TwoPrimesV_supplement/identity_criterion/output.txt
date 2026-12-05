@@ -1,0 +1,10 @@
+identity: 2000 sets of bases, 19940 values, largest difference 1.44e-15
+bases (6, 10, 15) Y=7 sizes [25, 25]: eps/criterion from 0.510 to 0.849 over 15 targets
+bases (6, 10, 15) Y=9 sizes [27, 264]: eps/criterion from 0.771 to 0.894 over 15 targets
+bases (6, 10, 15) Y=11 sizes [81, 625]: eps/criterion from 0.835 to 0.835 over 15 targets
+bases (2, 3, 5) Y=7 sizes [11, 95]: eps/criterion from 0.554 to 0.724 over 15 targets
+bases (2, 3, 5) Y=9 sizes [64, 100]: eps/criterion from 0.560 to 0.810 over 15 targets
+bases (2, 3, 5) Y=11 sizes [206, 287]: eps/criterion from 0.643 to 0.972 over 15 targets
+bases (6, 10, 21) Y=7 sizes [16, 49]: eps/criterion from 0.515 to 0.854 over 15 targets
+bases (6, 10, 21) Y=9 sizes [64, 99]: eps/criterion from 0.636 to 1.098 over 15 targets
+bases (6, 10, 21) Y=11 sizes [176, 216]: eps/criterion from 0.567 to 1.131 over 15 targets

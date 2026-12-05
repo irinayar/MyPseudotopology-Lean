@@ -1283,3 +1283,10 @@ when `a` is in `A`, and no family of fewer than continuum many members is cofina
 
 `PVGFiveSparseSquare`: `fast_square`: the numbers `2^(n^2)`, `n >= 1`, satisfy the hypotheses of
 `PVGFiveSparse`.
+
+## The modification is perfectly normal (`PVGFiveSparseNormal`, 5 December 2026)
+
+`isClosed_piece`: for every sparse sequence the sets `[-h, h] + b1 S + ... + bk S` are closed for
+the Bohr topology. `perfectlyNormal_IsA`, `perfectlyNormal_IsZ`: for countably many coefficients the
+topological modification is a perfectly normal Hausdorff and hereditarily Lindelof space. Only
+`propext`, `Classical.choice` and `Quot.sound`.

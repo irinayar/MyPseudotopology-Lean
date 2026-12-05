@@ -73,3 +73,8 @@ neighbourhood filter of the topological modification.
 `LeanCheck/PVGFiveSparseCof.lean`: `finite_dil`, `dil_mem_iff`, `not_cofinal`,
 `not_countably_generated`.
 All names are in the namespace `PVGFive.Sparse`.
+
+## Normality
+
+`LeanCheck/PVGFiveSparseNormal.lean`: `PVGFive.Sparse.isClosed_piece`, `normal_of_chain`,
+`perfectlyNormal_IsA`, `perfectlyNormal_IsZ`.

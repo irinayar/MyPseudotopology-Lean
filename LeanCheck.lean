@@ -1072,3 +1072,5 @@ import LeanCheck.PVGFiveSparseAxioms
 import LeanCheck.PVGFiveSparseSquare
 import LeanCheck.ThreePrimesSigmaM64
 import LeanCheck.ThreePrimesSigmaM64Axioms
+import LeanCheck.PVGFiveSparseNormal
+import LeanCheck.PVGFiveSparseNormalAxioms

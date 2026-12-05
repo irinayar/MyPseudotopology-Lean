@@ -1,0 +1,25 @@
+bases (2, 3, 5)  predicted tau = 0.5000  (1 - lambda(all))/2 = 0.5000
+   Y in [ 100, 200):  ln H / Y from 0.4817 to 0.4994
+   Y in [ 200, 400):  ln H / Y from 0.4893 to 0.4998
+   Y in [ 400, 800):  ln H / Y from 0.4943 to 0.5000
+   Y in [ 800,1600):  ln H / Y from 0.4966 to 0.5000
+bases (6, 10, 15)  predicted tau = 0.4057  (1 - lambda(all))/2 = 0.5000
+   Y in [ 100, 200):  ln H / Y from 0.3995 to 0.4157
+   Y in [ 200, 400):  ln H / Y from 0.4025 to 0.4115
+   Y in [ 400, 800):  ln H / Y from 0.4037 to 0.4089
+   Y in [ 800,1600):  ln H / Y from 0.4048 to 0.4070
+bases (6, 10, 14)  predicted tau = 0.3687  (1 - lambda(all))/2 = 0.3687
+   Y in [ 100, 200):  ln H / Y from 0.3442 to 0.3689
+   Y in [ 200, 400):  ln H / Y from 0.3584 to 0.3696
+   Y in [ 400, 800):  ln H / Y from 0.3624 to 0.3690
+   Y in [ 800,1600):  ln H / Y from 0.3660 to 0.3688
+bases (6, 10, 21)  predicted tau = 0.5000  (1 - lambda(all))/2 = 0.5000
+   Y in [ 100, 200):  ln H / Y from 0.4727 to 0.4993
+   Y in [ 200, 400):  ln H / Y from 0.4887 to 0.4996
+   Y in [ 400, 800):  ln H / Y from 0.4946 to 0.5000
+   Y in [ 800,1600):  ln H / Y from 0.4964 to 0.5000
+bases (10, 15, 7)  predicted tau = 0.4057  (1 - lambda(all))/2 = 0.5000
+   Y in [ 100, 200):  ln H / Y from 0.3995 to 0.4157
+   Y in [ 200, 400):  ln H / Y from 0.4025 to 0.4115
+   Y in [ 400, 800):  ln H / Y from 0.4037 to 0.4089
+   Y in [ 800,1600):  ln H / Y from 0.4048 to 0.4070

@@ -159,7 +159,7 @@ theorem countable_null {K : Type} [AddCommGroup K] [TopologicalSpace K] [IsTopol
   exact (measure_biUnion_null_iff hE).2 fun y _ => by rw [val, zero]
 
 theorem not_semigroup_small_infinite [Countable G] (hc : Function.Injective c) (hd : DenseRange c)
-    (π : C →+ L) (πc : Continuous π) (πs : Function.Surjective π) (πinj : Function.Injective (π.comp c))
+    (π : C →+ L) (πc : Continuous π) (πs : Function.Surjective π)
     (μ : Measure C) [μ.IsAddHaarMeasure] [IsProbabilityMeasure μ]
     (hMi : ((M.map π : AddSubgroup L) : Set L).Infinite) (hsmall : #(M.map π) < 𝔠)
     (hnull : (μ.map π) ((M.map π : AddSubgroup L) : Set L) = 0)
@@ -917,8 +917,6 @@ theorem not_semigroup_countable_infinite [Countable G] (hc : Function.Injective 
   have πs : Function.Surjective π := QuotientAddGroup.mk'_surjective N
   set μ : Measure C := Measure.addHaarMeasure ⊤ with hμ
   haveI : IsProbabilityMeasure μ := ⟨Measure.addHaarMeasure_self⟩
-  have πinj : Function.Injective (π.comp c) := fun a b h =>
-    hc (sep (Or.inl (mem_range_self a)) (Or.inl (mem_range_self b)) h)
   have M'coe : ((M.map π : AddSubgroup (C ⧸ N)) : Set (C ⧸ N)) = π '' (M : Set C) := rfl
   have M'i : ((M.map π : AddSubgroup (C ⧸ N)) : Set (C ⧸ N)).Infinite := by
     rw [M'coe]
@@ -936,7 +934,7 @@ theorem not_semigroup_countable_infinite [Countable G] (hc : Function.Injective 
       exact show c g ∈ M from this ▸ hm'
     · intro hg
       exact ⟨c g, hg, rfl⟩
-  exact not_semigroup_small_infinite c M hc hd π πc πs πinj μ M'i small
+  exact not_semigroup_small_infinite c M hc hd π πc πs μ M'i small
     (countable_null μ π πc πs _ M'c) (H0 ▸ hinf)
 
 theorem not_semigroup_countable_finite [Countable G] [Infinite G] (hc : Function.Injective c)

@@ -1,0 +1,9 @@
+import LeanCheck.ThreePrimesPrefixM61
+#print axioms ThreePrimesPrefixM61.run_le
+#print axioms ThreePrimesPrefixM61.prefix_step
+#print axioms ThreePrimesPrefixM61.prefix_step_ratio
+#print axioms ThreePrimesPrefixM61.prefix_step_count
+#print axioms ThreePrimesPrefixM61.prefix_rate
+#print axioms ThreePrimesPrefixM61.prefix_critical
+#print axioms ThreePrimesPrefixM61.prefix_critical_sq
+#print axioms ThreePrimesPrefixM61.dsc_interval_le

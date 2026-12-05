@@ -1,0 +1,11 @@
+import LeanCheck.ThreePrimesElementaryM63
+#print axioms ThreePrimesElementaryM63.group_records
+#print axioms ThreePrimesElementaryM63.group_records_finite
+#print axioms ThreePrimesElementaryM63.one_block_phase
+#print axioms ThreePrimesElementaryM63.three_ratios
+#print axioms ThreePrimesElementaryM63.dvd_of_norm_small
+#print axioms ThreePrimesElementaryM63.spacing
+#print axioms ThreePrimesElementaryM63.zero_prefix_two
+#print axioms ThreePrimesElementaryM63.zero_prefix_two_attained
+#print axioms ThreePrimesElementaryM63.zero_prefix_three
+#print axioms ThreePrimesElementaryM63.zero_prefix_three_attained

@@ -1056,3 +1056,11 @@ import LeanCheck.ThreePrimesSharpRangeM59
 import LeanCheck.ThreePrimesSharpRangeM59Axioms
 import LeanCheck.PVGFiveVicinity
 import LeanCheck.PVGFiveAdherence
+import LeanCheck.ThreePrimesDigitsM60
+import LeanCheck.ThreePrimesDigitsM60Axioms
+import LeanCheck.ThreePrimesPrefixM61
+import LeanCheck.ThreePrimesPrefixM61Axioms
+import LeanCheck.ThreePrimesParentsM62
+import LeanCheck.ThreePrimesParentsM62Axioms
+import LeanCheck.ThreePrimesElementaryM63
+import LeanCheck.ThreePrimesElementaryM63Axioms

@@ -264,3 +264,16 @@ Notation. Fix an integer `p >= 2`, a radius `0 < r < 1/2` and a target `θ j` at
 These are statements about one base (with two further bases only in the counting statements named above). Nothing is claimed about the three balls at comparable depths, and nothing about novelty. No hypothesis from the literature is assumed.
 
 Each module has an axiom file; `propext`, `Classical.choice`, `Quot.sound` only. Typechecked with Lean 4.35.0 and the pinned Mathlib with the `lean` command by the author of the modules; not yet built independently.
+
+## Forced digits, initial segments, neighbouring radii (`ThreePrimesDigitsM60` to `ThreePrimesElementaryM63`)
+
+Same notation as in the previous section; `D n` is the worst `ℓ¹` distance from uniform of the residue counts of an initial segment of the ball of depth `n`, divided by the size of the whole ball, and `q` is the modulus.
+
+- `ThreePrimesDigitsM60`: a uniform integer with `m` base-`p` digits, some fixed arbitrarily, and any disjoint intervals of free places: the residues modulo `q` prime to `p` are within the product of `2 b (q - b) / (q p ^ t)`, `b = p ^ t % q`, of uniform, hence within `q ^ (F + 1) / p ^ (m - F)` with `F` fixed places; the case of an odd `p`, `N ^ 2` digits and the modulus `2 ^ s`; the last block of the ball conditionally on the lower part, with `|H - 2 r T| <= 1` for the number `H` of admissible digits.
+- `ThreePrimesPrefixM61`: `D (m + 1) <= (q + 3) (K m / K (m + 1)) D m` with `K` the size of the ball, and the forms `(q + 8) / (2 r T - 2)` and `(q + 3) / (2 r T - 1)`; `D N <= exp (-c N ^ 2)` for `q <= p ^ (α N)`, `α < 2`, `c < (1 - α / 2) ^ 2 log p`; bounds near the size of the last block; every interval costs at most `2 K D`.
+- `ThreePrimesParentsM62`: a certificate `E <= sqrt W + β` for the distance `E` of the residues of the ball; the two-sided bound with the lower ball kept; at `q = p ^ (2 m + 1) + 1` the sum of `k` top digits occupies few classes and stays away from uniform; the distance between the balls of two radii; a change of the radius by `o(1/N)` does not matter in the limit (from above when the radius is not `a / p ^ k`); at `p = 3` the radius `1/3` is exceptional.
+- `ThreePrimesElementaryM63`: one complete list of a ball confirms several consecutive records (`group_records_finite` needs no records beyond the group); one block alone cannot contract a frequency when `T / q` is small; an identity for three differences `K (ρ - 1/ρ)`; if every `‖d / p ^ j ^ 2‖` is small then `p ^ K ^ 2` divides `d`, so successful parameters of finitely many affine tests lie in one residue class; forcing exact zeros at the low squares and bounding the rest by size cannot certify less than `3/8` for the primes `2, 3`, or `1/2` for `2, 3, 5`.
+
+No record computation is formalized. These are elementary statements, nearly all about one base. Nothing is claimed about the three balls at comparable depths, and nothing about novelty. Some of the statements of the last module were proposed by ChatGPT. No hypothesis from the literature is assumed.
+
+Each module has an axiom file; `propext`, `Classical.choice`, `Quot.sound` only. Typechecked with Lean 4.35.0 and the pinned Mathlib with the `lean` command by the author of the modules; not yet built independently.

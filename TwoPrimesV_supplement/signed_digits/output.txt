@@ -1,0 +1,2 @@
+numbers: 40, expansions per number: 3
+steps checked: 697687, violations: 0, largest value of z(i+1)-z(i)-z(i-1)-c0: -0.9808

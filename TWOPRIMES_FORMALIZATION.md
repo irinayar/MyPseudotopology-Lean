@@ -841,3 +841,27 @@ Here `E` is the greatest element of `valuesE l R`, the numbers `sum of lambda ov
 With these modules all parts of Theorems 6.11 and 6.16 and Lemma 6.12 are formalized, up to the stated hypotheses.
 The lower bound in Theorem 6.15 follows from that for empty windows, which its set contains; this step is not
 written out as a separate statement.
+
+## TwoPrimesSmallSol, TwoPrimesIntervalHyp, TwoPrimesCount*, TwoPrimesRate (axioms: TwoPrimesAxioms69)
+
+A bound of higher order than `log n`: a form of Theorem 6.25 and Corollary 6.26 of the article TwoPrimesV
+(Subsection 6.11).
+
+Hypothesis: `IntervalThm`, a weakened form of the interval theorem of Evertse and Ferretti (Theorem 2.3 of
+arXiv:1008.2340) over the rationals and for integer points. It is not proved here. How it differs from the
+published theorem is described at the head of `TwoPrimesIntervalHyp`; that it follows from that theorem is not
+formalized.
+
+- `kernel_small`, `solve_small` (`TwoPrimesSmallSol`): integer equations with bounded entries have solutions with
+  bounded entries. No hypothesis.
+- `step` (`TwoPrimesCountMain`): one step of the descent of subspaces, with the sizes of its equations.
+- `counted` (`TwoPrimesCounted`): for `R` above the critical ratio, `beta < R` and every `K` there are at most
+  `exp(C (K+2) log (K+2))` numbers `y` such that, for `Y >= exp(C (K+2)^2)` outside all `[y, C (K+2)^3 y)`, every
+  `xi` with at most `K` marks in `(Y, R Y]` is within `P exp(-beta Y)` of the common grid at the height `R Y`.
+- `dc_rate`, `nz_rate` (`TwoPrimesRate`): if no prime divides all the bases and `xi` is irrational, the digit
+  changes (non-zero digits) of all the bases up to the place `n` number at least
+  `c log n log log n / log log log n` from some place on, with `c > 0` depending on the bases only.
+
+Differences from the article: the conclusion of `counted` is closeness to the common grid, not that the cuts of
+all the bases at some height are equal. The statements do not say that `C`, `c` or the place can be computed.
+Not formalized: Corollary 6.27, the statements on signed digits, and the case of one base.

@@ -870,3 +870,18 @@ Not formalized: Corollary 6.27, the statements on signed digits, and the case of
 
 - `counted_dc`, `counted_nz`: Theorem 6.25 of the article TwoPrimesV for digit changes and for non-zero
   digits, with `IntervalThm` as a hypothesis and without the statement that `C` can be computed.
+
+## TwoPrimesReached, TwoPrimesPairTest (axioms: TwoPrimesAxioms71)
+
+- `reached_dim` (`TwoPrimesReached`, with `TwoPrimesReachedEngine`, `...Lower`, `...Upper`): Theorem 6.39 of the
+  article TwoPrimesV.  For any targets, if for arbitrarily large heights some number solves the inequalities with
+  half of the constant, then the numbers which solve them with the constant for arbitrarily large heights have
+  Hausdorff dimension `E / R`, and form a residual set when `E > 0`.  The hypotheses `SubspaceThm` and
+  `MassTransference` are those of the earlier modules.
+- `reached_upper`: the upper bound `E / R`, for all targets, with `SubspaceThm` only.
+- `pair_test` (`TwoPrimesPairTest`): the exact test for two bases, with no hypothesis.
+
+Differences from the article: the heights where the exponents are constant are handled by covering each interval
+`[M, M + 1)` by at most `3 ^ s` choices of exponents, and the lower bound uses the mass transference principle
+instead of the nested construction of the text.  Not formalized: Propositions 6.38, 6.40, 6.41, 6.43, 6.44 and
+6.46, Corollaries 6.42, 6.45, 6.48 and 6.50, Theorems 6.47 and 6.49, and the rest of Subsection 6.12.

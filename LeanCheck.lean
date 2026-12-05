@@ -1080,3 +1080,9 @@ import LeanCheck.ThreePrimesPointwiseM66
 import LeanCheck.ThreePrimesPointwiseM66Axioms
 import LeanCheck.ThreePrimesIntervalsM67
 import LeanCheck.ThreePrimesIntervalsM67Axioms
+import LeanCheck.TwoPrimesReachedEngine
+import LeanCheck.TwoPrimesReachedLower
+import LeanCheck.TwoPrimesReachedUpper
+import LeanCheck.TwoPrimesReached
+import LeanCheck.TwoPrimesPairTest
+import LeanCheck.TwoPrimesAxioms71

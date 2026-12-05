@@ -63,3 +63,13 @@ neighbourhood filter of the topological modification.
 
 `LeanCheck/PVGFiveAdherence.lean`: `PVG.Lac.adherence_not_idempotent_IS` and
 `PVG.Lac.adherence_not_idempotent_IZ`: the adherence is not idempotent.
+
+## Every sparse sequence
+
+`LeanCheck/PVGFiveSparse.lean`: `far`, `modTop_not_topAddGroup_Is`/`_IsZ`,
+`vicinity_ne_nhds_Is`/`_IsZ`, `adherence_not_idempotent_Is`/`_IsZ`.
+`LeanCheck/PVGFiveSparseGroup.lean`: `finest_in_mod_Is`, `finest_in_mod_IsZ`,
+`nhds_mod_ne_Is`/`_IsZ`.
+`LeanCheck/PVGFiveSparseCof.lean`: `finite_dil`, `dil_mem_iff`, `not_cofinal`,
+`not_countably_generated`.
+All names are in the namespace `PVGFive.Sparse`.

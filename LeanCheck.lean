@@ -1064,3 +1064,7 @@ import LeanCheck.ThreePrimesParentsM62
 import LeanCheck.ThreePrimesParentsM62Axioms
 import LeanCheck.ThreePrimesElementaryM63
 import LeanCheck.ThreePrimesElementaryM63Axioms
+import LeanCheck.PVGFiveSparse
+import LeanCheck.PVGFiveSparseGroup
+import LeanCheck.PVGFiveSparseCof
+import LeanCheck.PVGFiveSparseAxioms

@@ -1269,3 +1269,14 @@ coefficients. Only `propext`, `Classical.choice` and `Quot.sound`.
 `adherence_not_idempotent_IS` and `adherence_not_idempotent_IZ`: for the lacunary PVG and for the
 lacunary group, `0` is not adherent to a certain set but is adherent to its adherence. Only `propext`,
 `Classical.choice` and `Quot.sound`.
+
+## Every sparse sequence (`PVGFiveSparse`, `PVGFiveSparseGroup`, `PVGFiveSparseCof`, 5 December 2026)
+
+For every positive strictly increasing `s` with `s (n+1) / s n` tending to infinity, with real and
+with integer coefficients: addition is not continuous for the topological modification; the finest
+group topology contained in it is the Bohr topology (real coefficients), or the finest topology for
+the integer coefficients, which is not the Bohr topology; the vicinity filter, the neighbourhood
+filter of the modification and that of the group topology are different; the adherence is not
+idempotent. For real coefficients: `a S` is in the ideal with coefficients in a subgroup `A` exactly
+when `a` is in `A`, and no family of fewer than continuum many members is cofinal. Only `propext`,
+`Classical.choice` and `Quot.sound`.

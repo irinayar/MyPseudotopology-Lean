@@ -341,3 +341,17 @@ Same notation as for `ThreePrimesPointwiseM66`.
 `short_classes` and `short_power` are stated for a `Family` of targets; the instances are `family_zero` and `family_targets` of `ThreePrimesPointwiseM66`. One base only. The constant `8` is not claimed to be sharp, and nothing is claimed about novelty. The consequences for several bases are not stated.
 
 Axiom file: `propext`, `Classical.choice`, `Quot.sound` only. Typechecked with Lean 4.35.0 and the pinned Mathlib with the `lean` command by the author of the module; not yet built independently.
+
+## Sharper forms of the short-interval statements (`ThreePrimesRefineM69`)
+
+Same notation as for `ThreePrimesShortM68`.
+
+- `mixed_digit`, `convex_classes4`, `interval_four`: at most two top blocks have both admissible and inadmissible lower parts, and an interval cuts at most two more, so `8` becomes `4`: for every order-connected set `C` the error is at most `Δ #(ball N ∩ C) + (1 + Δ) 4 ^ (N - n) #(ball n)`, and for an interval with `k` complete blocks of an inner window the relative error is at most `Δ + 4 (1 + Δ) / k`.
+- `Endpoint`, `endpoint_of`, `endpoint_family`: for a family of targets with a common block factor `ρ`, `a = log (1 / ρ)` and `0 <= α < 1`, the relative error of every class is `O ((log N) ^ (α - 1))` uniformly for `log_p q <= a N ^ 2 / (log N - α log log N)`.
+- `short_of_endpoint`: for any `a` for which `Endpoint` holds (a premise), `0 < κ < 1`, the same on every order-connected set with at least `p ^ (κ N ^ 2)` elements of the ball, for `log_p q <= a κ N ^ 2 / (log N - α log log N)`.
+- `short_upper`: for `0 < κ <= 1` and `η > 0` there is `c > 0` with `q #(class) <= exp (η N) #(set)` for every such set and `log_p q <= c N ^ 2`.
+- `initial_ball`, `ball_card_lower`, `short_limit`: for targets `0` and `p ^ (-(2 n + 1)) < r` the ball of depth `N` meets `[0, p ^ (n ^ 2))` in exactly the ball of depth `n`; with the lower bound for its size and the biased moduli `p ^ (K ^ 2) - 1`, for `0 < κ < 1` and `δ > 0` and large `N` there are `q` prime to `p` with `log_p q <= (κ / 2 + δ) N ^ 2`, an order-connected set with at least `p ^ (κ N ^ 2)` elements, and a class (all depending on `N`) with relative error at least a positive constant.
+
+Not in this module: the case `a = log (1 / σ(r))` of the endpoint, the equality case `p ^ (-(2 n + 1)) = r` of `initial_ball` (the identity holds there too, with the same proof), the limit with `κ / 3` (it needs the Pell numbers of `ThreePrimesLimitsM58`'s second theorem), the constant `5`, and the consequences for several bases. One base only; no constant is claimed to be sharp, and nothing is claimed about novelty.
+
+Axiom file: `propext`, `Classical.choice`, `Quot.sound` only (13 declarations). Typechecked with Lean 4.35.0 and the pinned Mathlib with the `lean` command by the author of the module; not yet built independently.

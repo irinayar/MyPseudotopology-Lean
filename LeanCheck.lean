@@ -1086,3 +1086,5 @@ import LeanCheck.TwoPrimesReachedUpper
 import LeanCheck.TwoPrimesReached
 import LeanCheck.TwoPrimesPairTest
 import LeanCheck.TwoPrimesAxioms71
+import LeanCheck.ThreePrimesShortM68
+import LeanCheck.ThreePrimesShortM68Axioms

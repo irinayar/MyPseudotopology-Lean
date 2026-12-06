@@ -328,3 +328,16 @@ Same notation as for `ThreePrimesPointwiseM66`.
 The constant `8` is not claimed to be sharp. The consequences for intervals of positive proportion and for several bases are not stated in this module.
 
 Axiom file: `propext`, `Classical.choice`, `Quot.sound` only. Typechecked with Lean 4.35.0 and the pinned Mathlib with the `lean` command by the author of the module; not yet built independently.
+
+## Every residue class on short intervals (`ThreePrimesShortM68`)
+
+Same notation as for `ThreePrimesPointwiseM66`.
+
+- `adm_convex`: the condition on one digit holds on an interval of values of the lower part.
+- `convex_classes`: if every residue class modulo `q` of the balls of depths `n <= m < N` has relative error at most `Δ`, then for every order-connected set `C` and every class `z`, `|q #(ball N ∩ C ∩ z) - #(ball N ∩ C)| <= Δ #(ball N ∩ C) + (1 + Δ) 8 ^ (N - n) #(ball n)`.
+- `short_classes`: the same for `log_p q <= c n ^ 2 / log n`, uniformly in `N >= n`.
+- `short_power`: for every `0 < κ <= 1` there is `c > 0` such that every class gets its share, up to an error which tends to `0`, on every order-connected set which carries at least `p ^ (κ N ^ 2)` elements of the ball of depth `N`, uniformly for `q` prime to `p` with `log_p q <= c N ^ 2 / log N`.
+
+`short_classes` and `short_power` are stated for a `Family` of targets; the instances are `family_zero` and `family_targets` of `ThreePrimesPointwiseM66`. One base only. The constant `8` is not claimed to be sharp, and nothing is claimed about novelty. The consequences for several bases are not stated.
+
+Axiom file: `propext`, `Classical.choice`, `Quot.sound` only. Typechecked with Lean 4.35.0 and the pinned Mathlib with the `lean` command by the author of the module; not yet built independently.

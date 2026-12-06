@@ -1,0 +1,12 @@
+bases [61250, 91875, 151250, 226875, 57122, 85683]
+lambda(A1), lambda(A2), lambda(A3): 0.9039 0.9109 0.9033
+lambda(A1 u A2) = 0.5220, lambda(A1 u A3) = 0.0000, lambda(A2 u A3) = 0.0000, lambda(all) = 0.0000
+R = 1.20, 2 - lambda_j: 1.0961 1.0891 1.0967
+delta = l1 + l2 - l12 - R = 0.0928
+omega = l12 + l3 - R = 0.2253
+partitions: 203
+  E_R = 0.3181  [[0, 1], [2, 3], [4, 5]]
+  E_R = 0.2253  [[0, 1, 2, 3], [4, 5]]
+  E_R = 0.2148  [[0, 1], [2, 3], [4], [5]]
+  E_R = 0.2142  [[0], [1], [2, 3], [4, 5]]
+gap between the largest and the second largest value: 0.0928

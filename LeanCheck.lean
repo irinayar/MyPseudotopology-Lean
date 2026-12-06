@@ -1090,3 +1090,6 @@ import LeanCheck.ThreePrimesShortM68
 import LeanCheck.ThreePrimesShortM68Axioms
 import LeanCheck.ThreePrimesRefineM69
 import LeanCheck.ThreePrimesRefineM69Axioms
+import LeanCheck.PVGFiveSparseGaps
+import LeanCheck.PVGFiveSparseRegular
+import LeanCheck.PVGFiveSparseRegularAxioms

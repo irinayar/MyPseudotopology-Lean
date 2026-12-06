@@ -1290,3 +1290,11 @@ when `a` is in `A`, and no family of fewer than continuum many members is cofina
 the Bohr topology. `perfectlyNormal_IsA`, `perfectlyNormal_IsZ`: for countably many coefficients the
 topological modification is a perfectly normal Hausdorff and hereditarily Lindelof space. Only
 `propext`, `Classical.choice` and `Quot.sound`.
+
+## The modification for all real coefficients is not regular (`PVGFiveSparseRegular`, 6 December 2026)
+
+`PVGFive.Sparse.not_regular`: for every positive strictly increasing sequence with quotients tending to
+infinity, the topological modification of the real-coefficient lacunary convergence is not a regular
+space. The proof follows the article: `occurrence` (Baire category and precompactness), `syndetic`,
+and the closed set `Hset` of `PVGFiveSparseGaps` that lies in the gaps and contains long blocks of
+integers. Only `propext`, `Classical.choice` and `Quot.sound`.

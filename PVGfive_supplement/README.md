@@ -78,3 +78,7 @@ All names are in the namespace `PVGFive.Sparse`.
 
 `LeanCheck/PVGFiveSparseNormal.lean`: `PVGFive.Sparse.isClosed_piece`, `normal_of_chain`,
 `perfectlyNormal_IsA`, `perfectlyNormal_IsZ`.
+
+## Not regular
+
+`LeanCheck/PVGFiveSparseGaps.lean`, `LeanCheck/PVGFiveSparseRegular.lean`: `PVGFive.Sparse.not_regular`.

@@ -310,9 +310,11 @@ lemma piece_misses (hs : Fast s) (h : ℝ) (l : List ℝ) :
       linarith [hmem.2]
 
 /-- The union `Hset` is closed for the modification. -/
-lemma Hset_closed (hs : Fast s) : @IsClosed ℝ (tmod (Is s)) (Hset s) := by
+lemma Hset_closed_of (hs : Fast s) {I : Set (Set ℝ)}
+    (hI : ∀ J ∈ I, ∃ (h : ℝ) (l : List ℝ), J ⊆ Icc (-h) h + sumS s l) :
+    @IsClosed ℝ (tmod I) (Hset s) := by
   refine isClosed_of_closure_subset' fun J hJ => ?_
-  obtain ⟨h, l, hJsub⟩ := hJ
+  obtain ⟨h, l, hJsub⟩ := hI J hJ
   obtain ⟨N, hN⟩ := piece_misses hs h l
   set P : Set ℝ := Icc (-h) h + sumS s l with hP
   have hcl : @IsClosed ℝ bohrTop P := isClosed_piece hs h l
@@ -344,6 +346,9 @@ lemma Hset_closed (hs : Fast s) : @IsClosed ℝ (tmod (Is s)) (Hset s) := by
   have := hmono hx
   rw [@IsClosed.closure_eq ℝ bohrTop _ hPH] at this
   exact this.2
+
+lemma Hset_closed (hs : Fast s) : @IsClosed ℝ (tmod (Is s)) (Hset s) :=
+  Hset_closed_of hs fun J ⟨h, l, hJ⟩ => ⟨h, l, hJ⟩
 
 /-- `Hset` contains blocks of consecutive integers of every length. -/
 lemma Hset_blocks (hs : Fast s) (L : ℕ) :

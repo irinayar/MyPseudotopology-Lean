@@ -4,7 +4,7 @@ import LeanCheck.PVGFiveSparseGaps
 /-!
 # The modification for all real coefficients is not regular (Lean check)
 
-`s` as in `PVGFiveSparse` (`Fast s`), `tmod (Is s)` the topological modification of the real ideal.
+`s` as in `PVGFiveSparse` (`Fast s`), `tmod (IsA s A)` the topological modification of the real ideal.
 
 * `occurrence` : for a closed set `F` of the modification with `0 ∉ F`, some interval of
   coefficients has the property that no block of `2 r + 1` consecutive integers around `z`, with
@@ -31,13 +31,30 @@ namespace Sparse
 open PVG PVG.Q95 PVG.Lac
 open PVGFive.Serving (usual)
 
-variable {s : ℕ → ℝ}
+variable {s : ℕ → ℝ} {A : Set ℝ}
+
+/-- The set `A` of coefficients meets every dense open family in every interval (equivalently, `A`
+is not meagre in any open interval). -/
+def NonMeagreIn (A : Set ℝ) : Prop :=
+  ∀ u v : ℝ, u < v → ∀ D : ℕ × ℕ → Set ℝ, (∀ p, IsOpen (D p)) → (∀ p, Dense (D p)) →
+    ∃ a ∈ A, a ∈ Ioo u v ∧ ∀ p, a ∈ D p
+
+/-- Translating a piece with coefficients in `A` gives a piece with coefficients in `A`. -/
+lemma translate_mem_IsA (x : ℝ) {J : Set ℝ} (hJ : J ∈ IsA s A) : (fun y => x + y) '' J ∈ IsA s A := by
+  obtain ⟨h, l, hl, hsub⟩ := hJ
+  refine ⟨h + |x|, l, hl, ?_⟩
+  rintro _ ⟨y, hy, rfl⟩
+  obtain ⟨t, ht, w, hw, rfl⟩ := hsub hy
+  refine ⟨x + t, ?_, w, hw, by ring⟩
+  have h1 := neg_abs_le x
+  have h2 := le_abs_self x
+  exact ⟨by linarith [ht.1], by linarith [ht.2]⟩
 
 /-- `F` contains the integers `z - r, …, z + r`. -/
 def Blk (F : Set ℝ) (z : ℤ) (r : ℕ) : Prop := ∀ k : ℤ, |k| ≤ r → ((z + k : ℤ) : ℝ) ∈ F
 
 /-- Local occurrence for a closed set of the modification that avoids `0`. -/
-lemma occurrence (hs : Fast s) {F : Set ℝ} (hF : @IsClosed ℝ (tmod (Is s)) F) (h0 : (0 : ℝ) ∉ F)
+lemma occurrence (hs : Fast s) (hAm : NonMeagreIn A) {F : Set ℝ} (hF : @IsClosed ℝ (tmod (IsA s A)) F) (h0 : (0 : ℝ) ∉ F)
     {c d : ℝ} (hcd : c < d) :
     ∃ u v : ℝ, c ≤ u ∧ u < v ∧ v ≤ d ∧ ∃ r N : ℕ, ∀ n, N ≤ n → ∀ z : ℤ, u < z / s n →
       z / s n < v → ¬ Blk F z r := by
@@ -87,12 +104,10 @@ lemma occurrence (hs : Fast s) {F : Set ℝ} (hF : @IsClosed ℝ (tmod (Is s)) F
         show |z / s n * s n - z| < 1 / 4
         rw [← hzs, sub_self, abs_zero]
         norm_num
-  have hd := dense_iInter_of_isOpen hOopen hOdense
-  obtain ⟨a, haI, haO⟩ := hd.inter_open_nonempty (Ioo c d) isOpen_Ioo ⟨(c + d) / 2, by
-    constructor <;> linarith⟩
+  obtain ⟨a, haA, haI, haO⟩ := hAm c d hcd O hOopen hOdense
   have hA : ∀ r N : ℕ, ∃ n, N ≤ n ∧ ∃ z : ℤ, |a * s n - z| < 1 / 4 ∧ Blk F z r := by
     intro r N
-    have h1 := mem_iInter.1 haO (r, N)
+    have h1 := haO (r, N)
     rcases h1 with h1 | h1
     · obtain ⟨n, hn⟩ := mem_iUnion.1 h1
       obtain ⟨hNn, h2⟩ := mem_iUnion.1 hn
@@ -141,18 +156,19 @@ lemma occurrence (hs : Fast s) {F : Set ℝ} (hF : @IsClosed ℝ (tmod (Is s)) F
       ring
     rw [h4] at h3
     exact h3
-  set P : Set ℝ := Icc (-(1 / 2)) (1 / 2) + sumS s [a, -a] with hP
-  have hPI : P ∈ Is s := ⟨1 / 2, [a, -a], subset_rfl⟩
+  set P : Set ℝ := Icc (-(1 / 2)) (1 / 2) + sumS s [a, a] with hP
+  have hPI : P ∈ IsA s A :=
+    ⟨1 / 2, [a, a], by intro x hx; simp at hx; rw [hx]; exact haA, subset_rfl⟩
   have hdiffP : ∀ i l, i < l → zz l - zz i ∈ P := by
     intro i l hil
     have hl := (hspec l).1
     have hi := (hspec i).1
     refine ⟨(zz l - a * s (nn l)) - (zz i - a * s (nn i)), ?_,
-      a * s (nn l) + ((-a) * s (nn i) + 0), ?_, by ring⟩
+      a * s (nn l) + (a * (-s (nn i)) + 0), ?_, by ring⟩
     · rw [abs_lt] at hl hi
       constructor <;> linarith [hl.1, hl.2, hi.1, hi.2]
-    · refine ⟨a * s (nn l), ⟨s (nn l), s_mem _, rfl⟩, (-a) * s (nn i) + 0,
-        ⟨(-a) * s (nn i), ⟨s (nn i), s_mem _, rfl⟩, 0, rfl, rfl⟩, rfl⟩
+    · refine ⟨a * s (nn l), ⟨s (nn l), s_mem _, rfl⟩, a * (-s (nn i)) + 0,
+        ⟨a * (-s (nn i)), ⟨-s (nn i), Or.inr (Or.inr ⟨nn i, rfl⟩), rfl⟩, 0, rfl, rfl⟩, rfl⟩
   have h0cl : (0 : ℝ) ∈ @closure ℝ bohrTop (P ∩ F) := by
     refine (@mem_closure_iff_nhds ℝ bohrTop _ _).2 fun N hN => ?_
     obtain ⟨i, l, hil, hN'⟩ := bohr_pair zz hN
@@ -160,22 +176,22 @@ lemma occurrence (hs : Fast s) {F : Set ℝ} (hF : @IsClosed ℝ (tmod (Is s)) F
   exact h0 (closure_inter_subset hF hPI h0cl)
 
 /-- Translations are continuous for the modification. -/
-lemma tr_cont (x : ℝ) : @Continuous ℝ ℝ (tmod (Is s)) (tmod (Is s)) (fun y => x + y) :=
-  continuous_translate (fun x _ h => translate_mem_Is x h) x
+lemma tr_cont (x : ℝ) : @Continuous ℝ ℝ (tmod (IsA s A)) (tmod (IsA s A)) (fun y => x + y) :=
+  continuous_translate (fun x _ h => translate_mem_IsA x h) x
 
 /-- Local occurrence for an open set of the modification that contains an integer. -/
-lemma occurrence' (hs : Fast s) {V : Set ℝ} (hV : @IsOpen ℝ (tmod (Is s)) V) {x : ℤ}
+lemma occurrence' (hs : Fast s) (hAm : NonMeagreIn A) {V : Set ℝ} (hV : @IsOpen ℝ (tmod (IsA s A)) V) {x : ℤ}
     (hx : (x : ℝ) ∈ V) {c d : ℝ} (hcd : c < d) :
     ∃ u v : ℝ, c ≤ u ∧ u < v ∧ v ≤ d ∧ ∃ r N : ℕ, ∀ n, N ≤ n → ∀ z : ℤ, u < z / s n →
       z / s n < v → ∃ k : ℤ, |k| ≤ r ∧ ((z + k : ℤ) : ℝ) ∈ V := by
   set V0 : Set ℝ := (fun y : ℝ => (x : ℝ) + y) ⁻¹' V with hV0def
-  have hV0 : @IsOpen ℝ (tmod (Is s)) V0 :=
-    @IsOpen.preimage ℝ ℝ (tmod (Is s)) (tmod (Is s)) _ (tr_cont (s := s) x) V hV
-  have hF : @IsClosed ℝ (tmod (Is s)) (range (Int.cast : ℤ → ℝ) ∩ V0ᶜ) :=
-    @IsClosed.inter ℝ _ _ (tmod (Is s)) (isClosed_int _)
-      ((@isClosed_compl_iff ℝ (tmod (Is s)) V0).2 hV0)
+  have hV0 : @IsOpen ℝ (tmod (IsA s A)) V0 :=
+    @IsOpen.preimage ℝ ℝ (tmod (IsA s A)) (tmod (IsA s A)) _ (tr_cont (s := s) (A := A) x) V hV
+  have hF : @IsClosed ℝ (tmod (IsA s A)) (range (Int.cast : ℤ → ℝ) ∩ V0ᶜ) :=
+    @IsClosed.inter ℝ _ _ (tmod (IsA s A)) (isClosed_int _)
+      ((@isClosed_compl_iff ℝ (tmod (IsA s A)) V0).2 hV0)
   have h0 : (0 : ℝ) ∉ range (Int.cast : ℤ → ℝ) ∩ V0ᶜ := fun h => h.2 (by simpa [hV0def] using hx)
-  obtain ⟨u0, v0, hcu0, hu0v0, hv0d, r, N, hocc⟩ := occurrence hs hF h0 hcd
+  obtain ⟨u0, v0, hcu0, hu0v0, hv0d, r, N, hocc⟩ := occurrence hs hAm hF h0 hcd
   set η : ℝ := (v0 - u0) / 3 with hη
   have hηpos : 0 < η := by rw [hη]; linarith
   obtain ⟨N2, hN2⟩ := eventually_ge_s hs ((|(x : ℝ)| + 1) / η)
@@ -211,18 +227,18 @@ lemma occurrence' (hs : Fast s) {V : Set ℝ} (hV : @IsOpen ℝ (tmod (Is s)) V)
   exact hmem
 
 /-- Every block of `2 r + 1` consecutive integers meets the closure of `V ∩ ℤ`. -/
-lemma syndetic (hs : Fast s) {V : Set ℝ} (hV : @IsOpen ℝ (tmod (Is s)) V) {x : ℤ}
+lemma syndetic (hs : Fast s) (hAm : NonMeagreIn A) {V : Set ℝ} (hV : @IsOpen ℝ (tmod (IsA s A)) V) {x : ℤ}
     (hx : (x : ℝ) ∈ V) :
     ∃ r : ℕ, ∀ w : ℤ, ∃ k : ℤ, |k| ≤ r ∧
-      ((w + k : ℤ) : ℝ) ∈ @closure ℝ (tmod (Is s)) (V ∩ range (Int.cast : ℤ → ℝ)) := by
-  obtain ⟨u, v, hu1, huv, hv2, r, N, hocc⟩ := occurrence' hs hV hx (c := 1) (d := 2) (by norm_num)
+      ((w + k : ℤ) : ℝ) ∈ @closure ℝ (tmod (IsA s A)) (V ∩ range (Int.cast : ℤ → ℝ)) := by
+  obtain ⟨u, v, hu1, huv, hv2, r, N, hocc⟩ := occurrence' hs hAm hV hx (c := 1) (d := 2) (by norm_num)
   refine ⟨r, fun w => ?_⟩
   by_contra hno
   push Not at hno
-  set C : Set ℝ := @closure ℝ (tmod (Is s)) (V ∩ range (Int.cast : ℤ → ℝ)) with hC
-  have hCc : @IsClosed ℝ (tmod (Is s)) C := @isClosed_closure ℝ (tmod (Is s)) _
+  set C : Set ℝ := @closure ℝ (tmod (IsA s A)) (V ∩ range (Int.cast : ℤ → ℝ)) with hC
+  have hCc : @IsClosed ℝ (tmod (IsA s A)) C := @isClosed_closure ℝ (tmod (IsA s A)) _
   set W' : Set ℝ := {y | ∀ k : ℤ, |k| ≤ r → (k : ℝ) + y ∈ Cᶜ} with hW'
-  have hW'open : @IsOpen ℝ (tmod (Is s)) W' := by
+  have hW'open : @IsOpen ℝ (tmod (IsA s A)) W' := by
     have : W' = ⋂ k ∈ Finset.Icc (-(r : ℤ)) r, (fun y : ℝ => (k : ℝ) + y) ⁻¹' Cᶜ := by
       ext y
       simp only [hW', mem_setOf_eq, mem_iInter, mem_preimage, Finset.mem_Icc]
@@ -232,9 +248,9 @@ lemma syndetic (hs : Fast s) {V : Set ℝ} (hV : @IsOpen ℝ (tmod (Is s)) V) {x
       · intro h k hk
         exact h k (abs_le.1 hk)
     rw [this]
-    refine @isOpen_biInter_finset ℝ ℤ (tmod (Is s)) _ _ fun k _ => ?_
-    exact @IsOpen.preimage ℝ ℝ (tmod (Is s)) (tmod (Is s)) _ (tr_cont (s := s) k) Cᶜ
-      ((@isOpen_compl_iff ℝ C (tmod (Is s))).2 hCc)
+    refine @isOpen_biInter_finset ℝ ℤ (tmod (IsA s A)) _ _ fun k _ => ?_
+    exact @IsOpen.preimage ℝ ℝ (tmod (IsA s A)) (tmod (IsA s A)) _ (tr_cont (s := s) (A := A) k) Cᶜ
+      ((@isOpen_compl_iff ℝ C (tmod (IsA s A))).2 hCc)
   have hwW : (w : ℝ) ∈ W' := by
     intro k hk
     have h1 : ((w + k : ℤ) : ℝ) ∉ C := hno k hk
@@ -245,7 +261,7 @@ lemma syndetic (hs : Fast s) {V : Set ℝ} (hV : @IsOpen ℝ (tmod (Is s)) V) {x
   set η : ℝ := (v - u) / 4 with hη
   have hηpos : 0 < η := by rw [hη]; linarith
   obtain ⟨u', v', hu', hu'v', hv', r', N', hocc'⟩ :=
-    occurrence' hs hW'open hwW (c := u + η) (d := v - η) (by rw [hη]; linarith)
+    occurrence' hs hAm hW'open hwW (c := u + η) (d := v - η) (by rw [hη]; linarith)
   obtain ⟨N3, hN3⟩ := eventually_ge_s hs (max (2 / (v' - u')) ((r' + 1) / η))
   set n : ℕ := max (max N N') N3 with hn
   have hsn := hs.pos n
@@ -288,7 +304,7 @@ lemma syndetic (hs : Fast s) {V : Set ℝ} (hV : @IsOpen ℝ (tmod (Is s)) V) {x
     constructor <;> linarith [h3.1, h3.2]
   obtain ⟨k2, hk2, hk2V⟩ := hocc n hn1 y hys.1 hys.2
   have hmemC : ((y + k2 : ℤ) : ℝ) ∈ C :=
-    @subset_closure ℝ (tmod (Is s)) (V ∩ range (Int.cast : ℤ → ℝ)) _ ⟨hk2V, ⟨y + k2, rfl⟩⟩
+    @subset_closure ℝ (tmod (IsA s A)) (V ∩ range (Int.cast : ℤ → ℝ)) _ ⟨hk2V, ⟨y + k2, rfl⟩⟩
   have hyW : (y : ℝ) ∈ W' := hkW
   have := hyW k2 hk2
   apply this
@@ -297,22 +313,44 @@ lemma syndetic (hs : Fast s) {V : Set ℝ} (hV : @IsOpen ℝ (tmod (Is s)) V) {x
   exact hmemC
 
 /-- **The modification for all real coefficients is not regular.** -/
-theorem not_regular (hs : Fast s) : ¬ @RegularSpace ℝ (tmod (Is s)) := by
+theorem not_regular_A (hs : Fast s) (hAm : NonMeagreIn A) :
+    ¬ @RegularSpace ℝ (tmod (IsA s A)) := by
   intro hreg
-  have hHopen : @IsOpen ℝ (tmod (Is s)) (Hset s)ᶜ :=
-    (@isOpen_compl_iff ℝ (Hset s) (tmod (Is s))).2 (Hset_closed hs)
+  have hHopen : @IsOpen ℝ (tmod (IsA s A)) (Hset s)ᶜ :=
+    (@isOpen_compl_iff ℝ (Hset s) (tmod (IsA s A))).2 (Hset_closed_of hs fun J ⟨h, l, _, hJ⟩ => ⟨h, l, hJ⟩)
   have h0 : (0 : ℝ) ∈ (Hset s)ᶜ := Hset_pos hs
-  have hHnh : (Hset s)ᶜ ∈ @nhds ℝ (tmod (Is s)) 0 :=
-    @IsOpen.mem_nhds ℝ (tmod (Is s)) 0 (Hset s)ᶜ hHopen h0
+  have hHnh : (Hset s)ᶜ ∈ @nhds ℝ (tmod (IsA s A)) 0 :=
+    @IsOpen.mem_nhds ℝ (tmod (IsA s A)) 0 (Hset s)ᶜ hHopen h0
   obtain ⟨C, ⟨hCn, hCc⟩, hCsub⟩ :=
-    ((@closed_nhds_basis ℝ (tmod (Is s)) hreg 0).mem_iff).1 hHnh
-  obtain ⟨U, hUC, hUo, hU0⟩ := (@mem_nhds_iff ℝ (tmod (Is s)) 0 C).1 hCn
-  obtain ⟨r, hr⟩ := syndetic hs hUo (x := 0) (by simpa using hU0)
+    ((@closed_nhds_basis ℝ (tmod (IsA s A)) hreg 0).mem_iff).1 hHnh
+  obtain ⟨U, hUC, hUo, hU0⟩ := (@mem_nhds_iff ℝ (tmod (IsA s A)) 0 C).1 hCn
+  obtain ⟨r, hr⟩ := syndetic hs hAm hUo (x := 0) (by simpa using hU0)
   obtain ⟨w, hw⟩ := Hset_blocks hs r
   obtain ⟨k, hk, hkcl⟩ := hr w
-  have hsub : @closure ℝ (tmod (Is s)) (U ∩ range (Int.cast : ℤ → ℝ)) ⊆ C :=
-    @closure_minimal ℝ (tmod (Is s)) _ _ ((inter_subset_left).trans hUC) hCc
+  have hsub : @closure ℝ (tmod (IsA s A)) (U ∩ range (Int.cast : ℤ → ℝ)) ⊆ C :=
+    @closure_minimal ℝ (tmod (IsA s A)) _ _ ((inter_subset_left).trans hUC) hCc
   exact hCsub (hsub hkcl) (hw k hk)
+
+/-- The set of all real numbers is not meagre in any interval. -/
+lemma nonMeagreIn_univ : NonMeagreIn (Set.univ : Set ℝ) := by
+  intro u v huv D hD hdense
+  have hd := dense_iInter_of_isOpen hD hdense
+  obtain ⟨a, haI, haD⟩ := hd.inter_open_nonempty (Ioo u v) isOpen_Ioo ⟨(u + v) / 2, by
+    constructor <;> linarith⟩
+  exact ⟨a, mem_univ _, haI, fun p => mem_iInter.1 haD p⟩
+
+lemma Is_eq_IsA_univ : Is s = IsA s (Set.univ : Set ℝ) := by
+  ext J
+  constructor
+  · rintro ⟨h, l, hJ⟩
+    exact ⟨h, l, fun _ _ => mem_univ _, hJ⟩
+  · rintro ⟨h, l, -, hJ⟩
+    exact ⟨h, l, hJ⟩
+
+/-- **The modification for all real coefficients is not regular.** -/
+theorem not_regular (hs : Fast s) : ¬ @RegularSpace ℝ (tmod (Is s)) := by
+  rw [Is_eq_IsA_univ]
+  exact not_regular_A hs nonMeagreIn_univ
 
 end Sparse
 end PVGFive

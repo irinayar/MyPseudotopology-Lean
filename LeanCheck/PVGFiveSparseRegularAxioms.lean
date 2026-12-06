@@ -7,5 +7,7 @@ import LeanCheck.PVGFiveSparseRegular
 #print axioms PVGFive.Sparse.occurrence
 #print axioms PVGFive.Sparse.occurrence'
 #print axioms PVGFive.Sparse.syndetic
+#print axioms PVGFive.Sparse.not_regular_A
+#print axioms PVGFive.Sparse.nonMeagreIn_univ
 #print axioms PVGFive.Sparse.not_regular
 

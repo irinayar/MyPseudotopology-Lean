@@ -1,0 +1,2 @@
+lambda 0.82897 mu(first base starts) 0.44211 mu(second base starts) 0.38685
+largest |ln F - ln f| over both types: 5.040412531798211e-14

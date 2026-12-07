@@ -921,6 +921,11 @@ Elementary parts of the article TwoPrimesVI.  All use the standard axioms of Lea
   pair, two or more mixed sets, one mixed set with `lambda = 0`, the final numerical margin).  The logarithms
   `lambda` of the pairs enter only as hypotheses; the numerical values of the table are not computed.
 
+- `overlap_length`, `centre_distance`, `radius_eq`, `shift_eq` (`TwoPrimesTwoRatio`, axioms: TwoPrimesAxioms74): the
+  elementary steps of the exact test for two bases with two ratios: two intervals of radii `r1`, `r2` with centres at the
+  distance `d` overlap in `min (2 r1) (2 r2) (r1 + r2 - d)` (for all reals), the distance of the centres is `|k - u| / M`,
+  the radii are `a e1 / M`, `b e2 / M`, and the shift by `(b, a)` moves by `1 / g'`.
+
 Not formalized: the counting lemmas and everything which rests on the successive minima of Evertse and Ferretti,
 the rule of joining for arbitrary sets, the measure and dimension statements, the numbers of the example (the finite
 check is in the supplement of the article), and the constructions of the targets.

@@ -1,0 +1,52 @@
+partial quotients of log2(3): [1, 1, 1, 2, 2, 3, 1, 5, 2, 23, 2, 2, 1, 1, 55, 1, 4, 3, 1, 1, 15, 1, 9, 2, 5, 7, 1, 1, 4, 8]
+record small positive offsets delta = L ln2 - A ln3 (A = number of odd steps, L = halvings):
+  A = 1, L = 2, delta = 2.876821e-01, A*delta = 0.287682
+  A = 3, L = 5, delta = 1.698990e-01, A*delta = 0.509697
+  A = 5, L = 8, delta = 5.211600e-02, A*delta = 0.260580
+  A = 17, L = 27, delta = 3.856497e-02, A*delta = 0.655604
+  A = 29, L = 46, delta = 2.501393e-02, A*delta = 0.725404
+  A = 41, L = 65, delta = 1.146290e-02, A*delta = 0.469979
+  A = 94, L = 149, delta = 9.374769e-03, A*delta = 0.881228
+  A = 147, L = 233, delta = 7.286636e-03, A*delta = 1.071136
+  A = 200, L = 317, delta = 5.198504e-03, A*delta = 1.039701
+  A = 253, L = 401, delta = 3.110372e-03, A*delta = 0.786924
+  A = 306, L = 485, delta = 1.022239e-03, A*delta = 0.312805
+  A = 971, L = 1539, delta = 9.785850e-04, A*delta = 0.950206
+  A = 1636, L = 2593, delta = 9.349309e-04, A*delta = 1.529547
+  A = 2301, L = 3647, delta = 8.912768e-04, A*delta = 2.050828
+  A = 2966, L = 4701, delta = 8.476227e-04, A*delta = 2.514049
+  A = 3631, L = 5755, delta = 8.039686e-04, A*delta = 2.919210
+  A = 4296, L = 6809, delta = 7.603145e-04, A*delta = 3.266311
+  A = 4961, L = 7863, delta = 7.166604e-04, A*delta = 3.555352
+  A = 5626, L = 8917, delta = 6.730062e-04, A*delta = 3.786333
+  A = 6291, L = 9971, delta = 6.293521e-04, A*delta = 3.959254
+  A = 6956, L = 11025, delta = 5.856980e-04, A*delta = 4.074115
+  A = 7621, L = 12079, delta = 5.420439e-04, A*delta = 4.130917
+  A = 8286, L = 13133, delta = 4.983898e-04, A*delta = 4.129658
+  A = 8951, L = 14187, delta = 4.547357e-04, A*delta = 4.070339
+  A = 9616, L = 15241, delta = 4.110816e-04, A*delta = 3.952961
+  A = 10281, L = 16295, delta = 3.674275e-04, A*delta = 3.777522
+  A = 10946, L = 17349, delta = 3.237734e-04, A*delta = 3.544023
+  A = 11611, L = 18403, delta = 2.801193e-04, A*delta = 3.252465
+  A = 12276, L = 19457, delta = 2.364651e-04, A*delta = 2.902846
+  A = 12941, L = 20511, delta = 1.928110e-04, A*delta = 2.495168
+  A = 13606, L = 21565, delta = 1.491569e-04, A*delta = 2.029429
+  A = 14271, L = 22619, delta = 1.055028e-04, A*delta = 1.505631
+  A = 14936, L = 23673, delta = 6.184870e-05, A*delta = 0.923772
+  A = 15601, L = 24727, delta = 1.819459e-05, A*delta = 0.283854
+  A = 47468, L = 75235, delta = 1.092965e-05, A*delta = 0.518809
+  A = 79335, L = 125743, delta = 3.664721e-06, A*delta = 0.290741
+  A = 190537, L = 301994, delta = 6.450750e-08, A*delta = 0.012291
+  A = 10781274, L = 17087915, delta = 1.220698e-08, A*delta = 0.131607
+  A = 64497107, L = 102225496, delta = 8.734394e-09, A*delta = 0.563343
+  A = 118212940, L = 187363077, delta = 5.261805e-09, A*delta = 0.622013
+M0 = 2^40: least A among record offsets with delta <= A/(3 M0): A = 10781274 (L = 17087915)
+M0 = 2^60: least A among record offsets with delta <= A/(3 M0): A = 397573379 (L = 630138897)
+M0 = 2^68: least A among record offsets with delta <= A/(3 M0): A = 72057431991 (L = 114208327604)
+M0 = 2^71: least A among record offsets with delta <= A/(3 M0): A = 72057431991 (L = 114208327604)
+rigorous lower bounds (every A below is impossible for a cycle all of whose elements exceed M0):
+  M0 = 2^40: A >= 212781, so L >= 337250 and A + L >= 550031
+  M0 = 2^60: A >= 397573379, so L >= 630138897 and A + L >= 1027712276
+  M0 = 2^68: A >= 8963457697, so L >= 14206744327 and A + L >= 23170202024
+  M0 = 2^71: A >= 71707661575, so L >= 113653954611 and A + L >= 185361616186
+for 1 <= A <= 10^12: least A*delta over positive offsets = 0.012291 at A = 190537, L = 301994 (taken at a best approximation from above; 46 of them up to 10^12); hence m < A/(3 delta) <= A^2/(3*0.012291) = 27.120 A^2 for a cycle with A <= 10^12

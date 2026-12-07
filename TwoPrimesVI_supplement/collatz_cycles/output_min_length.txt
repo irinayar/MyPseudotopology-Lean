@@ -1,0 +1,6 @@
+log2(3) = 1.58496250072115618145373894394781650875
+M0 = 2^40: least A = 10781274 with L = 17087915 (A + L = 27869189); L/A - log2(3) = 1.633e-15, interval length 4.374e-13
+M0 = 2^50: least A = 64497107 with L = 102225496 (A + L = 166722603); L/A - log2(3) = 1.954e-16, interval length 4.271e-16
+M0 = 2^60: least A = 397573379 with L = 630138897 (A + L = 1027712276); L/A - log2(3) = 3.841e-19, interval length 4.171e-19
+M0 = 2^68: least A = 72057431991 with L = 114208327604 (A + L = 186265759595); L/A - log2(3) = 1.103e-22, interval length 1.629e-21
+M0 = 2^71: least A = 72057431991 with L = 114208327604 (A + L = 186265759595); L/A - log2(3) = 1.103e-22, interval length 2.037e-22

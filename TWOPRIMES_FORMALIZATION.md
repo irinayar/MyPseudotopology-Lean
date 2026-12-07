@@ -926,6 +926,10 @@ Elementary parts of the article TwoPrimesVI.  All use the standard axioms of Lea
   distance `d` overlap in `min (2 r1) (2 r2) (r1 + r2 - d)` (for all reals), the distance of the centres is `|k - u| / M`,
   the radii are `a e1 / M`, `b e2 / M`, and the shift by `(b, a)` moves by `1 / g'`.
 
+- `odd_steps`, `circuit_equation`, `circuit_odd`, `circuit_dvd`, `circuit_le` (`TwoPrimesCircuit`, axioms: TwoPrimesAxioms75): item (c) of the
+  question on 2^L - 3^A: k odd steps n -> (3n+1)/2 give 2^k (x_k + 1) = 3^k (n + 1); a circuit satisfies n (2^(k+l) - 3^k) = 3^k - 2^k;
+  D = 2^(k+l) - 3^k is odd for k + l >= 1, divides 2^l - 1, and D <= 2^l - 1 for l >= 1. The analytic bound and the numerical data are not formalized.
+
 Not formalized: the counting lemmas and everything which rests on the successive minima of Evertse and Ferretti,
 the rule of joining for arbitrary sets, the measure and dimension statements, the numbers of the example (the finite
 check is in the supplement of the article), and the constructions of the targets.

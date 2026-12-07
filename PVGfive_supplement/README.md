@@ -107,3 +107,10 @@ Larger primes with p-1 divisible by a high power of 2 or 3 exclude the 7 survivo
 hand-sized sets). So no integer |t| <= 10^4 is a Bohr cluster point of the tails of 2^n - 3^m. The same for the sums
 2^n + 3^m: `python -I sieve23_sums.py 10000 3000 20000` leaves 8609 = 2^11 + 3^8, and `python -I sums_finish.py out.txt
 2000000` rechecks all exclusions with full cycles (0 errors) and excludes 8609 by p = 40961.
+
+## |t| <= 10^5 (`full_pipeline.py`, `check_one.py`, `recheck_all.py`, 7 December 2026)
+
+`python full_pipeline.py -1 100000 2000 20000 2000000` (differences) and `... 1 100000 2000 20000 2000000` (sums):
+stage 1 leaves 99 and 95, stage 2 leaves 21 and 18, stage 3 leaves -7153 and 84997 = 2^18 - 3^11 (differences), none (sums).
+-7153 and 84997 fall to p = 14155777 and p = 4960117 = 28*3^11+1 (M = 2^5 3^13 p). `recheck_all.py OUT SIGN 20000 P3`
+rechecks every exclusion with the independent `check_one.py` (194 exclusions, 0 errors). Outputs in `runs_2026-12-07/`.

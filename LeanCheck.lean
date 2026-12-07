@@ -1096,4 +1096,5 @@ import LeanCheck.PVGFiveSparseRegularAxioms
 import LeanCheck.TwoPrimesWindowRoom
 import LeanCheck.TwoPrimesCornerRational
 import LeanCheck.TwoPrimesUnionRoom
+import LeanCheck.TwoPrimesPerBaseTwo
 import LeanCheck.TwoPrimesAxioms72

@@ -886,7 +886,7 @@ Differences from the article: the heights where the exponents are constant are h
 instead of the nested construction of the text.  Not formalized: Propositions 6.38, 6.40, 6.41, 6.43, 6.44 and
 6.46, Corollaries 6.42, 6.45, 6.48 and 6.50, Theorems 6.47 and 6.49, and the rest of Subsection 6.12.
 
-## TwoPrimesWindowRoom, TwoPrimesCornerRational, TwoPrimesUnionRoom (axioms: TwoPrimesAxioms72)
+## TwoPrimesWindowRoom, TwoPrimesCornerRational, TwoPrimesUnionRoom, TwoPrimesPerBaseTwo (axioms: TwoPrimesAxioms72)
 
 Elementary parts of the article TwoPrimesVI.  All use the standard axioms of Lean only, and no cited theorem.
 
@@ -906,6 +906,10 @@ Elementary parts of the article TwoPrimesVI.  All use the standard axioms of Lea
   two other joins and one set have a smaller value, the finest partition of `{A_1 u A_2, A_3}` is then strictly the
   best, and the exponent is `omega - e`; and the value `E - (sum c - max c)` of the finest partition when no joining
   happens.
+
+- `perbase_two_finest`, `perbase_two_value`, `perbase_two_dim` (`TwoPrimesPerBaseTwo`): the corollary on a different
+  ratio for each base, for two coprime bases: the value of the finest partition is `2 - min R1 R2`, `V = max (2 - min R1 R2) 0`,
+  and the dimension `V / R_*` is `(2 - R1) / R2` for `R1 <= R2 < 2`.
 
 Not formalized: the counting lemmas and everything which rests on the successive minima of Evertse and Ferretti,
 the rule of joining for arbitrary sets, the measure and dimension statements, the numbers of the example (the finite

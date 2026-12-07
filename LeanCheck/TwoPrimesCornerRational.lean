@@ -14,7 +14,7 @@ import Mathlib.Tactic.LinearCombination
 Two parts of TwoPrimesVI (rational targets at the ratio `R = 2 - λ`).
 
 * `cornerF μ δ = e^{μ δ} + e^{(μ-1) δ}` is the size `F` of `(a + b) e^{-(1-λ) y}` at the left end of a stretch.
-  It is strictly smaller than the larger of its two end values on the open interval (strict convexity), and
+  It is strictly smaller than the larger of its two end values on the open interval (the strict endpoint-maximum inequality, proved from the convexity of the exponential), and
   the dichotomy for the critical constants `k / F(δ_n)` holds when the offsets `δ_n` are dense: if
   `C ≤ k / M` no stretch has a solution, and if `k / M < C` there are arbitrarily late stretches whose room
   is at least `(C - k / M) / 2`.  The density of the offsets in their classes is a hypothesis here.

@@ -8,7 +8,7 @@ import Mathlib.Tactic.FieldSimp
 
 Corollary on a different ratio for each base in TwoPrimesVI, for two coprime bases.  With `λ = 1` for each base and
 `λ = 0` for the pair, the value of the finest partition is `2 - (R₁ + R₂) + max R₁ R₂ = 2 - min R₁ R₂`, the value of
-the partition into one set is `0`, so `V = max (2 - min R₁ R₂) 0`, and the dimension `V / R_*` is `(2 - R₁) / R₂`
+the partition into one set is `0`, so `V = max (2 - min R₁ R₂) 0`, and the quotient `V / R_*` is `(2 - R₁) / R₂` (arithmetic only, not the Hausdorff dimension theorem)
 for `R₁ ≤ R₂ < 2`.  No hypothesis beyond the stated inequalities is used.
 -/
 

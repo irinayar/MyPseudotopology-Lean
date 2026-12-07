@@ -1,0 +1,3 @@
+partitions: 203
+lambda of the pairs: [0.8542251545112227, 0.8763137795212871, 0.8972317665705003]  R range: 1.1457748454887773 1.313885350301505
+three pairs are the unique maximiser at 99 values of R in the range; the smallest gap to the second best is 0.0016811050481275736

@@ -885,3 +885,28 @@ Differences from the article: the heights where the exponents are constant are h
 `[M, M + 1)` by at most `3 ^ s` choices of exponents, and the lower bound uses the mass transference principle
 instead of the nested construction of the text.  Not formalized: Propositions 6.38, 6.40, 6.41, 6.43, 6.44 and
 6.46, Corollaries 6.42, 6.45, 6.48 and 6.50, Theorems 6.47 and 6.49, and the rest of Subsection 6.12.
+
+## TwoPrimesWindowRoom, TwoPrimesCornerRational, TwoPrimesUnionRoom (axioms: TwoPrimesAxioms72)
+
+Elementary parts of the article TwoPrimesVI.  All use the standard axioms of Lean only, and no cited theorem.
+
+- `room_left_end`, `room_left_end_pos` (`TwoPrimesWindowRoom`): the corollary on windows.  If the least largest
+  error `m` of a stretch satisfies `m <= C e^{-(R-1) Y}` at a height `Y`, then the room `C - e^{(R-1) a} m` at the
+  left end `a` is at least `C (1 - e^{-(R-1)(Y-a)})`, and at least the positive number `C (1 - e^{-(R-1) eta})` when
+  `a + eta <= Y`.
+- `cornerF_lt_max`, `corner_dichotomy`, `free_base` (`TwoPrimesCornerRational`): the elementary parts of the
+  proposition on rational targets at the corner.  `cornerF mu delta = e^{mu delta} + e^{(mu-1) delta}` is strictly
+  below the larger of its end values on the open interval.  For a sequence of offsets dense in the interval
+  (a hypothesis) the critical constants `k / F(delta_n)` satisfy: if `C <= k / M` no stretch has a solution, and if
+  `k / M < C` there are arbitrarily late stretches whose room is at least `(C - k / M) / 2`.  `free_base`: if `P` is
+  coprime to `g`, some `k` makes `P (x + k / g) - theta` at most `1 / (2 g)` from an integer (the third base is free).
+- `union_room`, `union_room_exponent`, `finest_value` (`TwoPrimesUnionRoom`): the computation of the rule of
+  joining in the example with the room of a union (three sets, rates `c, c, b`, and `e` for `A_1 u A_2`, with
+  `delta < c <= e <= b < omega`): the partition which joins `A_1` and `A_2` beats the finest one by `c - delta`, the
+  two other joins and one set have a smaller value, the finest partition of `{A_1 u A_2, A_3}` is then strictly the
+  best, and the exponent is `omega - e`; and the value `E - (sum c - max c)` of the finest partition when no joining
+  happens.
+
+Not formalized: the counting lemmas and everything which rests on the successive minima of Evertse and Ferretti,
+the rule of joining for arbitrary sets, the measure and dimension statements, the numbers of the example (the finite
+check is in the supplement of the article), and the constructions of the targets.

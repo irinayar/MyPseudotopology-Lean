@@ -1093,3 +1093,7 @@ import LeanCheck.ThreePrimesRefineM69Axioms
 import LeanCheck.PVGFiveSparseGaps
 import LeanCheck.PVGFiveSparseRegular
 import LeanCheck.PVGFiveSparseRegularAxioms
+import LeanCheck.TwoPrimesWindowRoom
+import LeanCheck.TwoPrimesCornerRational
+import LeanCheck.TwoPrimesUnionRoom
+import LeanCheck.TwoPrimesAxioms72

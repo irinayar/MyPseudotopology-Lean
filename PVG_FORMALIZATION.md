@@ -1298,3 +1298,14 @@ infinity, the topological modification of the real-coefficient lacunary converge
 space. The proof follows the article: `occurrence` (Baire category and precompactness), `syndetic`,
 and the closed set `Hset` of `PVGFiveSparseGaps` that lies in the gaps and contains long blocks of
 integers. Only `propext`, `Classical.choice` and `Quot.sound`.
+
+## The colour test is not the closure in general (`PVGFiveColour`, 7 December 2026)
+
+`PVGFive.Colour.Dstar s E` is the colour test of PVG IV with integer coefficients: `x` belongs to it
+if for every finite colouring of the indices, every `N` and every `ε > 0` there are a point `d ∈ E`
+and finitely many nonzero integers `c` with same-coloured indices `n, m ≥ N` such that
+`|d - x - ∑ c (s n - s m)| < ε`. `Dstar_zero_of_linearIndependent`: if the terms `s n` are linearly
+independent over `ℚ`, then `Dstar s {0} = univ` (two same-coloured differences generate a dense
+subgroup, `dense_addSubgroupClosure_pair_iff`). `Dstar_zero_of_int`: if all `s n` are integers, then
+`Dstar s {0} = {0}` (colour by residues modulo `⌈|x|⌉ + 1`). Only `propext`, `Classical.choice` and
+`Quot.sound`.

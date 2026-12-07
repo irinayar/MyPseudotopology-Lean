@@ -1,0 +1,7 @@
+s = 2 partitions: 2
+s = 3 partitions: 5
+s = 4 partitions: 15
+s = 5 partitions: 52
+s = 6 partitions: 203
+s = 7 partitions: 877
+trials: 1560  largest difference between the maximum and the formula: 0.0

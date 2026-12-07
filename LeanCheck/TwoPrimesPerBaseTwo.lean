@@ -28,4 +28,16 @@ theorem perbase_two_dim (R₁ R₂ : ℝ) (h12 : R₁ ≤ R₂) (h2 : R₂ < 2) 
     max (2 - (R₁ + R₂) + max R₁ R₂) (0 - max R₁ R₂ + max R₁ R₂) / max R₁ R₂ = (2 - R₁) / R₂ := by
   rw [perbase_two_value, min_eq_left h12, max_eq_right h12, max_eq_left (by linarith : (0 : ℝ) ≤ 2 - R₁)]
 
+/-- Two bases with any `λ` of the pair: `V = max (2 - min R₁ R₂) λ`. -/
+theorem perbase_two_general (R₁ R₂ lam : ℝ) :
+    max (2 - (R₁ + R₂) + max R₁ R₂) (lam - max R₁ R₂ + max R₁ R₂) = max (2 - min R₁ R₂) lam := by
+  rw [perbase_two_finest]
+  congr 1
+  ring
+
+/-- Two bases, `R₁ ≤ R₂`: the quotient `V / R_*` is `max (2 - R₁) λ / R₂` (arithmetic only). -/
+theorem perbase_two_general_quot (R₁ R₂ lam : ℝ) (h12 : R₁ ≤ R₂) :
+    max (2 - (R₁ + R₂) + max R₁ R₂) (lam - max R₁ R₂ + max R₁ R₂) / max R₁ R₂ = max (2 - R₁) lam / R₂ := by
+  rw [perbase_two_general, min_eq_left h12, max_eq_right h12]
+
 end TwoPrimesFlag

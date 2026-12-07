@@ -1,4 +1,5 @@
 import LeanCheck.TwoPrimesPairsValue
+import LeanCheck.TwoPrimesPerBaseTwo
 
 #print axioms TwoPrimesFlag.pairs_join_two_negative
 #print axioms TwoPrimesFlag.pairs_finest
@@ -8,3 +9,5 @@ import LeanCheck.TwoPrimesPairsValue
 #print axioms TwoPrimesFlag.two_mixed
 #print axioms TwoPrimesFlag.one_mixed_zero
 #print axioms TwoPrimesFlag.one_mixed_positive
+#print axioms TwoPrimesFlag.perbase_two_general
+#print axioms TwoPrimesFlag.perbase_two_general_quot

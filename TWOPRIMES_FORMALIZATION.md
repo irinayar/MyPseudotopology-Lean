@@ -911,7 +911,8 @@ Elementary parts of the article TwoPrimesVI.  All use the standard axioms of Lea
 - `perbase_two_finest`, `perbase_two_value`, `perbase_two_dim` (`TwoPrimesPerBaseTwo`): the corollary on a different
   ratio for each base, for two coprime bases: the value of the finest partition is `2 - min R1 R2`, `V = max (2 - min R1 R2) 0`,
   and the algebraic simplification `V / R_* = (2 - R1) / R2` for `R1 <= R2 < 2` (not the theorem on the Hausdorff
-  dimension itself).
+  dimension itself).  `perbase_two_general`, `perbase_two_general_quot`: for two bases with any `lambda` of the pair,
+  `V = max (2 - min R1 R2) lambda` and the quotient `max (2 - R1) lambda / R2` for `R1 <= R2` (arithmetic only).
 
 - `pairs_join_two_negative`, `pairs_finest`, `pairs_value`, `rates_quotient`, `split_pair_raises`, `two_mixed`,
   `one_mixed_zero`, `one_mixed_positive` (`TwoPrimesPairsValue`): the arithmetic of the three pairs: a partition which

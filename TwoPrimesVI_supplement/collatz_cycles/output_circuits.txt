@@ -1,0 +1,2 @@
+circuits (k odd steps, l halvings, start n) with k <= 2000: [(1, 1, 1)]
+0.012291/k >= 2^(1-k) holds for all k >= 11

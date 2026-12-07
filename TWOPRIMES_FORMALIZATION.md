@@ -896,7 +896,8 @@ Elementary parts of the article TwoPrimesVI.  All use the standard axioms of Lea
   `a + eta <= Y`.
 - `cornerF_lt_max`, `corner_dichotomy`, `free_base` (`TwoPrimesCornerRational`): the elementary parts of the
   proposition on rational targets at the corner.  `cornerF mu delta = e^{mu delta} + e^{(mu-1) delta}` is strictly
-  below the larger of its end values on the open interval.  For a sequence of offsets dense in the interval
+  below the larger of its end values on the open interval (the strict endpoint-maximum inequality, proved from the
+  convexity of the exponential; not a statement of strict convexity).  For a sequence of offsets dense in the interval
   (a hypothesis) the critical constants `k / F(delta_n)` satisfy: if `C <= k / M` no stretch has a solution, and if
   `k / M < C` there are arbitrarily late stretches whose room is at least `(C - k / M) / 2`.  `free_base`: if `P` is
   coprime to `g`, some `k` makes `P (x + k / g) - theta` at most `1 / (2 g)` from an integer (the third base is free).
@@ -909,7 +910,8 @@ Elementary parts of the article TwoPrimesVI.  All use the standard axioms of Lea
 
 - `perbase_two_finest`, `perbase_two_value`, `perbase_two_dim` (`TwoPrimesPerBaseTwo`): the corollary on a different
   ratio for each base, for two coprime bases: the value of the finest partition is `2 - min R1 R2`, `V = max (2 - min R1 R2) 0`,
-  and the dimension `V / R_*` is `(2 - R1) / R2` for `R1 <= R2 < 2`.
+  and the algebraic simplification `V / R_* = (2 - R1) / R2` for `R1 <= R2 < 2` (not the theorem on the Hausdorff
+  dimension itself).
 
 - `pairs_join_two_negative`, `pairs_finest`, `pairs_value`, `rates_quotient`, `split_pair_raises`, `two_mixed`,
   `one_mixed_zero`, `one_mixed_positive` (`TwoPrimesPairsValue`): the arithmetic of the three pairs: a partition which

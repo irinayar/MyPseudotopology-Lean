@@ -99,3 +99,11 @@ modulo 2*3^(i-1) and leaves a test modulo p on two cosets. Run on the 50 survivo
 p <= 20000: 43 are excluded (e.g. 13 by M = 2^11 * 3^2 * 257); `verify_targeted.py out.txt` rechecks each exclusion
 with the full eventual cycles modulo M (0 errors). The 7 left are 1631, 6487, 9823, -2465, -3299, -4513, -7153,
 all exact differences 2^a - 3^b with a >= 11, b >= 8.
+
+## The last survivor and the sums (`check_7153.py`, `sieve23_sums.py`, `sums_finish.py`, 7 December 2026)
+
+Larger primes with p-1 divisible by a high power of 2 or 3 exclude the 7 survivors of `sieve23_targeted.py`
+(p = 40961, 65537, 52489, 25601, and 14155777 for -7153 = 2^19 - 3^12; `check_7153.py` checks the last one by
+hand-sized sets). So no integer |t| <= 10^4 is a Bohr cluster point of the tails of 2^n - 3^m. The same for the sums
+2^n + 3^m: `python -I sieve23_sums.py 10000 3000 20000` leaves 8609 = 2^11 + 3^8, and `python -I sums_finish.py out.txt
+2000000` rechecks all exclusions with full cycles (0 errors) and excludes 8609 by p = 40961.

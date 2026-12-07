@@ -82,3 +82,12 @@ All names are in the namespace `PVGFive.Sparse`.
 ## Not regular
 
 `LeanCheck/PVGFiveSparseGaps.lean`, `LeanCheck/PVGFiveSparseRegular.lean`: `PVGFive.Sparse.not_regular`.
+
+## Profinite sieve for differences of powers of 2 and 3 (`sieve23.py`, 7 December 2026)
+
+For PVG IV, Proposition `prop:onelimit` and Table `tab:sieve`: an integer t that is, for every N, a Bohr
+cluster point of {2^n - 3^m : n, m >= N} must satisfy, for every modulus M, t mod M in A_M - B_M, where A_M
+and B_M are the eventual cycles of the residues of 2^n and 3^m modulo M. The program sieves |t| <= T by all
+moduli 2 <= M <= MMAX and then by extra moduli. Run: `python -I sieve23.py 10000 3000 18624 21951`
+(53 survivors after M <= 3000, 50 after the two extra moduli; testing the 53 survivors against every
+modulus 3001..30000 removes exactly -697, 37 and 101). Pure Python 3, no packages.

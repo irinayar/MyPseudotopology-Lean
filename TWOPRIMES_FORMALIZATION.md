@@ -886,7 +886,7 @@ Differences from the article: the heights where the exponents are constant are h
 instead of the nested construction of the text.  Not formalized: Propositions 6.38, 6.40, 6.41, 6.43, 6.44 and
 6.46, Corollaries 6.42, 6.45, 6.48 and 6.50, Theorems 6.47 and 6.49, and the rest of Subsection 6.12.
 
-## TwoPrimesWindowRoom, TwoPrimesCornerRational, TwoPrimesUnionRoom, TwoPrimesPerBaseTwo (axioms: TwoPrimesAxioms72)
+## TwoPrimesWindowRoom, TwoPrimesCornerRational, TwoPrimesUnionRoom, TwoPrimesPerBaseTwo, TwoPrimesPairsValue (axioms: TwoPrimesAxioms72, TwoPrimesAxioms73)
 
 Elementary parts of the article TwoPrimesVI.  All use the standard axioms of Lean only, and no cited theorem.
 
@@ -910,6 +910,13 @@ Elementary parts of the article TwoPrimesVI.  All use the standard axioms of Lea
 - `perbase_two_finest`, `perbase_two_value`, `perbase_two_dim` (`TwoPrimesPerBaseTwo`): the corollary on a different
   ratio for each base, for two coprime bases: the value of the finest partition is `2 - min R1 R2`, `V = max (2 - min R1 R2) 0`,
   and the dimension `V / R_*` is `(2 - R1) / R2` for `R1 <= R2 < 2`.
+
+- `pairs_join_two_negative`, `pairs_finest`, `pairs_value`, `rates_quotient`, `split_pair_raises`, `two_mixed`,
+  `one_mixed_zero`, `one_mixed_positive` (`TwoPrimesPairsValue`): the arithmetic of the three pairs: a partition which
+  joins two pairs has a negative value when `lambda <= 1 < R`, `V = max 0 (E - (c1+c2+c3 - max c_j))`, the quotient
+  `delta / (R + max a_j)` of the corollary on rates, and the inequalities of the lemma on the maximiser (splitting a
+  pair, two or more mixed sets, one mixed set with `lambda = 0`, the final numerical margin).  The logarithms
+  `lambda` of the pairs enter only as hypotheses; the numerical values of the table are not computed.
 
 Not formalized: the counting lemmas and everything which rests on the successive minima of Evertse and Ferretti,
 the rule of joining for arbitrary sets, the measure and dimension statements, the numbers of the example (the finite

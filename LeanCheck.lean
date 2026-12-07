@@ -1097,4 +1097,6 @@ import LeanCheck.TwoPrimesWindowRoom
 import LeanCheck.TwoPrimesCornerRational
 import LeanCheck.TwoPrimesUnionRoom
 import LeanCheck.TwoPrimesPerBaseTwo
+import LeanCheck.TwoPrimesPairsValue
+import LeanCheck.TwoPrimesAxioms73
 import LeanCheck.TwoPrimesAxioms72

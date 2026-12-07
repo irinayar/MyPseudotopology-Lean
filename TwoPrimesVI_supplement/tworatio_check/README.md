@@ -1,0 +1,3 @@
+# tworatio_check
+
+Finite check (no part of a proof) of the exact test for two bases with two ratios in TwoPrimesVI (Lemma tworatio): with a P1 = b P2 (a, b coprime), g' = gcd(P1, P2), M = a P1, u = a th1 - b th2, S = a e1 + b e2, the set of xi mod 1 with ||P1 xi - th1|| <= e1 and ||P2 xi - th2|| <= e2 is, for each integer k with |u - k| < S, g' intervals of length min(2 a e1, 2 b e2, S - |u - k|)/M. The formula for the total measure is compared with the measure of the intersection of the two families of intervals, in exact rational arithmetic, for 540 random cases (bases 2,6; 4,6; 6,12; 2,3; 10,15; 12,18). Python 3, standard library only: python two_ratio_test.py

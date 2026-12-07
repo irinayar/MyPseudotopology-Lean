@@ -1,0 +1,17 @@
+lambda({2,6}) = 0.3869, lambda({5,35}) = 0.4527
+R = (1.7, 1.8, 1.6, 1.65) targets = (0.0, 0.0, 0.0, 0.0) exponent lambda1 + lambda2 - min(rA, rB) (full rooms) = 0
+  Y =  8  N =     2  predicted =      0.0
+  Y =  9  N =     2  predicted =      0.0
+  Y = 10  N =     2  predicted =      0.0
+  Y = 11  N =     2  predicted =      0.0
+  Y = 12  N =     2  predicted =      0.0
+  Y = 13  N =     2  predicted =      0.0
+  Y = 14  N =     2  predicted =      0.0
+R = (1.65, 1.7, 1.6, 1.62) targets = (0.2, 0.4, 0.3, 0.1) exponent lambda1 + lambda2 - min(rA, rB) (full rooms) = 0
+  Y =  8  N =     0  predicted =      0.0
+  Y =  9  N =     0  predicted =      0.0
+  Y = 10  N =     0  predicted =      0.0
+  Y = 11  N =     0  predicted =      0.0
+  Y = 12  N =     0  predicted =      0.0
+  Y = 13  N =     0  predicted =      0.0
+  Y = 14  N =     0  predicted =      0.0

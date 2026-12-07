@@ -16,6 +16,8 @@ back to `n`) satisfies `n (2^(k+l) - 3^k) = 3^k - 2^k`.
 * `circuit_dvd`: if `n D = 3^k - 2^k` with `D = 2^(k+l) - 3^k` and `k + l ≥ 1`, then `D ∣ 2^l - 1`.
 * `circuit_le`: if moreover `l ≥ 1`, then `D ≤ 2^l - 1`.
 
+The same for the `3x-1` map: `odd_steps_minus`, `circuit_equation_minus`, `circuit_dvd_minus`.
+
 No cited theorem is used.
 -/
 
@@ -87,5 +89,35 @@ theorem circuit_le (n : ℤ) (k l : ℕ) (hl : 1 ≤ l)
         _ ≤ 2 ^ l := pow_le_pow_right₀ (by norm_num) hl
     linarith
   exact Int.le_of_dvd hpos' hd
+
+/-- The `3x-1` map: `2 x_{j+1} = 3 x_j - 1` for `j < k` gives `2^k (x_k - 1) = 3^k (x_0 - 1)`. -/
+theorem odd_steps_minus (x : ℕ → ℤ) (k : ℕ) (hx : ∀ j, j < k → 2 * x (j + 1) = 3 * x j - 1) :
+    2 ^ k * (x k - 1) = 3 ^ k * (x 0 - 1) := by
+  induction k with
+  | zero => simp
+  | succ k ih =>
+    have h := hx k (Nat.lt_succ_self k)
+    have ih' := ih (fun j hj => hx j (Nat.lt_succ_of_lt hj))
+    calc 2 ^ (k + 1) * (x (k + 1) - 1) = 2 ^ k * (2 * x (k + 1) - 2) := by ring
+      _ = 2 ^ k * (3 * (x k - 1)) := by rw [h]; ring
+      _ = 3 * (2 ^ k * (x k - 1)) := by ring
+      _ = 3 ^ (k + 1) * (x 0 - 1) := by rw [ih']; ring
+
+/-- Circuits of the `3x-1` map: `n (3^k - 2^(k+l)) = 3^k - 2^k`. -/
+theorem circuit_equation_minus (n m : ℤ) (k l : ℕ) (hk : 2 ^ k * (m - 1) = 3 ^ k * (n - 1)) (hl : m = 2 ^ l * n) :
+    n * (3 ^ k - 2 ^ (k + l)) = 3 ^ k - 2 ^ k := by
+  subst hl
+  rw [pow_add]
+  linear_combination -hk
+
+/-- For the `3x-1` map: `3^k - 2^(k+l)` divides `2^l - 1` (when `k + l ≥ 1`). -/
+theorem circuit_dvd_minus (n : ℤ) (k l : ℕ) (h1 : 1 ≤ k + l)
+    (h : n * (3 ^ k - 2 ^ (k + l)) = 3 ^ k - 2 ^ k) :
+    ((3 : ℤ) ^ k - 2 ^ (k + l)) ∣ 2 ^ l - 1 := by
+  have h' : n * (2 ^ (k + l) - 3 ^ k) = 2 ^ k - 3 ^ k := by linear_combination -h
+  have hd := circuit_dvd (-n) k l h1 (by linear_combination -h')
+  have : ((3 : ℤ) ^ k - 2 ^ (k + l)) = -(2 ^ (k + l) - 3 ^ k) := by ring
+  rw [this]
+  exact (neg_dvd).2 hd
 
 end TwoPrimesFlag

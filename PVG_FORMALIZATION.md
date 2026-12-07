@@ -1309,3 +1309,8 @@ independent over `ℚ`, then `Dstar s {0} = univ` (two same-coloured differences
 subgroup, `dense_addSubgroupClosure_pair_iff`). `Dstar_zero_of_int`: if all `s n` are integers, then
 `Dstar s {0} = {0}` (colour by residues modulo `⌈|x|⌉ + 1`). Only `propext`, `Classical.choice` and
 `Quot.sound`.
+
+`zero_mem_Dstar_factorial`: if the `s n` are distinct integers, then `0` passes the colour test for the set
+of factorials `j!`, `j ≥ 2` (one same-coloured difference divides a large factorial). That `0` is not in
+the Bohr closure of this set is shown in the article and is not formalized. Only `propext`,
+`Classical.choice` and `Quot.sound`.

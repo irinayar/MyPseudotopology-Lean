@@ -183,5 +183,42 @@ theorem Dstar_zero_of_linearIndependent {s : ℕ → ℝ} (hs : LinearIndependen
     rw [e, abs_neg]
     exact hy1
 
+/-! ## Factorials -/
+
+/-- **Integer sequences, factorials:** if all `s n` are distinct integers, then `0` passes the
+colour test for the set of factorials `j!`, `j ≥ 2`. (The article shows that `0` is not in the Bohr
+closure of this set; that part is not formalized.) -/
+theorem zero_mem_Dstar_factorial {s : ℕ → ℝ} (z : ℕ → ℤ) (hz : ∀ n, s n = z n)
+    (hinj : Function.Injective z) :
+    (0 : ℝ) ∈ Dstar s {x | ∃ j : ℕ, 2 ≤ j ∧ x = (j.factorial : ℝ)} := by
+  intro r χ N ε hε
+  obtain ⟨a, b, -, -, haN, hab, -, -, hb, -, -⟩ := four_same_colour χ N
+  set δ : ℤ := z b - z a with hδ
+  have hδ0 : δ ≠ 0 := fun h0 => (ne_of_gt hab) (hinj (sub_eq_zero.1 h0))
+  set j : ℕ := max 2 δ.natAbs with hj
+  have hdvdN : δ.natAbs ∣ j.factorial :=
+    Nat.dvd_factorial (Int.natAbs_pos.2 hδ0) (le_max_right _ _)
+  have hdvd : δ ∣ (j.factorial : ℤ) :=
+    Int.natAbs_dvd.1 (by exact_mod_cast hdvdN)
+  obtain ⟨c, hc⟩ := hdvd
+  have hc0 : c ≠ 0 := by
+    rintro rfl
+    rw [mul_zero] at hc
+    exact (Nat.factorial_ne_zero j) (by exact_mod_cast hc)
+  refine ⟨[(c, b, a)], (j.factorial : ℝ), ⟨j, le_max_left _ _, rfl⟩, ?_, ?_⟩
+  · intro p hp
+    simp only [List.mem_singleton] at hp
+    subst hp
+    exact ⟨hc0, le_trans haN hab.le, haN, hb⟩
+  · have hcR : (j.factorial : ℝ) = (δ : ℝ) * c := by exact_mod_cast hc
+    have e : (j.factorial : ℝ) - 0 - ([(c, b, a)].map (term s)).sum = 0 := by
+      rw [List.map_cons, List.map_nil, List.sum_cons, List.sum_nil, add_zero]
+      simp only [term]
+      rw [hz b, hz a, hcR, hδ]
+      push_cast
+      ring
+    rw [e, abs_zero]
+    exact hε
+
 end Colour
 end PVGFive

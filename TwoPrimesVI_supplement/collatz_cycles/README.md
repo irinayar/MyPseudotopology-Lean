@@ -6,3 +6,4 @@ Numerical data (no part of a proof; necessary conditions only) for the remark on
 - collatz_cycle_offsets.py: the best approximations L/A of log2(3) from above (record small positive offsets L ln2 - A ln3) and the least value of A*(L ln2 - A ln3) for A <= 10^12 (0.012291 at A = 190537, L = 301994), giving m < 27.12 A^2 for a cycle with A <= 10^12 odd elements. Its last block of weaker interval bounds is kept for comparison.
 
 Python 3, standard library only.
+- collatz_cycle_farey.py: all fractions L/A in (log2 3, log2(3 + 1/M0)) are (a p + b r)/(a q + b s) with a, b >= 1 and alpha < a/b < beta, where p/q < log2 3 < log2(3+1/M0) < r/s are the Farey neighbours whose mediant first falls in the interval (exact, 200 digits). For M0 = 2^68: L = 103768467013 a + 10439860591 b, A = 65470613321 a + 6586818670 b, 0.0341694561 < a/b < 2.194842.

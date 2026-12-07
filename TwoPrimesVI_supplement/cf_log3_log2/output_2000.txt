@@ -1,0 +1,5 @@
+largest even-index partial quotients (value, index): [(964, 230), (1192, 1604), (1924, 1676), (2436, 330), (3308, 528)]
+largest odd-index partial quotients (value, index): [(240, 951), (256, 1619), (262, 1661), (271, 1141), (343, 1347)]
+convergent index 229: next quotient 964, A has 115 digits, side above, A*delta = 7.1871e-04
+convergent index 329: next quotient 2436, A has 168 digits, side above, A*delta = 2.8445e-04
+convergent index 527: next quotient 3308, A has 273 digits, side above, A*delta = 2.0943e-04

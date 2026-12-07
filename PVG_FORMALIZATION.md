@@ -1314,3 +1314,10 @@ subgroup, `dense_addSubgroupClosure_pair_iff`). `Dstar_zero_of_int`: if all `s n
 of factorials `j!`, `j ≥ 2` (one same-coloured difference divides a large factorial). That `0` is not in
 the Bohr closure of this set is shown in the article and is not formalized. Only `propext`,
 `Classical.choice` and `Quot.sound`.
+
+## -1 is excluded by the modulus 80 (`PVGFiveSieve`, 7 December 2026)
+
+`PVGFive.Sieve.minus_one_excluded`: for `n >= 4` and every `m`, `(2^n + 1) % 80 != 3^m %80`;
+`minus_one_excluded_int`: `80` does not divide `2^n - 3^m - (-1)` in the integers. This is the number-theoretic
+step of the remark after Proposition prop:onelimit of PVG IV; the Bohr-topology translation is not formalized.
+Axioms: `propext` (and `Quot.sound` for the integer form).

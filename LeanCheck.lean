@@ -1106,3 +1106,5 @@ import LeanCheck.TwoPrimesAxioms75
 import LeanCheck.TwoPrimesAxioms72
 import LeanCheck.PVGFiveColour
 import LeanCheck.PVGFiveColourAxioms
+import LeanCheck.PVGFiveSieve
+import LeanCheck.PVGFiveSieveAxioms

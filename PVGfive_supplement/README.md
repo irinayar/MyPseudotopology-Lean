@@ -91,3 +91,11 @@ and B_M are the eventual cycles of the residues of 2^n and 3^m modulo M. The pro
 moduli 2 <= M <= MMAX and then by extra moduli. Run: `python -I sieve23.py 10000 3000 18624 21951`
 (53 survivors after M <= 3000, 50 after the two extra moduli; testing the 53 survivors against every
 modulus 3001..30000 removes exactly -697, 37 and 101). Pure Python 3, no packages.
+
+## Targeted moduli 2^j 3^i p (`sieve23_targeted.py`, `verify_targeted.py`, 7 December 2026)
+
+For each prime p, the modulus M = 2^j 3^i p with j = v2(p-1)+3 and i = v3(p-1)+2 fixes m modulo 2^(j-2) and n
+modulo 2*3^(i-1) and leaves a test modulo p on two cosets. Run on the 50 survivors of `sieve23.py` with all primes
+p <= 20000: 43 are excluded (e.g. 13 by M = 2^11 * 3^2 * 257); `verify_targeted.py out.txt` rechecks each exclusion
+with the full eventual cycles modulo M (0 errors). The 7 left are 1631, 6487, 9823, -2465, -3299, -4513, -7153,
+all exact differences 2^a - 3^b with a >= 11, b >= 8.

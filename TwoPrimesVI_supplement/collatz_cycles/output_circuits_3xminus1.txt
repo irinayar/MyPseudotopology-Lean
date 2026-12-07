@@ -1,0 +1,3 @@
+best approximations from below up to 10^12: 99 ; least A*delta' = 0.029030 at A = 665, L = 1054
+c/k >= 2^(-k) for all k >= 9
+circuits (k, l, n) with k <= 2000: [(2, 1, 5)]

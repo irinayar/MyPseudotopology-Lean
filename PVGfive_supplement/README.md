@@ -123,3 +123,9 @@ and excludes the rest, the largest needed being 12451841, 13631489 and 23068673 
 `recheck2.py` confirms every exclusion with `check_one.py` (314 exclusions, 0 errors; -7153 and 84997 were checked
 separately with the primes 14155777 and 4960117). Outputs in `runs_2026-12-07/` (the stage-3 line of the
 differences pipeline file is cut short: that run hit its time limit and was finished by `stage3_exact.py`).
+
+## Two limits on each side (`two_limits*.py`, 7 December 2026)
+
+For a1 + a2 - b1 - b2 (a in the eventual cycle of 2^n, b in that of 3^m modulo M): modulo 2^j only t = 2, 4, 6 (mod 8)
+are reachable; `two_limits_t.py -2 1500` shows that t = -2 is reachable modulo every M <= 1500. So the rational
+characters alone do not exclude sums of two limits.

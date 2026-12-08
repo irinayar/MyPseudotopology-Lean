@@ -1,0 +1,7 @@
+30 3281 3779712 |A|=96 |B|=32 solvable
+12 3395 1955520 |A|=48 |B|=48 solvable
+-4 4369 13421568 |A|=16 |B|=256 solvable
+-10 4369 13421568 |A|=16 |B|=256 solvable
+10 6481 50396256 |A|=810 |B|=24 solvable
+-4 16705 153953280 |A|=48 |B|=768 solvable
+pairs where the direct test does NOT exclude: 6

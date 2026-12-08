@@ -167,3 +167,10 @@ Results (`runs_2026-12-08/`):
 - t = -2 is excluded by M' = 85, and directly modulo 16320 and 5440 = 2^6 * 85. This is the Lean module `PVGFiveTwoLimits`. The earlier search over M <= 3000 had missed it.
 - Of the 226 values |t| <= 300 with t = 2, 4, 6 mod 8, 88 survive all M' <= 3000.
 - The 97 exclusions beyond the earlier search were all confirmed directly (`tlr_pairs_500.txt`, `tlr_pairs_3000extra.txt`).
+
+### Moduli M' up to 20000 (`two_limits_fast.py`, `two_limits_verify_full.py`, 8 December 2026)
+
+- `two_limits_fast.py LO HI WORKERS t1,t2,...` is a faster form of the same test. For each class c it forms the set of 2^r1 + 2^r2 modulo M' with 2^r1 + 2^r2 = c modulo 3^(v+1), and the same for 3 modulo 2^(w+2), as bit sets. For M' <= 3000 and all |t| <= 300 it gives exactly the survivors of `two_limits_reduced.py` (`fast_300_3000.txt`).
+- For the 88 survivors and 3000 < M' <= 20000 it excludes 34 more values (`fast_surv_3000_20000.txt`). The moduli are 3281 = 17*193, 3395 = 5*7*97, 4369 = 17*257 (21 values), 6205 = 5*17*73, 6305 = 5*13*97, 6481 (prime), 16385 = 5*29*113, 16405 = 5*17*193 and 16705 = 5*13*257.
+- `two_limits_verify_full.py PAIRS` checks each pair directly modulo the full M = 2^(w+2) 3^(v+1) M', with an indicator array of A + A. All 34 are excluded (`verify_3000_20000.txt`). Six control values that survive come out solvable (`control_pairs.txt`, `control_verify.txt`).
+- 54 of the 226 allowed values with |t| <= 300 remain. Those with |t| <= 40 are -38, -10, -4, 10, 12, 26, 30 and 36.

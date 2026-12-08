@@ -6,6 +6,7 @@ import LeanCheck.TwoPrimesCircuit
 #print axioms TwoPrimesFlag.circuit_odd
 #print axioms TwoPrimesFlag.circuit_dvd
 #print axioms TwoPrimesFlag.circuit_le
+#print axioms TwoPrimesFlag.circuit_ratio_bound
 #print axioms TwoPrimesFlag.odd_steps_minus
 #print axioms TwoPrimesFlag.circuit_equation_minus
 #print axioms TwoPrimesFlag.circuit_dvd_minus

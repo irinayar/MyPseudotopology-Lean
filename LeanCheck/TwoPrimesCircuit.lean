@@ -16,6 +16,8 @@ back to `n`) satisfies `n (2^(k+l) - 3^k) = 3^k - 2^k`.
 * `circuit_dvd`: if `n D = 3^k - 2^k` with `D = 2^(k+l) - 3^k` and `k + l ≥ 1`, then `D ∣ 2^l - 1`.
 * `circuit_le`: if moreover `l ≥ 1`, then `D ≤ 2^l - 1`.
 
+`circuit_ratio_bound`: `2^k 2^(k+l) < 3^k (2^k + 2)` from `D ≤ 2^l - 1` and `2^(k+l) ≤ 2 * 3^k`.
+
 The same for the `3x-1` map: `odd_steps_minus`, `circuit_equation_minus`, `circuit_dvd_minus`.
 
 No cited theorem is used.
@@ -119,5 +121,18 @@ theorem circuit_dvd_minus (n : ℤ) (k l : ℕ) (h1 : 1 ≤ k + l)
   have : ((3 : ℤ) ^ k - 2 ^ (k + l)) = -(2 ^ (k + l) - 3 ^ k) := by ring
   rw [this]
   exact (neg_dvd).2 hd
+
+/-- The bound behind `delta < 2^(1-k)`, without logarithms: if `2^(k+l) - 3^k ≤ 2^l - 1` (from `circuit_le`) and
+`2^(k+l) ≤ 2 * 3^k` (the least `l` with `2^(k+l) > 3^k`), then `2^k * 2^(k+l) < 3^k * (2^k + 2)`, that is
+`2^(k+l) / 3^k < 1 + 2^(1-k)`. -/
+theorem circuit_ratio_bound (k l : ℕ) (h1 : (2 : ℤ) ^ (k + l) - 3 ^ k ≤ 2 ^ l - 1)
+    (h2 : (2 : ℤ) ^ (k + l) ≤ 2 * 3 ^ k) :
+    (2 : ℤ) ^ k * 2 ^ (k + l) < 3 ^ k * (2 ^ k + 2) := by
+  have hk : (0 : ℤ) < 2 ^ k := by positivity
+  have hkl : (2 : ℤ) ^ (k + l) = 2 ^ k * 2 ^ l := pow_add 2 k l
+  have hlt : (2 : ℤ) ^ (k + l) < 3 ^ k + 2 ^ l := by linarith
+  have h3 : (2 : ℤ) ^ k * 2 ^ (k + l) < 2 ^ k * (3 ^ k + 2 ^ l) := mul_lt_mul_of_pos_left hlt hk
+  have h4 : (2 : ℤ) ^ k * 2 ^ l ≤ 2 * 3 ^ k := by rw [← hkl]; exact h2
+  nlinarith [h3, h4]
 
 end TwoPrimesFlag

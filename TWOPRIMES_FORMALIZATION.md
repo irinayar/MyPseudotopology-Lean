@@ -928,7 +928,7 @@ Elementary parts of the article TwoPrimesVI.  All use the standard axioms of Lea
 
 - `odd_steps`, `circuit_equation`, `circuit_odd`, `circuit_dvd`, `circuit_le` (`TwoPrimesCircuit`, axioms: TwoPrimesAxioms75): item (c) of the
   question on 2^L - 3^A: k odd steps n -> (3n+1)/2 give 2^k (x_k + 1) = 3^k (n + 1); a circuit satisfies n (2^(k+l) - 3^k) = 3^k - 2^k;
-  D = 2^(k+l) - 3^k is odd for k + l >= 1, divides 2^l - 1, and D <= 2^l - 1 for l >= 1. odd_steps_fin is the finite-run version. The 3x-1 map: odd_steps_minus, circuit_equation_minus (n (3^k - 2^(k+l)) = 3^k - 2^k), circuit_dvd_minus (3^k - 2^(k+l) divides 2^l - 1). The analytic bound and the numerical data are not formalized.
+  D = 2^(k+l) - 3^k is odd for k + l >= 1, divides 2^l - 1, and D <= 2^l - 1 for l >= 1. odd_steps_fin is the finite-run version. circuit_ratio_bound: from D <= 2^l - 1 and 2^(k+l) <= 2*3^k, 2^k 2^(k+l) < 3^k (2^k + 2), i.e. 2^(k+l)/3^k < 1 + 2^(1-k) (the bound behind delta < 2^(1-k), without logarithms). The 3x-1 map: odd_steps_minus, circuit_equation_minus (n (3^k - 2^(k+l)) = 3^k - 2^k), circuit_dvd_minus (3^k - 2^(k+l) divides 2^l - 1). The analytic bound and the numerical data are not formalized.
 
 - `blocks_value_nonpos` (`TwoPrimesBlocksValue`, axioms: TwoPrimesAxioms76): the case argument of Corollaries perbasecoprime, pairplusmany and
   coprimeblocks: with single blocks S (lam_i <= 1 < r_i), unions G (largest numbers M_g > 1, lambda 0) and the overall largest number R_* attained

@@ -770,6 +770,7 @@ import LeanCheck.PGSixMetric
 import LeanCheck.PGSixSmall
 import LeanCheck.PGSixSmallSemi
 import LeanCheck.PGSixWhich
+import LeanCheck.PGSixNormedGroup
 import LeanCheck.PGFourAxioms
 import LeanCheck.PVGTwoNoWitness
 import LeanCheck.PVGTwoNoWitnessAxioms

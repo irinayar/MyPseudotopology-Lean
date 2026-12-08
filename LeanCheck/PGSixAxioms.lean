@@ -5,6 +5,7 @@ import LeanCheck.PGSixMetric
 import LeanCheck.PGSixSmall
 import LeanCheck.PGSixSmallSemi
 import LeanCheck.PGSixWhich
+import LeanCheck.PGSixNormedGroup
 
 /-! Axioms used by the PGsix modules. -/
 
@@ -44,3 +45,5 @@ import LeanCheck.PGSixWhich
 #print axioms PG.WhichSix.card_le_of_meets
 #print axioms PG.WhichSix.torsion_finite
 #print axioms PG.WhichSix.meets_general
+
+#print axioms PG.NormedGroupSix.group_vicinity_not_neighbourhood

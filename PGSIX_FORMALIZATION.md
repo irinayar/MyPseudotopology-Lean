@@ -93,3 +93,11 @@ dense sets do not cover a compact metrizable group without isolated points. Thes
 | `meets_general` | The converse of `condition_of_meets` for `#G <= 2^c`, assuming that the closures in `bG` of the countably infinite subsets of `G` have at least `2^c` points. |
 
 Not formalized: that these closures have `2^c` points (a theorem of van Douwen); it enters `meets_general` as a hypothesis.
+
+## Module PGSixNormedGroup (Corollary `cor:normedseq` for an arbitrary Hausdorff group topology)
+
+| Article | Declaration | What is formalized |
+|---|---|---|
+| Corollary 3.2 (`cor:normedseq`), for a Hausdorff group topology | `PG.NormedGroupSix.group_vicinity_not_neighbourhood` | For a real normed space `X`, a Hausdorff group topology on the type synonym `Tw X` (so it cannot be confused with the norm topology) and a sequence of norm-one vectors tending to `0` for it, the norm-bounded sets form an admissible ideal and some member of the vicinity filter at `0` contains no open set of the topological modification around `0`. Only the continuity of `x ↦ (n + 2) • x` is used. |
+
+Not formalized: Remark 3.3 (`rem:normedhyp`).

@@ -135,3 +135,16 @@ characters alone do not exclude sums of two limits.
 `python shift_pairs.py -2 10 1000`: for U2 = U+k, V2 = V+l the equation becomes (1+2^k) L_U - (1+3^l) M_V = e(-2); every pair
 0 <= k, l <= 10 is excluded by some M <= 1000 except k=2, l=0 (exact solution 5*2^5 - 2*3^4 = -2), which
 `python shift_targeted.py 5 2 -2 3000` excludes by M = 2^8 3^3 17.
+
+## Which t the rational characters exclude for two limits (`two_limits_cover.py`, `two_limits_primitive.py`, `two_limits_survivors.py`, `two_limits_bruteM.py`, 7 December 2026)
+
+The test: is t in A_M + A_M - B_M - B_M modulo M, where A_M and B_M are the eventual cycles of 2^n and 3^m modulo M?
+
+- `two_limits_cover.py MMAX` lists every M <= MMAX with an unreached residue. Modulo 2 and 8 only t = 2, 4, 6 mod 8 are reachable.
+- `two_limits_primitive.py MMAX` lists the moduli whose unreached residues are not already explained by a proper divisor. Up to 1200 these are 2, 8, 240, 819, 1092 and 1168.
+- `two_limits_survivors.py T MMAX` lists the |t| <= T that pass every M <= MMAX. Output for T = 300: `runs_2026-12-07/two_lim_surv_300_1500.txt` and `two_lim_surv_300_3000.txt`.
+  - 185 of the 226 values allowed modulo 8 survive M <= 3000, including every allowed |t| <= 20 and t = -2.
+  - The extra exclusions come from M = 240 (32 values, e.g. 22), 819 (4), 2184 (4) and 2720 (1).
+- `two_limits_bruteM.py M t...` is an independent check that runs over the exponents directly (window starting at exponent 64). It confirms the exclusions quoted above and that t = -2 is reached modulo 240, 819, 2184 and 2720.
+
+`two_limits_cover_lib.py` holds the shared helpers.

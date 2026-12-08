@@ -773,6 +773,7 @@ import LeanCheck.PGSixWhich
 import LeanCheck.PGSixNormedGroup
 import LeanCheck.PGSixCross
 import LeanCheck.PGSixBlocks
+import LeanCheck.PGSixThick
 import LeanCheck.PGFourAxioms
 import LeanCheck.PVGTwoNoWitness
 import LeanCheck.PVGTwoNoWitnessAxioms

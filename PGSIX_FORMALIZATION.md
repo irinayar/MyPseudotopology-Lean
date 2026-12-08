@@ -114,3 +114,10 @@ Not formalized: Remark 3.3 (`rem:normedhyp`).
 | Proposition 5.27 (`prop:lacunaryblocks`) | `PG.BlocksSix.lacunary_blocks` | On `ℤ`: odd `a k ≤ b k` with `0 < a 0` and `a k + 2 b k < a (k+1)`, `T` the odd `n` with `a k ≤ |n| ≤ b k` for some `k`: `V_E` for `E = (2ℤ ∪ T) \ {0}` is not the vicinity filter of any pseudotopological group convergence on `ℤ`. |
 
 Not formalized: Proposition 5.15 for `k ≥ 3`, Example 5.26 (a special case of Proposition 5.27 after removing finitely many blocks), the example after Proposition 5.25.
+
+## Module PGSixThick (finite modifications of `E`; Example `ex:thickblocks`)
+
+| Article | Declaration | What is formalized |
+|---|---|---|
+| Sentence after Theorem 5.21 (`V_E = V_{E'}` when `E` and `E'` differ by finite sets) | `PG.ThickSix.isVicinityOf_congr` | If `E \ E'` and `E' \ E` are finite, `V_E` is the vicinity filter exactly when `V_{E'}` is. |
+| Example 5.26 (`ex:thickblocks`) | `PG.ThickSix.thick_blocks` | `T` the odd `n` with `k! ≤ |n| ≤ 2 k!` for some `k ≥ 1`, `E = (2ℤ ∪ T) \ {0}`: `V_E` is not the vicinity filter of any pseudotopological group convergence on `ℤ`. Proved from `lacunary_blocks` with `a k = (k+4)! + 1`, `b k = 2 (k+4)! - 1`; the two sets differ only inside `[-12, 12]`. |

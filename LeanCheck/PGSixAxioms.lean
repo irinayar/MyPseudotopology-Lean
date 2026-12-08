@@ -9,6 +9,7 @@ import LeanCheck.PGSixNormedGroup
 import LeanCheck.PGSixCross
 import LeanCheck.PGSixBlocks
 import LeanCheck.PGSixThick
+import LeanCheck.PGSixGaps
 
 /-! Axioms used by the PGsix modules. -/
 
@@ -56,3 +57,5 @@ import LeanCheck.PGSixThick
 #print axioms PG.BlocksSix.lacunary_blocks
 #print axioms PG.ThickSix.isVicinityOf_congr
 #print axioms PG.ThickSix.thick_blocks
+#print axioms PG.GapsSix.gaps_below
+#print axioms PG.GapsSix.gaps_above

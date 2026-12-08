@@ -1,0 +1,7 @@
+record: convergent index 1, A has 1 digits (log10 A = 0.00), next quotient 1, A*delta = 2.876821e-01
+record: convergent index 3, A has 1 digits (log10 A = 0.70), next quotient 2, A*delta = 2.605800e-01
+record: convergent index 13, A has 6 digits (log10 A = 5.28), next quotient 55, A*delta = 1.229107e-02
+record: convergent index 217, A has 107 digits (log10 A = 106.12), next quotient 100, A*delta = 6.903016e-03
+record: convergent index 229, A has 115 digits (log10 A = 114.25), next quotient 964, A*delta = 7.187096e-04
+record: convergent index 329, A has 168 digits (log10 A = 167.42), next quotient 2436, A*delta = 2.844467e-04
+record: convergent index 527, A has 273 digits (log10 A = 272.36), next quotient 3308, A*delta = 2.094272e-04

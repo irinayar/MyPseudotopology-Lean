@@ -6,6 +6,8 @@ import LeanCheck.PGSixSmall
 import LeanCheck.PGSixSmallSemi
 import LeanCheck.PGSixWhich
 import LeanCheck.PGSixNormedGroup
+import LeanCheck.PGSixCross
+import LeanCheck.PGSixBlocks
 
 /-! Axioms used by the PGsix modules. -/
 
@@ -47,3 +49,7 @@ import LeanCheck.PGSixNormedGroup
 #print axioms PG.WhichSix.meets_general
 
 #print axioms PG.NormedGroupSix.group_vicinity_not_neighbourhood
+#print axioms PG.CrossSix.cross_two
+#print axioms PG.CrossSix.one_sided
+#print axioms PG.CrossSix.subgroup_add_sparse
+#print axioms PG.BlocksSix.lacunary_blocks

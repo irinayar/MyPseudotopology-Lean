@@ -101,3 +101,16 @@ Not formalized: that these closures have `2^c` points (a theorem of van Douwen);
 | Corollary 3.2 (`cor:normedseq`), for a Hausdorff group topology | `PG.NormedGroupSix.group_vicinity_not_neighbourhood` | For a real normed space `X`, a Hausdorff group topology on the type synonym `Tw X` (so it cannot be confused with the norm topology) and a sequence of norm-one vectors tending to `0` for it, the norm-bounded sets form an admissible ideal and some member of the vicinity filter at `0` contains no open set of the topological modification around `0`. Only the continuity of `x ↦ (n + 2) • x` is used. |
 
 Not formalized: Remark 3.3 (`rem:normedhyp`).
+
+## Modules PGSixCross and PGSixBlocks (vicinity filters of the form `V_E`)
+
+`IsPGConv` is the pseudotopological group convergence of `PGNullFilters`. `V_E` (the sets `A` with `0 ∈ A` and `E \ A` finite) is the vicinity filter when a set belongs to it exactly if it belongs to every ultrafilter converging to `0` (`PG.CrossSix.IsVicinityOf`).
+
+| Article | Declaration | What is formalized |
+|---|---|---|
+| Proposition 5.15 (`prop:crossE`), case `k = 2` | `PG.CrossSix.cross_two` | If `V_E` is the vicinity filter and `X, Y ⊆ E` are infinite, there are infinite `X' ⊆ X`, `Y' ⊆ Y` with `a + σ b ∈ E ∪ {0}` for `a ∈ X'`, `b ∈ Y'`; `σ` is any map preserving convergence to `0` (`id` or `-id`). |
+| Corollary 5.24 (`cor:onesided`) | `PG.CrossSix.one_sided` | If every `x ∈ X` has only finitely many `y ∈ Y` with `x + σ y ∈ E ∪ {0}`, then `V_E` is not the vicinity filter. |
+| Proposition 5.25 (`prop:subplussparse`) | `PG.CrossSix.subgroup_add_sparse` | `H` an additive subgroup, `T` infinite and disjoint from `H`, `X ⊆ H \ {0}` infinite with `T ∩ (T + (x - x'))` finite for `x ≠ x'` in `X`: then `V_E` for `E = (H ∪ T) \ {0}` is not the vicinity filter. |
+| Proposition 5.27 (`prop:lacunaryblocks`) | `PG.BlocksSix.lacunary_blocks` | On `ℤ`: odd `a k ≤ b k` with `0 < a 0` and `a k + 2 b k < a (k+1)`, `T` the odd `n` with `a k ≤ |n| ≤ b k` for some `k`: `V_E` for `E = (2ℤ ∪ T) \ {0}` is not the vicinity filter of any pseudotopological group convergence on `ℤ`. |
+
+Not formalized: Proposition 5.15 for `k ≥ 3`, Example 5.26 (a special case of Proposition 5.27 after removing finitely many blocks), the example after Proposition 5.25.

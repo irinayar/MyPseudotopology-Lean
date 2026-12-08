@@ -114,3 +114,12 @@ hand-sized sets). So no integer |t| <= 10^4 is a Bohr cluster point of the tails
 stage 1 leaves 99 and 95, stage 2 leaves 21 and 18, stage 3 leaves -7153 and 84997 = 2^18 - 3^11 (differences), none (sums).
 -7153 and 84997 fall to p = 14155777 and p = 4960117 = 28*3^11+1 (M = 2^5 3^13 p). `recheck_all.py OUT SIGN 20000 P3`
 rechecks every exclusion with the independent `check_one.py` (194 exclusions, 0 errors). Outputs in `runs_2026-12-07/`.
+
+## |t| <= 10^6 (`stage3_exact.py`, `recheck2.py`, 7 December 2026)
+
+`full_pipeline.py -1|1 1000000 1500 20000 ...` leaves 160 / 154 after stage 1 and 50 / 44 after stage 2 (all exact 2^a -+ 3^b). The sums
+all fall in stage 3; for the differences `stage3_exact.py` tests primes p = k 2^(a-2)+1 and k 3^(b-1)+1 in increasing order
+and excludes the rest, the largest needed being 12451841, 13631489 and 23068673 (for -588665 = 2^22 - 3^14).
+`recheck2.py` confirms every exclusion with `check_one.py` (314 exclusions, 0 errors; -7153 and 84997 were checked
+separately with the primes 14155777 and 4960117). Outputs in `runs_2026-12-07/` (the stage-3 line of the
+differences pipeline file is cut short: that run hit its time limit and was finished by `stage3_exact.py`).

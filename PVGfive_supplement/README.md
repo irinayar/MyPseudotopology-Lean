@@ -129,3 +129,9 @@ differences pipeline file is cut short: that run hit its time limit and was fini
 For a1 + a2 - b1 - b2 (a in the eventual cycle of 2^n, b in that of 3^m modulo M): modulo 2^j only t = 2, 4, 6 (mod 8)
 are reachable; `two_limits_t.py -2 1500` shows that t = -2 is reachable modulo every M <= 1500. So the rational
 characters alone do not exclude sums of two limits.
+
+## Shifted ultrafilters for two limits (`shift_pairs.py`, `shift_targeted.py`, 7 December 2026)
+
+`python shift_pairs.py -2 10 1000`: for U2 = U+k, V2 = V+l the equation becomes (1+2^k) L_U - (1+3^l) M_V = e(-2); every pair
+0 <= k, l <= 10 is excluded by some M <= 1000 except k=2, l=0 (exact solution 5*2^5 - 2*3^4 = -2), which
+`python shift_targeted.py 5 2 -2 3000` excludes by M = 2^8 3^3 17.

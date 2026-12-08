@@ -1321,3 +1321,12 @@ the Bohr closure of this set is shown in the article and is not formalized. Only
 `minus_one_excluded_int`: `80` does not divide `2^n - 3^m - (-1)` in the integers. This is the number-theoretic
 step of the remark after Proposition prop:onelimit of PVG IV; the Bohr-topology translation is not formalized.
 Axioms: `propext` (and `Quot.sound` for the integer form).
+
+## -2 is excluded with two limits on each side, by the modulus 5440 (`PVGFiveTwoLimits`, 8 December 2026)
+
+`PVGFive.TwoLimits.minus_two_excluded`: for `n1, n2 >= 6` and all `m1, m2`, `5440` does not divide
+`2^n1 + 2^n2 - 3^m1 - 3^m2 - (-2)` in the integers; `minus_two_excluded_nat` is the same congruence for natural
+numbers. Here `5440 = 2^6 * 5 * 17`. The proof splits the modulus: modulo 64 the powers `2^n`, `n >= 6`, vanish and
+force `3^m1 + 3^m2 = 2`, which leaves five residues modulo 85, and none of them is `2^n1 + 2^n2 + 2` modulo 85
+(finite checks by `decide +kernel`). This is the number-theoretic step for two limits on each side in the remark after
+Proposition prop:onelimit of PVG IV; the Bohr-topology translation is not formalized. Axioms: `propext`, `Quot.sound`.

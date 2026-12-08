@@ -148,3 +148,22 @@ The test: is t in A_M + A_M - B_M - B_M modulo M, where A_M and B_M are the even
 - `two_limits_bruteM.py M t...` is an independent check that runs over the exponents directly (window starting at exponent 64). It confirms the exclusions quoted above and that t = -2 is reached modulo 240, 819, 2184 and 2720.
 
 `two_limits_cover_lib.py` holds the shared helpers.
+
+## Two limits: only the part of M prime to 6 matters (`two_limits_reduced.py`, `two_limits_reduced_verify.py`, 8 December 2026)
+
+Lemma (PVG IV, remark after Proposition prop:onelimit). Let M' be prime to 6, let L = lcm(2, ord_{M'}(2), ord_{M'}(3)), v = v_3(L) and w = v_2(L). Then t passes the two-limit test modulo every M = 2^a 3^b M' if and only if there are r1, r2, s1, s2 with:
+
+- 2^r1 + 2^r2 - 3^s1 - 3^s2 = t (mod M'),
+- 2^r1 + 2^r2 = t (mod 3^(v+1)),
+- 3^s1 + 3^s2 = -t (mod 2^(w+2)).
+
+The programs:
+
+- `two_limits_reduced.py T MPMAX` runs this test for all |t| <= T and all M' <= MPMAX prime to 6, which covers every power of 2 and of 3 at once.
+- `two_limits_reduced_verify.py PAIRS` checks each exclusion directly modulo the full M = 2^(w+2) 3^(v+1) M', using the eventual cycles.
+
+Results (`runs_2026-12-08/`):
+
+- t = -2 is excluded by M' = 85, and directly modulo 16320 and 5440 = 2^6 * 85. This is the Lean module `PVGFiveTwoLimits`. The earlier search over M <= 3000 had missed it.
+- Of the 226 values |t| <= 300 with t = 2, 4, 6 mod 8, 88 survive all M' <= 3000.
+- The 97 exclusions beyond the earlier search were all confirmed directly (`tlr_pairs_500.txt`, `tlr_pairs_3000extra.txt`).

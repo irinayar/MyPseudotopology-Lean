@@ -1111,3 +1111,5 @@ import LeanCheck.PVGFiveColour
 import LeanCheck.PVGFiveColourAxioms
 import LeanCheck.PVGFiveSieve
 import LeanCheck.PVGFiveSieveAxioms
+import LeanCheck.PVGFiveTwoLimits
+import LeanCheck.PVGFiveTwoLimitsAxioms

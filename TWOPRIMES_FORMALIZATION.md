@@ -930,6 +930,10 @@ Elementary parts of the article TwoPrimesVI.  All use the standard axioms of Lea
   question on 2^L - 3^A: k odd steps n -> (3n+1)/2 give 2^k (x_k + 1) = 3^k (n + 1); a circuit satisfies n (2^(k+l) - 3^k) = 3^k - 2^k;
   D = 2^(k+l) - 3^k is odd for k + l >= 1, divides 2^l - 1, and D <= 2^l - 1 for l >= 1. odd_steps_fin is the finite-run version. The 3x-1 map: odd_steps_minus, circuit_equation_minus (n (3^k - 2^(k+l)) = 3^k - 2^k), circuit_dvd_minus (3^k - 2^(k+l) divides 2^l - 1). The analytic bound and the numerical data are not formalized.
 
+- `blocks_value_nonpos` (`TwoPrimesBlocksValue`, axioms: TwoPrimesAxioms76): the case argument of Corollaries perbasecoprime, pairplusmany and
+  coprimeblocks: with single blocks S (lam_i <= 1 < r_i), unions G (largest numbers M_g > 1, lambda 0) and the overall largest number R_* attained
+  in S or in G, the value sum_S (lam_i - r_i) - sum_G M_g + R_* is <= 0 when G is nonempty. Not the counting or dimension statements.
+
 Not formalized: the counting lemmas and everything which rests on the successive minima of Evertse and Ferretti,
 the rule of joining for arbitrary sets, the measure and dimension statements, the numbers of the example (the finite
 check is in the supplement of the article), and the constructions of the targets.

@@ -1103,6 +1103,8 @@ import LeanCheck.TwoPrimesTwoRatio
 import LeanCheck.TwoPrimesAxioms74
 import LeanCheck.TwoPrimesCircuit
 import LeanCheck.TwoPrimesAxioms75
+import LeanCheck.TwoPrimesBlocksValue
+import LeanCheck.TwoPrimesAxioms76
 import LeanCheck.TwoPrimesAxioms72
 import LeanCheck.PVGFiveColour
 import LeanCheck.PVGFiveColourAxioms

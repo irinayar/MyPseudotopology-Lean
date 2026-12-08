@@ -1,0 +1,31 @@
+certified partial quotients: 2005 (requested 2000 )
+
+records of A*delta from ABOVE (3x+1 side) within the first 2000 partial quotients
+runs with an interior (a>=2) checked by c(a-1) >= running minimum: 589
+least ratio c(a-1)/(running minimum) over those runs: 1.7717 (run 3, a=2)
+coverage: every A <= q_1999, which has 1032 digits; least value of A*delta there = 2.0942719311e-04
+records at intermediate (non-convergent) fractions: 0
+  A = 1                            convergent p_1/q_1                 A*delta = 0.287682072452
+  A = 5                            convergent p_3/q_3                 A*delta = 0.260580005695
+  A = 190537                       convergent p_13/q_13               A*delta = 0.012291066056
+  A = 13133836...(107 digits)      convergent p_217/q_217             A*delta = 0.006903016184
+  A = 17807461...(115 digits)      convergent p_229/q_229             A*delta = 0.000718709628
+  A = 26341684...(168 digits)      convergent p_329/q_329             A*delta = 0.000284446717
+  A = 23119223...(273 digits)      convergent p_527/q_527             A*delta = 0.000209427193
+
+records of A*delta from BELOW (3x-1 side) within the first 2000 partial quotients
+runs with an interior (a>=2) checked by c(a-1) >= running minimum: 578
+least ratio c(a-1)/(running minimum) over those runs: 1.9513 (run 4, a=2)
+coverage: every A <= q_2000, which has 1032 digits; least value of A*delta there = 2.0185849841e-03
+records at intermediate (non-convergent) fractions: 0
+  A = 1                            convergent p_0/q_0                 A*delta = 0.405465108108
+  A = 2                            convergent p_2/q_2                 A*delta = 0.235566071313
+  A = 12                           convergent p_4/q_4                 A*delta = 0.162612400540
+  A = 53                           convergent p_6/q_6                 A*delta = 0.110671015844
+  A = 665                          convergent p_8/q_8                 A*delta = 0.029029983541
+  A = 34732293...(25 digits)       convergent p_48/q_48               A*delta = 0.013821277864
+  A = 13750443...(123 digits)      convergent p_242/q_242             A*delta = 0.007744894296
+  A = 13798556...(186 digits)      convergent p_362/q_362             A*delta = 0.003531940958
+  A = 30723675...(496 digits)      convergent p_950/q_950             A*delta = 0.002875970770
+  A = 82294784...(588 digits)      convergent p_1140/q_1140           A*delta = 0.002546518912
+  A = 91052842...(699 digits)      convergent p_1346/q_1346           A*delta = 0.002018584984

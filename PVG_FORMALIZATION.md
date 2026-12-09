@@ -1330,3 +1330,14 @@ numbers. Here `5440 = 2^6 * 5 * 17`. The proof splits the modulus: modulo 64 the
 force `3^m1 + 3^m2 = 2`, which leaves five residues modulo 85, and none of them is `2^n1 + 2^n2 + 2` modulo 85
 (finite checks by `decide +kernel`). This is the number-theoretic step for two limits on each side in the remark after
 Proposition prop:onelimit of PVG IV; the Bohr-topology translation is not formalized. Axioms: `propext`, `Quot.sound`.
+
+## Exclusions for k limits of 2^n and l limits of 3^m (`PVGFiveKLimits`, 8 December 2026)
+
+`PVGFive.KLimits.k3l1_*` and `k1l2_*`: for exponents `n_i >= w+2` and `m_j >= v+1`, the modulus
+`M = 2^(w+2) * 3^(v+1) * M'` does not divide `2^n1 + ... - 3^m1 - ... - t` in the integers. Cases: three limits of `2^n`
+and one of `3^m` with `M' = 4369`, `t = -75, -25, 95`; one limit of `2^n` and two of `3^m` with `M' = 6031, 6481, 19927`,
+`t = -98, -68, 52`. These are the number-theoretic steps of Remark rem:klimits of PVG IV; the Bohr-topology
+translation is not formalized. Proof: periodicity of `2^n` modulo `q3 * M'` and of `3^m` modulo `q2 * M'`, residues over one
+period as lists of pairs, finite check by `decide +kernel`. Axioms: `propext`, `Classical.choice`, `Quot.sound`.
+The case `t = -74`, `M' = 997291` is not in the module (its list check over 4374^2 pairs needed 17 GB); it is
+confirmed by the direct test in `PVGfive_supplement`.

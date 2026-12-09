@@ -208,3 +208,17 @@ Results (`runs_2026-12-08/`):
 - (3,1): the three survivors -75, -25, 95 of M' <= 3000 are excluded by 4369 (`kl31_surv_3000_20000.txt`, verified in `kl31_surv_verify.txt`). So every |t| <= 99 is excluded for three limits of 2^n and one of 3^m.
 - (1,2): -98, -68, 52 are excluded by 6031 = 37*163, 6481 and 19927 (`kl12_surv_3000_20000.txt`, verified in `kl12_surv_verify.txt`); -74 survives all M' <= 20000.
 - -74 = 2^3 - 3^0 - 3^4 = 2^4 - 3^2 - 3^4 = 2^16 - 3^8 - 3^10, so a modulus that excludes it needs w >= 15 or v >= 8. `kl12_deep.py T PMAX WMIN VMIN` tests t against exactly those primes (only the needed classes are built; it agrees with the general test on 2867 (prime, t) pairs). None of the 18 primes p <= 839809 with this property excludes -74 (`kl12_deep_m74.txt`; the run stopped at its time limit after 839809). Products with smaller factors were not tested.
+
+### (1,2) closed: t = -74 excluded by 997291 = 19*52489; (1,3) down to one value (`kl12_comp.py`, 8 December 2026, late evening)
+
+- `kl12_comp.py T RMAX p1,p2,...` tests, for one t, the composite moduli M' = p*r with p a deep prime (w >= 15 or v >= 8) and r a prime up to RMAX prime to 6, by the reduced test (only the needed classes are built). For t = -74: all products with p = 39367 and r = 5, ..., 37 pass, and so do those with p = 52489 and r = 5, ..., 17; p*r = 52489*19 = 997291 excludes -74 (`kl12_comp_m74.txt`).
+- 52489 = 8*3^8 + 1 has ord 2 = 2*3^8 and ord 3 = 3^7; for M' = 997291, L = 13122, v = 8, w = 1, q3 = 3^9, and the representation 2^16 - 3^8 - 3^10 fails modulo 3^9. The prime 52489 alone does not exclude -74 (it is among the 18 primes of `kl12_deep_m74.txt`).
+- `verify_kl_full.py 1 2 m74_run.txt` confirms the exclusion directly modulo the full modulus M = 2^3 * 3^9 * 997291 = 157037430024 (cycle of 2: 13122 residues, sums of two residues of the 3-cycle: 2768742 values; no failures: `kl12_m74_verify.txt`).
+- So for every even t with |t| <= 99 there are no free ultrafilters with lim e(2^n) - lim e(3^m1) - lim e(3^m2) = e(t).
+- (1,3): of the 13 survivors of M' <= 3000, ten are excluded on 3000 < M' <= 12000 (`kl13_surv_3000_12000.txt`: -95 by 9841; -71, -61, -41, 67 by 5299; -55, -17, -7, 25, 47 by 6481), two on 12000 < M' <= 40000 (`kl13_surv_12000_40000.txt`: -29 by 32405, 13 by 19441); -37 remains.
+
+### Lean: `LeanCheck/PVGFiveKLimits.lean` (8 December 2026)
+
+- `PVGFive.KLimits.k3l1_*` (three limits of 2^n, one of 3^m; M' = 4369, t = -75, -25, 95) and `k1l2_*` (one limit of 2^n, two of 3^m; M' = 6031, 6481, 19927, t = -98, -68, 52): for exponents n_i >= w+2 and m_j >= v+1 the modulus M = 2^(w+2) 3^(v+1) M' does not divide 2^n1 + ... - 3^m1 - ... - t. Proof: periodicity modulo q3*M' and q2*M', residues as lists of pairs, `decide +kernel` over one period; axioms propext, Classical.choice, Quot.sound.
+- `lean_generator_PVGFiveKLimits.py` writes the module from the case list (`python -I lean_generator_PVGFiveKLimits.py OUT.lean 3,1,-75,4369 ...`; it reads the header text from `lean_header_PVGFiveKLimits.lean`).
+- The case t = -74, M' = 997291 is not in the module: the list check over 4374^2 pairs made Lean use 17 GB, so it is confirmed by the direct Python test only.

@@ -1,0 +1,2 @@
+M' 997291 M 157037430024 |sum_k A| 13122 |sum_l B| 2768742 pairs 1
+k=1 l=2: pairs 1, not excluded by the direct test: 0

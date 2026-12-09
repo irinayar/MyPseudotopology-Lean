@@ -1120,3 +1120,5 @@ import LeanCheck.PVGFiveSieve
 import LeanCheck.PVGFiveSieveAxioms
 import LeanCheck.PVGFiveTwoLimits
 import LeanCheck.PVGFiveTwoLimitsAxioms
+import LeanCheck.PVGFiveKLimits
+import LeanCheck.PVGFiveKLimitsAxioms

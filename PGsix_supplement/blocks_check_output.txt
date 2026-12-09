@@ -1,0 +1,5 @@
+(A) k, j in 4..16: x + y in 2Z u T exactly for j = k (13 pairs out of 169)
+    example k = j = 5: x + y = -239 with |.| = 2*5! - 1 in block 5
+(B) T cut at n <= 14, all h in 4Z with 0 < |h| <= 4000: largest |T n (T+h)| = 2;
+    every pair uses two different blocks, the smaller index n with 4*3^n - 2 <= |h|
+    shift 2 (not in 4Z): 14 pairs (one per block)

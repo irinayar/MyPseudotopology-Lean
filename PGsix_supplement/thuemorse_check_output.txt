@@ -1,0 +1,8 @@
+T = odd n with even binary digit sum; 1 <= n <= 1000000: 250000 elements, largest gap 6
+T = -T checked for |n| <= 10^5
+pairs x_i = 2^(2i), y_j = 2^(2j+1)+1, 1 <= i, j < 40: 0 of 1521 sums lie in 2Z u T
+odd n <= 10^6 with ||n sqrt2|| < 1/4: 250000, share in T 0.5001
+odd n <= 10^6 with ||n sqrt2 - 1/2|| < 1/4: 250000, share in T 0.4999
+odd n <= 10^6 with n = 1 mod 3: 166667, share in T 0.4452
+odd n <= 10^6 with n = 5 mod 12: 83333, share in T 0.5366
+odd n <= 10^6 with n = 7 mod 30: 33334, share in T 0.4427

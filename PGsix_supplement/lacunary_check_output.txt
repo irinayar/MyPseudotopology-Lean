@@ -1,0 +1,3 @@
+admissible gaps: 200 random families of 12 blocks, good pairs exactly the diagonal in every family
+gap condition violated on purpose: 200 of 200 families have off-diagonal good pairs
+(the second line only shows that the argument uses the gap condition; it says nothing about V_E there)

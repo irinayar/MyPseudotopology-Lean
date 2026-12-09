@@ -1,0 +1,6 @@
+T = odd n with ||n sqrt2|| < 1/4, checked for 1 <= n <= 1000000 (exact integer arithmetic)
+elements of T in [1, N]: 250000 (fraction of odd numbers 0.5000)
+largest gap between consecutive positive elements of T: 8
+T = -T: checked for the first 20000 positive elements
+odd n in [1, N] lying in U = {||n sqrt2 - 1/2|| < 1/4}: 250000; none of them in T
+first elements of T: [3, 5, 7, 15, 17, 19, 27, 29, 31, 39, 41, 43]

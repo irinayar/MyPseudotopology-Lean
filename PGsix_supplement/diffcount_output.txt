@@ -1,0 +1,5 @@
+T = {+-3^n : n <= 40 }, |d| <= 100000
+differences d with a representation: 220
+largest number of representations of one d: 3
+bound max(|t|,|t'|) <= 3|d|/2: holds for all 460 representations
+all elements of T odd: True

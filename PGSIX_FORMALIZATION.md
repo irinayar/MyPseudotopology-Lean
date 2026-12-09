@@ -140,3 +140,12 @@ Not formalized: Proposition 5.15 for `k ≥ 3`, Example 5.26 (a special case of 
 |---|---|---|
 | Proposition 5.31 (`prop:limits`) | `PG.LimitsSix.limits_add`, `PG.LimitsSix.limits_sub` | If `V_E` is the vicinity filter of a PG on an abelian group `G`, `φ : G →+ K` is a homomorphism into a topological additive group, and `x`, `y` are injective sequences in `E` with `φ ∘ x → a`, `φ ∘ y → b`, then `a + b` and `a - b` lie in the closure of `φ '' (E ∪ {0})`. |
 | The argument of Corollary 5.32 (`cor:bohrdense`) | `PG.LimitsSix.odd_obstruction` | `T` an infinite set of odd integers, `E = (2ℤ ∪ T) \ {0}`, `φ : ℤ →+ K` into a compact first-countable topological additive group, `N` open with `φ c ∈ N`, and every `n` with `φ n ∈ N` odd and outside `T`: then `V_E` is not the vicinity filter of any pseudotopological group convergence on `ℤ`. The choice `K = (ℝ/ℤ)^k × ℤ/2` with characters, which gives the Bohr-topology statement, is not formalized. |
+
+## Module PGSixExamples (Examples `ex:densityone` and `ex:thuemorse`)
+
+| Article | Declaration | What is formalized |
+|---|---|---|
+| Example 5.29 (`ex:densityone`) | `PG.ExamplesSix.density_one` | `T` the odd integers outside `±[2^k + 1 - 2k, 2^k + 1)`, `k ≥ 4`: `V_E` for `E = (2ℤ ∪ T) \ {0}` is not the vicinity filter of any pseudotopological group convergence on `ℤ` (via `gaps_below` with `y i = 2^(i+4) + 1`, `d i = 2 (i+4)`). That `T` has density one is not formalized. |
+| Example 5.34 (`ex:thuemorse`) | `PG.ExamplesSix.thue_morse` | `T` the odd integers `n` with an even number of ones in the binary expansion of `|n|` (`Nat.bitIndices`): `V_E` is not the vicinity filter of any pseudotopological group convergence on `ℤ` (via `one_sided` with `x i = 2^(2i+2)`, `y j = 2^(2j+3) + 1`). Symmetry, syndeticity and Bohr density of `T` are not formalized. |
+
+The exact computer checks for Section 5 are in `PGsix_supplement/`.

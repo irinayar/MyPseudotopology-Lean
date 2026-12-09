@@ -1,0 +1,5 @@
+blocks k = 4..60 disjoint; y_k = 2^k+1 in T with no element of T in (y_k-2k, y_k), k = 4..29, and the mirror images
+N = 1000: 78 of 1000 odd integers missing from T (fraction 0.078000; (log2 N)^2 = 99.3)
+N = 10000: 170 of 10000 odd integers missing from T (fraction 0.017000; (log2 N)^2 = 176.6)
+N = 100000: 260 of 100000 odd integers missing from T (fraction 0.002600; (log2 N)^2 = 275.9)
+N = 1000000: 368 of 1000000 odd integers missing from T (fraction 0.000368; (log2 N)^2 = 397.3)

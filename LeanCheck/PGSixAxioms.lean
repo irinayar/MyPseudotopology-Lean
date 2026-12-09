@@ -12,6 +12,7 @@ import LeanCheck.PGSixThick
 import LeanCheck.PGSixGaps
 import LeanCheck.PGSixSymm
 import LeanCheck.PGSixLimits
+import LeanCheck.PGSixExamples
 
 /-! Axioms used by the PGsix modules. -/
 
@@ -65,3 +66,5 @@ import LeanCheck.PGSixLimits
 #print axioms PG.LimitsSix.limits_add
 #print axioms PG.LimitsSix.limits_sub
 #print axioms PG.LimitsSix.odd_obstruction
+#print axioms PG.ExamplesSix.density_one
+#print axioms PG.ExamplesSix.thue_morse

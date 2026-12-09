@@ -189,3 +189,10 @@ Results (`runs_2026-12-08/`):
 - Non-squarefree 20000 < M' <= 80000 (161 moduli allowed by the filter): no new exclusion (`nsf_20000_80000.txt`).
 - 80000 < M' <= 120000: 1611 squarefree and 108 non-squarefree moduli tested (`targeted_80000_120000.txt`, `nsf_80000_120000.txt`). 92411 = 11*31*271 (L = 270, v = 3, w = 1) excludes -38 and 148, confirmed modulo the full modulus 59882328 (`verify_80000_120000.txt`); the controls 30 and -74 come out solvable (`control_verify_120000.txt`).
 - Every M' <= 120000 prime to 6 is covered: directly up to 20000, and above through the filter of the proposition. 19 of the 226 allowed values with |t| <= 300 remain: -300, -278, -222, -220, -214, -166, -142, -98, -74, 30, 52, 60, 68, 84, 90, 156, 182, 252, 276.
+
+### Other numbers of limits (`limits_kl.py`, `verify_kl_full.py`, `kl_range.py`, 8 December 2026, evening)
+
+- Pattern: k limits of 2^n added and l limits of 3^m subtracted. The reduction of Lemma 5.26 holds for all k, l >= 1 with the same L, v, w (PVG IV, Remark rem:klimits); only t = l (mod 2) can occur.
+- `limits_kl.py K L TMIN TMAX MPMAX WORKERS PARITY` runs the reduced test. For (2,2) it reproduces exactly the 88 survivors of M' <= 3000 (`kl22_300_3000.txt`).
+- Results (|t| <= 99 unless stated): (2,1) odd |t| <= 999: 9 survivors for M' <= 3000 (`kl21_999_3000.txt`), 6 for M' <= 20000 (`kl21_surv_3000_20000.txt`, by `kl_range.py`); (3,1): 3; (1,2): 4; (1,3): 13; (3,2): 63 of 99; (2,3): 72 of 100; (3,3) M' <= 5000: 98 of 100, only -33 and -99 excluded (by M' = 85).
+- `verify_kl_full.py K L RUN` checks every exclusion directly modulo the full modulus 2^(w+2) 3^(v+1) M' with all sums of k and l residues of the eventual cycles; no failures.

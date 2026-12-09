@@ -1,1 +1,8 @@
-N = 2: no odd prime p < 400 with p != 1 (mod 4) divides 2^(iN) + q^(jN)  (q = 3, 5, 7, 11)N = 4: no odd prime p < 400 with p != 1 (mod 8) divides 2^(iN) + q^(jN)  (q = 3, 5, 7, 11)N = 8: no odd prime p < 400 with p != 1 (mod 16) divides 2^(iN) + q^(jN)  (q = 3, 5, 7, 11)N = 16: no odd prime p < 400 with p != 1 (mod 32) divides 2^(iN) + q^(jN)  (q = 3, 5, 7, 11)pairs tested: 44248608N = 2: primes < 400 dividing some 2^(iN) + 3^(jN): [5, 13, 17, 29, 37, 41, 53, 61, 73, 89, 97, 101] ... all = 1 mod 4: TrueN = 4: primes < 400 dividing some 2^(iN) + 3^(jN): [17, 41, 89, 97, 113, 137, 193, 233, 241, 257, 281, 337] ... all = 1 mod 8: TrueN = 8: primes < 400 dividing some 2^(iN) + 3^(jN): [17, 97, 113, 193, 257, 353] ... all = 1 mod 16: True
+N = 2: no odd prime p < 400 with p != 1 (mod 4) divides 2^(iN) + q^(jN)  (q = 3, 5, 7, 11)
+N = 4: no odd prime p < 400 with p != 1 (mod 8) divides 2^(iN) + q^(jN)  (q = 3, 5, 7, 11)
+N = 8: no odd prime p < 400 with p != 1 (mod 16) divides 2^(iN) + q^(jN)  (q = 3, 5, 7, 11)
+N = 16: no odd prime p < 400 with p != 1 (mod 32) divides 2^(iN) + q^(jN)  (q = 3, 5, 7, 11)
+pairs tested: 44248608
+N = 2: primes < 400 dividing some 2^(iN) + 3^(jN): [5, 13, 17, 29, 37, 41, 53, 61, 73, 89, 97, 101] ... all = 1 mod 4: True
+N = 4: primes < 400 dividing some 2^(iN) + 3^(jN): [17, 41, 89, 97, 113, 137, 193, 233, 241, 257, 281, 337] ... all = 1 mod 8: True
+N = 8: primes < 400 dividing some 2^(iN) + 3^(jN): [17, 97, 113, 193, 257, 353] ... all = 1 mod 16: True

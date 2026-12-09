@@ -196,3 +196,9 @@ Results (`runs_2026-12-08/`):
 - `limits_kl.py K L TMIN TMAX MPMAX WORKERS PARITY` runs the reduced test. For (2,2) it reproduces exactly the 88 survivors of M' <= 3000 (`kl22_300_3000.txt`).
 - Results (|t| <= 99 unless stated): (2,1) odd |t| <= 999: 9 survivors for M' <= 3000 (`kl21_999_3000.txt`), 6 for M' <= 20000 (`kl21_surv_3000_20000.txt`, by `kl_range.py`); (3,1): 3; (1,2): 4; (1,3): 13; (3,2): 63 of 99; (2,3): 72 of 100; (3,3) M' <= 5000: 98 of 100, only -33 and -99 excluded (by M' = 85).
 - `verify_kl_full.py K L RUN` checks every exclusion directly modulo the full modulus 2^(w+2) 3^(v+1) M' with all sums of k and l residues of the eventual cycles; no failures.
+
+### (k,l) = (2,1): every |t| <= 999 excluded (`kl_targeted.py`, 8 December 2026, 19:5x Phoenix)
+
+- `kl_targeted.py K L LO HI WORKERS t1,...` is the filtered search for k limits of 2^n and l of 3^m (exact representations searched with exponents a <= 60, c <= 39); for (2,1) it builds only the classes needed. On 3000 < M' <= 20000 it gives exactly the known exclusions (`klt21_validate.txt`, `klt21_validate2.txt`).
+- For the six survivors of M' <= 20000 (odd |t| <= 999), the search from 20000 on (`klt21_20000_300000.txt`, stopped after about M' = 120000 once all six were excluded) finds 53083 = 109*487 (781), the prime 59393 (-417, -139, 295, 797) and the prime 65537 (885). All six are confirmed modulo the full modulus (`klt21_six_verify.txt`).
+- Since only odd t can occur when l = 1: for every integer t with |t| <= 999 there are no free ultrafilters with lim e(2^n1) + lim e(2^n2) - lim e(3^m) = e(t).

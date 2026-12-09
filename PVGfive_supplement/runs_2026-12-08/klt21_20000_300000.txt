@@ -1,0 +1,15 @@
+representations (min a, min c): {-417: [(11, 8)], -139: [(10, 7)], 295: [(9, 6)], 781: [(9, 5)], 797: [(4, 5), (12, 9)], 885: [(10, 7)]}
+at 40000 tested 74 5s
+EXCL 781 53083 7s
+EXCL -417 59393 8s
+EXCL -139 59393 8s
+EXCL 295 59393 8s
+EXCL 797 59393 8s
+at 60000 tested 155 8s
+EXCL 885 65537 10s
+at 80000 tested 235 19s
+at 100000 tested 323 30s
+at 120000 tested 408 52s
+at 140000 tested 498 83s
+at 160000 tested 577 107s
+at 180000 tested 661 136s

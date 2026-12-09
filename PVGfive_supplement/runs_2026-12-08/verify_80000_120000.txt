@@ -1,0 +1,3 @@
+-38 92411 59882328 |A|=270 |B|=30 EXCLUDED
+148 92411 59882328 |A|=270 |B|=30 EXCLUDED
+pairs where the direct test does NOT exclude: 0

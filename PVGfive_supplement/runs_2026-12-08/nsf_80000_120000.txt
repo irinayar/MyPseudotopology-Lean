@@ -1,0 +1,11 @@
+at 85000 tested 9 4s
+at 90000 tested 20 9s
+at 95000 tested 41 11s
+at 100000 tested 52 11s
+at 105000 tested 72 15s
+at 110000 tested 82 15s
+at 115000 tested 96 15s
+at 120000 tested 108 17s
+non-squarefree M' in (80000, 120000], tested 108 moduli: survivors 21 of 21
+[-300, -278, -222, -220, -214, -166, -142, -98, -74, -38, 30, 52, 60, 68, 84, 90, 148, 156, 182, 252, 276]
+excluded: []

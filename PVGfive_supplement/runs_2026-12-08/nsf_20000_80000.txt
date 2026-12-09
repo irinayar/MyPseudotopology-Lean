@@ -1,0 +1,15 @@
+at 25000 tested 10 2s
+at 30000 tested 19 3s
+at 35000 tested 32 3s
+at 40000 tested 47 3s
+at 45000 tested 59 4s
+at 50000 tested 70 4s
+at 55000 tested 86 4s
+at 60000 tested 102 7s
+at 65000 tested 113 7s
+at 70000 tested 131 11s
+at 75000 tested 141 11s
+at 80000 tested 161 11s
+non-squarefree M' in (20000, 80000], tested 161 moduli: survivors 21 of 21
+[-300, -278, -222, -220, -214, -166, -142, -98, -74, -38, 30, 52, 60, 68, 84, 90, 148, 156, 182, 252, 276]
+excluded: []

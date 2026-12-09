@@ -1,0 +1,3 @@
+30 92411 59882328 |A|=270 |B|=30 solvable
+-74 92411 59882328 |A|=270 |B|=30 solvable
+pairs where the direct test does NOT exclude: 2

@@ -1,0 +1,13 @@
+at 85000 tested 199 55s
+at 90000 tested 397 108s
+EXCL -38 92411 138s
+EXCL 148 92411 138s
+at 95000 tested 596 171s
+at 100000 tested 808 237s
+at 105000 tested 1006 332s
+at 110000 tested 1206 373s
+at 115000 tested 1412 462s
+at 120000 tested 1611 533s
+squarefree M' in (80000, 120000], tested 1611 moduli: survivors 19 of 21
+[-300, -278, -222, -220, -214, -166, -142, -98, -74, 30, 52, 60, 68, 84, 90, 156, 182, 252, 276]
+excluded: [(-38, 92411), (148, 92411)]

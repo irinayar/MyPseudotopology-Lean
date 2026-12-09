@@ -174,3 +174,11 @@ Results (`runs_2026-12-08/`):
 - For the 88 survivors and 3000 < M' <= 20000 it excludes 34 more values (`fast_surv_3000_20000.txt`). The moduli are 3281 = 17*193, 3395 = 5*7*97, 4369 = 17*257 (21 values), 6205 = 5*17*73, 6305 = 5*13*97, 6481 (prime), 16385 = 5*29*113, 16405 = 5*17*193 and 16705 = 5*13*257.
 - `two_limits_verify_full.py PAIRS` checks each pair directly modulo the full M = 2^(w+2) 3^(v+1) M', with an indicator array of A + A. All 34 are excluded (`verify_3000_20000.txt`). Six control values that survive come out solvable (`control_pairs.txt`, `control_verify.txt`).
 - 54 of the 226 allowed values with |t| <= 300 remain. Those with |t| <= 40 are -38, -10, -4, 10, 12, 26, 30 and 36.
+
+### Exact values and a targeted search up to M' = 80000 (`two_limits_exact.py`, `two_limits_exact_check.py`, `two_limits_targeted.py`, 8 December 2026)
+
+- Proposition (PVG IV, prop:twolimexact): if t = 2^a + 2^b - 3^c - 3^d with min(a,b) >= w+2 and min(c,d) >= v+1, then t passes M'. So M' can exclude t only if every exact representation has min(a,b) <= w+1 or min(c,d) <= v.
+- `two_limits_exact.py` and `two_limits_exact_check.py`: every one of the 54 survivors of M' <= 20000 is an exact value with min(a,b) >= 5 (exponents searched up to a,b <= 60, c,d <= 39). None of the 547 exclusions found up to 20000 contradicts the proposition (`exact_check.txt`).
+- `two_limits_targeted.py LO HI WORKERS SURVIVORS`: for squarefree M' it computes v and w from the prime factors and runs the fast test only for the survivors that M' may exclude by the proposition. On 3000 < M' <= 20000 it gives exactly the 34 exclusions found before (`targeted_validate.txt`).
+- On squarefree 20000 < M' <= 80000 (4060 moduli tested) it excludes 33 more (`targeted_20000_80000.txt`). The moduli are 20867 = 7*11*271, 21845 = 5*17*257 (19 values, among them -4, 12, 26), 24929 = 97*257, 42121 = 73*577, 45367 = 7*6481 and 49601 = 193*257 (-10). All 33 are confirmed modulo the full modulus (`verify_20000_80000.txt`), and three surviving controls come out solvable (`control_verify_80000.txt`).
+- 21 of the 226 allowed values with |t| <= 300 remain: -300, -278, -222, -220, -214, -166, -142, -98, -74, -38, 30, 52, 60, 68, 84, 90, 148, 156, 182, 252, 276. Non-squarefree M' above 20000 were not tested.

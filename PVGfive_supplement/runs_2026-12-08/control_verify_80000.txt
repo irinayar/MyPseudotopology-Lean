@@ -1,0 +1,4 @@
+30 21845 67107840 |A|=16 |B|=256 solvable
+52 45367 352773792 |A|=810 |B|=24 solvable
+-38 49601 457122816 |A|=96 |B|=256 solvable
+pairs where the direct test does NOT exclude: 3

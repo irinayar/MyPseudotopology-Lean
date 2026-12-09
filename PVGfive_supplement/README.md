@@ -202,3 +202,9 @@ Results (`runs_2026-12-08/`):
 - `kl_targeted.py K L LO HI WORKERS t1,...` is the filtered search for k limits of 2^n and l of 3^m (exact representations searched with exponents a <= 60, c <= 39); for (2,1) it builds only the classes needed. On 3000 < M' <= 20000 it gives exactly the known exclusions (`klt21_validate.txt`, `klt21_validate2.txt`).
 - For the six survivors of M' <= 20000 (odd |t| <= 999), the search from 20000 on (`klt21_20000_300000.txt`, stopped after about M' = 120000 once all six were excluded) finds 53083 = 109*487 (781), the prime 59393 (-417, -139, 295, 797) and the prime 65537 (885). All six are confirmed modulo the full modulus (`klt21_six_verify.txt`).
 - Since only odd t can occur when l = 1: for every integer t with |t| <= 999 there are no free ultrafilters with lim e(2^n1) + lim e(2^n2) - lim e(3^m) = e(t).
+
+### (3,1) and (1,2) on M' <= 20000; t = -74 for (1,2) (`kl12_deep.py`, 8 December 2026, 20:5x Phoenix)
+
+- (3,1): the three survivors -75, -25, 95 of M' <= 3000 are excluded by 4369 (`kl31_surv_3000_20000.txt`, verified in `kl31_surv_verify.txt`). So every |t| <= 99 is excluded for three limits of 2^n and one of 3^m.
+- (1,2): -98, -68, 52 are excluded by 6031 = 37*163, 6481 and 19927 (`kl12_surv_3000_20000.txt`, verified in `kl12_surv_verify.txt`); -74 survives all M' <= 20000.
+- -74 = 2^3 - 3^0 - 3^4 = 2^4 - 3^2 - 3^4 = 2^16 - 3^8 - 3^10, so a modulus that excludes it needs w >= 15 or v >= 8. `kl12_deep.py T PMAX WMIN VMIN` tests t against exactly those primes (only the needed classes are built; it agrees with the general test on 2867 (prime, t) pairs). None of the 18 primes p <= 839809 with this property excludes -74 (`kl12_deep_m74.txt`; the run stopped at its time limit after 839809). Products with smaller factors were not tested.

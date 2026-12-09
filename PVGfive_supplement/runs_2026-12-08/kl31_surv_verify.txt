@@ -1,0 +1,2 @@
+M' 4369 M 13421568 |sum_k A| 696 |sum_l B| 256 pairs 3
+k=3 l=1: pairs 3, not excluded by the direct test: 0

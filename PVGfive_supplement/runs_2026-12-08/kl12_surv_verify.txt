@@ -1,0 +1,4 @@
+M' 6031 M 23448528 |sum_k A| 324 |sum_l B| 18470 pairs 1
+M' 6481 M 50396256 |sum_k A| 810 |sum_l B| 292 pairs 1
+M' 19927 M 116214264 |sum_k A| 19926 |sum_l B| 1297 pairs 1
+k=1 l=2: pairs 3, not excluded by the direct test: 0

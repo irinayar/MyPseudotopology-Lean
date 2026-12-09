@@ -127,3 +127,9 @@ Not formalized: Proposition 5.15 for `k ≥ 3`, Example 5.26 (a special case of 
 | Article | Declaration | What is formalized |
 |---|---|---|
 | Proposition 5.28 (`prop:unboundedgaps`) | `PG.GapsSix.gaps_below`, `PG.GapsSix.gaps_above` | `T` a set of odd integers, `E = (2ℤ ∪ T) \ {0}`; distinct `y i ∈ T` and `d i → ∞` with no element of `T` strictly between `y i - d i` and `y i` (respectively `y i` and `y i + d i`): `V_E` is not the vicinity filter of any pseudotopological group convergence on `ℤ`. |
+
+## Module PGSixSymm (symmetry of `E`)
+
+| Article | Declaration | What is formalized |
+|---|---|---|
+| Corollary 5.30 (`cor:boundedgaps`), first part, in any abelian group | `PG.SymmSix.diff_neg_finite` | If `0 ∉ E` and `V_E` is the vicinity filter of a pseudotopological group convergence, then `E \ (-E)` is finite. |

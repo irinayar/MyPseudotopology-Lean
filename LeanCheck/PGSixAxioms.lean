@@ -10,6 +10,7 @@ import LeanCheck.PGSixCross
 import LeanCheck.PGSixBlocks
 import LeanCheck.PGSixThick
 import LeanCheck.PGSixGaps
+import LeanCheck.PGSixSymm
 
 /-! Axioms used by the PGsix modules. -/
 
@@ -59,3 +60,4 @@ import LeanCheck.PGSixGaps
 #print axioms PG.ThickSix.thick_blocks
 #print axioms PG.GapsSix.gaps_below
 #print axioms PG.GapsSix.gaps_above
+#print axioms PG.SymmSix.diff_neg_finite

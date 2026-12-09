@@ -1,0 +1,32 @@
+log2(3)      above A_*=1 #records=3 violations(record A>=2 not a convergent)=[] A=1 record not a convergent: False convergents>A_* that are not records=[41, 306, 15601, 79335] non-convergent records <=A_*: 0
+log2(3)      below A_*=2 #records=5 violations(record A>=2 not a convergent)=[] A=1 record not a convergent: False convergents>A_* that are not records=[31867, 111202] non-convergent records <=A_*: 0
+log2(5)      above A_*=3 #records=3 violations(record A>=2 not a convergent)=[] A=1 record not a convergent: True convergents>A_* that are not records=[59, 643, 8651, 21306] non-convergent records <=A_*: 1
+log2(5)      below A_*=1 #records=2 violations(record A>=2 not a convergent)=[] A=1 record not a convergent: False convergents>A_* that are not records=[28, 4004, 12655, 76573] non-convergent records <=A_*: 0
+log2(7)      above A_*=1 #records=2 violations(record A>=2 not a convergent)=[] A=1 record not a convergent: False convergents>A_* that are not records=[26, 571, 91313] non-convergent records <=A_*: 0
+log2(7)      below A_*=5 #records=3 violations(record A>=2 not a convergent)=[] A=1 record not a convergent: False convergents>A_* that are not records=[2393, 88349] non-convergent records <=A_*: 0
+log2(9)      above A_*=153 #records=5 violations(record A>=2 not a convergent)=[] A=1 record not a convergent: True convergents>A_* that are not records=[7468, 23734] non-convergent records <=A_*: 1
+log2(9)      below A_*=1 #records=3 violations(record A>=2 not a convergent)=[] A=1 record not a convergent: False convergents>A_* that are not records=[53, 8133, 55601] non-convergent records <=A_*: 0
+log2(11)     above A_*=2 #records=3 violations(record A>=2 not a convergent)=[] A=1 record not a convergent: True convergents>A_* that are not records=[13, 986, 4856] non-convergent records <=A_*: 1
+log2(11)     below A_*=1 #records=3 violations(record A>=2 not a convergent)=[] A=1 record not a convergent: False convergents>A_* that are not records=[11, 24, 949] non-convergent records <=A_*: 0
+log2(13)     above A_*=1 #records=2 violations(record A>=2 not a convergent)=[] A=1 record not a convergent: False convergents>A_* that are not records=[7, 5458] non-convergent records <=A_*: 0
+log2(13)     below A_*=3 #records=4 violations(record A>=2 not a convergent)=[] A=1 record not a convergent: False convergents>A_* that are not records=[5231] non-convergent records <=A_*: 0
+sqrt2        above A_*=2 #records=2 violations(record A>=2 not a convergent)=[] A=1 record not a convergent: True convergents>A_* that are not records=[12, 70, 408, 2378, 13860, 80782] non-convergent records <=A_*: 1
+sqrt2        below A_*=1 #records=8 violations(record A>=2 not a convergent)=[] A=1 record not a convergent: False convergents>A_* that are not records=[] non-convergent records <=A_*: 0
+sqrt2-1      above A_*=2 #records=2 violations(record A>=2 not a convergent)=[] A=1 record not a convergent: True convergents>A_* that are not records=[12, 70, 408, 2378, 13860, 80782] non-convergent records <=A_*: 1
+sqrt2-1      below A_*=1 #records=8 violations(record A>=2 not a convergent)=[] A=1 record not a convergent: False convergents>A_* that are not records=[] non-convergent records <=A_*: 0
+pi           above A_*=7 #records=3 violations(record A>=2 not a convergent)=[] A=1 record not a convergent: True convergents>A_* that are not records=[33215, 99532] non-convergent records <=A_*: 1
+pi           below A_*=1 #records=1 violations(record A>=2 not a convergent)=[] A=1 record not a convergent: False convergents>A_* that are not records=[106, 33102, 66317] non-convergent records <=A_*: 0
+e            above A_*=1 #records=3 violations(record A>=2 not a convergent)=[] A=1 record not a convergent: False convergents>A_* that are not records=[4, 32, 536, 8544] non-convergent records <=A_*: 0
+e            below A_*=3 #records=4 violations(record A>=2 not a convergent)=[] A=1 record not a convergent: False convergents>A_* that are not records=[39, 465, 9545, 190435] non-convergent records <=A_*: 0
+golden       above A_*=1 #records=1 violations(record A>=2 not a convergent)=[] A=1 record not a convergent: False convergents>A_* that are not records=[3, 8, 21, 55, 144, 377, 987, 2584, 6765, 17711, 46368, 121393] non-convergent records <=A_*: 0
+golden       below A_*=2 #records=14 violations(record A>=2 not a convergent)=[] A=1 record not a convergent: False convergents>A_* that are not records=[] non-convergent records <=A_*: 0
+ln2          above A_*=1 #records=2 violations(record A>=2 not a convergent)=[] A=1 record not a convergent: False convergents>A_* that are not records=[10, 365, 1649, 3940, 10171] non-convergent records <=A_*: 0
+ln2          below A_*=3 #records=4 violations(record A>=2 not a convergent)=[] A=1 record not a convergent: False convergents>A_* that are not records=[277, 642, 2291, 6231] non-convergent records <=A_*: 0
+pi-3         above A_*=7 #records=3 violations(record A>=2 not a convergent)=[] A=1 record not a convergent: True convergents>A_* that are not records=[33215, 99532] non-convergent records <=A_*: 1
+pi-3         below A_*=1 #records=1 violations(record A>=2 not a convergent)=[] A=1 record not a convergent: False convergents>A_* that are not records=[106, 33102, 66317] non-convergent records <=A_*: 0
+1/e          above A_*=8 #records=5 violations(record A>=2 not a convergent)=[] A=1 record not a convergent: True convergents>A_* that are not records=[106, 1264, 25946] non-convergent records <=A_*: 1
+1/e          below A_*=1 #records=4 violations(record A>=2 not a convergent)=[] A=1 record not a convergent: False convergents>A_* that are not records=[11, 87, 1457, 23225] non-convergent records <=A_*: 0
+sqrt(3)-1    above A_*=1 #records=1 violations(record A>=2 not a convergent)=[] A=1 record not a convergent: False convergents>A_* that are not records=[4, 15, 56, 209, 780, 2911, 10864, 40545, 151316] non-convergent records <=A_*: 0
+sqrt(3)-1    below A_*=None #records=10 violations(record A>=2 not a convergent)=[] A=1 record not a convergent: False convergents>A_* that are not records=[] non-convergent records <=A_*: 0
+log10(2)     above A_*=3 #records=3 violations(record A>=2 not a convergent)=[] A=1 record not a convergent: True convergents>A_* that are not records=[93, 13301, 42039] non-convergent records <=A_*: 1
+log10(2)     below A_*=1 #records=2 violations(record A>=2 not a convergent)=[] A=1 record not a convergent: False convergents>A_* that are not records=[196, 2136, 28738, 70777] non-convergent records <=A_*: 0

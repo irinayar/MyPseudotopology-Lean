@@ -1,0 +1,11 @@
+q = 11: certified partial quotients 2005; first ones [3, 2, 5, 1, 1, 1, 25, 1, 1, 2, 3, 25, 3, 1, 6, 7]
+runs checked by the end value: 582  least ratio: 18.5434 (run 9, a=2)
+coverage: all A <= q_1999 (1024 digits); least A*delta_+ = 1.2266501635e-04; 1/(q c) = 741.116690
+records at intermediate fractions: 1
+  A = 1                          L = 4                          intermediate j=1 of a_1=2      next a = None   A*delta = 0.374693449441
+  A = 2                          L = 7                          convergent 1                   next a = 5      A*delta = 0.112479436646
+  A = 37                         L = 128                        convergent 5                   next a = 25     A*delta = 0.026418670932
+  A = 1801680993867881           L = 6232792196884418           convergent 31                  next a = 64     A*delta = 0.010668875100
+  A = 38442640...(257 digits)    L = 13298968...                convergent 533                 next a = 273    A*delta = 0.002527259753
+  A = 46698924...(679 digits)    L = 16155173...                convergent 1351                next a = 1371   A*delta = 0.000505179067
+  A = 20769264...(746 digits)    L = 71849849...                convergent 1465                next a = 5649   A*delta = 0.000122665016

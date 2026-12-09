@@ -1,0 +1,17 @@
+q = 27: certified partial quotients 1005; first ones [4, 1, 3, 12, 1, 1, 6, 7, 1, 4, 6, 1, 17, 1, 14, 1]
+runs checked by the end value: 261  least ratio: 5.5191 (run 3, a=12)
+coverage: all A <= q_999 (500 digits); least A*delta_+ = 4.7239865183e-04; 1/(q c) = 78.402080
+records at intermediate fractions: 0
+  A = 1                          L = 5                          convergent 1                   next a = 3      A*delta = 0.169899036795
+  A = 102                        L = 485                        convergent 5                   next a = 6      A*delta = 0.104268391455
+  A = 26445                      L = 125743                     convergent 9                   next a = 6      A*delta = 0.096913538256
+  A = 190537                     L = 905982                     convergent 11                  next a = 17     A*delta = 0.036873198167
+  A = 32010769...(36 digits)     L = 15220760...                convergent 75                  next a = 22     A*delta = 0.030002573697
+  A = 10439942...(44 digits)     L = 49640751...                convergent 89                  next a = 24     A*delta = 0.028342126346
+  A = 95003396...(49 digits)     L = 45173046...                convergent 99                  next a = 31     A*delta = 0.021677981681
+  A = 10410218...(55 digits)     L = 49499418...                convergent 111                 next a = 38     A*delta = 0.017444205200
+  A = 27331740...(88 digits)     L = 12995934...                convergent 173                 next a = 100    A*delta = 0.006875702108
+  A = 17807461...(115 digits)    L = 84672475...                convergent 229                 next a = 321    A*delta = 0.002156128883
+  A = 26341684...(168 digits)    L = 12525174...                convergent 347                 next a = 811    A*delta = 0.000853340150
+  A = 23119223...(273 digits)    L = 10992930...                convergent 545                 next a = 1102   A*delta = 0.000628281579
+  A = 99921870...(460 digits)    L = 47511725...                convergent 917                 next a = 1466   A*delta = 0.000472398652

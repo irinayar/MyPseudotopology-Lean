@@ -1,0 +1,2 @@
+q = 27  A0 = 1000  bound floor(B) = 188066  least A at max = 665
+number of cycles with A <= 1000 : 0

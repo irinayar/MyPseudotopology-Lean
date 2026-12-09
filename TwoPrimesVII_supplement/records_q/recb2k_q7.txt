@@ -1,0 +1,17 @@
+q = 7: certified partial quotients 2005; first ones [2, 1, 4, 5, 4, 5, 4, 1, 29, 1, 4, 8, 1, 1, 2, 1]
+runs checked by the end value: 559  least ratio: 1.1366 (run 2, a=4)
+coverage: all A <= q_2000 (1023 digits); least A*delta_- = 3.3984611909e-04; 1/(q c) = 420.358318
+records at intermediate fractions: 0
+  A = 1                          L = 2                          convergent 0                   next a = 1      A*delta = 0.559615787935
+  A = 5                          L = 14                         convergent 2                   next a = 5      A*delta = 0.127451087187
+  A = 109                        L = 306                        convergent 4                   next a = 5      A*delta = 0.127420529762
+  A = 453601                     L = 1273419                    convergent 10                  next a = 8      A*delta = 0.079005743845
+  A = 883474189                  L = 2480225613                 convergent 16                  next a = 10     A*delta = 0.064521766258
+  A = 33734399093242074728       L = 94704431337068715375       convergent 32                  next a = 10     A*delta = 0.059540577862
+  A = 38879516...(23 digits)     L = 10914860...                convergent 38                  next a = 14     A*delta = 0.047683030712
+  A = 11384307...(29 digits)     L = 31959791...                convergent 50                  next a = 61     A*delta = 0.011143894795
+  A = 13425590...(34 digits)     L = 37690398...                convergent 56                  next a = 85     A*delta = 0.007988650051
+  A = 15594818...(87 digits)     L = 43780189...                convergent 168                 next a = 91     A*delta = 0.007539741881
+  A = 43808679...(233 digits)    L = 12298651...                convergent 486                 next a = 111    A*delta = 0.006161886656
+  A = 28419856...(239 digits)    L = 79784622...                convergent 496                 next a = 135    A*delta = 0.005104102091
+  A = 99500137...(271 digits)    L = 27933220...                convergent 564                 next a = 2038   A*delta = 0.000339846119

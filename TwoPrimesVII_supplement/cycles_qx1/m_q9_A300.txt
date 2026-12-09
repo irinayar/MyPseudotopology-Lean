@@ -1,0 +1,3 @@
+q = 9  A0 = 300  bound floor(B) = 7257  least A at max = 206
+cycle: least 1  A = 1  L = 3  q^A - 2^L = 1  elements [1]
+number of cycles with A <= 300 : 1

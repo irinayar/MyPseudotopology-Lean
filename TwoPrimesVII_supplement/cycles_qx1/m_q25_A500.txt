@@ -1,0 +1,2 @@
+q = 25  A0 = 500  bound floor(B) = 2805  least A at max = 73
+number of cycles with A <= 500 : 0

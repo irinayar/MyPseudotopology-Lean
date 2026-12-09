@@ -934,6 +934,25 @@ Elementary parts of the article TwoPrimesVI.  All use the standard axioms of Lea
   coprimeblocks: with single blocks S (lam_i <= 1 < r_i), unions G (largest numbers M_g > 1, lambda 0) and the overall largest number R_* attained
   in S or in G, the value sum_S (lam_i - r_i) - sum_G M_g + R_* is <= 0 when G is nonempty. Not the counting or dimension statements.
 
+- `steps_plus`, `steps_minus`, `circuit_eq_plus`, `circuit_eq_minus`, `circuit_odd_plus`, `circuit_odd_minus`, `circuit_dvd_plus`,
+  `circuit_dvd_minus`, `circuit_le_plus`, `circuit_le_minus`, `plus_lt_q_pow` (`TwoPrimesCircuitQ`, axioms: TwoPrimesAxioms77): for every odd `q`,
+  the iterates of the odd steps `x -> (q x +- 1)/2` without division, the circuit equations `(q-2) n (2^(k+l) - q^k) = q^k - 2^k` (maps `qx+1`) and
+  `(q-2) n (q^k - 2^(k+l)) = q^k - 2^k` (maps `qx-1`), that `D` is odd, divides `2^l - 1` and is at most `2^l - 1` for `l >= 1`, that `D < q^k` for
+  `qx+1` when `n >= 1` and `q >= 3`, and the concrete circuits and fixed points of the table of circuits of TwoPrimesVII (not the logarithmic bounds).
+
+- `basis_lemma`, `half_lemma`, `concave_run`, `concave_min`, `run_gap`, `run_gap_pos`, `first_run_gap`, `first_run_gap_nonneg` (`TwoPrimesRecordsQ`, axioms:
+  TwoPrimesAxioms77): the basis lemma over the reals (for a unimodular pair with `e0 > 0 > e1`, every `(L, A)` with `1 <= A < Q0 + Q1` and
+  `e(L, A) > 0` has `e(L, A) >= e0`, with equality only at `(P0, Q0)`); the bound `(q_{k+1} - q_k)(|e_k| + |e_{k+1}|) > 1/2` from
+  `q_{k+1}|e_k| + q_k|e_{k+1}| = 1`; concavity of `f(j) = (a + j b)(c - j d)` and `f(j) >= min (f 0) (f m)`; the identity
+  `f(a-1) - f(0) = (a-1)((q_k - q_{k-1})|e_k| + q_k|e_{k+1}|)` and its positivity, and `f(a-1) - f(1) = (a-2)(1 - a|e_0|) >= 0` for the first run (these two make the
+  theorem on the records of one-sided approximations independent of the hypothesis `A > A_*`). The arithmetic of the constants `C_q`, `C'_q` of
+  TwoPrimesVII from the cut-down least values (about 20 `norm_num` checks, to about 1000 digits). Not the continued fractions, the Stern-Brocot descent or
+  the numerical certification of the partial quotients.
+
+- `Vsum`, `bohm_sontacchi`, `bohm_cycle` (`TwoPrimesBohmQ`, axioms: TwoPrimesAxioms77): the formula of Bohm and Sontacchi,
+  `n_A 2^(V_A) = q^A n_0 + s sum_{i<A} q^(A-1-i) 2^(V_i)` for `2^(v_i) n_(i+1) = q n_i + s` (`s = +-1`), by induction, and the cycle equation
+  `n_0 (2^(V_A) - q^A) = s sum_{i<A} q^(A-1-i) 2^(V_i)`; the cycles of 13 and 17 of the map `5x+1` and of 17 of `3x-1` are checked in this form by `norm_num`.
+
 Not formalized: the counting lemmas and everything which rests on the successive minima of Evertse and Ferretti,
 the rule of joining for arbitrary sets, the measure and dimension statements, the numbers of the example (the finite
 check is in the supplement of the article), and the constructions of the targets.

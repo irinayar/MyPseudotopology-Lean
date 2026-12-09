@@ -1,0 +1,2 @@
+q = 11  A0 = 300  bound floor(B) = 1938  least A at max = 283
+number of cycles with A <= 300 : 0

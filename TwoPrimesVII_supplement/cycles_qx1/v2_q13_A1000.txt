@@ -1,0 +1,3 @@
+q = 13  A0 = 1000  bound S(1) = 136925  at A = 227
+odd m checked: 68462  total steps: 51967619
+number of cycles with A <= 1000 : 0

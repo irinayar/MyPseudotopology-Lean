@@ -1,0 +1,6 @@
+q = 5  A0 = 1000  bound S(1) = 789535  at A = 643
+odd m checked: 394767  total steps: 95857550
+cycle: least 1  A = 2  L = 5  2^L - q^A = 7  elements [1, 3]
+cycle: least 13  A = 3  L = 7  2^L - q^A = 3  elements [13, 33, 83]
+cycle: least 17  A = 3  L = 7  2^L - q^A = 3  elements [17, 43, 27]
+number of cycles with A <= 1000 : 3

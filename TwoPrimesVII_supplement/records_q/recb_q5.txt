@@ -1,0 +1,10 @@
+q = 5: certified partial quotients 1005; first ones [2, 3, 9, 2, 2, 4, 6, 2, 1, 1, 3, 1, 18, 1, 6, 1]
+runs checked by the end value: 291  least ratio: 2.0929 (run 4, a=2)
+coverage: all A <= q_1000 (508 digits); least A*delta_- = 1.2849607905e-04; 1/(q c) = 1556.467726
+records at intermediate fractions: 0
+  A = 1                          L = 2                          convergent 0                   next a = 3      A*delta = 0.223143551314
+  A = 146                        L = 339                        convergent 4                   next a = 4      A*delta = 0.151986811350
+  A = 103873643                  L = 241187130                  convergent 18                  next a = 4      A*delta = 0.124870801902
+  A = 579001193                  L = 1344399137                 convergent 20                  next a = 42     A*delta = 0.016131966587
+  A = 24858221...(54 digits)     L = 57719003...                convergent 118                 next a = 119    A*delta = 0.005742109093
+  A = 68605765...(64 digits)     L = 15929765...                convergent 134                 next a = 5393   A*delta = 0.000128496079

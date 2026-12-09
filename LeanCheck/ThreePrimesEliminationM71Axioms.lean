@@ -1,0 +1,8 @@
+import LeanCheck.ThreePrimesEliminationM71
+#print axioms ThreePrimesEliminationM71.dead_zone
+#print axioms ThreePrimesEliminationM71.zone_cover
+#print axioms ThreePrimesEliminationM71.no_witness_window
+#print axioms ThreePrimesEliminationM71.candidate_identity
+#print axioms ThreePrimesEliminationM71.pruning_periodic
+#print axioms ThreePrimesEliminationM71.pruning_nonempty
+#print axioms ThreePrimesEliminationM71.infinitely_many_good

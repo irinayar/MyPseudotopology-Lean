@@ -1,0 +1,2 @@
+import LeanCheck.ThreePrimesTwoLevelExampleM73
+#print axioms ThreePrimesTwoLevelExampleM73.example_window

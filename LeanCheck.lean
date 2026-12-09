@@ -1122,3 +1122,9 @@ import LeanCheck.PVGFiveTwoLimits
 import LeanCheck.PVGFiveTwoLimitsAxioms
 import LeanCheck.PVGFiveKLimits
 import LeanCheck.PVGFiveKLimitsAxioms
+import LeanCheck.ThreePrimesEliminationM71
+import LeanCheck.ThreePrimesEliminationM71Axioms
+import LeanCheck.ThreePrimesFullWindowM72
+import LeanCheck.ThreePrimesFullWindowM72Axioms
+import LeanCheck.ThreePrimesTwoLevelExampleM73
+import LeanCheck.ThreePrimesTwoLevelExampleM73Axioms

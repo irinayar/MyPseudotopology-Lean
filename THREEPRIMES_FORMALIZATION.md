@@ -355,3 +355,23 @@ Same notation as for `ThreePrimesShortM68`.
 Not in this module: the case `a = log (1 / σ(r))` of the endpoint, the equality case `p ^ (-(2 n + 1)) = r` of `initial_ball` (the identity holds there too, with the same proof), the limit with `κ / 3` (it needs the Pell numbers of `ThreePrimesLimitsM58`'s second theorem), the constant `5`, and the consequences for several bases. One base only; no constant is claimed to be sharp, and nothing is claimed about novelty.
 
 Axiom file: `propext`, `Classical.choice`, `Quot.sound` only (13 declarations). Typechecked with Lean 4.35.0 and the pinned Mathlib with the `lean` command by the author of the module; not yet built independently.
+
+## Elementary steps of the lower bounds for the constant `K` (`ThreePrimesEliminationM71`, `ThreePrimesFullWindowM72`, `ThreePrimesTwoLevelExampleM73`)
+
+For levels `q = p ^ (n ^ 2)` and `0 < r < 1 / 2` the dead zone of order `m` of a level `q` is `[(m + r) q, (m + 1 - r) q]`. These modules formalise the elementary steps used in Section 3.15 of the current article (the eventual lower bounds for the constant `K` such that every `(x, K x]` contains a witness, and the finite-depth bounds); the numerical certificates themselves (exact interval enclosures along the continued fraction of `sqrt (log p' / log p)`) are programs, not Lean.
+
+`ThreePrimesEliminationM71`:
+- `dead_zone`: if `(m + r) q <= x <= (m + 1 - r) q` then `r q <= |x - n q|` for every integer `n`.
+- `zone_cover`, `no_witness_window`: if `m + r <= (1 - r) u` and `r u <= 1 - r`, every `y` with `r q <= y <= (m + 1 - r) q` lies in a dead zone of the level `q` or of the level `u q`; with `K r <= m + 1 - r` the whole window `[r q, K r q]` is covered (one good pair of levels gives `K >= (m + 1 - r) / r`).
+- `candidate_identity`: for `b = m q_k + l q_{k-1}`, `a = m p_k + l p_{k-1}`, `beta (alpha q_k + q_{k-1}) = alpha p_k + p_{k-1}`, `|q_k p_{k-1} - p_k q_{k-1}| = 1` and `x = q_{k-1} / q_k`: `|b| |b beta - a| = |m + l x| |m - l alpha| / (alpha + x)`.
+- `Closed`, `Recurrent`, `eventually_recurrent`, `recurrent_closed`, `pruning_periodic`, `pruning_nonempty`, `infinitely_many_good`: the graph step. A sequence in a finite set which follows the edges of a relation `E` from some index on visits eventually only vertices of every set that contains all sets in which each vertex has a predecessor and a successor (so of the pruned graph); if `E` has at most one successor inside that set, the sequence is eventually periodic. `infinitely_many_good` takes the non-periodicity of the continued fraction (Lagrange and Gelfond-Schneider) as a hypothesis, since the Gelfond-Schneider theorem is not in Mathlib.
+
+`ThreePrimesFullWindowM72` (imports M71):
+- `full_window`: if `r u <= 1 - r` and `r q <= y <= (1 - r) u q`, then `y` lies in a dead zone of `q` or in the zone of order `0` of `u q`.
+- `full_window_ext`: if `i + r <= (1 - r) u`, the same holds up to `y <= (i + 1 - r) q`.
+- `window_ratio`: with `K r <= (1 - r) u` the whole window `[r q, K r q]` is covered.
+
+`ThreePrimesTwoLevelExampleM73` (imports M71):
+- `example_window`: for `r = 1 / 10`, `u = 3 / 2`, every `y` with `q / 10 <= y <= 29 q / 10` lies in a dead zone of `q` or of `(3 / 2) q` (a window of ratio `29`, longer than the full window of M72, which ends at `1.9 q`).
+
+Not in these modules: the exact certificates, the bad-block proposition, the error terms `O (|b beta - a| ^ 2)` of the candidate expansion, and the Gelfond-Schneider theorem. Axiom files: `propext`, `Classical.choice`, `Quot.sound` only. Typechecked with Lean 4.35.0 and the pinned Mathlib with the `lean` command by the author of the modules (8 December 2026); not yet built independently.

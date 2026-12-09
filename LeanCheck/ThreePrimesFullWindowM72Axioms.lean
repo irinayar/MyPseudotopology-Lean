@@ -1,0 +1,4 @@
+import LeanCheck.ThreePrimesFullWindowM72
+#print axioms ThreePrimesFullWindowM72.full_window
+#print axioms ThreePrimesFullWindowM72.full_window_ext
+#print axioms ThreePrimesFullWindowM72.window_ratio

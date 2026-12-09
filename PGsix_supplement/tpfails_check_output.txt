@@ -1,0 +1,9 @@
+4^i + 9^j, 1 <= i, j <= 12: 0 of 144 sums have a prime factor 3 mod 4 (so lie in T_P)
+9^j lies in T_P for j = 1..29 (divisible by 3)
+every positive n = 3 (mod 4) up to 10^5 is in T_P; -5 is not in T_P: True ; 5 is not in T_P: True
+largest gap between consecutive positive elements of T_P up to 10^5: 4
+d = 3: t in T_P (first 3000 elements) with d*t not in T_P: 0
+d = 5: t in T_P (first 3000 elements) with d*t not in T_P: 0
+d = 7: t in T_P (first 3000 elements) with d*t not in T_P: 0
+d = 9: t in T_P (first 3000 elements) with d*t not in T_P: 0
+d = 13: t in T_P (first 3000 elements) with d*t not in T_P: 0

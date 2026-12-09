@@ -1,0 +1,11 @@
+primes with 3^8 | p-1: [196831, 209953]
+196831 1 196831 v 9 w 1 passes 39s
+196831 5 984155 v 9 w 2 passes 709s
+196831 7 1377817 v 9 w 1 passes 296s
+196831 11 2165141 v 9 w 1 passes 557s
+primes with 3^8 | p-1: [196831, 209953]
+196831 19 3739789 v 9 w 1 passes 1941s
+primes with 3^8 | p-1: [209953]
+209953 1 209953 v 8 w 4 passes 177s
+209953 5 1049765 v 8 w 4 passes 888s
+209953 7 1469671 v 8 w 4 passes 1485s

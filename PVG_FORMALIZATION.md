@@ -1339,5 +1339,7 @@ and one of `3^m` with `M' = 4369`, `t = -75, -25, 95`; one limit of `2^n` and tw
 `t = -98, -68, 52`. These are the number-theoretic steps of Remark rem:klimits of PVG IV; the Bohr-topology
 translation is not formalized. Proof: periodicity of `2^n` modulo `q3 * M'` and of `3^m` modulo `q2 * M'`, residues over one
 period as lists of pairs, finite check by `decide +kernel`. Axioms: `propext`, `Classical.choice`, `Quot.sound`.
-The case `t = -74`, `M' = 997291` is not in the module (its list check over 4374^2 pairs needed 17 GB); it is
-confirmed by the direct test in `PVGfive_supplement`.
+The case `t = -74`, `M' = 997291` is in the module `PVGFiveKLimitsBig` (`k1l2_tm74_997291`, 9 December 2026): the list check over
+4374^2 pairs needed 17 GB, so the set of the sums `b1 + b2 mod M'` of two residues of `3^m` (even exponents) is built as a bit mask,
+a natural number with `M'` bits, by shifts and `or` (the kernel computes these with GMP), and the bit of the required sum `6159` is `0`.
+Lemmas: `testBit_rotM`, `foldl_or_testBit`, `setOf_mem`, `sumSet_mem`. Axioms: `propext`, `Classical.choice`, `Quot.sound`.

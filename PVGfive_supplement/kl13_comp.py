@@ -2,7 +2,7 @@
 r a prime prime to 6 with r <= RMAX.  Reduced test of Remark IV.5.28, class-restricted:
   2^a = t (mod 3^{v+1}),  3^{s1}+3^{s2}+3^{s3} = -t (mod 2^{w+2}),  2^a - 3^{s1}-3^{s2}-3^{s3} = t (mod M').
 Only moduli with q2 = 2^{w+2} <= QMAX are tested (the classes modulo q2 are all built).
-Usage: python -I kl13_comp.py T VMIN PMAX RMAX QMAX WORKERS
+Usage: python -I kl13_comp.py T VMIN PMAX RMAX QMAX WORKERS [PMIN [RMIN]]
 Prints one line per modulus; stops at the first exclusion.
 """
 import os, sys, time
@@ -10,6 +10,8 @@ from math import gcd
 from multiprocessing import Pool
 
 T, VMIN, PMAX, RMAX, QMAX, W = map(int, sys.argv[1:7])
+PMIN = int(sys.argv[7]) if len(sys.argv) > 7 else 5
+RMIN = int(sys.argv[8]) if len(sys.argv) > 8 else 5
 
 
 def vp(n, p):
@@ -89,15 +91,15 @@ def work(args):
 
 if __name__ == "__main__":
     deep = []
-    for p in range(5, PMAX + 1):
+    for p in range(max(5, PMIN), PMAX + 1):
         if p % 2 == 0 or p % 3 == 0 or not isprime(p):
             continue
         if vp(p - 1, 3) >= VMIN:
             deep.append(p)
     print("primes with 3^%d | p-1:" % VMIN, deep, flush=True)
-    jobs = [(p, r) for p in deep for r in [1] + [x for x in range(5, RMAX + 1) if x % 2 and x % 3 and isprime(x) and x != p]]
+    jobs = [(p, r) for p in deep for r in ([1] if RMIN <= 1 else []) + [x for x in range(max(5, RMIN), RMAX + 1) if x % 2 and x % 3 and isprime(x) and x != p]]
     with Pool(W) as pool:
-        for p, r, M, res, v, w, dt in pool.imap(work, jobs):
+        for p, r, M, res, v, w, dt in pool.imap_unordered(work, jobs):
             tag = "skipped (q2 too large)" if res is None else ("passes" if res else "EXCLUDES")
             print(p, r, M, "v", v, "w", w, tag, "%.0fs" % dt, flush=True)
             if res is False:

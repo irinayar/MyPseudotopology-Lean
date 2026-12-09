@@ -1,0 +1,4 @@
+no odd prime p < 400 with p != 1 (mod 3) divides 3*(2^i)^2 + (q^j)^2  (q = 5, 7, 11, 13)
+pairs tested: 6972428
+all residues a != 0, b mod p for primes p = 2 mod 3, p < 400: no solution of b^2 + 3a^2 = 0; cases: 1750038
+primes < 400 dividing some 3*(2^i)^2 + (5^j)^2: [7, 13, 19, 31, 37, 43, 61, 67, 73, 79, 97, 103] ... all = 1 mod 3: True

@@ -14,6 +14,7 @@ import LeanCheck.PGSixSymm
 import LeanCheck.PGSixLimits
 import LeanCheck.PGSixExamples
 import LeanCheck.PGSixDilation
+import LeanCheck.PGSixPrimes
 
 /-! Axioms used by the PGsix modules. -/
 
@@ -70,3 +71,7 @@ import LeanCheck.PGSixDilation
 #print axioms PG.ExamplesSix.density_one
 #print axioms PG.ExamplesSix.thue_morse
 #print axioms PG.DilationSix.dilation_finite
+#print axioms PG.PrimesSix.tpgen
+#print axioms PG.PrimesSix.tpmod3
+#print axioms PG.PrimesSix.prime_dvd_pow_add
+#print axioms PG.PrimesSix.prime_dvd_sq_add_three_sq

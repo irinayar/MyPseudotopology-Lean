@@ -155,3 +155,10 @@ The exact computer checks for Section 5 are in `PGsix_supplement/`.
 | Article | Declaration | What is formalized |
 |---|---|---|
 | Proposition 5.37 (`prop:dilation`) | `PG.DilationSix.dilation_finite` (with `nsmul_conv`, `zsmul_conv`) | If `V_E` is the vicinity filter of a pseudotopological group convergence on an abelian group `G`, then for every integer `d` the set `{x ∈ E \| d • x ∉ E ∪ {0}}` is finite. `nsmul_conv` and `zsmul_conv` show that the image of a filter converging to `0` under `x ↦ d • x` converges to `0`. |
+
+## Module PGSixPrimes (the sets `T_P`: failure of the vicinity filter)
+
+| Article | Declaration | What is formalized |
+|---|---|---|
+| Propositions 5.39 and 5.40 (`prop:tpfails`, `prop:tpgen`) | `PG.PrimesSix.tpgen` (with `prime_dvd_pow_add`, `two_pow_succ_dvd`, `not_mem_EP`) | On `ℤ`, with `T_P` the odd integers with a prime factor outside `P` and `E ∪ {0} = 2ℤ ∪ T_P`: if `P` contains every prime `p` with `2^(k+1) ∣ p - 1` and omits an odd prime `q`, then `V_E` is not the vicinity filter of a pseudotopological group convergence. `prime_dvd_pow_add`: an odd prime divisor of `a^(2^k) + b^(2^k)` with `p ∤ b` is `≡ 1 mod 2^(k+1)`. `k = 1`, `q = 3` is Proposition 5.39. |
+| Proposition 5.42 (`prop:tpmod3`) | `PG.PrimesSix.tpmod3` (with `prime_dvd_sq_add_three_sq`) | If `P` contains every prime `p ≡ 1 mod 3` and omits a prime `q ≠ 2, 3`, then `V_E` is not the vicinity filter of a pseudotopological group convergence on `ℤ` (witnesses `3(2^i)^2` and `(q^j)^2`). |

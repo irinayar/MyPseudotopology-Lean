@@ -133,3 +133,10 @@ Not formalized: Proposition 5.15 for `k ≥ 3`, Example 5.26 (a special case of 
 | Article | Declaration | What is formalized |
 |---|---|---|
 | Corollary 5.30 (`cor:boundedgaps`), first part, in any abelian group | `PG.SymmSix.diff_neg_finite` | If `0 ∉ E` and `V_E` is the vicinity filter of a pseudotopological group convergence, then `E \ (-E)` is finite. |
+
+## Module PGSixLimits (limits along homomorphisms; the Bohr obstruction for odd sets)
+
+| Article | Declaration | What is formalized |
+|---|---|---|
+| Proposition 5.31 (`prop:limits`) | `PG.LimitsSix.limits_add`, `PG.LimitsSix.limits_sub` | If `V_E` is the vicinity filter of a PG on an abelian group `G`, `φ : G →+ K` is a homomorphism into a topological additive group, and `x`, `y` are injective sequences in `E` with `φ ∘ x → a`, `φ ∘ y → b`, then `a + b` and `a - b` lie in the closure of `φ '' (E ∪ {0})`. |
+| The argument of Corollary 5.32 (`cor:bohrdense`) | `PG.LimitsSix.odd_obstruction` | `T` an infinite set of odd integers, `E = (2ℤ ∪ T) \ {0}`, `φ : ℤ →+ K` into a compact first-countable topological additive group, `N` open with `φ c ∈ N`, and every `n` with `φ n ∈ N` odd and outside `T`: then `V_E` is not the vicinity filter of any pseudotopological group convergence on `ℤ`. The choice `K = (ℝ/ℤ)^k × ℤ/2` with characters, which gives the Bohr-topology statement, is not formalized. |

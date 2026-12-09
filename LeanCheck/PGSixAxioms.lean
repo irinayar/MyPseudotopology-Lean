@@ -11,6 +11,7 @@ import LeanCheck.PGSixBlocks
 import LeanCheck.PGSixThick
 import LeanCheck.PGSixGaps
 import LeanCheck.PGSixSymm
+import LeanCheck.PGSixLimits
 
 /-! Axioms used by the PGsix modules. -/
 
@@ -61,3 +62,6 @@ import LeanCheck.PGSixSymm
 #print axioms PG.GapsSix.gaps_below
 #print axioms PG.GapsSix.gaps_above
 #print axioms PG.SymmSix.diff_neg_finite
+#print axioms PG.LimitsSix.limits_add
+#print axioms PG.LimitsSix.limits_sub
+#print axioms PG.LimitsSix.odd_obstruction

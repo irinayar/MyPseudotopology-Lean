@@ -10,3 +10,4 @@ Exact computer checks for Section 5 of PGsix (vicinity filters of the form `V_E`
 | `densityone_check.py` | Example `ex:densityone` | disjointness of the removed intervals, the gaps below `2^k + 1`, and the number of odd integers of `[-N, N]` missing from `T` |
 | `bohrset_check.py` | Example `ex:bohrset` | `‖n√2‖ < 1/4` decided exactly with integer square roots for `n ≤ 10^6`: size of `T`, gaps at most 8, symmetry, and that the odd integers of `U` lie outside `T` |
 | `thuemorse_check.py` | Example `ex:thuemorse` | size and gaps of the Thue-Morse odd set, symmetry, the sums `2^(2i) + 2^(2j+1) + 1` outside `2ℤ ∪ T`, and the share of `T` in several Bohr sets |
+| `dilation_check.py` | Corollary `cor:dilationodd` | the Thue-Morse set (an explicit infinite family `t_k = 23 + 3·2^k` with `t_k ∈ T`, `3 t_k ∉ T`), the `√2` set (shares of `t` with `3t ∉ T`) and the set `T = odd minus {±3^m}` (no `t` with `d·t ∉ T`, `d = 3, 5, 7, 9, 15`) |

@@ -1,0 +1,8 @@
+Thue-Morse set: for k = 7..199, t_k = 23 + 3*2^k lies in T and 3*t_k does not
+odd t <= 10^6 in T with 3t not in T: 115855 of 250000 (share 0.4634)
+sqrt2 set: odd t <= 10^6 in T with 3t not in T: 166667 of 250000 (share 0.6667)
+T = odd minus {+-3^m}, d = 3: t <= 10^6 in T with d*t not in T: 0
+T = odd minus {+-3^m}, d = 5: t <= 10^6 in T with d*t not in T: 0
+T = odd minus {+-3^m}, d = 7: t <= 10^6 in T with d*t not in T: 0
+T = odd minus {+-3^m}, d = 9: t <= 10^6 in T with d*t not in T: 0
+T = odd minus {+-3^m}, d = 15: t <= 10^6 in T with d*t not in T: 0

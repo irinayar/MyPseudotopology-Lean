@@ -149,3 +149,9 @@ Not formalized: Proposition 5.15 for `k ≥ 3`, Example 5.26 (a special case of 
 | Example 5.34 (`ex:thuemorse`) | `PG.ExamplesSix.thue_morse` | `T` the odd integers `n` with an even number of ones in the binary expansion of `|n|` (`Nat.bitIndices`): `V_E` is not the vicinity filter of any pseudotopological group convergence on `ℤ` (via `one_sided` with `x i = 2^(2i+2)`, `y j = 2^(2j+3) + 1`). Symmetry, syndeticity and Bohr density of `T` are not formalized. |
 
 The exact computer checks for Section 5 are in `PGsix_supplement/`.
+
+## Module PGSixDilation (dilation invariance of vicinity filters)
+
+| Article | Declaration | What is formalized |
+|---|---|---|
+| Proposition 5.37 (`prop:dilation`) | `PG.DilationSix.dilation_finite` (with `nsmul_conv`, `zsmul_conv`) | If `V_E` is the vicinity filter of a pseudotopological group convergence on an abelian group `G`, then for every integer `d` the set `{x ∈ E \| d • x ∉ E ∪ {0}}` is finite. `nsmul_conv` and `zsmul_conv` show that the image of a filter converging to `0` under `x ↦ d • x` converges to `0`. |

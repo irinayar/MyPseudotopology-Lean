@@ -13,6 +13,7 @@ import LeanCheck.PGSixGaps
 import LeanCheck.PGSixSymm
 import LeanCheck.PGSixLimits
 import LeanCheck.PGSixExamples
+import LeanCheck.PGSixDilation
 
 /-! Axioms used by the PGsix modules. -/
 
@@ -68,3 +69,4 @@ import LeanCheck.PGSixExamples
 #print axioms PG.LimitsSix.odd_obstruction
 #print axioms PG.ExamplesSix.density_one
 #print axioms PG.ExamplesSix.thue_morse
+#print axioms PG.DilationSix.dilation_finite

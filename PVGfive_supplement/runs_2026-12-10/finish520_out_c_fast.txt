@@ -1,0 +1,153 @@
+moduli to test: 151 pairs: 215
+15244631 tested [84] excludes [] 10s
+14664751 tested [84] excludes [] 15s
+15330365 tested [84] excludes [] 15s
+15116725 tested [84] excludes [] 17s
+15410857 tested [84] excludes [] 18s
+10557673 tested [-166, 52, 84, 90] excludes [-166, 52, 90] 19s
+15232525 tested [84] excludes [] 19s
+16145801 tested [84] excludes [] 12s
+15534571 tested [84] excludes [] 16s
+16019185 tested [84] excludes [] 13s
+14055005 tested [84] excludes [] 36s
+15944695 tested [84] excludes [] 18s
+15860933 tested [84] excludes [] 19s
+12517015 tested [-166, 84, 90] excludes [] 44s
+16239665 tested [84] excludes [] 16s
+13232273 tested [-166, 84, 90] excludes [] 47s
+16289287 tested [84] excludes [] 17s
+16356431 tested [84] excludes [] 17s
+14284123 tested [-166, 84, 90] excludes [] 53s
+13989605 tested [-166, 84, 90] excludes [] 53s
+14789011 tested [-166, 84, 90] excludes [] 53s
+16421405 tested [84] excludes [] 19s
+16934567 tested [84] excludes [] 13s
+17399915 tested [84] excludes [] 12s
+17766229 tested [84] excludes [] 9s
+17075395 tested [84] excludes [] 16s
+16894255 tested [84] excludes [] 22s
+17703205 tested [84] excludes [] 14s
+15460265 tested [-166, 84, 90] excludes [] 57s
+16977245 tested [84] excludes [] 25s
+17504135 tested [84] excludes [] 22s
+16485053 tested [-300, 84, 90, 182] excludes [] 40s
+17990777 tested [84] excludes [] 14s
+17799425 tested [84] excludes [] 21s
+17907505 tested [84] excludes [] 22s
+18002075 tested [84] excludes [] 20s
+18245255 tested [84] excludes [] 12s
+8798129 tested [-300, 84, 90, 182] excludes [] 89s
+18212831 tested [84] excludes [] 21s
+18238393 tested [84] excludes [] 19s
+12046385 tested [-300, 84, 90, 182] excludes [] 94s
+17661623 tested [-300, 84, 90, 182] excludes [] 41s
+18280717 tested [84] excludes [] 20s
+18807355 tested [84] excludes [] 14s
+18739721 tested [84] excludes [] 22s
+18744739 tested [84] excludes [] 22s
+19110455 tested [84] excludes [] 17s
+18888331 tested [84] excludes [] 23s
+19189025 tested [84] excludes [] 22s
+19413677 tested [84] excludes [] 21s
+19236503 tested [84] excludes [] 24s
+19882061 tested [84] excludes [] 14s
+19768025 tested [84] excludes [] 23s
+19861051 tested [84] excludes [] 22s
+15752965 tested [-300, 84, 90, 182] excludes [] 116s
+18765331 tested [84] excludes [] 46s
+20072965 tested [84] excludes [] 24s
+20202481 tested [84] excludes [] 22s
+19554953 tested [84] excludes [] 47s
+20601785 tested [84] excludes [] 14s
+20314439 tested [84] excludes [] 19s
+18468749 tested [-166, 84, 90] excludes [] 71s
+20312285 tested [84] excludes [] 23s
+19617065 tested [84] excludes [] 51s
+19677007 tested [84] excludes [] 50s
+21795683 tested [84] excludes [] 10s
+20977363 tested [84] excludes [] 23s
+20850755 tested [84] excludes [] 24s
+21236485 tested [84] excludes [] 22s
+16864939 tested [-300, 84, 90, 182] excludes [] 129s
+21462511 tested [84] excludes [] 21s
+21389225 tested [84] excludes [] 25s
+20312671 tested [84] excludes [] 48s
+22753735 tested [84] excludes [] 16s
+19964113 tested [-166, 84, 90] excludes [] 72s
+22735531 tested [84] excludes [] 22s
+22322573 tested [84] excludes [] 26s
+22663025 tested [84] excludes [] 26s
+21897649 tested [84] excludes [] 35s
+23120435 tested [84] excludes [] 15s
+22890545 tested [84] excludes [] 22s
+23232761 tested [84] excludes [] 11s
+22955945 tested [84] excludes [] 22s
+17976913 tested [-300, 84, 90, 182] excludes [] 137s
+20641543 tested [-166, 84, 90] excludes [] 73s
+24243695 tested [84] excludes [] 15s
+22031473 tested [84] excludes [] 55s
+23734895 tested [84] excludes [] 24s
+23541175 tested [84] excludes [] 26s
+23722595 tested [84] excludes [] 25s
+23794391 tested [84] excludes [] 25s
+24359881 tested [84] excludes [] 15s
+23905553 tested [84] excludes [] 25s
+24234577 tested [84] excludes [] 25s
+24610781 tested [84] excludes [] 11s
+23768143 tested [84] excludes [] 33s
+21644371 tested [-166, 84, 90] excludes [] 76s
+24784487 tested [84] excludes [] 20s
+24505789 tested [84] excludes [] 27s
+25966027 tested [84] excludes [] 16s
+25013341 tested [84] excludes [] 20s
+24990595 tested [84] excludes [] 23s
+25024765 tested [84] excludes [] 20s
+24512351 tested [84] excludes [] 29s
+25873915 tested [84] excludes [] 21s
+25428065 tested [84] excludes [] 24s
+24791429 tested [84] excludes [] 30s
+26864635 tested [84] excludes [] 19s
+26418629 tested [84] excludes [] 26s
+26548115 tested [84] excludes [] 22s
+18113795 tested [-300, 84, 90, 182] excludes [] 190s
+26783575 tested [84] excludes [] 31s
+27014015 tested [84] excludes [] 26s
+23245885 tested [-166, 84, 90] excludes [] 85s
+27232669 tested [84] excludes [] 28s
+26838001 tested [84] excludes [] 38s
+27506167 tested [84] excludes [] 18s
+27675235 tested [84] excludes [] 21s
+28082215 tested [84] excludes [] 21s
+27930665 tested [84] excludes [] 29s
+27970525 tested [84] excludes [] 30s
+28102151 tested [84] excludes [] 32s
+26627245 tested [84] excludes [] 74s
+28364245 tested [84] excludes [] 18s
+25980695 tested [-166, 84, 90] excludes [] 97s
+27248705 tested [84] excludes [] 64s
+28288975 tested [84] excludes [] 33s
+26106917 tested [-166, 84, 90] excludes [] 97s
+22054151 tested [-300, 84, 90, 182] excludes [] 164s
+27463891 tested [84] excludes [] 66s
+26527657 tested [-166, 84, 90] excludes [] 97s
+26992787 tested [-166, 84, 90] excludes [] 93s
+28549525 tested [84] excludes [] 33s
+28557673 tested [84] excludes [] 28s
+27730145 tested [84] excludes [] 70s
+28294715 tested [84] excludes [] 43s
+28616315 tested [84] excludes [] 30s
+28842499 tested [84] excludes [] 20s
+28620163 tested [84] excludes [] 31s
+28705469 tested [84] excludes [] 30s
+29686913 tested [84] excludes [] 21s
+29526703 tested [84] excludes [] 28s
+27242915 tested [-166, 84, 90] excludes [] 98s
+29985059 tested [84] excludes [] 17s
+29191057 tested [84] excludes [] 32s
+29731079 tested [84] excludes [] 25s
+29944915 tested [84] excludes [] 24s
+29626231 tested [84] excludes [] 33s
+28671095 tested [84] excludes [] 48s
+29871575 tested [84] excludes [] 35s
+29178319 tested [-166, 84, 90] excludes [] 54s
+finished

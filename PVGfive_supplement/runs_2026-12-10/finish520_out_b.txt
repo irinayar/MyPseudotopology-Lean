@@ -1,0 +1,12 @@
+moduli to test: 162 pairs: 232
+14186465 tested [84] excludes [] 251s
+13611325 tested [84] excludes [] 259s
+13692035 tested [84] excludes [] 399s
+13899353 tested [84] excludes [] 401s
+13566323 tested [84] excludes [] 401s
+13505947 tested [-300, 84, 90, 182] excludes [] 452s
+14508775 tested [84] excludes [] 269s
+14544673 tested [84] excludes [] 273s
+14845753 tested [84] excludes [] 268s
+14963483 tested [84] excludes [] 281s
+14396449 tested [-300, 84, 90, 182] excludes [] 768s

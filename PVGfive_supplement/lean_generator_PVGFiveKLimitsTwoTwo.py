@@ -1,5 +1,5 @@
 """Writes PVGFiveKLimitsTwoTwo.lean: two limits of 2^n and two of 3^m, bit-mask check by classes."""
-import sys
+import os, sys
 sys.path.insert(0, ".")
 import gen
 
@@ -74,6 +74,23 @@ lemma res22 (x1 x2 y1 y2 m tn tp : ℕ) (E : (x1 + x2 + tn) % m = (y1 + y2 + tp)
   have h2 : Nat.ModEq m (y1 + y2 + tp) (y1 % m + y2 % m + tp) :=
     (((Nat.mod_modEq y1 m).symm.add (Nat.mod_modEq y2 m).symm).add_right tp)
   exact h1.symm.trans (E'.trans h2)
+
+"""
+
+
+HEAD2 = """import Mathlib
+import LeanCheck.PVGFiveKLimitsTwoTwo
+
+/-!
+# PVG IV: further exclusions for two limits of `2^n` and two of `3^m` (continuation of `PVGFiveKLimitsTwoTwo`)
+
+`M' = 10557673 = 7 * 19 * 163 * 487` (`v = 5`, `w = 1`, `M = 2^3 * 3^6 * M' = 61572348936`) excludes `t = -166, 52, 90`.
+Same bit-mask method as in `PVGFiveKLimitsTwoTwo`; one theorem per module file would keep the kernel memory lower, so the
+three values are in three modules `PVGFiveKLimitsTwoTwoC1`, `C2`, `C3`.
+-/
+
+namespace PVGFive
+namespace KLimits
 
 """
 
@@ -158,8 +175,9 @@ def case(t, Mp):
 
 
 if __name__ == "__main__":
-    out = HEAD
-    for t, Mp in CASES:
+    sel = [tuple(int(x) for x in a.split(",")) for a in sys.argv[2:]]
+    out = HEAD2 if os.environ.get("TT_EXTRA") else HEAD
+    for t, Mp in (sel or CASES):
         out += case(t, Mp)
     out += "end KLimits" + NL + "end PVGFive" + NL
     open(sys.argv[1], "w", encoding="utf8", newline=NL).write(out)

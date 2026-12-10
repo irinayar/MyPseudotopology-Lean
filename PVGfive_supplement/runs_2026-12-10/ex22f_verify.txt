@@ -1,0 +1,5 @@
+k=2 l=2: pairs 3, not excluded by the direct test: 0
+
+real	0m0.296s
+user	0m0.000s
+sys	0m0.061s

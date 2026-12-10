@@ -959,6 +959,9 @@ Elementary parts of the article TwoPrimesVI.  All use the standard axioms of Lea
 
 - `product_formula`, `delta_bounds` (`TwoPrimesBoundQ`, axioms: TwoPrimesAxioms77): the first bound for cycles of `T_q` of TwoPrimesVII (`prop:qxbound`), for a cycle `n 0, ..., n (A-1)` (`n A = n 0`, all `n i > 0`, `2^(v i) n (i+1) = q n i + 1`, `L = sum v i`): the product formula `2^L = prod (q + 1/n i)` in `Q` (by taking the product of the step relations and cancelling `prod n i` with the cyclic shift), and, for `0 < m <= n i`, `0 < L log 2 - A log q < A/(q m)` (logarithm of the product formula, `0 < log(1+x) < x`). Not the step `L >= ceil(A log_2 q)` (irrationality of `log_2 q`) and the passage to `delta_+(A)`, nor the searches.
 
+
+- `shift_coprime`, `shift_gcd` (`TwoPrimesShiftQ`, axioms: TwoPrimesAxioms77): the shift lemma of Theorem 4 of the note on Question 2 of TwoPrimesVII (three bases, first corner decided by a pair): for coprime integers `u`, `v > 0` and real `x` there are integers `k`, `n` with `|x + k u / v - n| <= 1/(2v)` (Bezout and the nearest multiple of `1/v`), and for naturals `P`, `g > 0`: `|x + k P / g - n| <= gcd(P, g) / (2 g)`, which is the adjustment of the third base by the multiples of `1/g'`. Not the room estimates of the pair, which rest on Proposition 5.5 of TwoPrimesVI.
+
 Not formalized: the counting lemmas and everything which rests on the successive minima of Evertse and Ferretti,
 the rule of joining for arbitrary sets, the measure and dimension statements, the numbers of the example (the finite
 check is in the supplement of the article), and the constructions of the targets.

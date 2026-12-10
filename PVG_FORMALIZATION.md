@@ -1349,7 +1349,8 @@ Lemmas: `testBit_rotM`, `foldl_or_testBit`, `setOf_mem`, `sumSet_mem`. Axioms: `
 `PVGFive.KLimits.k2l2_tm142_613273`, `k2l2_tp276_613273`, `k2l2_tm142_4292911`, `k2l2_tp276_4292911`: for `n1, n2 >= w+2` and
 `m1, m2 >= v+1` (here `v = 3`, `w = 2`) the modulus `M = 2^(w+2) * 3^(v+1) * M'` does not divide
 `2^n1 + 2^n2 - 3^m1 - 3^m2 - t` in the integers, for `M' = 613273 = 31 * 73 * 271` and `M' = 4292911 = 7 * 613273` and
-`t = -142, 276`. The finite check is done with bit masks as in `PVGFiveKLimitsBig`: the mask of the sums `a1 + a2 mod M'` of two
+`t = -142, 276`, and, for each of the values `-142, -98, 60, -214, 30, -220, 276, 252`, the least modulus found by the search of
+`smooth22.py` (`217613, 337573, 248005, 722591, 657379, 1296991, 1523291, 1616797`): 12 theorems. The finite check is done with bit masks as in `PVGFiveKLimitsBig`: the mask of the sums `a1 + a2 mod M'` of two
 residues of `2^n` whose classes modulo `3^(v+1)` add up to `t` (`sumClass`, built from `classMask`), the mask of the sums of two
 residues of `3^m` whose classes modulo `2^(w+2)` add up to `-t`, the second shifted by `t` (`rotM`), and `A &&& B = 0` by `decide +kernel`.
 Lemmas: `classMask_mem`, `sumClass_mem`, `res22`. Axioms: `propext`, `Classical.choice`, `Quot.sound`.

@@ -247,3 +247,6 @@ Results (`runs_2026-12-08/`):
 
 - `LeanCheck/PVGFiveKLimitsTwoTwo.lean` (generator `lean_generator_PVGFiveKLimitsTwoTwo.py`, which imports the generator `lean_generator_PVGFiveKLimits.py` as `gen`): the exclusions of t = -142 and 276 by M' = 613273 and 4292911 (`smooth22.py`), by bit masks; axioms propext, Classical.choice, Quot.sound. Typechecks in a few minutes.
 - `smooth22.py` now takes optional run files whose moduli are skipped.
+
+- The module now has 12 theorems: the four above and the least modulus found for each of the eight excluded values (-142: 217613, -98: 337573, 60: 248005, -214: 722591, 30: 657379, -220: 1296991, 276: 1523291, 252: 1616797).
+- `smooth22.py` with exponent bound 360 (`runs_2026-12-09/smooth22_c_AB360.txt`, stopped by hand): 203 gcds above 120000, 4014 moduli up to 3*10^7, 3356 done (all 2986 below 9436369); 8 of the 19 values are excluded, 59 pairs (value, modulus) in all, all confirmed directly (`ex22d_run.txt`, `ex22d_verify.txt`); 11 values remain: -300, -278, -222, -166, -74, 52, 68, 84, 90, 156, 182.

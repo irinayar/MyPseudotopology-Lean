@@ -4,7 +4,9 @@ sys.path.insert(0, ".")
 import gen
 
 NL = chr(10)
-CASES = [(-142, 613273), (276, 613273), (-142, 4292911), (276, 4292911)]
+CASES = [(-142, 613273), (276, 613273), (-142, 4292911), (276, 4292911),
+         (-142, 217613), (-98, 337573), (60, 248005), (-214, 722591), (30, 657379), (-220, 1296991),
+         (276, 1523291), (252, 1616797)]
 
 HEAD = """import Mathlib
 import LeanCheck.PVGFiveKLimitsBig
@@ -14,7 +16,8 @@ import LeanCheck.PVGFiveKLimitsBig
 
 Each theorem says: for `n1, n2 >= w+2` and `m1, m2 >= v+1` the modulus `M = 2^(w+2) * M' * 3^(v+1)` does not divide
 `2^n1 + 2^n2 - 3^m1 - 3^m2 - t`.  Cases: `M' = 613273 = 31 * 73 * 271` and `M' = 4292911 = 7 * 613273` (both with
-`v = 3`, `w = 2`), `t = -142` and `t = 276`.
+`v = 3`, `w = 2`), `t = -142` and `t = 276`, and for each of the values `-142, -98, 60, -214, 30, -220, 276, 252` the least
+modulus found by the search (`217613, 337573, 248005, 722591, 657379, 1296991, 1523291, 1616797`).
 
 The finite check uses bit masks (natural numbers with `M'` bits, built by shifts and `or`, which the kernel computes
 with GMP, see `PVGFiveKLimitsBig`): the mask `A` of the sums `a1 + a2 mod M'` of two residues of `2^n` whose classes modulo

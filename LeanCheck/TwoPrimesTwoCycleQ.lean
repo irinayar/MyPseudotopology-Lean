@@ -17,6 +17,8 @@ import Mathlib.Data.Nat.Prime.Basic
 
 Not formalized: that all positive solutions of `x² − 2 y² = −1` are of this form, and the bounds on `N = (r − s)/2^a`.
 No cited theorem is used.
+* `d_mul_s`, `d_mul_r`, `d_dvd`, `d_odd`: with `d = ε(2^(a+b) − q²)`: `d s = q + 2^a`, `d r = q + 2^b`, `d ∣ 2^a (2^c − 1)` for `b = a + c`, and `d` is odd for odd `q`, `a ≥ 1`
+  (the divisibility `d ∣ 2^c − 1` follows). The theorems of Beukers and Nagell are not formalized.
 -/
 
 namespace TwoPrimesTwoCycleQ
@@ -94,5 +96,42 @@ theorem w_eq_two_pow (m j : ℕ) (h : w m = 2 ^ j) : m = 1 ∧ j = 0 := by
     have h1 : w (2 * n + 1) = w 1 := by simpa [w] using h
     have := w_strictMono.injective h1
     omega
+
+/-- With `d = ε (2^(a+b) − q²)`: `d s = q + 2^a` and `d r = q + 2^b` (ε = ±1). -/
+theorem d_mul_s (q s r ε : ℤ) (a b : ℕ) (hε : ε * ε = 1) (h1 : 2 ^ a * r = q * s + ε) (h2 : 2 ^ b * s = q * r + ε) :
+    (ε * (2 ^ (a + b) - q ^ 2)) * s = q + 2 ^ a := by
+  have e : (2 : ℤ) ^ (a + b) = 2 ^ a * 2 ^ b := pow_add 2 a b
+  rw [e]
+  linear_combination (ε * 2 ^ a) * h2 + (ε * q) * h1 + (q + 2 ^ a) * hε
+
+theorem d_mul_r (q s r ε : ℤ) (a b : ℕ) (hε : ε * ε = 1) (h1 : 2 ^ a * r = q * s + ε) (h2 : 2 ^ b * s = q * r + ε) :
+    (ε * (2 ^ (a + b) - q ^ 2)) * r = q + 2 ^ b := by
+  have e : (2 : ℤ) ^ (a + b) = 2 ^ a * 2 ^ b := pow_add 2 a b
+  rw [e]
+  linear_combination (ε * 2 ^ b) * h1 + (ε * q) * h2 + (q + 2 ^ b) * hε
+
+/-- `d ∣ 2^a (2^c − 1)` where `b = a + c`. -/
+theorem d_dvd (q s r ε : ℤ) (a c : ℕ) (hε : ε * ε = 1) (h1 : 2 ^ a * r = q * s + ε) (h2 : 2 ^ (a + c) * s = q * r + ε) :
+    (ε * (2 ^ (a + (a + c)) - q ^ 2)) ∣ 2 ^ a * (2 ^ c - 1) := by
+  have hs := d_mul_s q s r ε a (a + c) hε h1 h2
+  have hr := d_mul_r q s r ε a (a + c) hε h1 h2
+  refine ⟨r - s, ?_⟩
+  have : (2 : ℤ) ^ (a + c) = 2 ^ a * 2 ^ c := pow_add 2 a c
+  linear_combination hs - hr - this
+
+/-- `d` is odd when `q` is odd and `a ≥ 1`. -/
+theorem d_odd (q s r ε : ℤ) (a b : ℕ) (ha : 1 ≤ a) (hq : q % 2 = 1) (hε : ε * ε = 1)
+    (h1 : 2 ^ a * r = q * s + ε) (h2 : 2 ^ b * s = q * r + ε) :
+    (ε * (2 ^ (a + b) - q ^ 2)) % 2 = 1 := by
+  have h := d_mul_s q s r ε a b hε h1 h2
+  have h2a : (2 : ℤ) ^ a % 2 = 0 := by
+    obtain ⟨i, rfl⟩ := Nat.exists_eq_add_of_le' ha
+    simp [pow_succ]
+  have hodd : (q + 2 ^ a) % 2 = 1 := by omega
+  rw [← h] at hodd
+  rcases Int.emod_two_eq_zero_or_one (ε * (2 ^ (a + b) - q ^ 2)) with h0 | h0
+  · have : (ε * (2 ^ (a + b) - q ^ 2) * s) % 2 = 0 := by simp [Int.mul_emod, h0]
+    omega
+  · exact h0
 
 end TwoPrimesTwoCycleQ

@@ -1,0 +1,12 @@
+CMAX 255 : (c, L, sign) triples: 164480 ; with q odd and >= 3: 82240 ; survivors of d | 2^c - 1: 6
+  survivor (sign, q, c, L, d): (-1, 3, 1, 3, 1)
+  survivor (sign, q, c, L, d): (1, 5, 3, 5, 7)
+  survivor (sign, q, c, L, d): (1, 11, 3, 7, 7)
+  survivor (sign, q, c, L, d): (1, 181, 3, 15, 7)
+  survivor (sign, q, c, L, d): (1, 181, 9, 15, 7)
+  survivor (sign, q, c, L, d): (-1, 91, 11, 13, 89)
+cycles: 4
+  sign -1 q=3 s=5 r=7 a=1 b=2 c=1 d=1
+  sign +1 q=5 s=1 r=3 a=1 b=4 c=3 d=7
+  sign +1 q=181 s=35 r=99 a=6 b=9 c=3 d=7
+  sign +1 q=181 s=27 r=611 a=3 b=12 c=9 d=7

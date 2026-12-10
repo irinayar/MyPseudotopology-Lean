@@ -12,6 +12,7 @@ Programs (Python 3, standard library only; run with `python -I`) and their exact
 | `records_q/` | `records_stress.py N` | strict running minima of `A*eps(A)` for 16 irrational numbers and both sides, `A <= N`, compared with the convergents (the theorem on records) | `records_stress_out.txt` |
 | `records_q/` | `nonconv_search.py` | random continued fractions: a record `A >= 2` which is not a convergent denominator (none found) | printed |
 | `records_q/` | | the cut-down least values of `A*delta` used for the constants `C_q`, `C'_q` | `constants_2k.json` |
+| `cycles_all_q/` | `qall_enumerate.py A0 qlo qhi` | all cycles of `T_q` and `U_q` with at most `A0` odd elements for every odd `q` in `[qlo, qhi]` (both maps in one run; the ceilings of the two propositions, exact orbits) | `qall_A300_q3_31.txt`, `qall_A300_q33_999.txt` (odd `q <= 999`, `A <= 300`; the cycles of `q = 5` and `q = 181` of Table 1 of Sultanow appear) |
 | `circuits_q/` | `circuits_q.py q kmax` | circuits (one run of `k` shortcut steps and `l` halvings) of `T_q` and `U_q` | `circuits_out.txt` |
 | `boehm_check/` | `boehm_check.py q Amax` | an independent enumeration of all cycles with at most `Amax` odd elements by the formula of Bohm and Sontacchi (all compositions of `L`, each candidate verified by running the map) | `boehm_out.txt` (odd `q <= 31`, `A <= 7`), `boehm_q1000_A4.txt` (odd `q <= 999`, `A <= 4`) |
 

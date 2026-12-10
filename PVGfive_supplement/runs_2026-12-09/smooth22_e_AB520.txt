@@ -1,0 +1,2452 @@
+gcds above 120000 : 334 ; candidate moduli in (120000, 30000000]: 3615
+121055 excludes [] 0s
+123509 excludes [] 0s
+121303 excludes [] 0s
+126755 excludes [] 0s
+125599 excludes [] 0s
+126775 excludes [] 0s
+126721 excludes [] 0s
+128405 excludes [] 0s
+128527 excludes [] 0s
+124127 excludes [] 0s
+128557 excludes [] 0s
+120071 excludes [] 0s
+130585 excludes [] 0s
+120445 excludes [] 0s
+125609 excludes [] 0s
+129503 excludes [] 0s
+127465 excludes [] 0s
+133835 excludes [] 0s
+134261 excludes [] 0s
+134299 excludes [] 0s
+134275 excludes [] 0s
+134521 excludes [] 0s
+134407 excludes [] 0s
+132335 excludes [] 0s
+128143 excludes [] 0s
+132995 excludes [] 0s
+136213 excludes [] 0s
+136675 excludes [] 0s
+136825 excludes [] 0s
+124505 excludes [] 0s
+138065 excludes [] 0s
+139363 excludes [] 0s
+135415 excludes [] 0s
+134197 excludes [] 0s
+141169 excludes [] 0s
+136591 excludes [] 0s
+138677 excludes [] 0s
+141581 excludes [] 0s
+143065 excludes [] 0s
+139897 excludes [] 0s
+135269 excludes [] 0s
+141185 excludes [] 0s
+143275 excludes [] 0s
+144265 excludes [] 0s
+143561 excludes [] 0s
+137995 excludes [] 1s
+140233 excludes [] 0s
+145145 excludes [] 0s
+143153 excludes [] 0s
+139859 excludes [] 1s
+144905 excludes [] 0s
+143209 excludes [] 0s
+148835 excludes [] 0s
+146395 excludes [] 0s
+149455 excludes [] 0s
+146305 excludes [] 0s
+137449 excludes [] 1s
+147109 excludes [] 0s
+150851 excludes [] 0s
+148993 excludes [] 0s
+150865 excludes [] 0s
+151585 excludes [] 0s
+152975 excludes [] 0s
+153725 excludes [] 0s
+156005 excludes [] 0s
+150553 excludes [] 0s
+152789 excludes [] 0s
+156875 excludes [] 0s
+157325 excludes [] 0s
+149575 excludes [] 1s
+158485 excludes [] 0s
+156587 excludes [] 0s
+145715 excludes [] 1s
+150787 excludes [] 1s
+154919 excludes [] 0s
+153049 excludes [] 1s
+158717 excludes [] 0s
+158099 excludes [] 0s
+158543 excludes [] 0s
+160433 excludes [] 0s
+158353 excludes [] 0s
+160979 excludes [] 0s
+159505 excludes [] 0s
+159943 excludes [] 0s
+160195 excludes [] 0s
+161525 excludes [] 0s
+151003 excludes [] 1s
+162085 excludes [] 0s
+161135 excludes [] 0s
+163525 excludes [] 0s
+164395 excludes [] 0s
+166135 excludes [] 0s
+138811 excludes [] 2s
+162097 excludes [] 0s
+162155 excludes [] 0s
+160673 excludes [] 0s
+167323 excludes [] 0s
+159551 excludes [] 1s
+167915 excludes [] 0s
+169663 excludes [] 0s
+169715 excludes [] 0s
+148417 excludes [] 1s
+170495 excludes [] 0s
+169349 excludes [] 0s
+170425 excludes [] 0s
+171185 excludes [] 0s
+173197 excludes [] 0s
+170183 excludes [] 0s
+166231 excludes [] 1s
+130333 excludes [] 3s
+173329 excludes [] 0s
+163891 excludes [] 1s
+173345 excludes [] 0s
+175175 excludes [] 0s
+168623 excludes [] 1s
+175009 excludes [] 0s
+173489 excludes [] 0s
+178321 excludes [] 0s
+177571 excludes [] 0s
+174269 excludes [] 0s
+179621 excludes [] 0s
+178709 excludes [] 0s
+179767 excludes [] 0s
+178451 excludes [] 0s
+180455 excludes [] 0s
+147259 excludes [] 2s
+180851 excludes [] 0s
+176035 excludes [] 1s
+174307 excludes [] 1s
+180635 excludes [] 0s
+183443 excludes [] 0s
+180967 excludes [] 0s
+184705 excludes [] 0s
+179945 excludes [] 1s
+186233 excludes [] 0s
+187369 excludes [] 0s
+188573 excludes [] 0s
+188551 excludes [] 0s
+185687 excludes [] 0s
+189505 excludes [] 0s
+189689 excludes [] 0s
+186295 excludes [] 0s
+190619 excludes [] 0s
+188851 excludes [] 0s
+169949 excludes [] 2s
+191345 excludes [] 0s
+186665 excludes [] 1s
+191317 excludes [] 0s
+193285 excludes [] 0s
+191555 excludes [] 0s
+179741 excludes [] 1s
+190957 excludes [] 0s
+189995 excludes [] 0s
+173419 excludes [] 1s
+182245 excludes [] 1s
+194285 excludes [] 0s
+194753 excludes [] 0s
+198445 excludes [] 0s
+196105 excludes [] 0s
+199133 excludes [] 0s
+193895 excludes [] 0s
+200291 excludes [] 0s
+197825 excludes [] 0s
+200695 excludes [] 0s
+201971 excludes [] 0s
+200141 excludes [] 0s
+198835 excludes [] 0s
+203203 excludes [] 0s
+202505 excludes [] 0s
+193193 excludes [] 1s
+201845 excludes [] 0s
+179959 excludes [] 2s
+202867 excludes [] 0s
+209237 excludes [] 0s
+204827 excludes [] 0s
+212219 excludes [] 0s
+211211 excludes [] 0s
+203315 excludes [] 1s
+208145 excludes [] 0s
+210197 excludes [] 0s
+214165 excludes [] 0s
+213995 excludes [] 0s
+213379 excludes [] 0s
+214625 excludes [] 0s
+217147 excludes [] 0s
+215215 excludes [] 0s
+217217 excludes [] 0s
+209405 excludes [] 1s
+218225 excludes [] 0s
+216935 excludes [] 0s
+219989 excludes [] 0s
+205931 excludes [] 1s
+220913 excludes [] 0s
+217759 excludes [] 0s
+220255 excludes [] 0s
+200887 excludes [] 1s
+218855 excludes [] 0s
+197617 excludes [] 2s
+223307 excludes [] 0s
+220039 excludes [] 1s
+224105 excludes [] 0s
+220241 excludes [] 1s
+210005 excludes [] 1s
+225589 excludes [] 0s
+226825 excludes [] 0s
+226237 excludes [] 0s
+222989 excludes [] 1s
+226135 excludes [] 1s
+215047 excludes [] 1s
+228935 excludes [] 0s
+226919 excludes [] 1s
+232589 excludes [] 0s
+227395 excludes [] 1s
+229355 excludes [] 0s
+233275 excludes [] 0s
+227017 excludes [] 1s
+231439 excludes [] 1s
+234971 excludes [] 0s
+233699 excludes [] 1s
+235339 excludes [] 0s
+221357 excludes [] 1s
+223901 excludes [] 1s
+234403 excludes [] 1s
+234995 excludes [] 0s
+238205 excludes [] 0s
+238337 excludes [] 0s
+235505 excludes [] 1s
+230323 excludes [] 1s
+236911 excludes [] 0s
+238693 excludes [] 0s
+239887 excludes [] 0s
+235657 excludes [] 1s
+239533 excludes [] 0s
+245861 excludes [] 0s
+242461 excludes [] 1s
+239101 excludes [] 1s
+242845 excludes [] 1s
+247225 excludes [] 0s
+247687 excludes [] 0s
+242683 excludes [] 1s
+245765 excludes [] 1s
+247205 excludes [] 1s
+246041 excludes [] 1s
+252967 excludes [] 0s
+245303 excludes [] 1s
+248305 excludes [] 1s
+246449 excludes [] 1s
+251485 excludes [] 0s
+229663 excludes [] 2s
+249223 excludes [] 1s
+249295 excludes [] 1s
+253825 excludes [] 0s
+259325 excludes [] 0s
+258475 excludes [] 0s
+257705 excludes [] 0s
+253967 excludes [] 1s
+251923 excludes [] 1s
+253669 excludes [] 1s
+257635 excludes [] 1s
+263117 excludes [] 0s
+260813 excludes [] 1s
+252637 excludes [] 1s
+261079 excludes [] 1s
+249841 excludes [] 2s
+257543 excludes [] 1s
+268177 excludes [] 0s
+269225 excludes [] 0s
+264005 excludes [] 1s
+270599 excludes [] 0s
+261331 excludes [] 1s
+255143 excludes [] 1s
+270805 excludes [] 0s
+253685 excludes [] 2s
+265993 excludes [] 1s
+274195 excludes [] 0s
+276013 excludes [] 0s
+275329 excludes [] 0s
+271453 excludes [] 1s
+276955 excludes [] 0s
+278861 excludes [] 0s
+271951 excludes [] 1s
+266815 excludes [] 1s
+277823 excludes [] 0s
+281515 excludes [] 0s
+280165 excludes [] 0s
+279497 excludes [] 1s
+284663 excludes [] 0s
+289645 excludes [] 0s
+282491 excludes [] 0s
+279091 excludes [] 1s
+277685 excludes [] 1s
+291305 excludes [] 0s
+292175 excludes [] 0s
+272357 excludes [] 1s
+294413 excludes [] 0s
+294437 excludes [] 0s
+295405 excludes [] 1s
+299831 excludes [] 0s
+293281 excludes [] 1s
+285085 excludes [] 1s
+299593 excludes [] 0s
+294325 excludes [] 1s
+297505 excludes [] 1s
+297037 excludes [] 1s
+263017 excludes [] 3s
+301015 excludes [] 0s
+301301 excludes [] 0s
+303743 excludes [] 0s
+300641 excludes [] 1s
+301145 excludes [] 1s
+305225 excludes [] 0s
+309575 excludes [] 0s
+310165 excludes [] 0s
+303709 excludes [] 1s
+310765 excludes [] 0s
+242047 excludes [] 5s
+294007 excludes [] 2s
+305651 excludes [] 1s
+312697 excludes [] 0s
+307877 excludes [] 1s
+310615 excludes [] 1s
+314743 excludes [] 0s
+317555 excludes [] 0s
+304045 excludes [] 1s
+313747 excludes [] 1s
+319145 excludes [] 0s
+317915 excludes [] 1s
+320819 excludes [] 0s
+321775 excludes [] 0s
+319585 excludes [] 1s
+315191 excludes [] 1s
+326585 excludes [] 0s
+326275 excludes [] 0s
+328801 excludes [] 0s
+309643 excludes [] 2s
+318835 excludes [] 1s
+333487 excludes [] 0s
+329707 excludes [] 1s
+331409 excludes [] 1s
+333853 excludes [] 0s
+336545 excludes [] 0s
+323713 excludes [] 1s
+334121 excludes [] 0s
+314465 excludes [] 2s
+332879 excludes [] 1s
+273481 excludes [] 5s
+329065 excludes [] 1s
+185329 excludes [] 11s
+339983 excludes [] 1s
+337847 excludes [] 1s
+320573 excludes [] 2s
+340033 excludes [] 1s
+340807 excludes [] 1s
+341255 excludes [] 1s
+345125 excludes [] 0s
+346115 excludes [] 0s
+342925 excludes [] 0s
+344071 excludes [] 1s
+342005 excludes [] 1s
+347831 excludes [] 0s
+349013 excludes [] 0s
+342805 excludes [] 1s
+347627 excludes [] 1s
+301801 excludes [] 4s
+347777 excludes [] 1s
+348161 excludes [] 1s
+336931 excludes [] 2s
+351985 excludes [] 0s
+352079 excludes [] 1s
+355355 excludes [] 0s
+347309 excludes [] 1s
+357889 excludes [] 0s
+359755 excludes [] 0s
+353989 excludes [] 1s
+360325 excludes [] 0s
+355303 excludes [] 1s
+366575 excludes [] 0s
+362645 excludes [] 0s
+361601 excludes [] 1s
+338455 excludes [] 3s
+367555 excludes [] 1s
+368285 excludes [] 1s
+275821 excludes [] 7s
+370115 excludes [] 1s
+373259 excludes [] 1s
+374525 excludes [] 0s
+349895 excludes [] 2s
+374935 excludes [] 1s
+374855 excludes [] 1s
+375089 excludes [] 1s
+371525 excludes [] 1s
+376753 excludes [] 1s
+378479 excludes [] 0s
+352849 excludes [] 3s
+380335 excludes [] 1s
+364963 excludes [] 2s
+370055 excludes [] 2s
+383471 excludes [] 0s
+382775 excludes [] 0s
+373541 excludes [] 2s
+376409 excludes [] 1s
+377585 excludes [] 1s
+380393 excludes [] 1s
+385175 excludes [] 0s
+380627 excludes [] 1s
+383873 excludes [] 0s
+388583 excludes [] 0s
+392231 excludes [] 0s
+394121 excludes [] 0s
+390775 excludes [] 1s
+388759 excludes [] 1s
+387205 excludes [] 1s
+390817 excludes [] 1s
+399001 excludes [] 0s
+397735 excludes [] 1s
+395015 excludes [] 1s
+386555 excludes [] 2s
+400693 excludes [] 0s
+388895 excludes [] 2s
+399119 excludes [] 1s
+372965 excludes [] 4s
+406175 excludes [] 0s
+406565 excludes [] 0s
+405275 excludes [] 1s
+409045 excludes [] 0s
+405335 excludes [] 1s
+397765 excludes [] 2s
+410267 excludes [] 1s
+411025 excludes [] 1s
+401135 excludes [] 1s
+391201 excludes [] 3s
+414713 excludes [] 1s
+417725 excludes [] 0s
+357629 excludes [] 6s
+421685 excludes [] 0s
+421421 excludes [] 0s
+416507 excludes [] 1s
+416195 excludes [] 1s
+425165 excludes [] 0s
+412055 excludes [] 2s
+425227 excludes [] 0s
+422305 excludes [] 1s
+424057 excludes [] 1s
+421603 excludes [] 1s
+427315 excludes [] 0s
+425945 excludes [] 1s
+353761 excludes [] 7s
+426335 excludes [] 1s
+418217 excludes [] 2s
+427427 excludes [] 0s
+431935 excludes [] 0s
+428525 excludes [] 1s
+430199 excludes [] 1s
+433225 excludes [] 0s
+433405 excludes [] 0s
+431951 excludes [] 0s
+431795 excludes [] 1s
+434449 excludes [] 0s
+436579 excludes [] 0s
+434815 excludes [] 1s
+434131 excludes [] 1s
+435215 excludes [] 1s
+436415 excludes [] 1s
+434861 excludes [] 1s
+441529 excludes [] 0s
+442685 excludes [] 0s
+379865 excludes [] 7s
+444155 excludes [] 0s
+443615 excludes [] 1s
+445223 excludes [] 0s
+446803 excludes [] 0s
+445081 excludes [] 1s
+445511 excludes [] 1s
+439075 excludes [] 2s
+450485 excludes [] 0s
+452575 excludes [] 0s
+456785 excludes [] 0s
+427355 excludes [] 3s
+399703 excludes [] 6s
+426517 excludes [] 4s
+457907 excludes [] 0s
+450697 excludes [] 1s
+456469 excludes [] 1s
+459025 excludes [] 0s
+447545 excludes [] 2s
+461825 excludes [] 0s
+440251 excludes [] 3s
+458911 excludes [] 1s
+463841 excludes [] 0s
+463295 excludes [] 0s
+458185 excludes [] 1s
+459095 excludes [] 1s
+384937 excludes [] 9s
+457691 excludes [] 2s
+467419 excludes [] 1s
+464645 excludes [] 1s
+466655 excludes [] 1s
+460691 excludes [] 2s
+470015 excludes [] 1s
+471163 excludes [] 0s
+417845 excludes [] 7s
+467605 excludes [] 1s
+403123 excludes [] 8s
+472175 excludes [] 1s
+473215 excludes [] 0s
+469813 excludes [] 1s
+467857 excludes [] 2s
+468025 excludes [] 2s
+480025 excludes [] 1s
+480095 excludes [] 1s
+478807 excludes [] 1s
+476051 excludes [] 1s
+469183 excludes [] 2s
+476909 excludes [] 1s
+478595 excludes [] 1s
+473119 excludes [] 2s
+483595 excludes [] 0s
+457555 excludes [] 4s
+486475 excludes [] 0s
+484561 excludes [] 0s
+482693 excludes [] 1s
+482603 excludes [] 1s
+493885 excludes [] 1s
+493675 excludes [] 1s
+478465 excludes [] 2s
+481129 excludes [] 1s
+479927 excludes [] 2s
+490295 excludes [] 1s
+484367 excludes [] 1s
+493321 excludes [] 1s
+497089 excludes [] 1s
+499015 excludes [] 1s
+497497 excludes [] 1s
+485329 excludes [] 2s
+502541 excludes [] 0s
+493987 excludes [] 1s
+504455 excludes [] 0s
+473837 excludes [] 3s
+513205 excludes [] 0s
+508417 excludes [] 1s
+504127 excludes [] 1s
+514345 excludes [] 1s
+505381 excludes [] 1s
+508445 excludes [] 1s
+497437 excludes [] 2s
+515725 excludes [] 0s
+514115 excludes [] 1s
+521801 excludes [] 0s
+519289 excludes [] 1s
+515599 excludes [] 1s
+514577 excludes [] 1s
+524335 excludes [] 1s
+521941 excludes [] 1s
+443521 excludes [] 8s
+511643 excludes [] 2s
+495431 excludes [] 3s
+524987 excludes [] 1s
+508555 excludes [] 2s
+522349 excludes [] 1s
+532469 excludes [] 1s
+534025 excludes [] 1s
+526235 excludes [] 1s
+534275 excludes [] 1s
+524797 excludes [] 1s
+528619 excludes [] 1s
+541675 excludes [] 0s
+540995 excludes [] 0s
+539245 excludes [] 1s
+536167 excludes [] 1s
+537557 excludes [] 1s
+546767 excludes [] 1s
+537499 excludes [] 1s
+541177 excludes [] 1s
+551375 excludes [] 1s
+550639 excludes [] 1s
+547865 excludes [] 1s
+553453 excludes [] 1s
+537353 excludes [] 2s
+553021 excludes [] 1s
+551855 excludes [] 1s
+544453 excludes [] 2s
+556829 excludes [] 1s
+545153 excludes [] 2s
+512191 excludes [] 5s
+561193 excludes [] 1s
+556387 excludes [] 1s
+562925 excludes [] 1s
+556871 excludes [] 1s
+569191 excludes [] 1s
+562465 excludes [] 1s
+555959 excludes [] 2s
+568645 excludes [] 1s
+570515 excludes [] 1s
+572663 excludes [] 1s
+565915 excludes [] 1s
+564031 excludes [] 2s
+574925 excludes [] 1s
+579425 excludes [] 1s
+522151 excludes [] 6s
+546013 excludes [] 4s
+583331 excludes [] 1s
+579215 excludes [] 1s
+589745 excludes [] 1s
+570085 excludes [] 2s
+582673 excludes [] 1s
+594131 excludes [] 1s
+595231 excludes [] 1s
+593515 excludes [] 1s
+595771 excludes [] 1s
+591227 excludes [] 1s
+597575 excludes [] 1s
+598241 excludes [] 1s
+594035 excludes [] 1s
+574175 excludes [] 2s
+603229 excludes [] 1s
+580351 excludes [] 3s
+596323 excludes [] 1s
+605275 excludes [] 1s
+606515 excludes [] 1s
+617545 excludes [] 0s
+607433 excludes [] 1s
+610981 excludes [] 1s
+619333 excludes [] 1s
+600355 excludes [] 2s
+614141 excludes [] 1s
+612313 excludes [] 1s
+619759 excludes [] 1s
+531811 excludes [] 8s
+613793 excludes [] 1s
+622573 excludes [] 0s
+621817 excludes [] 1s
+619969 excludes [] 1s
+627995 excludes [] 1s
+633775 excludes [] 0s
+630679 excludes [] 1s
+633605 excludes [] 1s
+609301 excludes [] 3s
+622535 excludes [] 2s
+623105 excludes [] 1s
+639499 excludes [] 1s
+631397 excludes [] 1s
+642635 excludes [] 1s
+642025 excludes [] 1s
+637577 excludes [] 1s
+642785 excludes [] 1s
+653333 excludes [] 0s
+650503 excludes [] 1s
+598297 excludes [] 5s
+647515 excludes [] 1s
+640715 excludes [] 2s
+648167 excludes [] 1s
+645593 excludes [] 1s
+595249 excludes [] 6s
+653981 excludes [] 1s
+664651 excludes [] 1s
+642733 excludes [] 2s
+671305 excludes [] 1s
+671495 excludes [] 1s
+666563 excludes [] 1s
+669175 excludes [] 1s
+653861 excludes [] 2s
+658711 excludes [] 2s
+672035 excludes [] 1s
+670033 excludes [] 2s
+672605 excludes [] 1s
+672133 excludes [] 1s
+681065 excludes [] 1s
+684775 excludes [] 1s
+670985 excludes [] 2s
+677033 excludes [] 1s
+686413 excludes [] 1s
+682955 excludes [] 2s
+688517 excludes [] 1s
+669851 excludes [] 4s
+694375 excludes [] 1s
+676345 excludes [] 3s
+690325 excludes [] 2s
+584983 excludes [] 11s
+623371 excludes [] 8s
+702119 excludes [] 1s
+702781 excludes [] 1s
+699485 excludes [] 2s
+693719 excludes [] 2s
+707905 excludes [] 1s
+689975 excludes [] 4s
+687245 excludes [] 5s
+705925 excludes [] 2s
+701165 excludes [] 2s
+713483 excludes [] 1s
+712907 excludes [] 1s
+699295 excludes [] 4s
+709327 excludes [] 2s
+715325 excludes [] 1s
+715003 excludes [] 1s
+706583 excludes [] 3s
+717805 excludes [] 1s
+711977 excludes [] 3s
+678307 excludes [] 7s
+721325 excludes [] 1s
+720083 excludes [] 1s
+725725 excludes [] 1s
+715765 excludes [] 2s
+721523 excludes [] 1s
+728429 excludes [] 1s
+722261 excludes [] 1s
+732809 excludes [] 1s
+721981 excludes [] 2s
+714017 excludes [] 5s
+735545 excludes [] 2s
+741221 excludes [] 1s
+744749 excludes [] 1s
+725803 excludes [] 3s
+743071 excludes [] 1s
+737579 excludes [] 2s
+747985 excludes [] 1s
+747275 excludes [] 1s
+744965 excludes [] 2s
+750761 excludes [] 1s
+747155 excludes [] 2s
+754325 excludes [] 1s
+694055 excludes [] 11s
+757393 excludes [] 1s
+728575 excludes [] 5s
+757925 excludes [] 1s
+752765 excludes [] 2s
+767561 excludes [] 1s
+767011 excludes [] 1s
+763945 excludes [] 1s
+742085 excludes [] 6s
+774367 excludes [] 2s
+772597 excludes [] 2s
+765245 excludes [] 3s
+774595 excludes [] 2s
+688903 excludes [] 15s
+755015 excludes [] 5s
+769027 excludes [] 4s
+782935 excludes [] 2s
+777499 excludes [] 3s
+792715 excludes [] 1s
+790495 excludes [] 2s
+793585 excludes [] 1s
+555667 excludes [] 28s
+791765 excludes [] 2s
+796111 excludes [] 1s
+771829 excludes [] 5s
+796873 excludes [] 1s
+797819 excludes [] 1s
+790517 excludes [] 3s
+802165 excludes [] 1s
+798941 excludes [] 1s
+714277 excludes [] 15s
+804895 excludes [] 1s
+799715 excludes [] 2s
+810425 excludes [] 1s
+798119 excludes [] 3s
+813181 excludes [] 1s
+807599 excludes [] 2s
+821975 excludes [] 1s
+810485 excludes [] 2s
+823955 excludes [] 1s
+714883 excludes [] 17s
+825643 excludes [] 1s
+736295 excludes [] 14s
+798553 excludes [] 4s
+829777 excludes [] 1s
+802349 excludes [] 3s
+836615 excludes [] 1s
+839575 excludes [] 1s
+836737 excludes [] 1s
+798019 excludes [] 5s
+842105 excludes [] 1s
+824353 excludes [] 3s
+831649 excludes [] 2s
+848315 excludes [] 1s
+847261 excludes [] 1s
+847385 excludes [] 1s
+846745 excludes [] 2s
+845413 excludes [] 2s
+849121 excludes [] 1s
+840497 excludes [] 3s
+852475 excludes [] 1s
+852125 excludes [] 2s
+866839 excludes [] 1s
+817609 excludes [] 6s
+843115 excludes [] 4s
+831155 excludes [] 5s
+850915 excludes [] 2s
+866645 excludes [] 2s
+867445 excludes [] 2s
+875017 excludes [] 1s
+879193 excludes [] 1s
+868889 excludes [] 2s
+887047 excludes [] 1s
+879263 excludes [] 2s
+887855 excludes [] 1s
+855569 excludes [] 4s
+891605 excludes [] 1s
+778369 excludes [] 14s
+871345 excludes [] 3s
+894443 excludes [] 1s
+898105 excludes [] 1s
+889213 excludes [] 2s
+893545 excludes [] 1s
+898835 excludes [] 1s
+871535 excludes [] 4s
+892255 excludes [] 2s
+899899 excludes [] 1s
+862529 excludes [] 6s
+904255 excludes [] 2s
+891293 excludes [] 4s
+902275 excludes [] 2s
+897001 excludes [] 3s
+904835 excludes [] 2s
+913841 excludes [] 1s
+517537 excludes [] 46s
+905419 excludes [] 2s
+910237 excludes [] 2s
+917215 excludes [] 1s
+923197 excludes [] 1s
+926621 excludes [] 1s
+914899 excludes [] 2s
+785029 excludes [] 19s
+931165 excludes [] 1s
+928435 excludes [] 2s
+930965 excludes [] 2s
+935363 excludes [] 1s
+936845 excludes [] 1s
+906521 excludes [] 5s
+849745 excludes [] 11s
+939827 excludes [] 1s
+933679 excludes [] 3s
+940093 excludes [] 1s
+898705 excludes [] 7s
+941647 excludes [] 1s
+942755 excludes [] 1s
+940499 excludes [] 2s
+914527 excludes [] 5s
+947525 excludes [] 1s
+939379 excludes [] 3s
+948445 excludes [] 1s
+953095 excludes [] 1s
+953491 excludes [] 1s
+933451 excludes [] 5s
+944255 excludes [] 2s
+943559 excludes [] 3s
+956725 excludes [] 2s
+957775 excludes [] 1s
+954785 excludes [] 2s
+966425 excludes [] 1s
+958375 excludes [] 2s
+955643 excludes [] 3s
+969319 excludes [] 2s
+957541 excludes [] 3s
+946883 excludes [] 5s
+962299 excludes [] 3s
+973309 excludes [] 1s
+971425 excludes [] 2s
+973907 excludes [] 1s
+973765 excludes [] 1s
+978329 excludes [] 1s
+974237 excludes [] 2s
+975541 excludes [] 1s
+977141 excludes [] 2s
+974623 excludes [] 2s
+980251 excludes [] 2s
+965965 excludes [] 5s
+979279 excludes [] 2s
+992225 excludes [] 1s
+991067 excludes [] 1s
+984163 excludes [] 2s
+988871 excludes [] 2s
+981721 excludes [] 3s
+995665 excludes [] 1s
+981631 excludes [] 4s
+1001455 excludes [] 1s
+1003475 excludes [] 1s
+962143 excludes [] 8s
+1004927 excludes [] 1s
+1000705 excludes [] 2s
+979013 excludes [] 5s
+995723 excludes [] 3s
+1009855 excludes [] 1s
+1002071 excludes [] 3s
+1016015 excludes [] 1s
+1011247 excludes [] 2s
+1019249 excludes [] 1s
+1012525 excludes [] 2s
+1005043 excludes [] 3s
+1014335 excludes [] 2s
+1024765 excludes [] 2s
+1024135 excludes [] 3s
+1027039 excludes [] 3s
+1028821 excludes [] 3s
+1029763 excludes [] 3s
+1046185 excludes [] 2s
+1031701 excludes [] 4s
+1034189 excludes [] 4s
+969709 excludes [] 12s
+1004435 excludes [] 7s
+1042417 excludes [] 3s
+1042951 excludes [] 3s
+1029655 excludes [] 5s
+1056055 excludes [] 2s
+912331 excludes [] 22s
+1061095 excludes [] 2s
+1050985 excludes [] 3s
+1057069 excludes [] 3s
+1053871 excludes [] 3s
+1060789 excludes [] 3s
+1070825 excludes [] 2s
+1047025 excludes [] 6s
+1076075 excludes [] 2s
+1066895 excludes [] 3s
+1082401 excludes [] 2s
+1072297 excludes [] 3s
+1086085 excludes [] 2s
+1066325 excludes [] 6s
+1083323 excludes [] 3s
+987649 excludes [] 18s
+1057021 excludes [] 8s
+1084433 excludes [] 3s
+1038919 excludes [] 12s
+1101275 excludes [] 2s
+1082657 excludes [] 5s
+1071343 excludes [] 6s
+1104283 excludes [] 2s
+1088795 excludes [] 4s
+1100195 excludes [] 3s
+1109801 excludes [] 2s
+1111019 excludes [] 2s
+1107457 excludes [] 3s
+1069181 excludes [] 9s
+1108471 excludes [] 3s
+1106693 excludes [] 4s
+1116535 excludes [] 3s
+1123031 excludes [] 2s
+1126853 excludes [] 2s
+1114945 excludes [] 5s
+1130675 excludes [] 2s
+1127945 excludes [] 3s
+1130519 excludes [] 3s
+1132133 excludes [] 2s
+1134595 excludes [] 2s
+1124711 excludes [] 5s
+1118821 excludes [] 7s
+1134679 excludes [] 3s
+1144675 excludes [] 2s
+1106785 excludes [] 9s
+1135085 excludes [] 3s
+1150981 excludes [] 2s
+1154803 excludes [] 2s
+1131559 excludes [] 6s
+1162945 excludes [] 2s
+1111123 excludes [] 11s
+1119505 excludes [] 9s
+1157195 excludes [] 3s
+1157717 excludes [] 3s
+1156207 excludes [] 4s
+1141981 excludes [] 6s
+1167683 excludes [] 2s
+1175405 excludes [] 2s
+1174855 excludes [] 2s
+1176695 excludes [] 2s
+1171261 excludes [] 3s
+1172015 excludes [] 4s
+1168495 excludes [] 4s
+1162825 excludes [] 6s
+1180337 excludes [] 3s
+1163617 excludes [] 6s
+1187641 excludes [] 2s
+1191025 excludes [] 1s
+1178285 excludes [] 3s
+1184555 excludes [] 3s
+1044829 excludes [] 27s
+1191685 excludes [] 1s
+1185443 excludes [] 3s
+1193465 excludes [] 2s
+1204567 excludes [] 2s
+1199435 excludes [] 3s
+1212379 excludes [] 2s
+1191281 excludes [] 5s
+1210997 excludes [] 3s
+1208077 excludes [] 3s
+1213303 excludes [] 3s
+1217011 excludes [] 2s
+1212305 excludes [] 5s
+1214423 excludes [] 3s
+1208471 excludes [] 6s
+1086397 excludes [] 26s
+1213415 excludes [] 4s
+1225063 excludes [] 4s
+1230359 excludes [] 2s
+1157689 excludes [] 16s
+1238435 excludes [] 2s
+1194967 excludes [] 9s
+1248247 excludes [] 2s
+1230205 excludes [] 4s
+1194863 excludes [] 10s
+1241171 excludes [] 3s
+1257347 excludes [] 2s
+1250963 excludes [] 3s
+1226515 excludes [] 7s
+1246115 excludes [] 5s
+1258369 excludes [] 3s
+1232245 excludes [] 6s
+1264835 excludes [] 2s
+1258223 excludes [] 5s
+1266635 excludes [] 3s
+1252169 excludes [] 7s
+1266769 excludes [] 4s
+1259615 excludes [] 7s
+1285313 excludes [] 2s
+1268345 excludes [] 4s
+926645 excludes [] 61s
+1263185 excludes [] 7s
+1284101 excludes [] 3s
+1213933 excludes [] 16s
+1297439 excludes [] 2s
+1249205 excludes [] 12s
+1189643 excludes [] 22s
+1258187 excludes [] 11s
+1288097 excludes [] 5s
+1299619 excludes [] 3s
+1303631 excludes [] 3s
+1299809 excludes [] 4s
+1311583 excludes [] 3s
+1304065 excludes [] 4s
+1315585 excludes [] 3s
+1321957 excludes [] 3s
+1327823 excludes [] 2s
+1306655 excludes [] 5s
+1333903 excludes [] 2s
+1275715 excludes [] 11s
+1334333 excludes [] 3s
+1302659 excludes [] 7s
+1354025 excludes [] 2s
+1340885 excludes [] 3s
+1336699 excludes [] 3s
+1352995 excludes [] 3s
+1329965 excludes [] 5s
+1363271 excludes [] 3s
+1370975 excludes [] 2s
+1357265 excludes [] 5s
+1259713 excludes [] 18s
+1322243 excludes [] 8s
+1362971 excludes [] 4s
+1381589 excludes [] 2s
+1376645 excludes [] 4s
+1379989 excludes [] 3s
+1394305 excludes [] 1s
+1393931 excludes [] 2s
+1389115 excludes [] 2s
+1380065 excludes [] 5s
+1361785 excludes [] 7s
+1397485 excludes [] 3s
+1394533 excludes [] 4s
+1402037 excludes [] 2s
+1268081 excludes [] 22s
+1395455 excludes [] 4s
+1406315 excludes [] 3s
+1407575 excludes [] 3s
+1412455 excludes [] 2s
+1413797 excludes [] 3s
+1426759 excludes [] 2s
+1399483 excludes [] 7s
+1384775 excludes [] 8s
+1423315 excludes [] 3s
+1319227 excludes [] 19s
+1424449 excludes [] 5s
+1400987 excludes [] 9s
+1433789 excludes [] 5s
+1434823 excludes [] 5s
+1441091 excludes [] 5s
+1464659 excludes [] 3s
+1462409 excludes [] 4s
+1428193 excludes [] 10s
+1472065 excludes [] 3s
+1466405 excludes [] 6s
+1472185 excludes [] 3s
+1406209 excludes [] 15s
+1441517 excludes [] 10s
+1471379 excludes [] 5s
+1441903 excludes [] 10s
+1476871 excludes [] 3s
+1477025 excludes [] 4s
+1478477 excludes [] 3s
+1499155 excludes [] 3s
+1479731 excludes [] 4s
+1485185 excludes [] 5s
+1497965 excludes [] 4s
+1505075 excludes [] 3s
+1493653 excludes [] 6s
+1506505 excludes [] 3s
+1501057 excludes [] 5s
+1482221 excludes [] 7s
+1470035 excludes [] 14s
+1508639 excludes [] 4s
+1518715 excludes [] 3s
+1520029 excludes [] 3s
+1471373 excludes [] 15s
+1527575 excludes [] 3s
+1518545 excludes [] 6s
+1524313 excludes [] 6s
+1546411 excludes [] 3s
+1533295 excludes [] 5s
+1528255 excludes [] 6s
+1367405 excludes [] 35s
+1540273 excludes [] 6s
+1539385 excludes [] 7s
+1561321 excludes [] 5s
+1573715 excludes [] 4s
+1547527 excludes [] 9s
+1568735 excludes [] 6s
+1560923 excludes [] 9s
+1575955 excludes [] 6s
+1587775 excludes [] 4s
+1583563 excludes [] 5s
+1595725 excludes [] 3s
+1602545 excludes [] 3s
+1420673 excludes [] 38s
+1443487 excludes [] 37s
+1554037 excludes [] 15s
+1594175 excludes [] 8s
+1567307 excludes [] 16s
+1632787 excludes [] 3s
+1632925 excludes [] 3s
+1618591 excludes [] 6s
+1605319 excludes [] 9s
+1620073 excludes [] 6s
+1644005 excludes [] 3s
+1647373 excludes [] 4s
+1618565 excludes [] 11s
+1612261 excludes [] 12s
+1659361 excludes [] 2s
+1640821 excludes [] 8s
+1648535 excludes [] 6s
+1649599 excludes [] 6s
+1602865 excludes [] 18s
+1509005 excludes [] 36s
+1660541 excludes [] 5s
+1657045 excludes [] 7s
+1658377 excludes [] 6s
+1667435 excludes [] 3s
+1667191 excludes [] 4s
+1679941 excludes [] 2s
+1669265 excludes [] 4s
+1670851 excludes [] 4s
+1664395 excludes [] 8s
+1682725 excludes [] 4s
+1645325 excludes [] 14s
+1670605 excludes [] 6s
+1665859 excludes [] 9s
+1689235 excludes [] 5s
+1535701 excludes [] 41s
+1706275 excludes [] 4s
+1697227 excludes [] 7s
+1699915 excludes [] 7s
+1725625 excludes [] 3s
+1700165 excludes [] 7s
+1722457 excludes [] 5s
+1720355 excludes [] 6s
+1730575 excludes [] 4s
+1724269 excludes [] 6s
+1728935 excludes [] 6s
+1683539 excludes [] 14s
+1717121 excludes [] 12s
+1736545 excludes [] 7s
+1745393 excludes [] 4s
+1738135 excludes [] 7s
+1745887 excludes [] 4s
+1735841 excludes [] 8s
+1745065 excludes [] 6s
+1738885 excludes [] 9s
+1744561 excludes [] 9s
+1746641 excludes [] 6s
+1748773 excludes [] 4s
+1587811 excludes [] 43s
+1759925 excludes [] 5s
+1770769 excludes [] 4s
+1776775 excludes [] 4s
+1760395 excludes [] 7s
+1789445 excludes [] 3s
+1798775 excludes [] 4s
+1775683 excludes [] 8s
+1763461 excludes [] 10s
+1758497 excludes [] 12s
+1813225 excludes [] 4s
+1805071 excludes [] 7s
+1808005 excludes [] 7s
+1817069 excludes [] 7s
+1754759 excludes [] 20s
+1818661 excludes [] 6s
+1748887 excludes [] 22s
+1823351 excludes [] 5s
+1802801 excludes [] 16s
+1777723 excludes [] 20s
+1818217 excludes [] 10s
+1818167 excludes [] 12s
+1297303 excludes [] 114s
+1817773 excludes [] 14s
+1840553 excludes [] 4s
+1823029 excludes [] 11s
+1840357 excludes [] 5s
+1841819 excludes [] 4s
+1866293 excludes [] 4s
+1837457 excludes [] 8s
+1866295 excludes [] 4s
+1829317 excludes [] 10s
+1875445 excludes [] 4s
+1860989 excludes [] 8s
+1901675 excludes [] 4s
+1892395 excludes [] 4s
+1894193 excludes [] 4s
+1874675 excludes [] 6s
+1824815 excludes [] 15s
+1883765 excludes [] 8s
+1913875 excludes [] 4s
+1905167 excludes [] 5s
+1903657 excludes [] 7s
+1867705 excludes [] 13s
+1903135 excludes [] 8s
+1901965 excludes [] 9s
+1912417 excludes [] 8s
+1919365 excludes [] 4s
+1932091 excludes [] 4s
+1927303 excludes [] 5s
+1925099 excludes [] 6s
+1906499 excludes [] 14s
+1936909 excludes [] 8s
+1942915 excludes [] 4s
+1941727 excludes [] 7s
+1694329 excludes [] 65s
+1907033 excludes [] 17s
+1944761 excludes [] 4s
+1942603 excludes [] 9s
+1938289 excludes [] 13s
+1943795 excludes [] 10s
+1508239 excludes [] 111s
+1953281 excludes [] 7s
+1953637 excludes [] 7s
+1961155 excludes [] 4s
+1841119 excludes [] 36s
+1970605 excludes [] 4s
+1957189 excludes [] 9s
+1977437 excludes [] 6s
+1995005 excludes [] 5s
+1961063 excludes [] 9s
+1788145 excludes [] 57s
+1988675 excludes [] 6s
+1944475 excludes [] 15s
+2003465 excludes [] 4s
+1995595 excludes [] 8s
+2032825 excludes [] 4s
+2045225 excludes [] 6s
+2013947 excludes [] 9s
+2048563 excludes [] 6s
+1929421 excludes [] 35s
+2051089 excludes [] 9s
+1956005 excludes [] 25s
+2052967 excludes [] 10s
+2055125 excludes [] 8s
+2055287 excludes [] 9s
+2061059 excludes [] 5s
+1963039 excludes [] 25s
+2084555 excludes [] 5s
+2086579 excludes [] 5s
+2073565 excludes [] 9s
+2082535 excludes [] 9s
+2079259 excludes [] 9s
+2097151 excludes [] 5s
+2060275 excludes [] 19s
+2098175 excludes [] 4s
+2108425 excludes [] 2s
+2107105 excludes [] 5s
+2104487 excludes [] 7s
+2108015 excludes [] 8s
+2125825 excludes [] 5s
+2091085 excludes [] 15s
+2069719 excludes [] 20s
+1914367 excludes [] 62s
+2126135 excludes [] 6s
+2136575 excludes [] 4s
+2137135 excludes [] 5s
+2120285 excludes [] 11s
+2125963 excludes [] 11s
+2137367 excludes [] 7s
+2142283 excludes [] 5s
+2136053 excludes [] 11s
+2159755 excludes [] 5s
+2167025 excludes [] 5s
+2155139 excludes [] 11s
+2139557 excludes [] 11s
+2172245 excludes [] 7s
+2170655 excludes [] 11s
+2174305 excludes [] 9s
+2176075 excludes [] 9s
+2182895 excludes [] 6s
+2176495 excludes [] 10s
+2033641 excludes [-142] 54s
+2203201 excludes [] 5s
+2207645 excludes [] 5s
+2201537 excludes [] 10s
+2213425 excludes [] 5s
+2201551 excludes [] 9s
+2220775 excludes [] 5s
+2167501 excludes [] 21s
+2222885 excludes [] 5s
+2245733 excludes [] 4s
+2226115 excludes [] 5s
+2234015 excludes [] 5s
+2227555 excludes [] 6s
+2206337 excludes [] 13s
+1998515 excludes [] 70s
+2252425 excludes [] 5s
+2225405 excludes [] 11s
+2251561 excludes [] 9s
+2040589 excludes [] 71s
+2283925 excludes [] 5s
+2255357 excludes [] 9s
+2253485 excludes [] 12s
+2275117 excludes [] 9s
+2201255 excludes [] 29s
+2301607 excludes [] 6s
+2282345 excludes [] 13s
+2316475 excludes [] 6s
+2294555 excludes [] 11s
+2322055 excludes [] 5s
+2323217 excludes [] 7s
+2334409 excludes [] 6s
+2336971 excludes [] 6s
+2265991 excludes [] 22s
+2288455 excludes [] 18s
+2319863 excludes [] 13s
+2112607 excludes [] 64s
+2338847 excludes [] 5s
+2029471 excludes [] 93s
+2337095 excludes [] 10s
+2034667 excludes [] 95s
+2303455 excludes [] 23s
+2355815 excludes [] 6s
+2352571 excludes [] 10s
+2358077 excludes [] 7s
+2349065 excludes [] 12s
+2360875 excludes [] 9s
+2366075 excludes [] 7s
+2339285 excludes [] 18s
+2364929 excludes [] 12s
+2345915 excludes [] 23s
+2254447 excludes [] 47s
+2380231 excludes [] 12s
+2327041 excludes [] 33s
+2380255 excludes [] 11s
+2385649 excludes [] 9s
+2358517 excludes [] 22s
+2336633 excludes [] 36s
+2400475 excludes [] 6s
+2365595 excludes [] 22s
+2391845 excludes [] 14s
+2421029 excludes [] 6s
+2394035 excludes [] 13s
+2422805 excludes [] 7s
+2413465 excludes [] 11s
+2413931 excludes [] 12s
+2434817 excludes [] 7s
+2465957 excludes [] 6s
+2421835 excludes [] 13s
+2431163 excludes [] 11s
+2426645 excludes [] 17s
+2399635 excludes [] 24s
+2369185 excludes [] 36s
+2466605 excludes [] 12s
+2485445 excludes [] 7s
+2434717 excludes [] 17s
+2469935 excludes [] 14s
+2477923 excludes [] 12s
+2495075 excludes [] 6s
+2487485 excludes [] 7s
+2505223 excludes [] 6s
+2487121 excludes [] 10s
+2512705 excludes [] 6s
+2518285 excludes [] 6s
+2522275 excludes [] 8s
+2487185 excludes [] 18s
+2520635 excludes [] 14s
+2531207 excludes [] 10s
+2526905 excludes [] 13s
+2530837 excludes [] 17s
+2566025 excludes [] 8s
+2477155 excludes [] 38s
+2478659 excludes [] 46s
+2542775 excludes [] 25s
+2558215 excludes [] 24s
+2554741 excludes [] 27s
+2572885 excludes [] 17s
+2576099 excludes [] 8s
+2312653 excludes [] 112s
+2570111 excludes [] 25s
+2588729 excludes [] 6s
+2577995 excludes [] 15s
+2571725 excludes [] 28s
+2588435 excludes [] 12s
+2589847 excludes [] 12s
+2590805 excludes [] 12s
+2609705 excludes [] 11s
+2612813 excludes [] 6s
+2611745 excludes [] 11s
+2364613 excludes [] 110s
+2621675 excludes [] 9s
+2601833 excludes [] 26s
+2624935 excludes [] 8s
+2625623 excludes [] 7s
+2623985 excludes [] 14s
+2523089 excludes [] 75s
+2614787 excludes [] 20s
+2614447 excludes [] 21s
+2569021 excludes [] 65s
+2631175 excludes [] 10s
+2649353 excludes [] 7s
+2634863 excludes [] 12s
+2630111 excludes [] 17s
+2662345 excludes [] 9s
+2637271 excludes [] 14s
+2643095 excludes [] 15s
+2611531 excludes [] 44s
+2664389 excludes [] 12s
+2662751 excludes [] 16s
+2687111 excludes [] 8s
+2680835 excludes [] 12s
+2476327 excludes [] 117s
+2610755 excludes [] 54s
+2687495 excludes [] 12s
+2503403 excludes [] 110s
+2696225 excludes [] 9s
+2687785 excludes [] 12s
+2720081 excludes [] 8s
+2733835 excludes [] 7s
+2686765 excludes [] 24s
+2677103 excludes [] 28s
+2705885 excludes [] 17s
+2719907 excludes [] 17s
+2744647 excludes [] 8s
+2753761 excludes [] 8s
+2758847 excludes [] 9s
+2753195 excludes [] 12s
+2725309 excludes [] 22s
+2698333 excludes [] 29s
+2738851 excludes [] 16s
+2722265 excludes [] 29s
+2767265 excludes [] 7s
+2765105 excludes [] 13s
+2784145 excludes [] 9s
+2793007 excludes [] 8s
+2781935 excludes [] 13s
+2773927 excludes [] 15s
+2798291 excludes [] 9s
+2784355 excludes [] 17s
+2804851 excludes [] 7s
+2779795 excludes [] 21s
+2805965 excludes [] 8s
+2795071 excludes [] 17s
+2738407 excludes [] 42s
+2730065 excludes [] 48s
+2836925 excludes [] 9s
+2843225 excludes [] 8s
+2845955 excludes [] 9s
+2852575 excludes [] 7s
+2820155 excludes [] 16s
+2863315 excludes [] 8s
+2830867 excludes [] 19s
+2871869 excludes [] 11s
+2860507 excludes [] 16s
+2894287 excludes [] 11s
+2659055 excludes [] 94s
+2902991 excludes [] 13s
+2837293 excludes [] 29s
+2913365 excludes [] 12s
+2948725 excludes [] 9s
+2923111 excludes [] 17s
+2949947 excludes [] 8s
+2901755 excludes [] 27s
+2943461 excludes [] 18s
+2927519 excludes [] 21s
+2970655 excludes [] 6s
+2951221 excludes [] 17s
+2976155 excludes [] 9s
+2978855 excludes [] 6s
+2956135 excludes [] 17s
+2968399 excludes [] 17s
+2976589 excludes [] 12s
+2991205 excludes [] 10s
+2910713 excludes [] 42s
+2981615 excludes [] 16s
+2991461 excludes [] 15s
+3016145 excludes [] 9s
+3023657 excludes [] 9s
+3032575 excludes [] 8s
+3008707 excludes [] 17s
+3041143 excludes [] 8s
+3037165 excludes [] 15s
+2694559 excludes [] 135s
+3043705 excludes [] 16s
+2994199 excludes [] 30s
+3038917 excludes [] 19s
+3056053 excludes [] 8s
+3054905 excludes [] 14s
+2811001 excludes [] 99s
+3058885 excludes [] 15s
+3061565 excludes [] 17s
+3074467 excludes [] 12s
+3063541 excludes [] 17s
+3046505 excludes [] 30s
+3068965 excludes [] 19s
+3079843 excludes [] 15s
+3096665 excludes [] 10s
+3109085 excludes [] 9s
+2797921 excludes [] 124s
+3098795 excludes [] 10s
+3116561 excludes [] 7s
+2991485 excludes [] 62s
+3139975 excludes [] 6s
+3124327 excludes [] 10s
+3127621 excludes [] 9s
+3131293 excludes [] 9s
+3108313 excludes [] 20s
+2985619 excludes [] 75s
+3153395 excludes [] 8s
+3168875 excludes [] 4s
+3168025 excludes [] 9s
+3151993 excludes [] 17s
+3066073 excludes [] 48s
+3156985 excludes [] 15s
+3197495 excludes [] 10s
+3154879 excludes [] 19s
+3167251 excludes [] 19s
+3205349 excludes [] 8s
+3195283 excludes [] 20s
+3213175 excludes [] 10s
+2924915 excludes [] 124s
+2409277 excludes [] 323s
+3213925 excludes [] 9s
+3212377 excludes [] 17s
+3213665 excludes [] 18s
+3220915 excludes [] 10s
+3188939 excludes [] 33s
+3217631 excludes [] 16s
+3246887 excludes [] 8s
+3237575 excludes [] 15s
+3240835 excludes [] 15s
+3203837 excludes [] 33s
+3227965 excludes [] 20s
+3271933 excludes [] 13s
+3212923 excludes [] 36s
+3252515 excludes [] 18s
+3269305 excludes [] 19s
+3290743 excludes [] 13s
+3288691 excludes [] 18s
+3303821 excludes [] 9s
+3293251 excludes [] 17s
+3298141 excludes [] 11s
+3293555 excludes [] 18s
+3274999 excludes [] 31s
+3276175 excludes [] 34s
+3312505 excludes [] 10s
+3323255 excludes [] 10s
+3284281 excludes [] 38s
+3332815 excludes [] 15s
+3356525 excludes [] 10s
+3338363 excludes [] 17s
+3306493 excludes [] 29s
+3350165 excludes [] 17s
+3357475 excludes [] 10s
+3247933 excludes [] 60s
+3360175 excludes [] 10s
+3360665 excludes [] 10s
+3311833 excludes [] 34s
+3385165 excludes [] 7s
+3363025 excludes [] 16s
+3405325 excludes [] 10s
+3378221 excludes [] 21s
+3349255 excludes [] 36s
+3420521 excludes [] 8s
+3390569 excludes [] 21s
+3316859 excludes [] 53s
+3397303 excludes [] 26s
+3438373 excludes [] 17s
+3442585 excludes [] 13s
+3432065 excludes [] 20s
+3092053 excludes [] 148s
+3378851 excludes [] 40s
+3453247 excludes [] 21s
+3405691 excludes [] 39s
+3493105 excludes [] 11s
+3457909 excludes [] 20s
+3294961 excludes [] 86s
+3513905 excludes [] 9s
+3510595 excludes [] 11s
+3529009 excludes [] 7s
+3517787 excludes [] 11s
+3539525 excludes [] 10s
+3468595 excludes [] 30s
+3537667 excludes [] 17s
+3528889 excludes [] 21s
+3482059 excludes [] 31s
+3415079 excludes [] 59s
+3564535 excludes [] 10s
+3581761 excludes [] 5s
+3500827 excludes [] 39s
+3575015 excludes [] 15s
+3546635 excludes [] 27s
+3579277 excludes [] 19s
+3540641 excludes [] 35s
+3535363 excludes [] 39s
+3592435 excludes [] 10s
+3589025 excludes [] 11s
+3587293 excludes [] 20s
+3588169 excludes [] 17s
+3600415 excludes [] 12s
+3559885 excludes [] 42s
+3617303 excludes [] 11s
+3581501 excludes [] 39s
+3609193 excludes [] 21s
+3642145 excludes [] 11s
+3609905 excludes [] 24s
+3635023 excludes [] 14s
+3628183 excludes [] 17s
+3656419 excludes [] 10s
+3670345 excludes [] 9s
+3419221 excludes [] 103s
+3625253 excludes [] 23s
+3672383 excludes [] 10s
+3674909 excludes [] 12s
+3570085 excludes [] 61s
+3723745 excludes [] 11s
+3727283 excludes [] 11s
+3739925 excludes [] 11s
+3706105 excludes [] 20s
+3753805 excludes [] 11s
+3748877 excludes [] 16s
+3753169 excludes [] 20s
+3786965 excludes [] 10s
+3716147 excludes [] 29s
+3687895 excludes [] 32s
+3819733 excludes [] 11s
+3762493 excludes [] 18s
+3827369 excludes [] 10s
+3828001 excludes [] 10s
+3812653 excludes [] 22s
+3837805 excludes [] 13s
+3585337 excludes [] 92s
+3835055 excludes [] 23s
+3761471 excludes [] 41s
+3861481 excludes [] 19s
+3854473 excludes [] 22s
+3871835 excludes [] 15s
+3874171 excludes [] 12s
+3862985 excludes [] 25s
+3826225 excludes [] 43s
+3893569 excludes [] 11s
+3675253 excludes [] 83s
+3897803 excludes [] 11s
+3894709 excludes [] 18s
+3893879 excludes [] 21s
+3891713 excludes [] 32s
+3908333 excludes [] 16s
+3914675 excludes [] 16s
+3822091 excludes [] 67s
+3928351 excludes [] 10s
+3963575 excludes [] 12s
+3937255 excludes [] 17s
+3923219 excludes [] 26s
+3967925 excludes [] 12s
+2587685 excludes [] 538s
+3948217 excludes [] 22s
+3859145 excludes [] 71s
+3980555 excludes [] 12s
+3984337 excludes [] 12s
+3754723 excludes [] 103s
+3973463 excludes [] 21s
+3989095 excludes [] 13s
+3952585 excludes [] 32s
+3986567 excludes [] 21s
+4024475 excludes [] 12s
+4002401 excludes [] 26s
+4037995 excludes [] 22s
+3990595 excludes [] 36s
+4054201 excludes [] 25s
+4065905 excludes [] 23s
+4011745 excludes [] 44s
+4078079 excludes [] 18s
+4014593 excludes [] 47s
+4078711 excludes [] 21s
+4105849 excludes [] 13s
+4119775 excludes [] 13s
+4062457 excludes [] 47s
+3990095 excludes [] 66s
+4066757 excludes [] 37s
+4097483 excludes [] 26s
+4128215 excludes [] 13s
+4148885 excludes [] 14s
+4158917 excludes [] 14s
+4163269 excludes [] 14s
+4166617 excludes [] 14s
+4154605 excludes [] 21s
+4121765 excludes [] 35s
+4162241 excludes [] 25s
+4158245 excludes [] 28s
+4183075 excludes [] 12s
+4183685 excludes [] 13s
+4210525 excludes [] 12s
+4088045 excludes [] 67s
+4222603 excludes [] 14s
+4236925 excludes [] 15s
+4241575 excludes [] 16s
+4245605 excludes [] 16s
+3923413 excludes [] 148s
+4227065 excludes [] 30s
+4170151 excludes [] 48s
+4202485 excludes [] 42s
+4274413 excludes [] 14s
+4252031 excludes [] 23s
+3891845 excludes [] 184s
+3150593 excludes [] 461s
+4286191 excludes [] 24s
+4334195 excludes [] 13s
+4335331 excludes [] 14s
+4298987 excludes [] 22s
+4025519 excludes [] 148s
+4296551 excludes [] 28s
+4290773 excludes [] 35s
+4338313 excludes [] 15s
+4352719 excludes [] 14s
+4277845 excludes [] 49s
+4375085 excludes [] 15s
+4389011 excludes [] 14s
+4343573 excludes [] 26s
+4395965 excludes [] 15s
+4188079 excludes [] 90s
+4166743 excludes [] 99s
+4357745 excludes [] 30s
+4392011 excludes [] 26s
+4419779 excludes [] 24s
+4435235 excludes [] 15s
+4439275 excludes [] 16s
+4458025 excludes [] 15s
+4430491 excludes [] 21s
+4472215 excludes [] 15s
+4420429 excludes [] 27s
+4494175 excludes [] 15s
+4499495 excludes [] 15s
+4247297 excludes [] 94s
+4446065 excludes [] 32s
+4521275 excludes [] 21s
+4312645 excludes [-214] 83s
+4515017 excludes [] 30s
+4569205 excludes [] 17s
+4527095 excludes [] 27s
+4456465 excludes [] 47s
+4519151 excludes [] 34s
+4485005 excludes [] 40s
+4537169 excludes [] 25s
+4551185 excludes [] 26s
+4633105 excludes [] 15s
+4615985 excludes [] 16s
+4574495 excludes [] 34s
+4652557 excludes [] 15s
+4577027 excludes [] 32s
+4532605 excludes [] 55s
+4606759 excludes [] 32s
+4655825 excludes [] 15s
+4610977 excludes [] 35s
+4676815 excludes [] 15s
+4363597 excludes [] 109s
+4684225 excludes [] 15s
+4665941 excludes [] 30s
+4699135 excludes [] 15s
+4700465 excludes [] 16s
+4668395 excludes [] 36s
+4708235 excludes [] 17s
+4578109 excludes [] 71s
+4700813 excludes [] 27s
+4713775 excludes [] 17s
+4702495 excludes [] 26s
+4737625 excludes [] 14s
+4696895 excludes [] 44s
+4667255 excludes [] 58s
+4591189 excludes [] 83s
+4717795 excludes [] 30s
+4742225 excludes [] 16s
+4765475 excludes [] 16s
+4767455 excludes [] 15s
+4778939 excludes [] 15s
+4734415 excludes [] 54s
+4741291 excludes [] 43s
+4778215 excludes [] 36s
+4787705 excludes [] 33s
+4846595 excludes [] 22s
+4811495 excludes [] 40s
+4852367 excludes [] 16s
+4744519 excludes [] 62s
+4868825 excludes [] 18s
+4869535 excludes [] 17s
+4885705 excludes [] 17s
+4866545 excludes [] 35s
+4829825 excludes [] 65s
+4746979 excludes [] 87s
+4873115 excludes [] 34s
+4856033 excludes [] 50s
+4896395 excludes [] 31s
+4914833 excludes [] 16s
+4920227 excludes [] 17s
+4810715 excludes [] 97s
+4944355 excludes [] 16s
+4895065 excludes [] 52s
+4908605 excludes [] 39s
+4955335 excludes [] 16s
+4920815 excludes [] 30s
+4902731 excludes [] 50s
+4908155 excludes [] 51s
+4978325 excludes [] 18s
+4990349 excludes [] 17s
+4994381 excludes [] 15s
+5003525 excludes [] 27s
+5007275 excludes [] 16s
+4848545 excludes [] 128s
+4965289 excludes [] 49s
+4946081 excludes [] 65s
+5024635 excludes [] 17s
+5010355 excludes [] 38s
+4649177 excludes [] 243s
+5049275 excludes [] 18s
+5080075 excludes [] 17s
+5004953 excludes [] 52s
+5062625 excludes [] 24s
+5025215 excludes [] 38s
+5096245 excludes [] 17s
+5099003 excludes [] 17s
+5053867 excludes [] 41s
+4598893 excludes [] 279s
+4998119 excludes [] 93s
+5135195 excludes [] 32s
+5149559 excludes [] 20s
+5144105 excludes [] 36s
+5148815 excludes [] 37s
+5187013 excludes [] 17s
+5167069 excludes [] 34s
+5080621 excludes [] 72s
+5170945 excludes [] 38s
+5205365 excludes [] 17s
+5148275 excludes [] 69s
+5188547 excludes [] 34s
+5163053 excludes [] 57s
+5209009 excludes [] 15s
+5213243 excludes [] 19s
+5230925 excludes [] 18s
+5174783 excludes [] 65s
+5212085 excludes [] 32s
+5085613 excludes [] 110s
+3622759 excludes [] 710s
+5214755 excludes [] 34s
+5230085 excludes [] 35s
+5280275 excludes [] 18s
+5285345 excludes [] 18s
+5305475 excludes [] 18s
+5269355 excludes [] 41s
+5293201 excludes [] 34s
+5309623 excludes [] 27s
+4822321 excludes [] 314s
+4938245 excludes [] 231s
+5400757 excludes [] 19s
+5372927 excludes [] 21s
+5310887 excludes [] 50s
+5361485 excludes [] 37s
+5403679 excludes [] 25s
+5418691 excludes [] 19s
+5356715 excludes [] 68s
+5416615 excludes [] 37s
+5194595 excludes [] 146s
+5430425 excludes [] 19s
+5425279 excludes [] 30s
+5285105 excludes [] 109s
+5413285 excludes [] 53s
+5422165 excludes [] 45s
+5325449 excludes [] 102s
+5345905 excludes [] 109s
+5467979 excludes [] 21s
+5443033 excludes [] 46s
+5521415 excludes [] 20s
+5527951 excludes [] 20s
+5436821 excludes [] 57s
+5402803 excludes [] 112s
+5442493 excludes [] 59s
+5512741 excludes [] 46s
+5510149 excludes [] 57s
+5549005 excludes [] 19s
+5555095 excludes [] 19s
+5533465 excludes [] 41s
+5537285 excludes [] 38s
+5572777 excludes [] 20s
+5542355 excludes [] 44s
+5004181 excludes [] 359s
+5615155 excludes [] 17s
+5572339 excludes [] 46s
+5592587 excludes [] 30s
+5449741 excludes [] 121s
+5634265 excludes [] 20s
+5196139 excludes [] 282s
+5647837 excludes [] 20s
+5586833 excludes [] 58s
+5643703 excludes [] 45s
+5652595 excludes [] 35s
+5594105 excludes [] 71s
+5653193 excludes [] 37s
+5616443 excludes [] 71s
+5658887 excludes [] 39s
+5660665 excludes [] 20s
+5586133 excludes [] 108s
+5672975 excludes [] 20s
+5658943 excludes [] 51s
+5692267 excludes [] 27s
+5673395 excludes [] 38s
+5754905 excludes [] 21s
+5712179 excludes [] 30s
+5555615 excludes [] 148s
+5657795 excludes [] 77s
+5767685 excludes [] 21s
+5771399 excludes [] 20s
+5773223 excludes [] 20s
+5774015 excludes [] 22s
+5767219 excludes [] 41s
+5774857 excludes [] 20s
+5779501 excludes [] 20s
+5240599 excludes [] 370s
+5709905 excludes [] 84s
+5770471 excludes [] 59s
+5787899 excludes [] 26s
+5808439 excludes [] 22s
+5788585 excludes [] 34s
+5857159 excludes [] 22s
+5856305 excludes [] 22s
+5807369 excludes [] 48s
+5874275 excludes [] 26s
+5780561 excludes [] 69s
+5883475 excludes [] 20s
+5849663 excludes [] 46s
+5448583 excludes [] 304s
+5877025 excludes [] 22s
+5431985 excludes [] 316s
+5723263 excludes [] 128s
+5859061 excludes [] 47s
+5958425 excludes [] 14s
+5546029 excludes [] 271s
+5931695 excludes [] 20s
+5938205 excludes [] 22s
+5901685 excludes [] 43s
+5818085 excludes [] 86s
+5930827 excludes [] 32s
+5927215 excludes [] 44s
+5967325 excludes [] 22s
+5917891 excludes [] 49s
+5956405 excludes [] 51s
+6022835 excludes [] 22s
+5965843 excludes [] 48s
+6037343 excludes [] 21s
+6067873 excludes [] 21s
+6040385 excludes [] 46s
+6054985 excludes [] 41s
+6066515 excludes [] 42s
+6072115 excludes [] 42s
+6030019 excludes [] 68s
+6087983 excludes [] 21s
+6085055 excludes [] 23s
+6076447 excludes [] 42s
+5988983 excludes [] 93s
+6125119 excludes [] 21s
+5974835 excludes [] 122s
+6151795 excludes [] 21s
+5734219 excludes [] 284s
+5974315 excludes [] 143s
+6107569 excludes [] 50s
+6154351 excludes [] 22s
+6084325 excludes [] 85s
+5948215 excludes [] 175s
+6192175 excludes [] 21s
+6173123 excludes [] 22s
+6241235 excludes [] 23s
+6205855 excludes [] 40s
+6132575 excludes [] 86s
+6254815 excludes [] 27s
+6218797 excludes [] 46s
+6150547 excludes [] 95s
+6224491 excludes [] 52s
+6261101 excludes [] 22s
+6286735 excludes [] 21s
+6100621 excludes [] 134s
+6239051 excludes [] 72s
+6291845 excludes [] 24s
+6204371 excludes [] 90s
+6299293 excludes [] 22s
+6307001 excludes [] 23s
+6324175 excludes [] 23s
+6279007 excludes [] 69s
+6291115 excludes [] 55s
+6260845 excludes [] 77s
+6296771 excludes [] 52s
+6275009 excludes [] 88s
+5765773 excludes [] 410s
+6348299 excludes [] 23s
+6333845 excludes [] 45s
+5968873 excludes [] 288s
+6396887 excludes [] 23s
+6337933 excludes [] 49s
+6371659 excludes [] 45s
+6420505 excludes [] 24s
+6315925 excludes [] 86s
+6420067 excludes [] 36s
+6426565 excludes [] 24s
+6413173 excludes [] 45s
+6290935 excludes [] 132s
+6419093 excludes [] 45s
+6404293 excludes [] 55s
+6383861 excludes [] 86s
+6486347 excludes [] 25s
+6487195 excludes [] 23s
+6475333 excludes [] 36s
+6440485 excludes [] 59s
+6518155 excludes [] 24s
+6460627 excludes [] 69s
+6401689 excludes [] 108s
+6498095 excludes [] 57s
+6499045 excludes [] 47s
+6466681 excludes [] 79s
+Traceback (most recent call last):
+Traceback (most recent call last):
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+    from multiprocessing.spawn import spawn_main; spawn_main(parent_pid=16808, pipe_handle=392)
+                                                  ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Irina\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\spawn.py", line 113, in spawn_main
+    new_handle = reduction.duplicate(pipe_handle,
+                                     source_process=source_process)
+  File "C:\Users\Irina\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\reduction.py", line 79, in duplicate
+    return _winapi.DuplicateHandle(
+           ~~~~~~~~~~~~~~~~~~~~~~~^
+        source_process, handle, target_process,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        0, inheritable, _winapi.DUPLICATE_SAME_ACCESS)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+PermissionError: [WinError 5] Access is denied
+  File "<string>", line 1, in <module>
+    from multiprocessing.spawn import spawn_main; spawn_main(parent_pid=16808, pipe_handle=436)
+                                                  ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Irina\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\spawn.py", line 113, in spawn_main
+    new_handle = reduction.duplicate(pipe_handle,
+                                     source_process=source_process)
+  File "C:\Users\Irina\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\reduction.py", line 79, in duplicate
+    return _winapi.DuplicateHandle(
+           ~~~~~~~~~~~~~~~~~~~~~~~^
+        source_process, handle, target_process,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        0, inheritable, _winapi.DUPLICATE_SAME_ACCESS)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+PermissionError: [WinError 5] Access is denied
+  File "<string>", line 1, in <module>
+    from multiprocessing.spawn import spawn_main; spawn_main(parent_pid=16808, pipe_handle=460)
+                                                  ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Irina\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\spawn.py", line 122, in spawn_main
+    exitcode = _main(fd, parent_sentinel)
+  File "C:\Users\Irina\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\spawn.py", line 132, in _main
+    self = reduction.pickle.load(from_parent)
+  File "C:\Users\Irina\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\connection.py", line 1205, in rebuild_pipe_connection
+    handle = dh.detach()
+  File "C:\Users\Irina\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\reduction.py", line 131, in detach
+    return _winapi.DuplicateHandle(
+           ~~~~~~~~~~~~~~~~~~~~~~~^
+        proc, self._handle, _winapi.GetCurrentProcess(),
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        self._access, False, _winapi.DUPLICATE_CLOSE_SOURCE)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+PermissionError: [WinError 5] Access is denied
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+    from multiprocessing.spawn import spawn_main; spawn_main(parent_pid=16808, pipe_handle=388)
+                                                  ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Irina\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\spawn.py", line 113, in spawn_main
+    new_handle = reduction.duplicate(pipe_handle,
+                                     source_process=source_process)
+  File "C:\Users\Irina\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\reduction.py", line 79, in duplicate
+    return _winapi.DuplicateHandle(
+           ~~~~~~~~~~~~~~~~~~~~~~~^
+        source_process, handle, target_process,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        0, inheritable, _winapi.DUPLICATE_SAME_ACCESS)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+PermissionError: [WinError 5] Access is denied
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+    from multiprocessing.spawn import spawn_main; spawn_main(parent_pid=16808, pipe_handle=384)
+                                                  ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Irina\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\spawn.py", line 113, in spawn_main
+    new_handle = reduction.duplicate(pipe_handle,
+                                     source_process=source_process)
+  File "C:\Users\Irina\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\reduction.py", line 79, in duplicate
+    return _winapi.DuplicateHandle(
+           ~~~~~~~~~~~~~~~~~~~~~~~^
+        source_process, handle, target_process,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        0, inheritable, _winapi.DUPLICATE_SAME_ACCESS)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+PermissionError: [WinError 5] Access is denied
+Process SpawnPoolWorker-20:
+Traceback (most recent call last):
+  File "C:\Users\Irina\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\pool.py", line 131, in worker
+    put((job, i, result))
+    ~~~^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Irina\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\queues.py", line 394, in put
+    self._writer.send_bytes(obj)
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "C:\Users\Irina\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\connection.py", line 205, in send_bytes
+    self._send_bytes(m[offset:offset + size])
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Irina\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\connection.py", line 294, in _send_bytes
+    ov, err = _winapi.WriteFile(self._handle, buf, overlapped=True)
+              ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+BrokenPipeError: [WinError 232] The pipe is being closed
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\Irina\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\process.py", line 313, in _bootstrap
+    self.run()
+    ~~~~~~~~^^
+  File "C:\Users\Irina\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Irina\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\pool.py", line 136, in worker
+    put((job, i, (False, wrapped)))
+    ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Irina\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\queues.py", line 394, in put
+    self._writer.send_bytes(obj)
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "C:\Users\Irina\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\connection.py", line 205, in send_bytes
+    self._send_bytes(m[offset:offset + size])
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Irina\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\connection.py", line 294, in _send_bytes
+    ov, err = _winapi.WriteFile(self._handle, buf, overlapped=True)
+              ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+BrokenPipeError: [WinError 232] The pipe is being closed
+Process SpawnPoolWorker-18:
+Traceback (most recent call last):
+  File "C:\Users\Irina\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\pool.py", line 131, in worker
+    put((job, i, result))
+    ~~~^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Irina\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\queues.py", line 394, in put
+    self._writer.send_bytes(obj)
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "C:\Users\Irina\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\connection.py", line 205, in send_bytes
+    self._send_bytes(m[offset:offset + size])
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Irina\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\connection.py", line 294, in _send_bytes
+    ov, err = _winapi.WriteFile(self._handle, buf, overlapped=True)
+              ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+BrokenPipeError: [WinError 232] The pipe is being closed
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\Irina\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\process.py", line 313, in _bootstrap
+    self.run()
+    ~~~~~~~~^^
+  File "C:\Users\Irina\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Irina\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\pool.py", line 136, in worker
+    put((job, i, (False, wrapped)))
+    ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Irina\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\queues.py", line 394, in put
+    self._writer.send_bytes(obj)
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "C:\Users\Irina\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\connection.py", line 205, in send_bytes
+    self._send_bytes(m[offset:offset + size])
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Irina\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\connection.py", line 294, in _send_bytes
+    ov, err = _winapi.WriteFile(self._handle, buf, overlapped=True)
+              ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+BrokenPipeError: [WinError 232] The pipe is being closed
+Process SpawnPoolWorker-15:
+Traceback (most recent call last):
+  File "C:\Users\Irina\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\pool.py", line 131, in worker
+    put((job, i, result))
+    ~~~^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Irina\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\queues.py", line 394, in put
+    self._writer.send_bytes(obj)
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "C:\Users\Irina\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\connection.py", line 205, in send_bytes
+    self._send_bytes(m[offset:offset + size])
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Irina\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\connection.py", line 294, in _send_bytes
+    ov, err = _winapi.WriteFile(self._handle, buf, overlapped=True)
+              ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+BrokenPipeError: [WinError 232] The pipe is being closed
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\Irina\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\process.py", line 313, in _bootstrap
+    self.run()
+    ~~~~~~~~^^
+  File "C:\Users\Irina\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Irina\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\pool.py", line 136, in worker
+    put((job, i, (False, wrapped)))
+    ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Irina\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\queues.py", line 394, in put
+    self._writer.send_bytes(obj)
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "C:\Users\Irina\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\connection.py", line 205, in send_bytes
+    self._send_bytes(m[offset:offset + size])
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Irina\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\connection.py", line 294, in _send_bytes
+    ov, err = _winapi.WriteFile(self._handle, buf, overlapped=True)
+              ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+BrokenPipeError: [WinError 232] The pipe is being closed
+Process SpawnPoolWorker-17:
+Traceback (most recent call last):
+  File "C:\Users\Irina\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\pool.py", line 131, in worker
+    put((job, i, result))
+    ~~~^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Irina\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\queues.py", line 394, in put
+    self._writer.send_bytes(obj)
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "C:\Users\Irina\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\connection.py", line 205, in send_bytes
+    self._send_bytes(m[offset:offset + size])
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Irina\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\connection.py", line 294, in _send_bytes
+    ov, err = _winapi.WriteFile(self._handle, buf, overlapped=True)
+              ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+BrokenPipeError: [WinError 232] The pipe is being closed
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\Irina\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\process.py", line 313, in _bootstrap
+    self.run()
+    ~~~~~~~~^^
+  File "C:\Users\Irina\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Irina\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\pool.py", line 136, in worker
+    put((job, i, (False, wrapped)))
+    ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Irina\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\queues.py", line 394, in put
+    self._writer.send_bytes(obj)
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "C:\Users\Irina\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\connection.py", line 205, in send_bytes
+    self._send_bytes(m[offset:offset + size])
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Irina\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\connection.py", line 294, in _send_bytes
+    ov, err = _winapi.WriteFile(self._handle, buf, overlapped=True)
+              ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+BrokenPipeError: [WinError 232] The pipe is being closed
+Process SpawnPoolWorker-16:
+Traceback (most recent call last):
+  File "C:\Users\Irina\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\pool.py", line 131, in worker
+    put((job, i, result))
+    ~~~^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Irina\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\queues.py", line 394, in put
+    self._writer.send_bytes(obj)
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "C:\Users\Irina\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\connection.py", line 205, in send_bytes
+    self._send_bytes(m[offset:offset + size])
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Irina\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\connection.py", line 294, in _send_bytes
+    ov, err = _winapi.WriteFile(self._handle, buf, overlapped=True)
+              ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+BrokenPipeError: [WinError 232] The pipe is being closed
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\Irina\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\process.py", line 313, in _bootstrap
+    self.run()
+    ~~~~~~~~^^
+  File "C:\Users\Irina\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Irina\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\pool.py", line 136, in worker
+    put((job, i, (False, wrapped)))
+    ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Irina\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\queues.py", line 394, in put
+    self._writer.send_bytes(obj)
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "C:\Users\Irina\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\connection.py", line 205, in send_bytes
+    self._send_bytes(m[offset:offset + size])
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Irina\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\connection.py", line 294, in _send_bytes
+    ov, err = _winapi.WriteFile(self._handle, buf, overlapped=True)
+              ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+BrokenPipeError: [WinError 232] The pipe is being closed
+Process SpawnPoolWorker-19:
+Traceback (most recent call last):
+  File "C:\Users\Irina\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\pool.py", line 131, in worker
+    put((job, i, result))
+    ~~~^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Irina\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\queues.py", line 394, in put
+    self._writer.send_bytes(obj)
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "C:\Users\Irina\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\connection.py", line 205, in send_bytes
+    self._send_bytes(m[offset:offset + size])
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Irina\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\connection.py", line 294, in _send_bytes
+    ov, err = _winapi.WriteFile(self._handle, buf, overlapped=True)
+              ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+BrokenPipeError: [WinError 232] The pipe is being closed
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\Irina\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\process.py", line 313, in _bootstrap
+    self.run()
+    ~~~~~~~~^^
+  File "C:\Users\Irina\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Irina\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\pool.py", line 136, in worker
+    put((job, i, (False, wrapped)))
+    ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Irina\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\queues.py", line 394, in put
+    self._writer.send_bytes(obj)
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "C:\Users\Irina\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\connection.py", line 205, in send_bytes
+    self._send_bytes(m[offset:offset + size])
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Irina\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\connection.py", line 294, in _send_bytes
+    ov, err = _winapi.WriteFile(self._handle, buf, overlapped=True)
+              ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+BrokenPipeError: [WinError 232] The pipe is being closed
+Process SpawnPoolWorker-22:
+Traceback (most recent call last):
+  File "C:\Users\Irina\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\pool.py", line 131, in worker
+    put((job, i, result))
+    ~~~^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Irina\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\queues.py", line 394, in put
+    self._writer.send_bytes(obj)
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "C:\Users\Irina\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\connection.py", line 205, in send_bytes
+    self._send_bytes(m[offset:offset + size])
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Irina\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\connection.py", line 294, in _send_bytes
+    ov, err = _winapi.WriteFile(self._handle, buf, overlapped=True)
+              ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+BrokenPipeError: [WinError 232] The pipe is being closed
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\Irina\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\process.py", line 313, in _bootstrap
+    self.run()
+    ~~~~~~~~^^
+  File "C:\Users\Irina\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Irina\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\pool.py", line 136, in worker
+    put((job, i, (False, wrapped)))
+    ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Irina\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\queues.py", line 394, in put
+    self._writer.send_bytes(obj)
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "C:\Users\Irina\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\connection.py", line 205, in send_bytes
+    self._send_bytes(m[offset:offset + size])
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Irina\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\connection.py", line 294, in _send_bytes
+    ov, err = _winapi.WriteFile(self._handle, buf, overlapped=True)
+              ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+BrokenPipeError: [WinError 232] The pipe is being closed
+Process SpawnPoolWorker-21:
+Traceback (most recent call last):
+  File "C:\Users\Irina\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\pool.py", line 131, in worker
+    put((job, i, result))
+    ~~~^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Irina\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\queues.py", line 394, in put
+    self._writer.send_bytes(obj)
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "C:\Users\Irina\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\connection.py", line 205, in send_bytes
+    self._send_bytes(m[offset:offset + size])
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Irina\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\connection.py", line 294, in _send_bytes
+    ov, err = _winapi.WriteFile(self._handle, buf, overlapped=True)
+              ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+BrokenPipeError: [WinError 232] The pipe is being closed
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\Irina\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\process.py", line 313, in _bootstrap
+    self.run()
+    ~~~~~~~~^^
+  File "C:\Users\Irina\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Irina\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\pool.py", line 136, in worker
+    put((job, i, (False, wrapped)))
+    ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Irina\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\queues.py", line 394, in put
+    self._writer.send_bytes(obj)
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "C:\Users\Irina\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\connection.py", line 205, in send_bytes
+    self._send_bytes(m[offset:offset + size])
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Irina\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\connection.py", line 294, in _send_bytes
+    ov, err = _winapi.WriteFile(self._handle, buf, overlapped=True)
+              ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+BrokenPipeError: [WinError 232] The pipe is being closed
+Process SpawnPoolWorker-23:
+Traceback (most recent call last):
+  File "C:\Users\Irina\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\pool.py", line 131, in worker
+    put((job, i, result))
+    ~~~^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Irina\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\queues.py", line 394, in put
+    self._writer.send_bytes(obj)
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "C:\Users\Irina\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\connection.py", line 205, in send_bytes
+    self._send_bytes(m[offset:offset + size])
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Irina\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\connection.py", line 294, in _send_bytes
+    ov, err = _winapi.WriteFile(self._handle, buf, overlapped=True)
+              ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+BrokenPipeError: [WinError 232] The pipe is being closed
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\Irina\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\process.py", line 313, in _bootstrap
+    self.run()
+    ~~~~~~~~^^
+  File "C:\Users\Irina\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Irina\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\pool.py", line 136, in worker
+    put((job, i, (False, wrapped)))
+    ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Irina\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\queues.py", line 394, in put
+    self._writer.send_bytes(obj)
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "C:\Users\Irina\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\connection.py", line 205, in send_bytes
+    self._send_bytes(m[offset:offset + size])
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Irina\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\connection.py", line 294, in _send_bytes
+    ov, err = _winapi.WriteFile(self._handle, buf, overlapped=True)
+              ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+BrokenPipeError: [WinError 232] The pipe is being closed

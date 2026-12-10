@@ -255,3 +255,8 @@ Results (`runs_2026-12-08/`):
 
 - `smooth22.py 120000 30000000 360 14 smooth22_a.txt smooth22_b.txt smooth22_c.txt` on the 658 moduli left unfinished (`runs_2026-12-09/smooth22_d_AB360_second_part.txt`, stopped by its time limit): 256 more done, no new value excluded (7 exclusions, all of values excluded before: -142, -98, -214, -220, 30, 252, 276).
 - In all 3612 of the 4014 moduli are done (all below 15409205); 402 are not finished. 11 values remain: -300, -278, -222, -166, -74, 52, 68, 84, 90, 156, 182.
+
+### Short-period moduli, exponent bound 520 (9 December 2026, 21:28 to 22:08 Phoenix)
+
+- `smooth22.py 120000 30000000 520 14 smooth22_a.txt ... smooth22_d.txt` (`runs_2026-12-09/smooth22_e_AB520.txt`, stopped by its time limit): 334 gcds above 120000, 7227 moduli up to 3*10^7, 5643 done (all 4577 below 5994019), 1584 not finished. Two exclusions, of -214 and -142 (excluded before); no new value. 11 values remain.
+- For a, b <= 520: v <= 5 and w <= 9. Of the five values that no modulus with a, b <= 360 can exclude (-278, -222, -74, 68, 156), only 156 (needs v >= 6 or w >= 9) is now possible; -278 (v >= 7 or w >= 10), -222 (v >= 9 or w >= 15), -74 (v >= 8 or w >= 14) and 68 (v >= 6 or w >= 11) stay out of reach.

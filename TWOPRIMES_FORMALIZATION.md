@@ -965,6 +965,9 @@ Elementary parts of the article TwoPrimesVI.  All use the standard axioms of Lea
 
 - `rigidity`, `balanced_lower`, `balanced_attained`, `convex_max_const` (`TwoPrimesTypeCQ`, axioms: TwoPrimesAxioms77): three elementary steps of Theorem C of TwoPrimesVIII (the corner of type C with zero targets of the pair): for coprime integers `b`, `b'` and integers `n1`, `n2` with `|b' n1 - b n2| < 1` one has `b' n1 = b n2` and `b | n1`; for `alpha, beta > 0` the least value of `max (alpha |u|) (|x + beta u|)` over `u` is `x alpha/(alpha + beta)` (lower bound for all `u`, attained at `u = -x/(alpha+beta)`); and a convex function on a convex set which is at most `f p` there and has `p + d`, `p - d` in the set satisfies `f (p +- d) = f p` (maximum principle for `1/G`). Not the structure of the critical constant, the equidistribution (Weyl) or the assembly of the theorem.
 
+
+- `two_cycle_eq`, `two_cycle_converse`, `w`, `w_strictMono`, `w_parity`, `w_eq_two_pow` (`TwoPrimesTwoCycleQ`, axioms: TwoPrimesAxioms77): the equation of the cycles with two odd elements of the draft TwoPrimesCollatz. From `2^a r = q s + e` and `2^b s = q r + e` (`e = +-1`) one gets `2^a r^2 - 2^b s^2 = e (r - s)`; conversely from this equation, `s != 0` and `s | 2^a r - e` one gets `q` with both relations. The sequence `w 0 = 0, w 1 = 1, w (m+2) = 6 w (m+1) - w m` (`0, 1, 6, 35, 204, ...`) is strictly increasing, `w (2n)` is divisible by 6, `w (2n+1)` is odd, and `w m = 2^j` only for `m = 1`, `j = 0` (the step which excludes all cycles with two odd elements and `b - a = 1` except `5 <-> 7` of `U_3`). Not that all solutions of `x^2 - 2 y^2 = -1` are of this form.
+
 Not formalized: the counting lemmas and everything which rests on the successive minima of Evertse and Ferretti,
 the rule of joining for arbitrary sets, the measure and dimension statements, the numbers of the example (the finite
 check is in the supplement of the article), and the constructions of the targets.

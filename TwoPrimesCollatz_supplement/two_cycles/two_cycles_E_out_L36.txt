@@ -1,0 +1,6 @@
+LMAX 36  (q, a, b) triples examined: 457129
+  T_5: cycle (1, 3), halvings (1, 4), L = 5, d = 7
+  T_181: cycle (27, 611), halvings (3, 12), L = 15, d = 7
+  T_181: cycle (35, 99), halvings (6, 9), L = 15, d = 7
+  U_3: cycle (5, 7), halvings (1, 2), L = 3, d = 1
+cycles found: 4

@@ -5,6 +5,7 @@ import LeanCheck.TwoPrimesA2Q
 import LeanCheck.TwoPrimesBoundQ
 import LeanCheck.TwoPrimesShiftQ
 import LeanCheck.TwoPrimesTypeCQ
+import LeanCheck.TwoPrimesTwoCycleQ
 
 #print axioms TwoPrimesQ.steps_plus
 #print axioms TwoPrimesQ.steps_minus
@@ -46,3 +47,8 @@ import LeanCheck.TwoPrimesTypeCQ
 #print axioms TwoPrimesTypeCQ.balanced_lower
 #print axioms TwoPrimesTypeCQ.balanced_attained
 #print axioms TwoPrimesTypeCQ.convex_max_const
+#print axioms TwoPrimesTwoCycleQ.two_cycle_eq
+#print axioms TwoPrimesTwoCycleQ.two_cycle_converse
+#print axioms TwoPrimesTwoCycleQ.w_strictMono
+#print axioms TwoPrimesTwoCycleQ.w_parity
+#print axioms TwoPrimesTwoCycleQ.w_eq_two_pow

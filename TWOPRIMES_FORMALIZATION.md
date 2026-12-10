@@ -953,6 +953,9 @@ Elementary parts of the article TwoPrimesVI.  All use the standard axioms of Lea
   `n_A 2^(V_A) = q^A n_0 + s sum_{i<A} q^(A-1-i) 2^(V_i)` for `2^(v_i) n_(i+1) = q n_i + s` (`s = +-1`), by induction, and the cycle equation
   `n_0 (2^(V_A) - q^A) = s sum_{i<A} q^(A-1-i) 2^(V_i)`; the cycles of 13 and 17 of the map `5x+1` and of 17 of `3x-1` are checked in this form by `norm_num`.
 
+
+- `a2_plus_eq`, `a2_minus_eq`, `a2_plus_ne`, `a2_minus_ne`, `a2_plus_window`, `a2_minus_window`, `no_square_between`, `a2_plus_L_odd`, `a2_minus_L_odd`, `concrete_cycles` (`TwoPrimesA2Q`, axioms: TwoPrimesAxioms77): the lemma on cycles with two odd elements of TwoPrimesVII (`lem:a2`). From `2^a n2 = q n1 + s`, `2^b n1 = q n2 + s` (`s = +-1`) one gets `n1 (2^(a+b) - q^2) = q + 2^a` for `T_q` and `n1 (q^2 - 2^(a+b)) = q + 2^a` for `U_q`; equal halvings force `n1 = n2`; if `2a+1 <= L` and `0 < |2^L - q^2| <= q + 2^a` then `2^L` lies strictly between `q^2` and `(q+1)^2` (for `T_q`), respectively between `(q-1)^2` and `q^2` (for `U_q`), so no square power of 2 is possible and `L` is odd; the cycles of `T_5`, `T_181`, `U_3` and the numbers `2^5 - 5^2 = 2^15 - 181^2 = 7`, `3^2 - 2^3 = 1` by `norm_num`. Not the search over `L <= 30000`, which is a computer search of the supplement (`cycles_few_A/`).
+
 Not formalized: the counting lemmas and everything which rests on the successive minima of Evertse and Ferretti,
 the rule of joining for arbitrary sets, the measure and dimension statements, the numbers of the example (the finite
 check is in the supplement of the article), and the constructions of the targets.

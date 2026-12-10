@@ -1135,4 +1135,5 @@ import LeanCheck.ThreePrimesTwoLevelExampleM73Axioms
 import LeanCheck.TwoPrimesCircuitQ
 import LeanCheck.TwoPrimesRecordsQ
 import LeanCheck.TwoPrimesBohmQ
+import LeanCheck.TwoPrimesA2Q
 import LeanCheck.TwoPrimesAxioms77

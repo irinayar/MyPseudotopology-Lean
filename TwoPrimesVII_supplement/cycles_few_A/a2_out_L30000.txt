@@ -1,0 +1,7 @@
+L0 = 30000  odd L candidates with odd q: T: 7510  U: 7489
+T_q cycles with A=2 (q, L, a, b, d, n1, n2, bits(q)):
+   (5, 5, 1, 4, 7, 1, 3, 3)
+   (181, 15, 3, 12, 7, 27, 611, 8)
+   (181, 15, 6, 9, 7, 35, 99, 8)
+U_q cycles with A=2:
+   (3, 3, 1, 2, 1, 5, 7, 2)

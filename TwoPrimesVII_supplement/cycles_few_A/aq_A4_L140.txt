@@ -1,0 +1,2 @@
+A=4 L<=140 T_q (qn+1): windows with odd q: 86
+A=4 L<=140 U_q (qn-1): windows with odd q: 85

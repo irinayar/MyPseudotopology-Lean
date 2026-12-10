@@ -1,6 +1,7 @@
 import LeanCheck.TwoPrimesCircuitQ
 import LeanCheck.TwoPrimesRecordsQ
 import LeanCheck.TwoPrimesBohmQ
+import LeanCheck.TwoPrimesA2Q
 
 #print axioms TwoPrimesQ.steps_plus
 #print axioms TwoPrimesQ.steps_minus
@@ -23,3 +24,13 @@ import LeanCheck.TwoPrimesBohmQ
 #print axioms TwoPrimesQ.first_run_gap_nonneg
 #print axioms TwoPrimesQ.bohm_sontacchi
 #print axioms TwoPrimesQ.bohm_cycle
+#print axioms TwoPrimesA2Q.a2_plus_eq
+#print axioms TwoPrimesA2Q.a2_minus_eq
+#print axioms TwoPrimesA2Q.a2_plus_ne
+#print axioms TwoPrimesA2Q.a2_minus_ne
+#print axioms TwoPrimesA2Q.a2_plus_window
+#print axioms TwoPrimesA2Q.a2_minus_window
+#print axioms TwoPrimesA2Q.no_square_between
+#print axioms TwoPrimesA2Q.a2_plus_L_odd
+#print axioms TwoPrimesA2Q.a2_minus_L_odd
+#print axioms TwoPrimesA2Q.concrete_cycles

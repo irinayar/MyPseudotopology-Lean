@@ -1,0 +1,2 @@
+A=5 L<=75 T_q (qn+1): windows with odd q: 37
+A=5 L<=75 U_q (qn-1): windows with odd q: 48

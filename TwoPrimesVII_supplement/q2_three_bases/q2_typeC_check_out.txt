@@ -1,0 +1,4 @@
+lambda_12 0.5943 lambda_c 0.1418 2l12-lc 1.0468 rho' 0.4525 R 1.4525
+theta_3 = 1/3: stretches 98, formula differs in 1 (heights [16.12]); late kappa quintiles [0.137, 0.184, 0.225, 0.363]
+theta_3 = 2/7: stretches 98, formula differs in 1 (heights [16.12]); late kappa quintiles [0.094, 0.154, 0.213, 0.313]
+theta_3 = 1/2: stretches 98, formula differs in 2 (heights [16.12, 18.42]); late kappa quintiles [0.205, 0.275, 0.337, 0.545]

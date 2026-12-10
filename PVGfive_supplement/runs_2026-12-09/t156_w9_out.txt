@@ -1,0 +1,3 @@
+candidates 7227 not done 1584
+not done and able to exclude 156 (v>=6 or w>=9): 0
+finished

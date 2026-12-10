@@ -1,0 +1,62 @@
+moduli to test: 262 pairs: 387
+6513295 tested [84] excludes [] 75s
+6985589 tested [84] excludes [] 84s
+6611215 tested [84] excludes [] 100s
+6651359 tested [84] excludes [] 110s
+7004935 tested [84] excludes [] 114s
+6650417 tested [84] excludes [] 156s
+7031045 tested [84] excludes [] 160s
+6340405 tested [-300, 84, 90, 182] excludes [] 175s
+7207585 tested [84] excludes [] 114s
+7398655 tested [84] excludes [] 48s
+7209515 tested [84] excludes [] 112s
+6787963 tested [-300, 84, 90, 182] excludes [] 238s
+7464275 tested [84] excludes [] 116s
+7356865 tested [84] excludes [] 180s
+7544563 tested [84] excludes [] 117s
+7432819 tested [84] excludes [] 167s
+6100537 tested [-166, 84, 90] excludes [] 337s
+6913543 tested [84] excludes [] 378s
+7484267 tested [84] excludes [] 186s
+6794951 tested [-166, 84, 90] excludes [] 407s
+7831747 tested [84] excludes [] 135s
+7770185 tested [84] excludes [] 183s
+7920913 tested [84] excludes [] 158s
+7956425 tested [84] excludes [] 153s
+7217435 tested [84] excludes [] 384s
+7103365 tested [-166, 84, 90] excludes [] 436s
+8205781 tested [84] excludes [] 62s
+7993867 tested [84] excludes [] 158s
+8743865 tested [84] excludes [] 46s
+8139775 tested [84] excludes [] 159s
+8014325 tested [84] excludes [] 238s
+8443171 tested [84] excludes [] 153s
+8417695 tested [84] excludes [] 161s
+7604779 tested [-166, 84, 90] excludes [] 441s
+8585605 tested [84] excludes [] 155s
+7678505 tested [-166, 84, 90] excludes [] 440s
+8697931 tested [84] excludes [] 163s
+8364769 tested [84] excludes [] 229s
+8792485 tested [84] excludes [] 146s
+9090835 tested [84] excludes [] 146s
+9118613 tested [84] excludes [] 161s
+8744435 tested [84] excludes [] 278s
+9124075 tested [84] excludes [] 187s
+9255701 tested [84] excludes [] 197s
+8888615 tested [84] excludes [] 283s
+7939055 tested [-166, 84, 90] excludes [] 623s
+9244117 tested [84] excludes [] 275s
+8876567 tested [-300, 84, 90, 182] excludes [] 338s
+9532495 tested [84] excludes [] 173s
+8106193 tested [-166, 84, 90] excludes [] 615s
+9978293 tested [84] excludes [] 56s
+9535165 tested [84] excludes [] 198s
+9282221 tested [84] excludes [] 285s
+9865967 tested [84] excludes [] 200s
+6486515 tested [-300, 84, 90, 182] excludes [] 1137s
+10093321 tested [84] excludes [] 206s
+9647105 tested [-300, 84, 90, 182] excludes [] 333s
+10033777 tested [84] excludes [] 304s
+10209707 tested [84] excludes [] 177s
+10358117 tested [84] excludes [] 201s
+9109021 tested [-166, 84, 90] excludes [] 719s

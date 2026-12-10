@@ -1,0 +1,12 @@
+unfinished 1584
+-300 unfinished moduli able to exclude it: 19 [6340405, 6486515, 6727981]
+-278 unfinished moduli able to exclude it: 0 []
+-222 unfinished moduli able to exclude it: 0 []
+-166 unfinished moduli able to exclude it: 33 [6100537, 6794951, 7103365]
+-74 unfinished moduli able to exclude it: 0 []
+52 unfinished moduli able to exclude it: 2 [10168205, 10557673]
+68 unfinished moduli able to exclude it: 0 []
+84 unfinished moduli able to exclude it: 262 [6100537, 6340405, 6486515]
+90 unfinished moduli able to exclude it: 52 [6100537, 6340405, 6486515]
+156 unfinished moduli able to exclude it: 0 []
+182 unfinished moduli able to exclude it: 19 [6340405, 6486515, 6727981]

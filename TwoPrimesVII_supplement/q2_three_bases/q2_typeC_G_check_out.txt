@@ -1,0 +1,2 @@
+lambda_12 0.5943 lambda_c 0.1418 rho' 0.4525 c = [0.0, 0.5943, -0.1418]
+stretches checked (a > 40, three targets): 324  largest relative difference |pred/kappa - 1| = 1.31e-14

@@ -780,6 +780,7 @@ import LeanCheck.PGSixLimits
 import LeanCheck.PGSixExamples
 import LeanCheck.PGSixPrimes
 import LeanCheck.PGSevenFinite
+import LeanCheck.PGSevenNth
 import LeanCheck.PGSixDilation
 import LeanCheck.PGFourAxioms
 import LeanCheck.PVGTwoNoWitness

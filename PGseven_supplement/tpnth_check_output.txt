@@ -1,0 +1,9 @@
+class test (power criterion = brute force) verified for primes p < 400
+N = 3, u = 2, v = 1, exceptional primes [3, 5], q = 7, m = 105: ok (32 prime factors)
+N = 3, u = 1, v = 3, exceptional primes [5, 11], q = 7, m = 385: ok (17 prime factors)
+N = 4, u = 3, v = 5, exceptional primes [17, 19], q = 7, m = 2261: ok (0 prime factors)
+N = 5, u = 1, v = 1, exceptional primes [3, 5], q = 7, m = 105: ok (25 prime factors)
+N = 6, u = 5, v = 7, exceptional primes [3, 11], q = 13, m = 429: ok (0 prime factors)
+N = 3, u = -2, v = 5, exceptional primes [3, 7], q = 11, m = 231: ok (17 prime factors)
+part 1: modular pairs tested: 8661256
+part 2: prime factors of the sums checked: 91

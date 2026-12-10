@@ -258,5 +258,84 @@ theorem tpmod3 (hC : IsPGConv Conv) {P : Set ℕ}
         (Int.natCast_dvd_natCast.mp h3q)).symm
     exact hP p hp (prime_dvd_sq_add_three_sq hp hp2 hp3 _ _ (not_dvd_two_pow hp hp2 _) hdvd')
 
+/-- A prime divisor `p ∤ a` of `b ^ 2 + d * a ^ 2` makes `-d` a square modulo `p`. -/
+theorem isSquare_of_dvd_sq_add {p : ℕ} (hp : p.Prime) (a b d : ℤ) (ha : ¬ (p : ℤ) ∣ a)
+    (h : (p : ℤ) ∣ b ^ 2 + d * a ^ 2) : IsSquare (-(d : ZMod p)) := by
+  have : Fact p.Prime := ⟨hp⟩
+  have ha0 : (a : ZMod p) ≠ 0 := fun h0 => ha ((ZMod.intCast_zmod_eq_zero_iff_dvd a p).mp h0)
+  have h0 : ((b ^ 2 + d * a ^ 2 : ℤ) : ZMod p) = 0 := (ZMod.intCast_zmod_eq_zero_iff_dvd _ p).mpr h
+  push_cast at h0
+  refine ⟨(b : ZMod p) * (a : ZMod p)⁻¹, ?_⟩
+  have hb2 : (b : ZMod p) ^ 2 = -(d : ZMod p) * (a : ZMod p) ^ 2 := by linear_combination h0
+  have hsq : (b : ZMod p) * (a : ZMod p)⁻¹ * ((b : ZMod p) * (a : ZMod p)⁻¹)
+      = (b : ZMod p) ^ 2 * ((a : ZMod p) ^ 2)⁻¹ := by
+    rw [← inv_pow]; ring
+  rw [hsq, hb2]
+  field_simp
+
+/-- **`prop:tpquad`** (the quadratic forms `b ^ 2 + d a ^ 2`; `d = 1` is `prop:tpfails`, `d = 3`
+is `prop:tpmod3`): let `d ≠ 0`. If `P` contains every prime `p ≠ 2` with `p ∤ d` for which `-d` is a
+square modulo `p`, and omits a prime `q ≠ 2` with `q ∤ d`, then `V_E` is not the vicinity filter
+of a pseudotopological group convergence on `ℤ`. -/
+theorem tpquad (hC : IsPGConv Conv) {P : Set ℕ} {d : ℤ} (hd : d ≠ 0)
+    (hP : ∀ p : ℕ, p.Prime → p ≠ 2 → ¬ (p : ℤ) ∣ d → IsSquare (-(d : ZMod p)) → p ∈ P)
+    {q : ℕ} (hq : q.Prime) (hq2 : q ≠ 2) (hqd : ¬ (q : ℤ) ∣ d) (hqP : q ∉ P) :
+    ¬ CrossSix.IsVicinityOf Conv (EP P) := by
+  have hqodd : Odd (q : ℤ) := by exact_mod_cast hq.odd_of_ne_two hq2
+  have hq0 : (q : ℤ) ≠ 0 := by exact_mod_cast hq.ne_zero
+  have hE0 : (0 : ℤ) ∉ EP P := fun h => h.1 rfl
+  have hev2 : Even (((2 : ℤ) ^ (1 : ℕ)) ^ 2) := by
+    exact Int.even_pow.mpr ⟨Int.even_pow.mpr ⟨even_two, one_ne_zero⟩, two_ne_zero⟩
+  refine CrossSix.one_sided hC hE0 id (fun F hF => by simpa using hF)
+    (X := Set.range fun i : ℕ => d * ((2 : ℤ) ^ (i + 1)) ^ 2)
+    (Y := Set.range fun j : ℕ => ((q : ℤ) ^ (j + 1)) ^ 2) ?_ ?_ ?_ ?_ ?_
+  · rintro _ ⟨i, rfl⟩
+    refine ⟨mul_ne_zero hd (pow_ne_zero _ (pow_ne_zero _ two_ne_zero)), Or.inl ?_⟩
+    exact Even.mul_left (Int.even_pow.mpr ⟨Int.even_pow.mpr ⟨even_two, Nat.succ_ne_zero _⟩,
+      two_ne_zero⟩) d
+  · rintro _ ⟨j, rfl⟩
+    refine ⟨pow_ne_zero _ (pow_ne_zero _ hq0), Or.inr ⟨(hqodd.pow).pow, q, hq, hqP, ?_⟩⟩
+    exact dvd_pow (dvd_pow_self _ (Nat.succ_ne_zero _)) two_ne_zero
+  · apply Set.infinite_range_of_injective
+    intro i j h
+    have h1 : ((2 : ℤ) ^ (i + 1)) ^ 2 = ((2 : ℤ) ^ (j + 1)) ^ 2 := mul_left_cancel₀ hd h
+    have h' : (2 : ℤ) ^ ((i + 1) * 2) = 2 ^ ((j + 1) * 2) := by
+      rw [pow_mul, pow_mul]; exact h1
+    have h'' : (2 : ℕ) ^ ((i + 1) * 2) = 2 ^ ((j + 1) * 2) := by exact_mod_cast h'
+    have := Nat.pow_right_injective (le_refl 2) h''
+    omega
+  · apply Set.infinite_range_of_injective
+    intro i j h
+    have h' : (q : ℤ) ^ ((i + 1) * 2) = q ^ ((j + 1) * 2) := by
+      rw [pow_mul, pow_mul]; exact h
+    have h'' : q ^ ((i + 1) * 2) = q ^ ((j + 1) * 2) := by exact_mod_cast h'
+    have := Nat.pow_right_injective hq.two_le h''
+    omega
+  · rintro _ ⟨i, rfl⟩
+    refine (Set.finite_empty).subset ?_
+    rintro _ ⟨⟨j, rfl⟩, hmem⟩
+    have hodd : Odd (d * ((2 : ℤ) ^ (i + 1)) ^ 2 + ((q : ℤ) ^ (j + 1)) ^ 2) := by
+      have hev : Even (d * ((2 : ℤ) ^ (i + 1)) ^ 2) :=
+        Even.mul_left (Int.even_pow.mpr ⟨Int.even_pow.mpr ⟨even_two, Nat.succ_ne_zero _⟩,
+          two_ne_zero⟩) d
+      exact hev.add_odd (hqodd.pow).pow
+    refine not_mem_EP hodd ?_ (by simpa using hmem)
+    intro p hp hdvd
+    have hp2 : p ≠ 2 := by
+      rintro rfl
+      exact (Int.not_even_iff_odd.mpr hodd) (even_iff_two_dvd.mpr (by exact_mod_cast hdvd))
+    have hdvd' : (p : ℤ) ∣ ((q : ℤ) ^ (j + 1)) ^ 2 + d * ((2 : ℤ) ^ (i + 1)) ^ 2 := by
+      rwa [add_comm] at hdvd
+    have hpd : ¬ (p : ℤ) ∣ d := by
+      intro hpd
+      have hpb : (p : ℤ) ∣ ((q : ℤ) ^ (j + 1)) ^ 2 :=
+        (dvd_add_left (dvd_mul_of_dvd_left hpd _)).mp hdvd'
+      have hpr : Prime (p : ℤ) := Nat.prime_iff_prime_int.mp hp
+      have hpq : (p : ℤ) ∣ (q : ℤ) := hpr.dvd_of_dvd_pow (hpr.dvd_of_dvd_pow hpb)
+      have hpq' : p = q := (Nat.prime_dvd_prime_iff_eq hp hq).mp (Int.natCast_dvd_natCast.mp hpq)
+      subst hpq'
+      exact hqd hpd
+    exact hP p hp hp2 hpd (isSquare_of_dvd_sq_add hp _ _ d (not_dvd_two_pow hp hp2 _) hdvd')
+
 end PrimesSix
 end PG

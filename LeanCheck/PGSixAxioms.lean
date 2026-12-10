@@ -75,3 +75,5 @@ import LeanCheck.PGSixPrimes
 #print axioms PG.PrimesSix.tpmod3
 #print axioms PG.PrimesSix.prime_dvd_pow_add
 #print axioms PG.PrimesSix.prime_dvd_sq_add_three_sq
+#print axioms PG.PrimesSix.tpquad
+#print axioms PG.PrimesSix.isSquare_of_dvd_sq_add

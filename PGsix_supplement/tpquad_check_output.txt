@@ -1,0 +1,3 @@
+part 1: equivalence verified for 24 values of d and all odd primes p < 400 not dividing d; cases: 1832
+part 2: sums d*4^i + q^(2j), i, j <= 8, d in [-12, 12] \ {0}: all prime factors have -d a square; sums tested: 1536
+largest prime factor met: 152587927489

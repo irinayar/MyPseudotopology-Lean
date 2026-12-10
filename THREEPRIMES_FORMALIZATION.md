@@ -375,3 +375,13 @@ For levels `q = p ^ (n ^ 2)` and `0 < r < 1 / 2` the dead zone of order `m` of a
 - `example_window`: for `r = 1 / 10`, `u = 3 / 2`, every `y` with `q / 10 <= y <= 29 q / 10` lies in a dead zone of `q` or of `(3 / 2) q` (a window of ratio `29`, longer than the full window of M72, which ends at `1.9 q`).
 
 Not in these modules: the exact certificates, the bad-block proposition, the error terms `O (|b beta - a| ^ 2)` of the candidate expansion, and the Gelfond-Schneider theorem. Axiom files: `propext`, `Classical.choice`, `Quot.sound` only. Typechecked with Lean 4.35.0 and the pinned Mathlib with the `lean` command by the author of the modules (8 December 2026); not yet built independently.
+
+## Chains of linked levels (`ThreePrimesChainsM74`)
+
+For levels `q = p ^ (j ^ 2)` of the three bases and `rho = (1 - r) / r > 1`, two levels `q < q'` are linked if `q' <= rho q`. A chain is a strictly increasing finite sequence of levels, each linked to the next (Proposition 3.47 (a) of ThreePrimesIII).
+- `chain_no_same_base_near`: if the first level of the chain exceeds `Q0`, where `Q0` satisfies `p ^ (2 a + 1) <= rho ^ 3 -> p ^ (a ^ 2) <= Q0` for every base `p` and `a >= 1` (the number `q_0(r)` of the article has this property by its definition; it is a hypothesis here), then two elements of the chain which are at most three steps apart have different bases.
+- `chain_le_three`, `chain_distinct_bases`: such a chain has at most three elements (pigeonhole on the three bases) and its elements have pairwise different bases.
+- `chain_span`: for a chain with at most three elements, `rho q_m <= rho ^ 3 q_1`, that is `(1 - r) q_m / (r q_1) <= rho ^ 3`.
+- `ratio_le`, `mono_le`: the chain of links bounds `q (i + d) <= rho ^ d q i`, and a strictly increasing chain is monotone.
+
+Not in this module: parts (b) and (c) of the proposition (the window outside all dead zones, and the effective length of the free interval by a lower bound for linear forms in logarithms) and the evaluation of `q_0(r)`. Axiom file: `propext`, `Classical.choice`, `Quot.sound` only. Typechecked with Lean 4.35.0 and Mathlib; Claude, 9 December 2026.

@@ -1,0 +1,7 @@
+import LeanCheck.ThreePrimesChainsM74
+#print axioms ThreePrimesChainsM74.ratio_le
+#print axioms ThreePrimesChainsM74.mono_le
+#print axioms ThreePrimesChainsM74.chain_no_same_base_near
+#print axioms ThreePrimesChainsM74.chain_le_three
+#print axioms ThreePrimesChainsM74.chain_distinct_bases
+#print axioms ThreePrimesChainsM74.chain_span

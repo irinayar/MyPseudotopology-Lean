@@ -1135,6 +1135,8 @@ import LeanCheck.ThreePrimesFullWindowM72
 import LeanCheck.ThreePrimesFullWindowM72Axioms
 import LeanCheck.ThreePrimesTwoLevelExampleM73
 import LeanCheck.ThreePrimesTwoLevelExampleM73Axioms
+import LeanCheck.ThreePrimesChainsM74
+import LeanCheck.ThreePrimesChainsM74Axioms
 import LeanCheck.TwoPrimesCircuitQ
 import LeanCheck.TwoPrimesRecordsQ
 import LeanCheck.TwoPrimesBohmQ

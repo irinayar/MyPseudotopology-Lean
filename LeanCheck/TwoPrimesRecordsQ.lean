@@ -139,6 +139,18 @@ theorem run_gap_pos (u v x y a : ℝ) (ha : 2 ≤ a) (huv : u < v) (hu : 0 ≤ u
   have := mul_pos h1 h2
   linarith
 
+/-- Same for `q_{k-1} ≤ q_k` (the case `q_1 = q_0 = 1` on the side below, `a_1 = 1`): positivity comes from `q_k > 0` and `|e_{k+1}| > 0`. -/
+theorem run_gap_pos_le (u v x y a : ℝ) (ha : 2 ≤ a) (huv : u ≤ v) (hv : 0 < v) (hx : 0 ≤ x) (hy : 0 < y) :
+    u * (y + a * x) < (u + (a - 1) * v) * (x + y) := by
+  have h := run_gap u v x y a
+  have h1 : 0 < a - 1 := by linarith
+  have h2 : 0 < (v - u) * x + v * y := by
+    have : 0 ≤ (v - u) * x := mul_nonneg (by linarith) hx
+    have : 0 < v * y := mul_pos hv hy
+    linarith
+  have := mul_pos h1 h2
+  linarith
+
 /-- Lemma `lem:half` (ii): the first run, `f(j) = j (1 - j d)`, `d = |e_0|`: `f(a-1) - f(1) = (a-2)(1 - a d)`. -/
 theorem first_run_gap (a d : ℝ) :
     (a - 1) * (1 - (a - 1) * d) - 1 * (1 - 1 * d) = (a - 2) * (1 - a * d) := by ring

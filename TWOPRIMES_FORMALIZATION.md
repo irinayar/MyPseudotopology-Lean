@@ -940,7 +940,7 @@ Elementary parts of the article TwoPrimesVI.  All use the standard axioms of Lea
   `(q-2) n (q^k - 2^(k+l)) = q^k - 2^k` (maps `qx-1`), that `D` is odd, divides `2^l - 1` and is at most `2^l - 1` for `l >= 1`, that `D < q^k` for
   `qx+1` when `n >= 1` and `q >= 3`, and the concrete circuits and fixed points of the table of circuits of TwoPrimesVII (not the logarithmic bounds).
 
-- `basis_lemma`, `half_lemma`, `concave_run`, `concave_min`, `run_gap`, `run_gap_pos`, `first_run_gap`, `first_run_gap_nonneg` (`TwoPrimesRecordsQ`, axioms:
+- `basis_lemma`, `half_lemma`, `concave_run`, `concave_min`, `run_gap`, `run_gap_pos`, `run_gap_pos_le` (the case `q_k = q_{k-1}` on the side below, positivity from `|e_{k+1}| > 0`), `first_run_gap`, `first_run_gap_nonneg` (`TwoPrimesRecordsQ`, axioms:
   TwoPrimesAxioms77): the basis lemma over the reals (for a unimodular pair with `e0 > 0 > e1`, every `(L, A)` with `1 <= A < Q0 + Q1` and
   `e(L, A) > 0` has `e(L, A) >= e0`, with equality only at `(P0, Q0)`); the bound `(q_{k+1} - q_k)(|e_k| + |e_{k+1}|) > 1/2` from
   `q_{k+1}|e_k| + q_k|e_{k+1}| = 1`; concavity of `f(j) = (a + j b)(c - j d)` and `f(j) >= min (f 0) (f m)`; the identity

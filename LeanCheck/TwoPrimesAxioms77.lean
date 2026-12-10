@@ -22,6 +22,7 @@ import LeanCheck.TwoPrimesShiftQ
 #print axioms TwoPrimesQ.concave_min
 #print axioms TwoPrimesQ.run_gap
 #print axioms TwoPrimesQ.run_gap_pos
+#print axioms TwoPrimesQ.run_gap_pos_le
 #print axioms TwoPrimesQ.first_run_gap
 #print axioms TwoPrimesQ.first_run_gap_nonneg
 #print axioms TwoPrimesQ.bohm_sontacchi

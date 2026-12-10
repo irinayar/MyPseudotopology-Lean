@@ -734,6 +734,7 @@ import LeanCheck.PGFourAllGroups
 import LeanCheck.PGFourQuotSeq
 import LeanCheck.PGFourDirected
 import LeanCheck.PGFourSubgroupIdeal
+import LeanCheck.PGCorefOne
 import LeanCheck.PGFourMixed
 import LeanCheck.PGFourSection
 import LeanCheck.PGFourBohr

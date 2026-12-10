@@ -2,6 +2,7 @@ import LeanCheck.TwoPrimesCircuitQ
 import LeanCheck.TwoPrimesRecordsQ
 import LeanCheck.TwoPrimesBohmQ
 import LeanCheck.TwoPrimesA2Q
+import LeanCheck.TwoPrimesBoundQ
 
 #print axioms TwoPrimesQ.steps_plus
 #print axioms TwoPrimesQ.steps_minus
@@ -34,3 +35,5 @@ import LeanCheck.TwoPrimesA2Q
 #print axioms TwoPrimesA2Q.a2_plus_L_odd
 #print axioms TwoPrimesA2Q.a2_minus_L_odd
 #print axioms TwoPrimesA2Q.concrete_cycles
+#print axioms TwoPrimesBoundQ.product_formula
+#print axioms TwoPrimesBoundQ.delta_bounds

@@ -956,6 +956,9 @@ Elementary parts of the article TwoPrimesVI.  All use the standard axioms of Lea
 
 - `a2_plus_eq`, `a2_minus_eq`, `a2_plus_ne`, `a2_minus_ne`, `a2_plus_window`, `a2_minus_window`, `no_square_between`, `a2_plus_L_odd`, `a2_minus_L_odd`, `concrete_cycles` (`TwoPrimesA2Q`, axioms: TwoPrimesAxioms77): the lemma on cycles with two odd elements of TwoPrimesVII (`lem:a2`). From `2^a n2 = q n1 + s`, `2^b n1 = q n2 + s` (`s = +-1`) one gets `n1 (2^(a+b) - q^2) = q + 2^a` for `T_q` and `n1 (q^2 - 2^(a+b)) = q + 2^a` for `U_q`; equal halvings force `n1 = n2`; if `2a+1 <= L` and `0 < |2^L - q^2| <= q + 2^a` then `2^L` lies strictly between `q^2` and `(q+1)^2` (for `T_q`), respectively between `(q-1)^2` and `q^2` (for `U_q`), so no square power of 2 is possible and `L` is odd; the cycles of `T_5`, `T_181`, `U_3` and the numbers `2^5 - 5^2 = 2^15 - 181^2 = 7`, `3^2 - 2^3 = 1` by `norm_num`. Not the search over `L <= 30000`, which is a computer search of the supplement (`cycles_few_A/`).
 
+
+- `product_formula`, `delta_bounds` (`TwoPrimesBoundQ`, axioms: TwoPrimesAxioms77): the first bound for cycles of `T_q` of TwoPrimesVII (`prop:qxbound`), for a cycle `n 0, ..., n (A-1)` (`n A = n 0`, all `n i > 0`, `2^(v i) n (i+1) = q n i + 1`, `L = sum v i`): the product formula `2^L = prod (q + 1/n i)` in `Q` (by taking the product of the step relations and cancelling `prod n i` with the cyclic shift), and, for `0 < m <= n i`, `0 < L log 2 - A log q < A/(q m)` (logarithm of the product formula, `0 < log(1+x) < x`). Not the step `L >= ceil(A log_2 q)` (irrationality of `log_2 q`) and the passage to `delta_+(A)`, nor the searches.
+
 Not formalized: the counting lemmas and everything which rests on the successive minima of Evertse and Ferretti,
 the rule of joining for arbitrary sets, the measure and dimension statements, the numbers of the example (the finite
 check is in the supplement of the article), and the constructions of the targets.

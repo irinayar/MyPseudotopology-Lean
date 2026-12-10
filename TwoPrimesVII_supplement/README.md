@@ -1,6 +1,6 @@
 # TwoPrimesVII supplement
 
-Programs (Python 3, standard library only; run with `python -I`) and their exact outputs behind the tables and checks of the article TwoPrimesVII (cycles of the maps `T_q(n) = (qn+1)/2^v` and `U_q(n) = (qn-1)/2^v` on the positive odd integers, odd `q`). The statements and proofs are in the article; these files are finite computations that support or check them, and no part of a proof. The elementary algebra of the article is formalized in the four Lean modules `LeanCheck/TwoPrimesCircuitQ.lean`, `TwoPrimesRecordsQ.lean`, `TwoPrimesBohmQ.lean`, `TwoPrimesA2Q.lean` of this repository (see `TWOPRIMES_FORMALIZATION.md`, axioms in `LeanCheck/TwoPrimesAxioms77.lean`).
+Programs (Python 3, standard library only; run with `python -I`) and their exact outputs behind the tables and checks of the article TwoPrimesVII (cycles of the maps `T_q(n) = (qn+1)/2^v` and `U_q(n) = (qn-1)/2^v` on the positive odd integers, odd `q`). The statements and proofs are in the article; these files are finite computations that support or check them, and no part of a proof. The elementary algebra of the article is formalized in the five Lean modules `LeanCheck/TwoPrimesCircuitQ.lean`, `TwoPrimesRecordsQ.lean`, `TwoPrimesBohmQ.lean`, `TwoPrimesA2Q.lean`, `TwoPrimesBoundQ.lean` of this repository (see `TWOPRIMES_FORMALIZATION.md`, axioms in `LeanCheck/TwoPrimesAxioms77.lean`).
 
 | folder | program | what it computes | output files |
 |---|---|---|---|

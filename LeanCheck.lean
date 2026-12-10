@@ -1136,4 +1136,5 @@ import LeanCheck.TwoPrimesCircuitQ
 import LeanCheck.TwoPrimesRecordsQ
 import LeanCheck.TwoPrimesBohmQ
 import LeanCheck.TwoPrimesA2Q
+import LeanCheck.TwoPrimesBoundQ
 import LeanCheck.TwoPrimesAxioms77

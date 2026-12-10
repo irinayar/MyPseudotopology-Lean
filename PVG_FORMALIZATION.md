@@ -1343,3 +1343,13 @@ The case `t = -74`, `M' = 997291` is in the module `PVGFiveKLimitsBig` (`k1l2_tm
 4374^2 pairs needed 17 GB, so the set of the sums `b1 + b2 mod M'` of two residues of `3^m` (even exponents) is built as a bit mask,
 a natural number with `M'` bits, by shifts and `or` (the kernel computes these with GMP), and the bit of the required sum `6159` is `0`.
 Lemmas: `testBit_rotM`, `foldl_or_testBit`, `setOf_mem`, `sumSet_mem`. Axioms: `propext`, `Classical.choice`, `Quot.sound`.
+
+## Two limits of 2^n and two of 3^m by moduli of short period (`PVGFiveKLimitsTwoTwo`, 9 December 2026)
+
+`PVGFive.KLimits.k2l2_tm142_613273`, `k2l2_tp276_613273`, `k2l2_tm142_4292911`, `k2l2_tp276_4292911`: for `n1, n2 >= w+2` and
+`m1, m2 >= v+1` (here `v = 3`, `w = 2`) the modulus `M = 2^(w+2) * 3^(v+1) * M'` does not divide
+`2^n1 + 2^n2 - 3^m1 - 3^m2 - t` in the integers, for `M' = 613273 = 31 * 73 * 271` and `M' = 4292911 = 7 * 613273` and
+`t = -142, 276`. The finite check is done with bit masks as in `PVGFiveKLimitsBig`: the mask of the sums `a1 + a2 mod M'` of two
+residues of `2^n` whose classes modulo `3^(v+1)` add up to `t` (`sumClass`, built from `classMask`), the mask of the sums of two
+residues of `3^m` whose classes modulo `2^(w+2)` add up to `-t`, the second shifted by `t` (`rotM`), and `A &&& B = 0` by `decide +kernel`.
+Lemmas: `classMask_mem`, `sumClass_mem`, `res22`. Axioms: `propext`, `Classical.choice`, `Quot.sound`.

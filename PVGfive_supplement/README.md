@@ -242,3 +242,8 @@ Results (`runs_2026-12-08/`):
 - AB = 120: 28 gcds above 120000, 300 moduli up to 3*10^7, no exclusion (`runs_2026-12-09/smooth22_a_AB120.txt`).
 - AB = 240: 103 gcds above 120000, 1747 moduli up to 3*10^7. 1693 are done (all up to 25984231; the run stopped at its time limit, the 54 above 26029464 are not finished). 613273 = 31*73*271 (ord 2 = 135, ord 3 = 60, L = 540, v = 3, w = 2) excludes -142 and 276, and so does 4292911 = 7*613273 (`smooth22_b_AB240.txt`). All four exclusions are confirmed directly modulo the full modulus 794801808 and 5563612656 (`ex22_run.txt`, `ex22_verify.txt`, by `verify_kl_full.py 2 2`; no failures).
 - 17 of the 226 allowed values with |t| <= 300 remain: -300, -278, -222, -220, -214, -166, -98, -74, 30, 52, 60, 68, 84, 90, 156, 182, 252.
+
+### Lean for two limits on each side (9 December 2026, evening Phoenix)
+
+- `LeanCheck/PVGFiveKLimitsTwoTwo.lean` (generator `lean_generator_PVGFiveKLimitsTwoTwo.py`, which imports the generator `lean_generator_PVGFiveKLimits.py` as `gen`): the exclusions of t = -142 and 276 by M' = 613273 and 4292911 (`smooth22.py`), by bit masks; axioms propext, Classical.choice, Quot.sound. Typechecks in a few minutes.
+- `smooth22.py` now takes optional run files whose moduli are skipped.

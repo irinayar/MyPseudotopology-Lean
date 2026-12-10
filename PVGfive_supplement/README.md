@@ -286,3 +286,8 @@ Results (`runs_2026-12-08/`):
 
 - `hv_search.py` (arguments: limit, time cap in seconds; needs `test22_fast.py` and `two_limits_fast.py`) takes every prime p = 1 mod 729 up to the limit, computes ord_p(2), ord_p(3), L, v, w, keeps those with v >= 6 and applies the class-restricted (2,2) test to the eight values -300, -278, -222, -74, 68, 84, 156, 182. Output: `runs_2026-12-10/hv_search_out.txt`.
 - Result: 58 primes below 355753 have v >= 6 (v = 6: 41, v = 7: 10, v = 8: 5, v = 9: 2, namely 39367 and 196831); **none excludes any of the eight values**. The conditions of the exact values v >= 6 (68), v >= 7 (-278), v >= 8 (-74), v >= 9 (-222) are met by 58, 17, 7 and 2 of these primes. The run stopped at its time cap at p = 355753 (not tested); composite moduli of this kind and larger primes are not covered.
+
+### Primes of long 2-adic period (10 December 2026, 16:27 to 16:48 Phoenix)
+
+- `hw_search.py` is `hv_search.py` for primes p = 1 mod 1024 with w = v_2(lcm(2, ord_p(2), ord_p(3))) >= 10. Output: `runs_2026-12-10/hw_search_out.txt`.
+- Result: 46 primes below 464897 have w >= 10 (w = 10: 20, 11: 15, 12: 5, 13: 3, 14, 15, 16: one each); **none excludes any of the eight values -300, -278, -222, -74, 68, 84, 156, 182**. The conditions w >= 10 (-278), w >= 11 (68), w >= 14 (-74), w >= 15 (-222) are met by 46, 26, 3 and 2 of these primes. The run stopped at its time cap at p = 464897 (not tested); composite moduli and larger primes are not covered.

@@ -248,7 +248,7 @@ Results (`runs_2026-12-08/`):
 - `LeanCheck/PVGFiveKLimitsTwoTwo.lean` (generator `lean_generator_PVGFiveKLimitsTwoTwo.py`, which imports the generator `lean_generator_PVGFiveKLimits.py` as `gen`): the exclusions of t = -142 and 276 by M' = 613273 and 4292911 (`smooth22.py`), by bit masks; axioms propext, Classical.choice, Quot.sound. Typechecks in a few minutes.
 - `smooth22.py` now takes optional run files whose moduli are skipped.
 
-- The module now has 12 theorems: the four above and the least modulus found for each of the eight excluded values (-142: 217613, -98: 337573, 60: 248005, -214: 722591, 30: 657379, -220: 1296991, 276: 1523291, 252: 1616797).
+- The module now has 12 theorems: the four above and the least modulus found for each of the eight excluded values (-142: 217613, -98: 337573, 60: 248005, -214: 722591, 30: 657379, -220: 1296991, 276: 613273 (least in the family; 1523291 was the least in the third run only, which skipped the moduli of the first two), 252: 1616797).
 - `smooth22.py` with exponent bound 360 (`runs_2026-12-09/smooth22_c_AB360.txt`, stopped by hand): 203 gcds above 120000, 4014 moduli up to 3*10^7, 3356 done (all 2986 below 9436369); 8 of the 19 values are excluded, 59 pairs (value, modulus) in all, all confirmed directly (`ex22d_run.txt`, `ex22d_verify.txt`); 11 values remain: -300, -278, -222, -166, -74, 52, 68, 84, 90, 156, 182.
 
 ### Short-period moduli, exponent bound 360: second part (9 December 2026, 20:27 to 21:07 Phoenix)
@@ -260,3 +260,5 @@ Results (`runs_2026-12-08/`):
 
 - `smooth22.py 120000 30000000 520 14 smooth22_a.txt ... smooth22_d.txt` (`runs_2026-12-09/smooth22_e_AB520.txt`, stopped by its time limit): 334 gcds above 120000, 7227 moduli up to 3*10^7, 5643 done (all 4577 below 5994019), 1584 not finished. Two exclusions, of -214 and -142 (excluded before); no new value. 11 values remain.
 - For a, b <= 520: v <= 5 and w <= 9. Of the five values that no modulus with a, b <= 360 can exclude (-278, -222, -74, 68, 156), only 156 (needs v >= 6 or w >= 9) is now possible; -278 (v >= 7 or w >= 10), -222 (v >= 9 or w >= 15), -74 (v >= 8 or w >= 14) and 68 (v >= 6 or w >= 11) stay out of reach.
+
+- Correction of 9 December 2026, 22:14: in the list above the least modulus of the short-period family for t = 276 is 613273 = 31*73*271 (found in the exponent-240 run), not 1523291 (the third run skipped the moduli of the earlier runs). The Lean theorem `k2l2_tp276_613273` covers it; `k2l2_tp276_1523291` is also true. An independent complete replay of all 4014 moduli with a, b <= 360 (ChatGPT, 2026-12-09 22:05) found 103 pairs (value, modulus) over 47 moduli, the same eight values excluded and the same eleven surviving.

@@ -962,6 +962,9 @@ Elementary parts of the article TwoPrimesVI.  All use the standard axioms of Lea
 
 - `shift_coprime`, `shift_gcd` (`TwoPrimesShiftQ`, axioms: TwoPrimesAxioms77): the shift lemma of Theorem 4 of the note on Question 2 of TwoPrimesVII (three bases, first corner decided by a pair): for coprime integers `u`, `v > 0` and real `x` there are integers `k`, `n` with `|x + k u / v - n| <= 1/(2v)` (Bezout and the nearest multiple of `1/v`), and for naturals `P`, `g > 0`: `|x + k P / g - n| <= gcd(P, g) / (2 g)`, which is the adjustment of the third base by the multiples of `1/g'`. Not the room estimates of the pair, which rest on Proposition 5.5 of TwoPrimesVI.
 
+
+- `rigidity`, `balanced_lower`, `balanced_attained`, `convex_max_const` (`TwoPrimesTypeCQ`, axioms: TwoPrimesAxioms77): three elementary steps of Theorem C of TwoPrimesVIII (the corner of type C with zero targets of the pair): for coprime integers `b`, `b'` and integers `n1`, `n2` with `|b' n1 - b n2| < 1` one has `b' n1 = b n2` and `b | n1`; for `alpha, beta > 0` the least value of `max (alpha |u|) (|x + beta u|)` over `u` is `x alpha/(alpha + beta)` (lower bound for all `u`, attained at `u = -x/(alpha+beta)`); and a convex function on a convex set which is at most `f p` there and has `p + d`, `p - d` in the set satisfies `f (p +- d) = f p` (maximum principle for `1/G`). Not the structure of the critical constant, the equidistribution (Weyl) or the assembly of the theorem.
+
 Not formalized: the counting lemmas and everything which rests on the successive minima of Evertse and Ferretti,
 the rule of joining for arbitrary sets, the measure and dimension statements, the numbers of the example (the finite
 check is in the supplement of the article), and the constructions of the targets.

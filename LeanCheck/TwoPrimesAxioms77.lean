@@ -4,6 +4,7 @@ import LeanCheck.TwoPrimesBohmQ
 import LeanCheck.TwoPrimesA2Q
 import LeanCheck.TwoPrimesBoundQ
 import LeanCheck.TwoPrimesShiftQ
+import LeanCheck.TwoPrimesTypeCQ
 
 #print axioms TwoPrimesQ.steps_plus
 #print axioms TwoPrimesQ.steps_minus
@@ -41,3 +42,7 @@ import LeanCheck.TwoPrimesShiftQ
 #print axioms TwoPrimesBoundQ.delta_bounds
 #print axioms TwoPrimesShiftQ.shift_coprime
 #print axioms TwoPrimesShiftQ.shift_gcd
+#print axioms TwoPrimesTypeCQ.rigidity
+#print axioms TwoPrimesTypeCQ.balanced_lower
+#print axioms TwoPrimesTypeCQ.balanced_attained
+#print axioms TwoPrimesTypeCQ.convex_max_const

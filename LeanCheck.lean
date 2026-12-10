@@ -1143,4 +1143,5 @@ import LeanCheck.TwoPrimesBohmQ
 import LeanCheck.TwoPrimesA2Q
 import LeanCheck.TwoPrimesBoundQ
 import LeanCheck.TwoPrimesShiftQ
+import LeanCheck.TwoPrimesTypeCQ
 import LeanCheck.TwoPrimesAxioms77

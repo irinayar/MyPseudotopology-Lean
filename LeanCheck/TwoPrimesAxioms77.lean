@@ -56,3 +56,4 @@ import LeanCheck.TwoPrimesTwoCycleQ
 #print axioms TwoPrimesTwoCycleQ.d_mul_r
 #print axioms TwoPrimesTwoCycleQ.d_dvd
 #print axioms TwoPrimesTwoCycleQ.d_odd
+#print axioms TwoPrimesTwoCycleQ.d_mul_N

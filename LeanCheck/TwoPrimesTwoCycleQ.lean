@@ -17,8 +17,8 @@ import Mathlib.Data.Nat.Prime.Basic
 
 Not formalized: that all positive solutions of `x² − 2 y² = −1` are of this form, and the bounds on `N = (r − s)/2^a`.
 No cited theorem is used.
-* `d_mul_s`, `d_mul_r`, `d_dvd`, `d_odd`: with `d = ε(2^(a+b) − q²)`: `d s = q + 2^a`, `d r = q + 2^b`, `d ∣ 2^a (2^c − 1)` for `b = a + c`, and `d` is odd for odd `q`, `a ≥ 1`
-  (the divisibility `d ∣ 2^c − 1` follows). The theorems of Beukers and Nagell are not formalized.
+* `d_mul_s`, `d_mul_r`, `d_dvd`, `d_odd`, `d_mul_N`: with `d = ε(2^(a+b) − q²)`: `d s = q + 2^a`, `d r = q + 2^b`, `d ∣ 2^a (2^c − 1)` for `b = a + c`, and `d` is odd for odd `q`, `a ≥ 1`
+  (the divisibility `d ∣ 2^c − 1` follows); and `d |N| = 2^c − 1` for `r − s = ε 2^a N` (`d_mul_N`). The theorems of Beukers and Nagell are not formalized.
 -/
 
 namespace TwoPrimesTwoCycleQ
@@ -133,5 +133,19 @@ theorem d_odd (q s r ε : ℤ) (a b : ℕ) (ha : 1 ≤ a) (hq : q % 2 = 1) (hε 
   · have : (ε * (2 ^ (a + b) - q ^ 2) * s) % 2 = 0 := by simp [Int.mul_emod, h0]
     omega
   · exact h0
+
+/-- `d (r − s) = 2^a (2^c − 1)`, and if `r − s = ε 2^a N` then `d · (ε N) = 2^c − 1`, that is `d |N| = 2^c − 1`. -/
+theorem d_mul_N (q s r ε N : ℤ) (a c : ℕ) (hε : ε * ε = 1) (h1 : 2 ^ a * r = q * s + ε) (h2 : 2 ^ (a + c) * s = q * r + ε)
+    (hN : r - s = ε * 2 ^ a * N) :
+    (ε * (2 ^ (a + (a + c)) - q ^ 2)) * (ε * N) = 2 ^ c - 1 := by
+  have hs := d_mul_s q s r ε a (a + c) hε h1 h2
+  have hr := d_mul_r q s r ε a (a + c) hε h1 h2
+  have e : (2 : ℤ) ^ (a + c) = 2 ^ a * 2 ^ c := pow_add 2 a c
+  have key : (ε * (2 ^ (a + (a + c)) - q ^ 2)) * (r - s) = 2 ^ a * (2 ^ c - 1) := by
+    linear_combination hr - hs - e
+  rw [hN] at key
+  have h2a : (2 : ℤ) ^ a ≠ 0 := pow_ne_zero a (by norm_num)
+  apply mul_left_cancel₀ h2a
+  linear_combination key
 
 end TwoPrimesTwoCycleQ

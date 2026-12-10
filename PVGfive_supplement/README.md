@@ -275,3 +275,9 @@ Results (`runs_2026-12-08/`):
 - Result: one exclusion in these 262 moduli: **M' = 10557673 = 7*19*163*487** (ord 2 = ord 3 = L = 486, v = 5, w = 1, full modulus 2^3 * 3^6 * M' = 61572348936) excludes **-166, 52 and 90**; confirmed directly modulo the full modulus (`ex22f_run.txt`, `ex22f_verify.txt`: no failure).
 - So the family a, b <= 520 is complete for all 11 values (every modulus that satisfies the condition of Proposition 5.27 for a value was tested), and **8 values remain: -300, -278, -222, -74, 68, 84, 156, 182**.
 - Lean: the case M' = 10557673 is not in `PVGFiveKLimitsTwoTwo` (the kernel used more than 10 GB for one theorem with masks of 10.5 million bits); the exclusions rest on the direct Python test and on the independent replay of the audit when it is done.
+
+### Independent replay of the exponent-520 census; positive control (10 December 2026)
+
+- An independent replay (private audit of 2026-12-10 10:06; 334 gcds, 7227 moduli, 79497 pairs of a value and a modulus, 78493 settled by exact representations satisfying Proposition 5.27 and 1004 by exact sets of sums) confirms the census of `complete520.py`/`finish520.py` and the three exclusions -166, 52, 90 by 10557673 at the full modulus 61572348936.
+- Positive control: t = 84 passes M' = 10557673: 2^190 + 2^239 = 84 + 3^95 + 3^348 (mod 61572348936) (both sides 13440826776; exponents >= w+2 = 3 and >= v+1 = 6).
+- The classes that a Lean check of the three exclusions needs have 122, 122 and 243 residues; an implementation with explicit sets instead of masks of 10.5 million bits may fit in memory (not tried).

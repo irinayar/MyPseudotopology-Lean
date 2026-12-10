@@ -281,3 +281,8 @@ Results (`runs_2026-12-08/`):
 - An independent replay (private audit of 2026-12-10 10:06; 334 gcds, 7227 moduli, 79497 pairs of a value and a modulus, 78493 settled by exact representations satisfying Proposition 5.27 and 1004 by exact sets of sums) confirms the census of `complete520.py`/`finish520.py` and the three exclusions -166, 52, 90 by 10557673 at the full modulus 61572348936.
 - Positive control: t = 84 passes M' = 10557673: 2^190 + 2^239 = 84 + 3^95 + 3^348 (mod 61572348936) (both sides 13440826776; exponents >= w+2 = 3 and >= v+1 = 6).
 - The classes that a Lean check of the three exclusions needs have 122, 122 and 243 residues; an implementation with explicit sets instead of masks of 10.5 million bits may fit in memory (not tried).
+
+### Primes of long 3-adic period (10 December 2026, 15:31 to 15:58 Phoenix)
+
+- `hv_search.py` (arguments: limit, time cap in seconds; needs `test22_fast.py` and `two_limits_fast.py`) takes every prime p = 1 mod 729 up to the limit, computes ord_p(2), ord_p(3), L, v, w, keeps those with v >= 6 and applies the class-restricted (2,2) test to the eight values -300, -278, -222, -74, 68, 84, 156, 182. Output: `runs_2026-12-10/hv_search_out.txt`.
+- Result: 58 primes below 355753 have v >= 6 (v = 6: 41, v = 7: 10, v = 8: 5, v = 9: 2, namely 39367 and 196831); **none excludes any of the eight values**. The conditions of the exact values v >= 6 (68), v >= 7 (-278), v >= 8 (-74), v >= 9 (-222) are met by 58, 17, 7 and 2 of these primes. The run stopped at its time cap at p = 355753 (not tested); composite moduli of this kind and larger primes are not covered.

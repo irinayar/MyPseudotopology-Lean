@@ -250,3 +250,8 @@ Results (`runs_2026-12-08/`):
 
 - The module now has 12 theorems: the four above and the least modulus found for each of the eight excluded values (-142: 217613, -98: 337573, 60: 248005, -214: 722591, 30: 657379, -220: 1296991, 276: 1523291, 252: 1616797).
 - `smooth22.py` with exponent bound 360 (`runs_2026-12-09/smooth22_c_AB360.txt`, stopped by hand): 203 gcds above 120000, 4014 moduli up to 3*10^7, 3356 done (all 2986 below 9436369); 8 of the 19 values are excluded, 59 pairs (value, modulus) in all, all confirmed directly (`ex22d_run.txt`, `ex22d_verify.txt`); 11 values remain: -300, -278, -222, -166, -74, 52, 68, 84, 90, 156, 182.
+
+### Short-period moduli, exponent bound 360: second part (9 December 2026, 20:27 to 21:07 Phoenix)
+
+- `smooth22.py 120000 30000000 360 14 smooth22_a.txt smooth22_b.txt smooth22_c.txt` on the 658 moduli left unfinished (`runs_2026-12-09/smooth22_d_AB360_second_part.txt`, stopped by its time limit): 256 more done, no new value excluded (7 exclusions, all of values excluded before: -142, -98, -214, -220, 30, 252, 276).
+- In all 3612 of the 4014 moduli are done (all below 15409205); 402 are not finished. 11 values remain: -300, -278, -222, -166, -74, 52, 68, 84, 90, 156, 182.

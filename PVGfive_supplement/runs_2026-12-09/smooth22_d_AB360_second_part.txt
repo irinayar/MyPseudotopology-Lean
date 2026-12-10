@@ -1,0 +1,703 @@
+gcds above 120000 : 203 ; candidate moduli in (120000, 30000000]: 658
+10238525 excludes [] 31s
+10271261 excludes [] 31s
+10293985 excludes [] 51s
+10292927 excludes [] 59s
+10133851 excludes [] 71s
+10281515 excludes [] 72s
+10311623 excludes [] 57s
+10286503 excludes [] 96s
+10325645 excludes [] 92s
+10417757 excludes [] 55s
+10334803 excludes [] 93s
+10362277 excludes [] 93s
+10476323 excludes [] 32s
+10417225 excludes [] 94s
+10504505 excludes [] 32s
+10437245 excludes [] 57s
+10622675 excludes [] 31s
+10569013 excludes [] 55s
+10649275 excludes [] 16s
+9727487 excludes [] 260s
+10742875 excludes [] 33s
+10524695 excludes [-214] 120s
+9626771 excludes [] 274s
+10579525 excludes [] 103s
+9489649 excludes [] 288s
+10579295 excludes [] 137s
+10780315 excludes [] 60s
+10799165 excludes [] 68s
+10774387 excludes [] 98s
+10802017 excludes [] 86s
+10856923 excludes [] 69s
+10904465 excludes [] 33s
+10825243 excludes [] 107s
+10857509 excludes [] 83s
+10910003 excludes [] 77s
+10987795 excludes [] 63s
+11012495 excludes [] 38s
+10930073 excludes [] 96s
+11007269 excludes [] 78s
+11038391 excludes [] 33s
+11033585 excludes [] 57s
+11034023 excludes [] 46s
+11027105 excludes [] 75s
+10427599 excludes [] 434s
+11062411 excludes [] 33s
+9675385 excludes [] 544s
+11096855 excludes [] 65s
+11193325 excludes [] 34s
+9436369 excludes [] 587s
+11041177 excludes [] 107s
+11113249 excludes [] 78s
+9864173 excludes [] 615s
+11125415 excludes [] 82s
+10241749 excludes [] 633s
+11193455 excludes [] 61s
+11047127 excludes [] 144s
+11343875 excludes [] 35s
+11304055 excludes [] 59s
+11355455 excludes [] 35s
+11420345 excludes [] 24s
+11317025 excludes [] 68s
+10957661 excludes [] 312s
+11297839 excludes [] 103s
+11040565 excludes [] 226s
+11396333 excludes [] 60s
+11523083 excludes [] 36s
+11449685 excludes [] 60s
+11333507 excludes [] 106s
+11559625 excludes [] 34s
+11462381 excludes [] 61s
+10423609 excludes [] 663s
+11560937 excludes [] 64s
+11452079 excludes [] 105s
+11657665 excludes [] 51s
+11615669 excludes [] 70s
+11699345 excludes [] 45s
+11612615 excludes [] 82s
+11730355 excludes [] 56s
+11532715 excludes [] 156s
+11716145 excludes [] 86s
+10644439 excludes [] 662s
+11721829 excludes [] 107s
+11787815 excludes [] 37s
+11652187 excludes [-142, 276] 154s
+11733995 excludes [] 96s
+11733655 excludes [] 115s
+11819525 excludes [] 34s
+11859925 excludes [] 34s
+11804903 excludes [] 77s
+10750091 excludes [] 667s
+11914825 excludes [] 35s
+11775509 excludes [] 150s
+11959955 excludes [] 46s
+11377093 excludes [] 316s
+12094043 excludes [] 34s
+11977435 excludes [] 67s
+12005945 excludes [] 62s
+12100075 excludes [] 34s
+12071003 excludes [] 70s
+11496121 excludes [] 322s
+12107123 excludes [] 61s
+11995775 excludes [] 100s
+12111905 excludes [] 82s
+12307421 excludes [] 64s
+11620381 excludes [] 341s
+12203035 excludes [] 104s
+12367879 excludes [] 41s
+12340139 excludes [] 66s
+12323753 excludes [] 81s
+12262321 excludes [] 111s
+12414415 excludes [] 34s
+12284047 excludes [-214, 252] 122s
+11819899 excludes [] 234s
+12400661 excludes [] 60s
+12480559 excludes [] 32s
+12290663 excludes [-142, 276] 139s
+12501401 excludes [] 35s
+12432329 excludes [] 77s
+12414745 excludes [] 106s
+12346789 excludes [] 151s
+12573155 excludes [] 61s
+12637625 excludes [] 37s
+12567607 excludes [] 95s
+12589381 excludes [] 68s
+12578995 excludes [] 83s
+12519227 excludes [] 106s
+12449465 excludes [] 149s
+12503075 excludes [] 115s
+12665125 excludes [] 26s
+12667487 excludes [] 33s
+12652805 excludes [] 70s
+12820675 excludes [] 36s
+11207339 excludes [] 697s
+12822901 excludes [] 66s
+12977393 excludes [] 36s
+12830909 excludes [] 69s
+11815055 excludes [-220, -142, -98, 30] 426s
+12945745 excludes [] 62s
+12932425 excludes [] 70s
+12795895 excludes [] 109s
+12986519 excludes [] 63s
+12917359 excludes [] 108s
+13172117 excludes [] 38s
+13133705 excludes [] 64s
+13067725 excludes [] 69s
+13174091 excludes [] 61s
+13045571 excludes [] 111s
+13167245 excludes [] 88s
+13232791 excludes [] 71s
+12599233 excludes [] 243s
+13178179 excludes [] 99s
+13251959 excludes [] 80s
+13321165 excludes [] 37s
+13344625 excludes [] 37s
+13160863 excludes [] 157s
+11805745 excludes [] 612s
+13252043 excludes [] 87s
+13247675 excludes [] 122s
+13284635 excludes [] 90s
+13554781 excludes [] 38s
+13304405 excludes [] 113s
+13382605 excludes [] 83s
+13543325 excludes [] 71s
+13503763 excludes [] 77s
+13661375 excludes [] 39s
+13591235 excludes [] 92s
+13648705 excludes [] 80s
+13634575 excludes [] 90s
+12490201 excludes [-220, -142, -98, 30, 252] 490s
+13598425 excludes [] 114s
+13751959 excludes [] 72s
+13668367 excludes [] 89s
+13893055 excludes [] 42s
+13754195 excludes [] 65s
+13704947 excludes [] 117s
+13964027 excludes [] 39s
+14016275 excludes [] 42s
+13952855 excludes [] 69s
+13951249 excludes [] 92s
+13899565 excludes [] 119s
+14066405 excludes [] 40s
+13238159 excludes [] 346s
+14114485 excludes [] 40s
+14033111 excludes [] 74s
+12480359 excludes [] 639s
+14035415 excludes [] 92s
+14333935 excludes [] 41s
+13992275 excludes [] 126s
+13954061 excludes [-142] 167s
+14285425 excludes [] 78s
+14343235 excludes [] 75s
+14356537 excludes [] 77s
+14266927 excludes [] 93s
+14176825 excludes [] 119s
+14464475 excludes [] 33s
+14411579 excludes [] 66s
+14394121 excludes [] 98s
+14427101 excludes [] 74s
+14706307 excludes [] 41s
+14774383 excludes [] 42s
+14612045 excludes [] 75s
+14455903 excludes [] 121s
+14750161 excludes [] 73s
+14742065 excludes [] 103s
+14967875 excludes [] 43s
+15040025 excludes [] 42s
+14873495 excludes [] 96s
+14953315 excludes [] 83s
+14966315 excludes [] 75s
+13869487 excludes [] 372s
+14811335 excludes [] 135s
+14874761 excludes [] 122s
+12704653 excludes [] 743s
+15162625 excludes [] 45s
+15045055 excludes [] 73s
+15092441 excludes [] 73s
+14811013 excludes [] 182s
+15266251 excludes [] 42s
+15101735 excludes [] 81s
+15118831 excludes [] 85s
+15417493 excludes [] 55s
+15283775 excludes [] 78s
+15203485 excludes [] 125s
+15447019 excludes [] 74s
+15410813 excludes [] 97s
+15443675 excludes [] 85s
+15475915 excludes [] 79s
+15362545 excludes [] 129s
+15437947 excludes [] 104s
+15632275 excludes [] 50s
+15670655 excludes [] 45s
+15704755 excludes [] 23s
+15638425 excludes [] 84s
+15568345 excludes [] 103s
+15549365 excludes [] 137s
+15518705 excludes [] 141s
+15575581 excludes [] 109s
+13545539 excludes [] 721s
+15812201 excludes [] 42s
+15670837 excludes [] 79s
+15881425 excludes [] 46s
+15897637 excludes [] 44s
+13436423 excludes [] 777s
+15835963 excludes [] 85s
+15843835 excludes [] 84s
+16012555 excludes [] 90s
+15456791 excludes [] 301s
+16029559 excludes [] 81s
+15993845 excludes [] 108s
+15921665 excludes [] 135s
+14695265 excludes [] 544s
+16115677 excludes [] 108s
+16302125 excludes [] 46s
+16158331 excludes [] 91s
+16203979 excludes [] 88s
+16193975 excludes [] 90s
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+    from multiprocessing.spawn import spawn_main; spawn_main(parent_pid=3728, pipe_handle=436)
+                                                  ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Irina\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\spawn.py", line 122, in spawn_main
+    exitcode = _main(fd, parent_sentinel)
+  File "C:\Users\Irina\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\spawn.py", line 132, in _main
+    self = reduction.pickle.load(from_parent)
+  File "C:\Users\Irina\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\connection.py", line 1205, in rebuild_pipe_connection
+    handle = dh.detach()
+  File "C:\Users\Irina\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\reduction.py", line 131, in detach
+    return _winapi.DuplicateHandle(
+           ~~~~~~~~~~~~~~~~~~~~~~~^
+        proc, self._handle, _winapi.GetCurrentProcess(),
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        self._access, False, _winapi.DUPLICATE_CLOSE_SOURCE)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+PermissionError: [WinError 5] Access is denied
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+    from multiprocessing.spawn import spawn_main; spawn_main(parent_pid=3728, pipe_handle=428)
+                                                  ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Irina\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\spawn.py", line 113, in spawn_main
+    new_handle = reduction.duplicate(pipe_handle,
+                                     source_process=source_process)
+  File "C:\Users\Irina\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\reduction.py", line 79, in duplicate
+    return _winapi.DuplicateHandle(
+           ~~~~~~~~~~~~~~~~~~~~~~~^
+        source_process, handle, target_process,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        0, inheritable, _winapi.DUPLICATE_SAME_ACCESS)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+PermissionError: [WinError 5] Access is denied
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+    from multiprocessing.spawn import spawn_main; spawn_main(parent_pid=3728, pipe_handle=332)
+                                                  ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Irina\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\spawn.py", line 122, in spawn_main
+    exitcode = _main(fd, parent_sentinel)
+  File "C:\Users\Irina\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\spawn.py", line 132, in _main
+    self = reduction.pickle.load(from_parent)
+  File "C:\Users\Irina\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\connection.py", line 1205, in rebuild_pipe_connection
+    handle = dh.detach()
+  File "C:\Users\Irina\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\reduction.py", line 131, in detach
+    return _winapi.DuplicateHandle(
+           ~~~~~~~~~~~~~~~~~~~~~~~^
+        proc, self._handle, _winapi.GetCurrentProcess(),
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        self._access, False, _winapi.DUPLICATE_CLOSE_SOURCE)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+PermissionError: [WinError 5] Access is denied
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+    from multiprocessing.spawn import spawn_main; spawn_main(parent_pid=3728, pipe_handle=424)
+                                                  ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Irina\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\spawn.py", line 113, in spawn_main
+    new_handle = reduction.duplicate(pipe_handle,
+                                     source_process=source_process)
+  File "C:\Users\Irina\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\reduction.py", line 79, in duplicate
+    return _winapi.DuplicateHandle(
+           ~~~~~~~~~~~~~~~~~~~~~~~^
+        source_process, handle, target_process,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        0, inheritable, _winapi.DUPLICATE_SAME_ACCESS)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+PermissionError: [WinError 5] Access is denied
+Process SpawnPoolWorker-23:
+Traceback (most recent call last):
+  File "C:\Users\Irina\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\pool.py", line 131, in worker
+    put((job, i, result))
+    ~~~^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Irina\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\queues.py", line 394, in put
+    self._writer.send_bytes(obj)
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "C:\Users\Irina\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\connection.py", line 205, in send_bytes
+    self._send_bytes(m[offset:offset + size])
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Irina\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\connection.py", line 294, in _send_bytes
+    ov, err = _winapi.WriteFile(self._handle, buf, overlapped=True)
+              ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+BrokenPipeError: [WinError 232] The pipe is being closed
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\Irina\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\process.py", line 313, in _bootstrap
+    self.run()
+    ~~~~~~~~^^
+  File "C:\Users\Irina\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Irina\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\pool.py", line 136, in worker
+    put((job, i, (False, wrapped)))
+    ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Irina\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\queues.py", line 394, in put
+    self._writer.send_bytes(obj)
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "C:\Users\Irina\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\connection.py", line 205, in send_bytes
+    self._send_bytes(m[offset:offset + size])
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Irina\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\connection.py", line 294, in _send_bytes
+    ov, err = _winapi.WriteFile(self._handle, buf, overlapped=True)
+              ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+BrokenPipeError: [WinError 232] The pipe is being closed
+Process SpawnPoolWorker-19:
+Traceback (most recent call last):
+  File "C:\Users\Irina\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\pool.py", line 131, in worker
+    put((job, i, result))
+    ~~~^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Irina\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\queues.py", line 394, in put
+    self._writer.send_bytes(obj)
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "C:\Users\Irina\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\connection.py", line 205, in send_bytes
+    self._send_bytes(m[offset:offset + size])
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Irina\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\connection.py", line 294, in _send_bytes
+    ov, err = _winapi.WriteFile(self._handle, buf, overlapped=True)
+              ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+BrokenPipeError: [WinError 232] The pipe is being closed
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\Irina\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\process.py", line 313, in _bootstrap
+    self.run()
+    ~~~~~~~~^^
+  File "C:\Users\Irina\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Irina\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\pool.py", line 136, in worker
+    put((job, i, (False, wrapped)))
+    ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Irina\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\queues.py", line 394, in put
+    self._writer.send_bytes(obj)
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "C:\Users\Irina\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\connection.py", line 205, in send_bytes
+    self._send_bytes(m[offset:offset + size])
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Irina\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\connection.py", line 294, in _send_bytes
+    ov, err = _winapi.WriteFile(self._handle, buf, overlapped=True)
+              ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+BrokenPipeError: [WinError 232] The pipe is being closed
+Process SpawnPoolWorker-17:
+Traceback (most recent call last):
+  File "C:\Users\Irina\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\pool.py", line 131, in worker
+    put((job, i, result))
+    ~~~^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Irina\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\queues.py", line 394, in put
+    self._writer.send_bytes(obj)
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "C:\Users\Irina\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\connection.py", line 205, in send_bytes
+    self._send_bytes(m[offset:offset + size])
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Irina\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\connection.py", line 294, in _send_bytes
+    ov, err = _winapi.WriteFile(self._handle, buf, overlapped=True)
+              ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+BrokenPipeError: [WinError 232] The pipe is being closed
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\Irina\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\process.py", line 313, in _bootstrap
+    self.run()
+    ~~~~~~~~^^
+  File "C:\Users\Irina\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Irina\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\pool.py", line 136, in worker
+    put((job, i, (False, wrapped)))
+    ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Irina\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\queues.py", line 394, in put
+    self._writer.send_bytes(obj)
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "C:\Users\Irina\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\connection.py", line 205, in send_bytes
+    self._send_bytes(m[offset:offset + size])
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Irina\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\connection.py", line 294, in _send_bytes
+    ov, err = _winapi.WriteFile(self._handle, buf, overlapped=True)
+              ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+BrokenPipeError: [WinError 232] The pipe is being closed
+Process SpawnPoolWorker-22:
+Traceback (most recent call last):
+  File "C:\Users\Irina\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\pool.py", line 131, in worker
+    put((job, i, result))
+    ~~~^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Irina\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\queues.py", line 394, in put
+    self._writer.send_bytes(obj)
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "C:\Users\Irina\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\connection.py", line 205, in send_bytes
+    self._send_bytes(m[offset:offset + size])
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Irina\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\connection.py", line 294, in _send_bytes
+    ov, err = _winapi.WriteFile(self._handle, buf, overlapped=True)
+              ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+BrokenPipeError: [WinError 232] The pipe is being closed
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\Irina\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\process.py", line 313, in _bootstrap
+    self.run()
+    ~~~~~~~~^^
+  File "C:\Users\Irina\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Irina\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\pool.py", line 136, in worker
+    put((job, i, (False, wrapped)))
+    ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Irina\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\queues.py", line 394, in put
+    self._writer.send_bytes(obj)
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "C:\Users\Irina\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\connection.py", line 205, in send_bytes
+    self._send_bytes(m[offset:offset + size])
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Irina\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\connection.py", line 294, in _send_bytes
+    ov, err = _winapi.WriteFile(self._handle, buf, overlapped=True)
+              ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+BrokenPipeError: [WinError 232] The pipe is being closed
+Process SpawnPoolWorker-21:
+Traceback (most recent call last):
+  File "C:\Users\Irina\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\pool.py", line 131, in worker
+    put((job, i, result))
+    ~~~^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Irina\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\queues.py", line 394, in put
+    self._writer.send_bytes(obj)
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "C:\Users\Irina\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\connection.py", line 205, in send_bytes
+    self._send_bytes(m[offset:offset + size])
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Irina\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\connection.py", line 294, in _send_bytes
+    ov, err = _winapi.WriteFile(self._handle, buf, overlapped=True)
+              ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+BrokenPipeError: [WinError 232] The pipe is being closed
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\Irina\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\process.py", line 313, in _bootstrap
+    self.run()
+    ~~~~~~~~^^
+  File "C:\Users\Irina\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Irina\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\pool.py", line 136, in worker
+    put((job, i, (False, wrapped)))
+    ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Irina\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\queues.py", line 394, in put
+    self._writer.send_bytes(obj)
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "C:\Users\Irina\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\connection.py", line 205, in send_bytes
+    self._send_bytes(m[offset:offset + size])
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Irina\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\connection.py", line 294, in _send_bytes
+    ov, err = _winapi.WriteFile(self._handle, buf, overlapped=True)
+              ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+BrokenPipeError: [WinError 232] The pipe is being closed
+Process SpawnPoolWorker-24:
+Traceback (most recent call last):
+  File "C:\Users\Irina\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\pool.py", line 131, in worker
+    put((job, i, result))
+    ~~~^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Irina\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\queues.py", line 394, in put
+    self._writer.send_bytes(obj)
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "C:\Users\Irina\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\connection.py", line 205, in send_bytes
+    self._send_bytes(m[offset:offset + size])
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Irina\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\connection.py", line 294, in _send_bytes
+    ov, err = _winapi.WriteFile(self._handle, buf, overlapped=True)
+              ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+BrokenPipeError: [WinError 232] The pipe is being closed
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\Irina\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\process.py", line 313, in _bootstrap
+    self.run()
+    ~~~~~~~~^^
+  File "C:\Users\Irina\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Irina\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\pool.py", line 136, in worker
+    put((job, i, (False, wrapped)))
+    ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Irina\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\queues.py", line 394, in put
+    self._writer.send_bytes(obj)
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "C:\Users\Irina\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\connection.py", line 205, in send_bytes
+    self._send_bytes(m[offset:offset + size])
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Irina\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\connection.py", line 294, in _send_bytes
+    ov, err = _winapi.WriteFile(self._handle, buf, overlapped=True)
+              ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+BrokenPipeError: [WinError 232] The pipe is being closed
+Process SpawnPoolWorker-16:
+Traceback (most recent call last):
+  File "C:\Users\Irina\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\pool.py", line 131, in worker
+    put((job, i, result))
+    ~~~^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Irina\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\queues.py", line 394, in put
+    self._writer.send_bytes(obj)
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "C:\Users\Irina\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\connection.py", line 205, in send_bytes
+    self._send_bytes(m[offset:offset + size])
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Irina\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\connection.py", line 294, in _send_bytes
+    ov, err = _winapi.WriteFile(self._handle, buf, overlapped=True)
+              ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+BrokenPipeError: [WinError 232] The pipe is being closed
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\Irina\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\process.py", line 313, in _bootstrap
+    self.run()
+    ~~~~~~~~^^
+  File "C:\Users\Irina\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Irina\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\pool.py", line 136, in worker
+    put((job, i, (False, wrapped)))
+    ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Irina\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\queues.py", line 394, in put
+    self._writer.send_bytes(obj)
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "C:\Users\Irina\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\connection.py", line 205, in send_bytes
+    self._send_bytes(m[offset:offset + size])
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Irina\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\connection.py", line 294, in _send_bytes
+    ov, err = _winapi.WriteFile(self._handle, buf, overlapped=True)
+              ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+BrokenPipeError: [WinError 232] The pipe is being closed
+Process SpawnPoolWorker-15:
+Traceback (most recent call last):
+  File "C:\Users\Irina\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\pool.py", line 131, in worker
+    put((job, i, result))
+    ~~~^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Irina\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\queues.py", line 394, in put
+    self._writer.send_bytes(obj)
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "C:\Users\Irina\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\connection.py", line 205, in send_bytes
+    self._send_bytes(m[offset:offset + size])
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Irina\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\connection.py", line 294, in _send_bytes
+    ov, err = _winapi.WriteFile(self._handle, buf, overlapped=True)
+              ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+BrokenPipeError: [WinError 232] The pipe is being closed
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\Irina\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\process.py", line 313, in _bootstrap
+    self.run()
+    ~~~~~~~~^^
+  File "C:\Users\Irina\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Irina\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\pool.py", line 136, in worker
+    put((job, i, (False, wrapped)))
+    ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Irina\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\queues.py", line 394, in put
+    self._writer.send_bytes(obj)
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "C:\Users\Irina\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\connection.py", line 205, in send_bytes
+    self._send_bytes(m[offset:offset + size])
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Irina\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\connection.py", line 294, in _send_bytes
+    ov, err = _winapi.WriteFile(self._handle, buf, overlapped=True)
+              ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+BrokenPipeError: [WinError 232] The pipe is being closed
+Process SpawnPoolWorker-18:
+Traceback (most recent call last):
+  File "C:\Users\Irina\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\pool.py", line 131, in worker
+    put((job, i, result))
+    ~~~^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Irina\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\queues.py", line 394, in put
+    self._writer.send_bytes(obj)
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "C:\Users\Irina\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\connection.py", line 205, in send_bytes
+    self._send_bytes(m[offset:offset + size])
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Irina\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\connection.py", line 294, in _send_bytes
+    ov, err = _winapi.WriteFile(self._handle, buf, overlapped=True)
+              ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+BrokenPipeError: [WinError 232] The pipe is being closed
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\Irina\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\process.py", line 313, in _bootstrap
+    self.run()
+    ~~~~~~~~^^
+  File "C:\Users\Irina\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Irina\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\pool.py", line 136, in worker
+    put((job, i, (False, wrapped)))
+    ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Irina\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\queues.py", line 394, in put
+    self._writer.send_bytes(obj)
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "C:\Users\Irina\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\connection.py", line 205, in send_bytes
+    self._send_bytes(m[offset:offset + size])
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Irina\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\connection.py", line 294, in _send_bytes
+    ov, err = _winapi.WriteFile(self._handle, buf, overlapped=True)
+              ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+BrokenPipeError: [WinError 232] The pipe is being closed
+Process SpawnPoolWorker-20:
+Traceback (most recent call last):
+  File "C:\Users\Irina\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\pool.py", line 131, in worker
+    put((job, i, result))
+    ~~~^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Irina\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\queues.py", line 394, in put
+    self._writer.send_bytes(obj)
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "C:\Users\Irina\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\connection.py", line 205, in send_bytes
+    self._send_bytes(m[offset:offset + size])
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Irina\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\connection.py", line 294, in _send_bytes
+    ov, err = _winapi.WriteFile(self._handle, buf, overlapped=True)
+              ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+BrokenPipeError: [WinError 232] The pipe is being closed
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\Irina\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\process.py", line 313, in _bootstrap
+    self.run()
+    ~~~~~~~~^^
+  File "C:\Users\Irina\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Irina\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\pool.py", line 136, in worker
+    put((job, i, (False, wrapped)))
+    ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Irina\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\queues.py", line 394, in put
+    self._writer.send_bytes(obj)
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "C:\Users\Irina\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\connection.py", line 205, in send_bytes
+    self._send_bytes(m[offset:offset + size])
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Irina\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\connection.py", line 294, in _send_bytes
+    ov, err = _winapi.WriteFile(self._handle, buf, overlapped=True)
+              ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+BrokenPipeError: [WinError 232] The pipe is being closed

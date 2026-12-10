@@ -1138,6 +1138,12 @@ import LeanCheck.ThreePrimesTwoLevelExampleM73
 import LeanCheck.ThreePrimesTwoLevelExampleM73Axioms
 import LeanCheck.ThreePrimesChainsM74
 import LeanCheck.ThreePrimesChainsM74Axioms
+import LeanCheck.ThreePrimesGapM14
+import LeanCheck.ThreePrimesGapM14Axioms
+import LeanCheck.ThreePrimesPlaneM15
+import LeanCheck.ThreePrimesPlaneM15Axioms
+import LeanCheck.ThreePrimesSigmaClassesM70
+import LeanCheck.ThreePrimesSigmaClassesM70Axioms
 import LeanCheck.TwoPrimesCircuitQ
 import LeanCheck.TwoPrimesRecordsQ
 import LeanCheck.TwoPrimesBohmQ

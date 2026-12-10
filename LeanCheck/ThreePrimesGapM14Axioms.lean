@@ -1,0 +1,3 @@
+import LeanCheck.ThreePrimesGapM14
+#print axioms ThreePrimesGapM14.cross_bounds_M14
+#print axioms ThreePrimesGapM14.proportional_M14

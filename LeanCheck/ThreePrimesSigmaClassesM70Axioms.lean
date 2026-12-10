@@ -1,0 +1,7 @@
+import LeanCheck.ThreePrimesSigmaClassesM70
+#print axioms ThreePrimesSigmaClassesM70.nested_mean
+#print axioms ThreePrimesSigmaClassesM70.J_mono
+#print axioms ThreePrimesSigmaClassesM70.card_J_bounds
+#print axioms ThreePrimesSigmaClassesM70.factor_near
+#print axioms ThreePrimesSigmaClassesM70.endpoint_sigma
+#print axioms ThreePrimesSigmaClassesM70.short_sigma

@@ -1,0 +1,3 @@
+import LeanCheck.ThreePrimesPlaneM15
+#print axioms ThreePrimesPlaneM15.relation_M15
+#print axioms ThreePrimesPlaneM15.rational_sq_M15

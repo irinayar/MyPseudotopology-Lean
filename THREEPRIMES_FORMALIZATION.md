@@ -385,3 +385,14 @@ For levels `q = p ^ (j ^ 2)` of the three bases and `rho = (1 - r) / r > 1`, two
 - `ratio_le`, `mono_le`: the chain of links bounds `q (i + d) <= rho ^ d q i`, and a strictly increasing chain is monotone.
 
 Not in this module: parts (b) and (c) of the proposition (the window outside all dead zones, and the effective length of the free interval by a lower bound for linear forms in logarithms) and the evaluation of `q_0(r)`. Axiom file: `propext`, `Classical.choice`, `Quot.sound` only. Typechecked with Lean 4.35.0 and Mathlib; Claude, 9 December 2026.
+
+## Close integer points and the plane relation (`ThreePrimesGapM14`, `ThreePrimesPlaneM15`)
+
+- `ThreePrimesGapM14`: let `v = (1, alpha, beta)` with `|alpha|, |beta| <= 1`; an integer point `(n, m, l)` with `n >= 1` is `delta`-close to the ray of `v` when `|m - alpha n| <= delta` and `|l - beta n| <= delta`. `cross_bounds_M14` bounds the cross product `h` of two close points (a small integer vector orthogonal to the first, so `h . v` is very small); `proportional_M14`: if `|h . v| >= phi(||h||)` for all nonzero integer `h`, with `phi` antitone and large enough at the relevant size, the two points are proportional.
+- `ThreePrimesPlaneM15`: `relation_M15`: for `d = K (rho - 1/rho)`, `d' = K (sigma - 1/sigma)`, `e = K (rho sigma - 1/(rho sigma))` one has `K^2 ((e^2 - d^2 - d'^2)^2 - 4 d^2 d'^2) = d^2 d'^2 e^2`; `rational_sq_M15`: if `d, d', e` are nonzero integers, then `K^2` is rational (three points of one family in an exact plane).
+
+## Single classes of the ball: the constant sigma(r) (`ThreePrimesSigmaClassesM70`)
+
+For the targets `0` the factor of one block is at most `sigma(r) + o(1)` at the radius `r` (`ThreePrimesSigmaM64`). The sandwich of the ball uses the radii `r +- epsilon` with `epsilon = 1 / p^(2m+1)`; the sets of digits for these radii are nested with the one for `r`, so their uniform laws differ by `O(epsilon / r)`. `nested_mean`: for `A` contained in `B` the means differ by at most `2 (|B| - |A|) / |B|`; `J_mono`, `card_J_bounds`: the digit sets for nearby radii; `factor_near`: the factor at a radius within `epsilon` of `r`; `endpoint_sigma`: the endpoint statement for every `a < log (1 / sigma(r))`; `short_sigma`: the larger range on short sets for every such `a`. Not in this module: the endpoint `a = log (1 / sigma(r))` itself, which needs a rate in `block_sigma`. Claude, 6 December 2026; checked by nobody else.
+
+Axiom files of M14, M15 and M70: `propext`, `Classical.choice`, `Quot.sound` only. Typechecked with Lean 4.35.0 and Mathlib on 10 December 2026 (M14 with one unused-variable warning, M15 with a deprecation warning for the import `Mathlib.Data.Real.Basic`).

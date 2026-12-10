@@ -1,0 +1,15 @@
+stretches: 133
+kappa: min 0.02897  median 0.37263  max 1.5637
+  share with kappa <= 0.05: 0.015
+  share with kappa <= 0.1: 0.030
+  share with kappa <= 0.2: 0.113
+  share with kappa <= 0.5: 0.752
+  share with kappa <= 1: 0.977
+  share with kappa <= 2: 1.000
+  share with kappa <= 5: 1.000
+running minima of kappa (a, exponents, kappa):
+   (2.639, (1, 1, 1), 0.4409873751164595)
+   (3.584, (2, 1, 1), 0.3123399137139645)
+   (4.605, (2, 2, 1), 0.10925215084253895)
+   (32.236, (17, 14, 12), 0.04965501594713377)
+   (32.252, (18, 14, 12), 0.028970167078029567)

@@ -1,0 +1,7 @@
+d = 1, q = 3, exceptional primes [5, 13], m = 195: ok
+d = 3, q = 5, exceptional primes [7, 13], m = 455: ok
+d = -2, q = 3, exceptional primes [7, 17], m = 357: ok
+d = 2, q = 5, exceptional primes [3, 11], m = 165: ok
+d = -3, q = 5, exceptional primes [11], m = 55: ok
+part 1: modular pairs tested: 9230400
+part 2: prime factors of the sums checked (i <= 10, j <= 2): 195

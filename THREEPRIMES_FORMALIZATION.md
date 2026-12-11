@@ -396,3 +396,12 @@ Not in this module: parts (b) and (c) of the proposition (the window outside all
 For the targets `0` the factor of one block is at most `sigma(r) + o(1)` at the radius `r` (`ThreePrimesSigmaM64`). The sandwich of the ball uses the radii `r +- epsilon` with `epsilon = 1 / p^(2m+1)`; the sets of digits for these radii are nested with the one for `r`, so their uniform laws differ by `O(epsilon / r)`. `nested_mean`: for `A` contained in `B` the means differ by at most `2 (|B| - |A|) / |B|`; `J_mono`, `card_J_bounds`: the digit sets for nearby radii; `factor_near`: the factor at a radius within `epsilon` of `r`; `endpoint_sigma`: the endpoint statement for every `a < log (1 / sigma(r))`; `short_sigma`: the larger range on short sets for every such `a`. Not in this module: the endpoint `a = log (1 / sigma(r))` itself, which needs a rate in `block_sigma`. Claude, 6 December 2026; checked by nobody else.
 
 Axiom files of M14, M15 and M70: `propext`, `Classical.choice`, `Quot.sound` only. Typechecked with Lean 4.35.0 and Mathlib on 10 December 2026 (M14 with one unused-variable warning, M15 with a deprecation warning for the import `Mathlib.Data.Real.Basic`).
+
+## The window outside the zones of order 0 (`ThreePrimesWindowM75`)
+
+Abstract form of part (b) of the restatement of Proposition 3.47 (chains of dead zones of order 0; Section 3.17 of ThreePrimesIII). Let `0 < r`, `rho > 1` with `r (1 + rho) = 1`, and let `q : N -> R` be a strictly increasing, positive, unbounded enumeration of the levels, whose zone of order 0 is `[r q l, (1 - r) q l]`. Assume the conclusion of part (a) in this form: from an index `N0` on, for every `i` there is `j` with `i <= j <= i + 2` and `rho q j < q (j + 1)` (a broken link; a chain beyond the cutoff has at most three levels).
+
+- `window`: for every `K > rho ^ 3` there is `x0` such that for every real `x >= x0` there is `y` with `x < y <= K x` which lies in no zone `[r q l, (1 - r) q l]`. The proof takes the first index `i` with `(1 - r) q i >= x`, then the first broken link `j >= i` (at most two steps further, so `q j <= rho ^ 2 q i` and `(1 - r) q j <= rho ^ 3 x`), and a point just above `(1 - r) q j`.
+- `ratio_run`: inside a run of linked levels `q (i + d) <= rho ^ d q i`.
+
+Not in this module: the passage from the chains of `ThreePrimesChainsM74` to the abstract form, part (c) (the effective length of the gap by Matveev's theorem), the evaluation of `q_0(r)`. Axiom file: `propext`, `Classical.choice`, `Quot.sound` only. Typechecked with Lean 4.35.0 and Mathlib; Claude, 10 December 2026.

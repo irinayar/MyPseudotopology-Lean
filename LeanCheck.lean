@@ -1145,6 +1145,8 @@ import LeanCheck.ThreePrimesPlaneM15
 import LeanCheck.ThreePrimesPlaneM15Axioms
 import LeanCheck.ThreePrimesSigmaClassesM70
 import LeanCheck.ThreePrimesSigmaClassesM70Axioms
+import LeanCheck.ThreePrimesWindowM75
+import LeanCheck.ThreePrimesWindowM75Axioms
 import LeanCheck.TwoPrimesCircuitQ
 import LeanCheck.TwoPrimesRecordsQ
 import LeanCheck.TwoPrimesBohmQ

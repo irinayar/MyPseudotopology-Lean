@@ -405,3 +405,11 @@ Abstract form of part (b) of the restatement of Proposition 3.47 (chains of dead
 - `ratio_run`: inside a run of linked levels `q (i + d) <= rho ^ d q i`.
 
 Not in this module: the passage from the chains of `ThreePrimesChainsM74` to the abstract form, part (c) (the effective length of the gap by Matveev's theorem), the evaluation of `q_0(r)`. Axiom file: `propext`, `Classical.choice`, `Quot.sound` only. Typechecked with Lean 4.35.0 and Mathlib; Claude, 10 December 2026.
+
+## The integer window with shifted zones (`ThreePrimesIntegerWindowM76`)
+
+Step 3 of part (c) of the restatement of Proposition 3.47 (chains of dead zones of order 0; Section 3.17 of ThreePrimesIII). Let `0 < r`, `rho > 1` with `r (1 + rho) = 1`, let `q : N -> R` be a strictly increasing, positive, unbounded enumeration of the levels, and `t : N -> R` shifts with `0 <= t l <= 1`, so that the shifted zone of order 0 of the `l`-th level is `[r q l + t l, (1 - r) q l + t l]`. Assume the abstract conclusion of part (a) as in `ThreePrimesWindowM75` (from `N0` on, among `rho q j < q (j + 1)` with `i <= j <= i + 2` at least one holds) and the hypothesis (gap): from `N1` on, every broken link `rho q i < q (i + 1)` has `r q (i + 1) - (1 - r) q i > 2`.
+
+- `integer_window`: for every `K > rho ^ 3` there is `k0` such that for every integer `k >= k0` there is an integer `k'` with `k < k' <= K k` which lies in no shifted zone. The proof takes the first level whose shifted zone ends at or after `k + 1`, the first broken link `j` at or after it (at most two steps further, so `(1 - r) q j <= rho ^ 3 (k + 1)`), and the least integer above `(1 - r) q j + 1`.
+
+Not in this module: the passage from the levels `p ^ (j ^ 2)` and the chains of `ThreePrimesChainsM74` to the abstract property, the bound for the gap (a lower bound for a linear form in three logarithms, by the theorem of Matveev), and the evaluation of `q_0(r)`. Axiom file: `propext`, `Classical.choice`, `Quot.sound` only. Typechecked with Lean 4.35.0 and Mathlib; Claude, 11 December 2026.

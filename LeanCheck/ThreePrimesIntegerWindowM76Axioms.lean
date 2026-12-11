@@ -1,0 +1,2 @@
+import LeanCheck.ThreePrimesIntegerWindowM76
+#print axioms ThreePrimesIntegerWindowM76.integer_window

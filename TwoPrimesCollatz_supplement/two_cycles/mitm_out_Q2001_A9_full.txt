@@ -1,0 +1,3 @@
+A = 9 done; windows searched so far 99, skipped 0, cycles 0
+cycles (sign, q, A, L, n1): []
+skipped windows (sign, q, A, L, list size): [] 

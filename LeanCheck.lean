@@ -1153,4 +1153,5 @@ import LeanCheck.TwoPrimesBoundQ
 import LeanCheck.TwoPrimesShiftQ
 import LeanCheck.TwoPrimesTypeCQ
 import LeanCheck.TwoPrimesTwoCycleQ
+import LeanCheck.TwoPrimesTwoCycleQ2
 import LeanCheck.TwoPrimesAxioms77

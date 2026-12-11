@@ -1,0 +1,1 @@
+-28612 -26836 -14306 -6114 25948: |t| <= 30000 not certified by the gcds a,b <= 2400 and four large gcds; -28020 -13714 11454 by g(13122,4374)

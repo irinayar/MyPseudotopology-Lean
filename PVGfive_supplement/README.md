@@ -291,3 +291,8 @@ Results (`runs_2026-12-08/`):
 
 - `hw_search.py` is `hv_search.py` for primes p = 1 mod 1024 with w = v_2(lcm(2, ord_p(2), ord_p(3))) >= 10. Output: `runs_2026-12-10/hw_search_out.txt`.
 - Result: 46 primes below 464897 have w >= 10 (w = 10: 20, 11: 15, 12: 5, 13: 3, 14, 15, 16: one each); **none excludes any of the eight values -300, -278, -222, -74, 68, 84, 156, 182**. The conditions w >= 10 (-278), w >= 11 (68), w >= 14 (-74), w >= 15 (-222) are met by 46, 26, 3 and 2 of these primes. The run stopped at its time cap at p = 464897 (not tested); composite moduli and larger primes are not covered.
+
+### Products of a long-period prime and a small prime (10 December 2026, 18:10 to 18:56 Phoenix)
+
+- `pr_search.py` (arguments: part, number of parts, time cap in seconds; reads `runs_2026-12-10/hv_search_out.txt` and `hw_search_out.txt`, which must be in the working folder) tests M' = p*r, p one of the 58 primes with v >= 6 or the 46 primes with w >= 10 found above, r a prime 5 <= r <= 47, with the class-restricted (2,2) test on the eight values -300, -278, -222, -74, 68, 84, 156, 182. Output: `runs_2026-12-10/pr_search_out.txt` (three workers concatenated; one worker was stopped by hand on a very slow modulus after its last printed line).
+- Result: 147 products tested (84 with v >= 6, 63 with w >= 10), all products p*r <= 450571 among them (largest tested 669239); **none excludes any of the eight values**. 824 of the 971 products p*r <= 6000000 were not tested.

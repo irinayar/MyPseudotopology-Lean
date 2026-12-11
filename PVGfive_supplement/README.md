@@ -296,3 +296,8 @@ Results (`runs_2026-12-08/`):
 
 - `pr_search.py` (arguments: part, number of parts, time cap in seconds; reads `runs_2026-12-10/hv_search_out.txt` and `hw_search_out.txt`, which must be in the working folder) tests M' = p*r, p one of the 58 primes with v >= 6 or the 46 primes with w >= 10 found above, r a prime 5 <= r <= 47, with the class-restricted (2,2) test on the eight values -300, -278, -222, -74, 68, 84, 156, 182. Output: `runs_2026-12-10/pr_search_out.txt` (three workers concatenated; one worker was stopped by hand on a very slow modulus after its last printed line).
 - Result: 147 products tested (84 with v >= 6, 63 with w >= 10), all products p*r <= 450571 among them (largest tested 669239); **none excludes any of the eight values**. 824 of the 971 products p*r <= 6000000 were not tested.
+
+### Second pass over the products p*r, cheapest first (10 December 2026, 19:29 to 19:55 Phoenix)
+
+- `pr2_search.py` takes the 824 products p*r <= 6000000 not tested by `pr_search.py` (it reads the outputs `pr_out_0..2.txt` of that program; their concatenation is `runs_2026-12-10/pr_search_out.txt`), sorts them by cost = max(ord 2, ord 3) * M', and tests them on the eight values with the class-restricted (2,2) test (three workers, 1500 seconds). Output: `runs_2026-12-10/pr2_search_out.txt`.
+- Result: 90 more products tested, up to M' = 5178853 (56 with v >= 6, 34 with w >= 10); **none excludes any of the eight values**. In all 237 of the 971 products have been tested; 734 were not reached in the time allowed.

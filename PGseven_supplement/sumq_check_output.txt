@@ -1,0 +1,21 @@
+Q = [3, 5, 7, 11, 13] pairs 8 x 8 y
+  x = [2, 4, 14, 32, 44, 212, 224, 322]
+  y = [15, 27, 39, 57, 135, 225, 435, 1275]
+  cross sums with a prime factor in Q: 0 ; condition (c) holds: True
+  all x even and not 0 mod q0: True ; all y odd multiples of q0: True
+Q = [3, 7, 31, 127, 8191] pairs 8 x 8 y
+  x = [2, 8, 10, 14, 38, 44, 50, 52]
+  y = [3, 9, 15, 45, 51, 57, 87, 129]
+  cross sums with a prime factor in Q: 0 ; condition (c) holds: True
+  all x even and not 0 mod q0: True ; all y odd multiples of q0: True
+Q = [5, 11, 17, 23, 29, 41] pairs 8 x 8 y
+  x = [2, 4, 8, 14, 22, 26, 38, 44]
+  y = [5, 35, 45, 125, 155, 175, 225, 345]
+  cross sums with a prime factor in Q: 0 ; condition (c) holds: True
+  all x even and not 0 mod q0: True ; all y odd multiples of q0: True
+Q = [3] pairs 8 x 8 y
+  x = [2, 4, 8, 10, 14, 16, 20, 22]
+  y = [3, 9, 15, 21, 27, 33, 39, 45]
+  cross sums with a prime factor in Q: 0 ; condition (c) holds: True
+  all x even and not 0 mod q0: True ; all y odd multiples of q0: True
+all constructions satisfy (a), (b), (c): True

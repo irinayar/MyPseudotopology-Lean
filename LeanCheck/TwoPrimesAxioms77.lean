@@ -58,4 +58,6 @@ import LeanCheck.TwoPrimesTwoCycleQ2
 #print axioms TwoPrimesTwoCycleQ.d_dvd
 #print axioms TwoPrimesTwoCycleQ.d_odd
 #print axioms TwoPrimesTwoCycleQ.d_mul_N
+#print axioms TwoPrimesTwoCycleQ.fixed_point_T
+#print axioms TwoPrimesTwoCycleQ.fixed_point_U
 #print axioms TwoPrimesTwoCycleQ2.prime_factor_mod_eight

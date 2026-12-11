@@ -17,6 +17,7 @@ import Mathlib.Data.Nat.Prime.Basic
 
 Not formalized: that all positive solutions of `x² − 2 y² = −1` are of this form, and the bounds on `N = (r − s)/2^a`.
 No cited theorem is used.
+* `fixed_point_T`, `fixed_point_U`: a cycle with one odd element is `n = 1` with `q + 1 = 2^v` (`T_q`) resp. `q = 2^v + 1` (`U_q`).
 * `d_mul_s`, `d_mul_r`, `d_dvd`, `d_odd`, `d_mul_N`: with `d = ε(2^(a+b) − q²)`: `d s = q + 2^a`, `d r = q + 2^b`, `d ∣ 2^a (2^c − 1)` for `b = a + c`, and `d` is odd for odd `q`, `a ≥ 1`
   (the divisibility `d ∣ 2^c − 1` follows); and `d |N| = 2^c − 1` for `r − s = ε 2^a N` (`d_mul_N`). The theorems of Beukers and Nagell are not formalized.
 -/
@@ -147,5 +148,29 @@ theorem d_mul_N (q s r ε N : ℤ) (a c : ℕ) (hε : ε * ε = 1) (h1 : 2 ^ a *
   have h2a : (2 : ℤ) ^ a ≠ 0 := pow_ne_zero a (by norm_num)
   apply mul_left_cancel₀ h2a
   linear_combination key
+
+/-- One odd element: `T_q(n) = n` means `q n + 1 = 2^v n`; then `n = 1` and `q + 1 = 2^v`. -/
+theorem fixed_point_T (n q v : ℕ) (hn : 0 < n) (h : q * n + 1 = 2 ^ v * n) : n = 1 ∧ q + 1 = 2 ^ v := by
+  have h1 : (n : ℤ) * (2 ^ v - q) = 1 := by
+    have : ((q * n + 1 : ℕ) : ℤ) = ((2 ^ v * n : ℕ) : ℤ) := by rw [h]
+    push_cast at this
+    linarith
+  have hn1 : (n : ℤ) = 1 := Int.eq_one_of_mul_eq_one_right (by positivity) h1
+  have hn2 : n = 1 := by exact_mod_cast hn1
+  subst hn2
+  refine ⟨rfl, ?_⟩
+  omega
+
+/-- The same for `U_q(n) = n`: `q n − 1 = 2^v n` gives `n = 1` and `q = 2^v + 1`. -/
+theorem fixed_point_U (n q v : ℕ) (hn : 0 < n) (h : q * n = 2 ^ v * n + 1) : n = 1 ∧ q = 2 ^ v + 1 := by
+  have h1 : (n : ℤ) * (q - 2 ^ v) = 1 := by
+    have : ((q * n : ℕ) : ℤ) = ((2 ^ v * n + 1 : ℕ) : ℤ) := by rw [h]
+    push_cast at this
+    linarith
+  have hn1 : (n : ℤ) = 1 := Int.eq_one_of_mul_eq_one_right (by positivity) h1
+  have hn2 : n = 1 := by exact_mod_cast hn1
+  subst hn2
+  refine ⟨rfl, ?_⟩
+  omega
 
 end TwoPrimesTwoCycleQ

@@ -11,3 +11,5 @@ import LeanCheck.PGCorefOne
 #print axioms PG.CorefOne.rat_usual
 #print axioms PG.CorefOne.prufer_discrete
 #print axioms PG.CorefOne.opening_coarsest
+#print axioms PG.CorefOne.unique_limits_of_pure_null
+#print axioms PG.CorefOne.section_theorem_unique_limits

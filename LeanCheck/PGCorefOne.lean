@@ -252,5 +252,44 @@ theorem opening_coarsest {J : Set (Set G)} (hJ : AdmIdeal J)
 
 end Opening
 
+section UniqueLimits
+
+/-- A null family whose only point filter `pure x` is `pure 0` has unique limits: if `F` and `F - z` are both null,
+then `pure z` is finer than the null filter `F + (-(F - z))`, so `pure z` is null and `z = 0`. This is the
+passage from the "pure-null" form of the Hausdorff property to unique limits of the PG. -/
+theorem unique_limits_of_pure_null {C : Set (Filter G)} (h : PG.NullFamily C)
+    (hp : ∀ x : G, (pure x : Filter G) ∈ C → x = 0) :
+    ∀ (F : Filter G) (x y : G), PG.conv C F x → PG.conv C F y → x = y := by
+  refine PG.hausdorff_iff.2 fun F z hF hFz => ?_
+  have hne : F.NeBot := h.ne F hF
+  have hK : Filter.map₂ (· + ·) F (Filter.map (fun x : G => -x) (Filter.map (fun y => y - z) F)) ∈ C :=
+    h.add F hF _ (h.neg _ hFz)
+  have hle : (pure z : Filter G) ≤
+      Filter.map₂ (· + ·) F (Filter.map (fun x : G => -x) (Filter.map (fun y => y - z) F)) := by
+    intro s hs
+    obtain ⟨A, hA, B, hB, hAB⟩ := Filter.mem_map₂_iff.1 hs
+    have hB' : (fun y : G => y - z) ⁻¹' ((fun x : G => -x) ⁻¹' B) ∈ F := hB
+    obtain ⟨a, haA, haB⟩ := Filter.nonempty_of_mem (Filter.inter_mem hA hB')
+    have hmem : a + -(a - z) ∈ s := hAB (Set.mem_image2_of_mem haA haB)
+    have : a + -(a - z) = z := by abel
+    rw [this] at hmem
+    exact hmem
+  have hpz : (pure z : Filter G) ∈ C := h.finer _ hK _ hle inferInstance
+  exact hp z hpz
+
+/-- **`thm:section`** with unique limits stated explicitly: under the hypothesis of `section_theorem` some free
+ultrafilter `u` on `G` has a PG `ξ(u)` in which a filter converging to two points has equal limits (Hausdorff) and
+which has no coreflection into the topological groups. -/
+theorem section_theorem_unique_limits {G : Type} [AddCommGroup G] (Z : AddSubgroup G) {ι : Type} [Infinite ι]
+    (S : ι → AddSubgroup (G ⧸ Z)) (hS : iSupIndep S) (h0 : ∀ i, S i ≠ ⊥) :
+    ∃ u : Ultrafilter G, (∀ a, u ≠ pure a) ∧
+      (∀ (F : Filter G) (x y : G), PG.conv (genFam (PG.Sel.ultraGen {u})) F x →
+        PG.conv (genFam (PG.Sel.ultraGen {u})) F y → x = y) ∧
+      ¬ CorefFour.HasCoref (genFam (PG.Sel.ultraGen {u})) := by
+  obtain ⟨u, hfree, hp, hno⟩ := section_theorem Z S hS h0
+  exact ⟨u, hfree, unique_limits_of_pure_null (genFam_nullFamily _) hp, hno⟩
+
+end UniqueLimits
+
 end CorefOne
 end PG

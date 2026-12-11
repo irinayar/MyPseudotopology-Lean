@@ -27,3 +27,7 @@ Imports `PGCorefOne` and `PGFourMinimax`; `PGCorefOneMoreAxioms.lean` prints the
 | Theorem 3.3 with metrizability stated | `PG.CorefOneMore.every_infinite_group_metrizable` | On every infinite abelian group there are a metrizable Hausdorff group topology `β` and an admissible ideal `J` such that the PG of `β` and `J` has no coreflection into the topological groups (the earlier `every_infinite_group_no_coreflection` states the Hausdorff group topology only; the countable base is in `allgroups_countable_base`). |
 | Corollary 6.2 (`cor:nonminimax`) with unique limits | `PG.CorefOneMore.nonminimax_unique_limits` | On an abelian group that is not minimax some free ultrafilter has a PG with explicit unique limits and no coreflection (the earlier `nonminimax_no_coreflection` states the pure-null form; the passage to unique limits is `unique_limits_of_pure_null`). |
 
+## Axioms of all the declarations the article uses (11 December 2026)
+
+`LeanCheck/PGCorefAllAxioms.lean` imports `PGFourDirected`, `PGFourBohrSub`, `PGFourMinimax`, `PGFourSmall`, `PGFourSection`, `PGTwoGeneration`, `PGCorefOne` and `PGCorefOneMore` and prints the axioms of 69 declarations of these modules (the namespaces `PG.NoCore`, `PG.NoCoreAll`, `PG.SubIdeal`, `PG.Section4`, `PG.CorefFour`, `PG.MinimaxFour`, `PG.BohrSub`, `PG.SmallFour` and `PG.genFam_nullFamily`). Checked with Lean 4.35.0 and Mathlib on 2026-12-11: every one depends only on `propext`, `Classical.choice` and `Quot.sound`; no module of the list contains `sorry`.
+

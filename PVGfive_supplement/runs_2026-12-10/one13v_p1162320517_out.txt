@@ -1,0 +1,3 @@
+g 74578297944336277 bits 57 o2 166045788 o3 114 v,w 10 2 P2 166045788 P3 228 elements per class 1406
+triple table 253423 2 s
+odd |t| <= 100000 : passing 4 min |t| 7153 list [-46075, -7153, 73649, 84997] 63 s

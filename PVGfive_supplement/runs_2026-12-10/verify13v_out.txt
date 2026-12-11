@@ -1,0 +1,2 @@
+g 74578297944336277 v,w 10 2 P2 166045788 P3 228 triple table 253423
+odd t in [-7201,7201]: excluded 7201, passing 1: [-7153]

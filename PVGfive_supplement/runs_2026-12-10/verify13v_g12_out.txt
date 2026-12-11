@@ -1,0 +1,6 @@
+odd t in [-46075,-46075]: excluded 1, passing 0: []
+odd t in [-7153,-7153]: excluded 1, passing 0: []
+odd t in [84997,84997]: excluded 1, passing 0: []
+odd t in [73649,73649]: excluded 0, passing 1: [73649]
+odd t in [-7151,-7151]: excluded 1, passing 0: []
+odd t in [7153,7153]: excluded 1, passing 0: []

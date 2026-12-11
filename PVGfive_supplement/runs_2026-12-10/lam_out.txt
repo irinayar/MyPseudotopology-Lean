@@ -1,0 +1,19 @@
+known excluding moduli:
+1296991 lambda 0.546 v 4 w 2 ord 324 324
+722591 lambda 0.865 v 0 w 5 ord 88 352
+10557673 lambda 0.227 v 5 w 1 ord 486 486
+217613 lambda 0.233 v 3 w 2 ord 270 60
+337573 lambda 0.525 v 4 w 2 ord 324 162
+657379 lambda 0.269 v 4 w 2 ord 324 162
+248005 lambda 0.0661 v 1 w 8 ord 96 256
+1616797 lambda 0.11 v 4 w 2 ord 324 162
+613273 lambda 0.0206 v 3 w 2 ord 135 60
+4292911 lambda 0.00295 v 3 w 2 ord 135 60
+21845 lambda 0.0625 v 0 w 8 ord 16 256
+85 lambda 0.251 v 0 w 4 ord 8 16
+primes: n 104 min lambda 21.3 median 2.95e+08
+products: n 971 tested 237
+untested: min lambda 1.25 median 7.82e+08
+tested:   min lambda 2.27
+smallest 5 lambda among untested: [('1.25', 1114129), ('13', 2687017), ('44.3', 851981), ('82.3', 458759), ('359', 4874257)]
+smallest 5 lambda among primes: [('21.3', 65537), ('38.7', 59393), ('820', 139969), ('2.73e+03', 12289), ('2.77e+03', 17497)]

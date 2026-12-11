@@ -301,3 +301,10 @@ Results (`runs_2026-12-08/`):
 
 - `pr2_search.py` takes the 824 products p*r <= 6000000 not tested by `pr_search.py` (it reads the outputs `pr_out_0..2.txt` of that program; their concatenation is `runs_2026-12-10/pr_search_out.txt`), sorts them by cost = max(ord 2, ord 3) * M', and tests them on the eight values with the class-restricted (2,2) test (three workers, 1500 seconds). Output: `runs_2026-12-10/pr2_search_out.txt`.
 - Result: 90 more products tested, up to M' = 5178853 (56 with v >= 6, 34 with w >= 10); **none excludes any of the eight values**. In all 237 of the 971 products have been tested; 734 were not reached in the time allowed.
+
+### Expected coincidences lambda (10 December 2026, 20:28 to 21:05 Phoenix)
+
+- `lam.py` computes lambda(M') = (o2^2 / (2 * 3^(v+1))) * (o3^2 / (2 * 2^(w+2))) / M', the expected number of common residues of the two sets of the class-restricted (2,2) test if they were random (it reads the outputs of `hv_search.py`, `hw_search.py`, `pr_search.py`, `pr2_search.py` from the working folder). Output: `runs_2026-12-10/lam_out.txt`.
+- The twelve moduli that exclude values (85, 21845, 217613, 248005, 337573, 613273, 657379, 722591, 1296991, 1616797, 4292911, 10557673) all have lambda <= 0.87. The 104 primes of long period have lambda >= 21.3; of the products p*r the untested ones have lambda >= 359 except four: 1114129 (1.25), 2687017 (13), 851981 (44), 458759 (82).
+- `lam_test.py M` tests one modulus on the eight values: 1114129, 2687017 and 458759 exclude nothing (`runs_2026-12-10/lam_test_out.txt`); the test of 851981 was stopped by hand, unfinished.
+- This is a heuristic fitted to twelve cases, not a theorem.

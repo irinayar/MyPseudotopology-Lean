@@ -1,0 +1,4 @@
+458759 excluded [] time 1882
+1114129 excluded [] time 43
+2687017 excluded [] time 652
+851981 stopped by hand, unfinished

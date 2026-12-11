@@ -1,0 +1,50 @@
+q=3: min 1 (A=1, L=2)
+q=5: min 1 (A=2, L=5); min 13 (A=3, L=7); min 17 (A=3, L=7)
+q=7: min 1 (A=1, L=3)
+q=9: no cycle found
+q=11: no cycle found
+q=13: no cycle found
+q=15: min 1 (A=1, L=4)
+q=17: no cycle found
+q=19: no cycle found
+q=21: no cycle found
+q=23: no cycle found
+q=25: no cycle found
+q=27: no cycle found
+q=29: no cycle found
+q=31: min 1 (A=1, L=5)
+q=33: no cycle found
+q=35: no cycle found
+q=37: no cycle found
+q=39: no cycle found
+q=41: no cycle found
+q=43: no cycle found
+q=45: no cycle found
+q=47: no cycle found
+q=49: no cycle found
+q=51: no cycle found
+q=53: no cycle found
+q=55: no cycle found
+q=57: no cycle found
+q=59: no cycle found
+q=61: no cycle found
+q=63: min 1 (A=1, L=6)
+q=65: no cycle found
+q=67: no cycle found
+q=69: no cycle found
+q=71: no cycle found
+q=73: no cycle found
+q=75: no cycle found
+q=77: no cycle found
+q=79: no cycle found
+q=81: no cycle found
+q=83: no cycle found
+q=85: no cycle found
+q=87: no cycle found
+q=89: no cycle found
+q=91: no cycle found
+q=93: no cycle found
+q=95: no cycle found
+q=97: no cycle found
+q=99: no cycle found
+q=101: no cycle found

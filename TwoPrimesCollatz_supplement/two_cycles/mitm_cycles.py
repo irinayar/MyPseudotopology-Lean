@@ -33,8 +33,13 @@ def run(q, sign, n, A):
     return (m == n, tot)
 
 
+def best_h(A, L):
+    """split index h (left terms i <= h) minimizing the larger of the two list sizes"""
+    return min(range(1, A), key=lambda h: max(comb(L - 1, h - 1), comb(L - 1, A - h)))
+
+
 def search(q, A, L, d, sign):
-    h = A // 2
+    h = best_h(A, L)
     pw = [q ** (A - i) for i in range(1, A + 1)]      # pw[i-1] = q^(A-i)
     # left: V_1 < ... < V_(h-1), values in [1, L-1], and V_j <= L - (A - j)
     left = {}
@@ -80,7 +85,7 @@ if __name__ == "__main__":
             for q in range(3, QMAX + 1, 2):
                 for (L, d) in windows(q, A, sign):
                   if d == 0: continue
-                  h = A // 2
+                  h = best_h(A, L)
                   nl = comb(L - 1, h - 1) if h >= 1 else 1
                   nr = comb(L - 1, A - h)
                   if max(nl, nr) > CAP:

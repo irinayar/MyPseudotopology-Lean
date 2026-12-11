@@ -7,6 +7,7 @@ import LeanCheck.TwoPrimesShiftQ
 import LeanCheck.TwoPrimesTypeCQ
 import LeanCheck.TwoPrimesTwoCycleQ
 import LeanCheck.TwoPrimesTwoCycleQ2
+import LeanCheck.TwoPrimesWindowsQ
 
 #print axioms TwoPrimesQ.steps_plus
 #print axioms TwoPrimesQ.steps_minus
@@ -61,3 +62,5 @@ import LeanCheck.TwoPrimesTwoCycleQ2
 #print axioms TwoPrimesTwoCycleQ.fixed_point_T
 #print axioms TwoPrimesTwoCycleQ.fixed_point_U
 #print axioms TwoPrimesTwoCycleQ2.prime_factor_mod_eight
+#print axioms TwoPrimesWindowsQ.window_T
+#print axioms TwoPrimesWindowsQ.window_U

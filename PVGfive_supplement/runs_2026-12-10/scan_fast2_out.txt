@@ -1,0 +1,3 @@
+done gcds 45 with condition 0 tested 0 skipped 0 time 119
+done gcds 40 with condition 0 tested 0 skipped 0 time 119
+done gcds 39 with condition 0 tested 0 skipped 0 time 119

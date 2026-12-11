@@ -353,3 +353,9 @@ Results (`runs_2026-12-08/`):
 
 - `scan_fast.py part nparts AMAX costmax tmax` computes g(a,b) for b = 65536 j (a <= AMAX) and a = 65536 j (b <= AMAX) by modular reduction (gcd(2^a-1, 3^b-1) = gcd(2^a-1, (3^b mod (2^a-1)) - 1)), keeps the gcds whose own (v,w) meet a threshold of -28612, -26836, -14306, 25948 (v >= 12 or w >= 19; v >= 9 or w >= 17; v >= 12 or w >= 18; v >= 10 or w >= 16) and tests them with the meet-in-the-middle form of the direct test. Output `runs_2026-12-10/scan_fast_out.txt`.
 - Result: 43 gcds tested (all with w = 16; b = 65536 and 131072 with a <= 100000 completely, b = 196608 partly, in 1500 s; the part with a = 65536 j was not reached), **no exclusion**. The four integers -28612, -26836, -14306, 25948 are still not excluded.
+
+### Reverse case a = 65536 j; primes with w >= 17 (11 December 2026, 11:46 to 11:52 Phoenix)
+
+- `scan_fast2.py` (a = 65536 j, j <= 8, b <= 20000): 124 gcds, **none meets any threshold** of the four integers (`runs_2026-12-10/scan_fast2_out.txt`): a gcd with w >= 16 needs a prime p = 1 mod 2^16 with 2^16 | ord_p(3) (or of 2), and a = 65536 j gives none for b <= 20000.
+- `w17_primes.py E KMAX AMAX` lists primes p = k * 2^E + 1 with v_2(ord_p 3) = E and ord_p(2) <= AMAX: E = 17 (k <= 3*10^6): 12451841, 82444289, 3539599361, 5733744641, 331578474497; E = 18 (k <= 1.5*10^6): 1052508161; E = 19 (k <= 7*10^5): 150667264001. Their cycles of 3^m have p - 1 or (p-1)/k terms (10^7 to 1.5*10^11), too many for the Python programs; these are the first candidates for w >= 17 (-26836, -14306, -28612).
+- ChatGPT's independent enumeration of the exact representations of the five integers and its thresholds: PASS (Shared/From_ChatGPT_2026-12-11_PVG_FiveRepresentationAudit.md, 11:46); the gcd exclusions and the census of 6810 gcds are not yet replayed.

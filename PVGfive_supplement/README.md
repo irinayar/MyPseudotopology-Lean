@@ -352,4 +352,4 @@ Results (`runs_2026-12-08/`):
 ### Fast scan of gcds with long 2-adic period (11 December 2026, 11:07 to 11:33 Phoenix)
 
 - `scan_fast.py part nparts AMAX costmax tmax` computes g(a,b) for b = 65536 j (a <= AMAX) and a = 65536 j (b <= AMAX) by modular reduction (gcd(2^a-1, 3^b-1) = gcd(2^a-1, (3^b mod (2^a-1)) - 1)), keeps the gcds whose own (v,w) meet a threshold of -28612, -26836, -14306, 25948 (v >= 12 or w >= 19; v >= 9 or w >= 17; v >= 12 or w >= 18; v >= 10 or w >= 16) and tests them with the meet-in-the-middle form of the direct test. Output `runs_2026-12-10/scan_fast_out.txt`.
-- Result: 43 gcds tested (all with w = 16 or 17; AMAX = 100000, j <= 3 reached in 1500 s), **no exclusion**. The four integers -28612, -26836, -14306, 25948 are still not excluded.
+- Result: 43 gcds tested (all with w = 16; b = 65536 and 131072 with a <= 100000 completely, b = 196608 partly, in 1500 s; the part with a = 65536 j was not reached), **no exclusion**. The four integers -28612, -26836, -14306, 25948 are still not excluded.

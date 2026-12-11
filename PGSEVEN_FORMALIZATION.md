@@ -20,3 +20,13 @@ Imports `PGSevenFinite`.
 | Article | Declaration | What is formalized |
 |---|---|---|
 | Proposition 3.6 (`prop:tpnth`) | `PG.SevenNth.tpnth` (with `exists_nth_of_dvd`) | On `ℤ`, for any pseudotopological group convergence: let `N ≠ 0`, `u ≠ 0`, `v` odd, `u` and `v` coprime. If all but finitely many primes `p ≠ 2` with `p ∤ u v` for which `u t^N = -v` is solvable modulo `p` lie in `P`, and `P` omits a prime `q ≠ 2` with `q ∤ u v`, then `V_E` for `E ∪ {0} = 2ℤ ∪ T_P` is not the vicinity filter. Witnesses `u (2^i)^N` and `v (m^j)^N`, `m = q ∏ F`. Contains `tpfinite` (`N = 2`, `(u, v) = (d, 1)`) and `tppowers_finite` (`N = 2^k`, `(u, v) = (1, 1)`). |
+
+## `PGSevenSparse` (10 December 2026)
+
+Imports Mathlib only. The file `PGSevenSparseAxioms.lean` prints the axioms of both declarations: `propext`, `Classical.choice`, `Quot.sound`.
+
+| Article | Declaration | What is formalized |
+|---|---|---|
+| Proposition 3.9 (`prop:sparseQ`), first step | `PG.SevenSparse.inC_exists` | For `N ≥ 1`, `u ≠ 0`, `v ≠ 0` and every bound `b` there is a prime `p > b`, `p ≠ 2`, `p ∤ u v`, such that `u t^N ≡ -v (mod p)` is solvable (the class `C(N;u,v)` is infinite); elementary proof with `M = 4 |u| |v| b!`, `a = v M`, `g = u v^(N-1) M^N + 1`. |
+| Proposition 3.9, the set `Q` | `PG.SevenSparse.sparse_Q` | A strictly increasing sequence `q` of odd primes with `2^k < q k` (fewer than `log₂ x` values below `x`: density `0`) such that for every triple `(N,u,v)` with `N ≥ 1`, `u ≠ 0`, `v` odd and `u`, `v` coprime, the class `C(N;u,v)` contains `q k` for arbitrarily large `k`. |
+

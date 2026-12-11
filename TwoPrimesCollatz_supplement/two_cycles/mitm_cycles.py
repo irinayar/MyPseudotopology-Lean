@@ -38,7 +38,7 @@ def best_h(A, L):
     return min(range(1, A), key=lambda h: max(comb(L - 1, h - 1), comb(L - 1, A - h)))
 
 
-def search(q, A, L, d, sign):
+def search(q, A, L, d, sign, counter=None):
     h = best_h(A, L)
     pw = [q ** (A - i) for i in range(1, A + 1)]      # pw[i-1] = q^(A-i)
     # left: V_1 < ... < V_(h-1), values in [1, L-1], and V_j <= L - (A - j)
@@ -60,16 +60,17 @@ def search(q, A, L, d, sign):
                     Vl = [0] + [b for b in range(1, L) if (mask >> b) & 1] + vs
                     S = sum(pw[i] * (1 << Vl[i]) for i in range(A))
                     if S % d == 0:
+                        if counter is not None: counter[0] += 1
                         n1 = S // d
                         if n1 % 2 == 1 and n1 > 0:
                             r = run(q, sign, n1, A)
                             if r and r[0] and r[1] == L: found.append(n1)
             return
-        for V in range(last + 1, L - (A - 1 - j) + 1):
+        for V in range(last + 1, L - (A - j) + 1):
             gr(j + 1, V, s + pw[j] * (1 << V), vs + [V])
     # first right index j = h: term i = h+1 : q^(A-h-1) 2^V_h
     def start():
-        for V in range(h, L - (A - 1 - h) + 1):
+        for V in range(h, L - (A - h) + 1):
             gr(h + 1, V, pw[h] * (1 << V), [V])
     start()
     return sorted(set(found))

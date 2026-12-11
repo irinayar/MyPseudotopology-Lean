@@ -1,0 +1,1 @@
+windows tested: 144 ; total divisibility hits (brute force): 72 ; mismatches: 0

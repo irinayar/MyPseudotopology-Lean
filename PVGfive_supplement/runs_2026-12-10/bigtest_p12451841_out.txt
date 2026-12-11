@@ -1,0 +1,5 @@
+g 270580602526482110484552085 bits 88 v,w 0 17 P2 9728 P3 12451840
+  t -26836 |A_t| pairs 11831680 built in 25 s
+  t -26836 B pairs checked 591263850 hits 1 -> passes 278 s
+  t 25948 |A_t| pairs 11831680 built in 16 s
+  t 25948 B pairs checked 591462400 hits 0 -> EXCLUDED 262 s

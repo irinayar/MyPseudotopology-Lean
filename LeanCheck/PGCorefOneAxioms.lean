@@ -7,3 +7,7 @@ import LeanCheck.PGCorefOne
 #print axioms PG.CorefOne.rat_ideal_eq
 #print axioms PG.CorefOne.indepSeq_of_iSupIndep
 #print axioms PG.CorefOne.section_theorem
+#print axioms PG.CorefOne.discrete_iff_isolated
+#print axioms PG.CorefOne.rat_usual
+#print axioms PG.CorefOne.prufer_discrete
+#print axioms PG.CorefOne.opening_coarsest

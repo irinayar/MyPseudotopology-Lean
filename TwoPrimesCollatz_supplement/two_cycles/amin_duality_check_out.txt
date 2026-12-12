@@ -1,0 +1,5 @@
+cases (A_min >= 2): 19973 ; k > A_min violations: 0 ; max != A_min: 0 ; parent pair missing: 0
+
+real	1m33.129s
+user	0m0.045s
+sys	0m0.031s

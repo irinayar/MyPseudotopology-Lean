@@ -42,3 +42,13 @@ Imports `PGSevenFinite`. `PGSevenSieveAxioms.lean` prints the axioms of 15 decla
 
 Not formalized: Proposition 3.13 (exact densities, upper Banach density), Corollary 3.14 and Theorem 3.15 (the extension of Theorem 5.23 of PGsix to infinite sets of primes; it rests on the selective-ultrafilter machinery).
 
+
+## `PGSevenDiverge` (12 December 2026)
+
+Imports `PGSevenSieve`. `PGSevenDivergeAxioms.lean` prints the axioms of `PG.SevenDiverge.not_hasU_of_summable`: `propext`, `Classical.choice`, `Quot.sound`. No `sorry`.
+
+| Article | Declaration | What is formalized |
+|---|---|---|
+| Remark 3.19 (`rem:infiniteP`): for every set `P` of odd primes with property (U), the sum of `1/q` over the other odd primes diverges, with no set-theoretic hypothesis | `PG.SevenDiverge.not_hasU_of_summable` (uses `PG.SevenSieve.sieve_core` and `exists_avoid`) | `InC P t` means `t ≠ 0` and every prime factor of `t` lies in `P`; `HasU P` means that for every integer `δ ≠ 0` there are finitely many pairs `(t, t')` with `InC P t`, `InC P t'` and `t' - t = δ`. If the reciprocals of the odd primes outside `P` form a summable family, then `¬ HasU P`: the sieve with `M = 2` and the shifts `1`, `3` gives arbitrarily large odd `y` with `y`, `y + 2` free of omitted prime factors. |
+
+Not formalized: Lemma 3.16, Theorem 3.17 and Corollary 3.18 (they rest on Matveev's lower bound for linear forms in logarithms, which is not in Mathlib).

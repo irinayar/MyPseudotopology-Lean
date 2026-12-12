@@ -1,0 +1,10 @@
+c = 0.10  T: model expected 120.8   exact count 123
+c = 0.10  U: model expected 120.6   exact count 105
+c = 0.15  T: model expected 50.2   exact count 49
+c = 0.15  U: model expected 50.1   exact count 47
+c = 0.20  T: model expected 27.3   exact count 25
+c = 0.20  U: model expected 27.2   exact count 22
+
+real	0m33.599s
+user	0m0.030s
+sys	0m0.045s

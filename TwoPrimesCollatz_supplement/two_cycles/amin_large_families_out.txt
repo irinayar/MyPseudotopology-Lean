@@ -1,0 +1,2 @@
+T count with A_min > 0.1q: 123 | within 8 of a power of 2: 44 | within 3 of 2^(m+1/2) (not the first): 15 | other: 64 [113, 151, 155, 159, 169, 171, 187, 193, 201, 209, 223, 227, 269, 293, 303, 305, 311, 321, 323, 359]
+U count with A_min > 0.1q: 105 | within 8 of a power of 2: 42 | within 3 of 2^(m+1/2) (not the first): 16 | other: 47 [101, 103, 105, 107, 109, 111, 117, 141, 145, 147, 161, 163, 167, 203, 205, 215, 217, 237, 339, 405]

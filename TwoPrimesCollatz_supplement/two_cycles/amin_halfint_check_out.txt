@@ -1,1 +1,3 @@
-configurations tested: 799949 ; lower bound violated: 0 ; cases with k0 in range (exact claimed): 618 ; of which A_min != k0: 0 ; cases without the odd integer: 799331
+configurations tested: 799987 ; lower bound A_min >= k violated: 0
+k = 1: 780026 configurations; A_min = 1 iff q+1 (T) / q-1 (U) is a power of 2: failures 0
+k >= 3: 19961 configurations; of which the criterion holds: 565 ; A_min = k iff criterion: failures 0

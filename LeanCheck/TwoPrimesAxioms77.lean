@@ -9,6 +9,7 @@ import LeanCheck.TwoPrimesTwoCycleQ
 import LeanCheck.TwoPrimesTwoCycleQ2
 import LeanCheck.TwoPrimesWindowsQ
 import LeanCheck.TwoPrimesNearPowersQ
+import LeanCheck.TwoPrimesFareyQ
 
 #print axioms TwoPrimesQ.steps_plus
 #print axioms TwoPrimesQ.steps_minus
@@ -66,3 +67,7 @@ import LeanCheck.TwoPrimesNearPowersQ
 #print axioms TwoPrimesWindowsQ.window_T
 #print axioms TwoPrimesWindowsQ.window_U
 #print axioms TwoPrimesNearPowersQ.lemma_ab
+#print axioms TwoPrimesFareyQ.farey_between
+#print axioms TwoPrimesFareyQ.mediant_det_left
+#print axioms TwoPrimesFareyQ.mediant_det_right
+#print axioms TwoPrimesFareyQ.neighbour_exists

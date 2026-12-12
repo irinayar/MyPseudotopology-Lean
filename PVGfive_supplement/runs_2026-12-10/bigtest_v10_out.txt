@@ -1,0 +1,13 @@
+g 19204987243108861616959565887453 bits 104 v,w 10 2 P2 118098 P3 78732
+  t -84060 |A_t| pairs 59049 built in 0 s
+  t -84060 B pairs checked 774840978 hits 0 -> EXCLUDED 374 s
+  t -41142 |A_t| pairs 59049 built in 0 s
+  t -41142 B pairs checked 387440172 hits 0 -> EXCLUDED 255 s
+  t -26836 |A_t| pairs 29525 built in 0 s
+  t -26836 B pairs checked 774840978 hits 0 -> EXCLUDED 403 s
+  t 65314 |A_t| pairs 29525 built in 0 s
+  t 65314 B pairs checked 387420489 hits 0 -> EXCLUDED 138 s
+  t -80508 |A_t| pairs 59049 built in 0 s
+  t -80508 B pairs checked 774840978 hits 0 -> EXCLUDED 358 s
+  t -66202 |A_t| pairs 29525 built in 0 s
+  t -66202 B pairs checked 387420489 hits 0 -> EXCLUDED 252 s

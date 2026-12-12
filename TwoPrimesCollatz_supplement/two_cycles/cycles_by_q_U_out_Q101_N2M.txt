@@ -1,0 +1,50 @@
+U_q=3: min 1 (A=1, L=1); min 5 (A=2, L=3); min 17 (A=7, L=11)
+U_q=5: min 1 (A=1, L=2)
+U_q=7: no cycle found
+U_q=9: min 1 (A=1, L=3)
+U_q=11: no cycle found
+U_q=13: no cycle found
+U_q=15: no cycle found
+U_q=17: min 1 (A=1, L=4)
+U_q=19: no cycle found
+U_q=21: no cycle found
+U_q=23: no cycle found
+U_q=25: no cycle found
+U_q=27: no cycle found
+U_q=29: no cycle found
+U_q=31: no cycle found
+U_q=33: min 1 (A=1, L=5)
+U_q=35: no cycle found
+U_q=37: no cycle found
+U_q=39: no cycle found
+U_q=41: no cycle found
+U_q=43: no cycle found
+U_q=45: no cycle found
+U_q=47: no cycle found
+U_q=49: no cycle found
+U_q=51: no cycle found
+U_q=53: no cycle found
+U_q=55: no cycle found
+U_q=57: no cycle found
+U_q=59: no cycle found
+U_q=61: no cycle found
+U_q=63: no cycle found
+U_q=65: min 1 (A=1, L=6)
+U_q=67: no cycle found
+U_q=69: no cycle found
+U_q=71: no cycle found
+U_q=73: no cycle found
+U_q=75: no cycle found
+U_q=77: no cycle found
+U_q=79: no cycle found
+U_q=81: no cycle found
+U_q=83: no cycle found
+U_q=85: no cycle found
+U_q=87: no cycle found
+U_q=89: no cycle found
+U_q=91: no cycle found
+U_q=93: no cycle found
+U_q=95: no cycle found
+U_q=97: no cycle found
+U_q=99: no cycle found
+U_q=101: no cycle found

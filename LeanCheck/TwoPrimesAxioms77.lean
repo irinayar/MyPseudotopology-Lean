@@ -8,6 +8,7 @@ import LeanCheck.TwoPrimesTypeCQ
 import LeanCheck.TwoPrimesTwoCycleQ
 import LeanCheck.TwoPrimesTwoCycleQ2
 import LeanCheck.TwoPrimesWindowsQ
+import LeanCheck.TwoPrimesNearPowersQ
 
 #print axioms TwoPrimesQ.steps_plus
 #print axioms TwoPrimesQ.steps_minus
@@ -64,3 +65,4 @@ import LeanCheck.TwoPrimesWindowsQ
 #print axioms TwoPrimesTwoCycleQ2.prime_factor_mod_eight
 #print axioms TwoPrimesWindowsQ.window_T
 #print axioms TwoPrimesWindowsQ.window_U
+#print axioms TwoPrimesNearPowersQ.lemma_ab

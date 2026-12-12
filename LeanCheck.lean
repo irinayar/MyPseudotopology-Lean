@@ -1163,4 +1163,5 @@ import LeanCheck.TwoPrimesTypeCQ
 import LeanCheck.TwoPrimesTwoCycleQ
 import LeanCheck.TwoPrimesTwoCycleQ2
 import LeanCheck.TwoPrimesWindowsQ
+import LeanCheck.TwoPrimesNearPowersQ
 import LeanCheck.TwoPrimesAxioms77

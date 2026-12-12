@@ -1,0 +1,1 @@
+q in [20003, 200001] odd: largest A_min^T - (ln2/2) q = 0.6066 at q = 65537 (A = 22714); largest A_min^U - (ln2/2) q = 0.8232 at q = 32767 (A = 11357); mismatches with exact: 0

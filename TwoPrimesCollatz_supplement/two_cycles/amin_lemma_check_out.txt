@@ -1,0 +1,5 @@
+pairs checked: 70688
+T+ largest a*b/(ln2*(b-a)) = 0.7213 at (m, r) = (60, 759250085)
+T- largest a*b/(ln2*(b-a)) = 0.7213 at (m, r) = (59, 536870911)
+U+ largest a*b/(ln2*(b-a)) = 0.7213 at (m, r) = (59, 536870911)
+U- largest a*b/(ln2*(b-a)) = 0.7213 at (m, r) = (59, 536870911)

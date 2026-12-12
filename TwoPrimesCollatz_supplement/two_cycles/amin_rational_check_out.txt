@@ -1,0 +1,21 @@
+configurations (k > s): 293796 ; A_min >= k violated: 0 ; criterion true: 21450 ; A_min = k iff criterion, failures: 0
+T A_min > 0.1 q (q>=100): 123 explained with denominator <= 1 : 44
+T A_min > 0.1 q (q>=100): 123 explained with denominator <= 2 : 63
+T A_min > 0.1 q (q>=100): 123 explained with denominator <= 3 : 83
+T A_min > 0.1 q (q>=100): 123 explained with denominator <= 4 : 95
+T A_min > 0.1 q (q>=100): 123 explained with denominator <= 6 : 115
+T A_min > 0.1 q (q>=100): 123 explained with denominator <= 12 : 122
+T A_min > 0.1 q (q>=100): 123 explained with denominator <= 40 : 123
+T not explained with denominator <= 40 : []
+U A_min > 0.1 q (q>=100): 105 explained with denominator <= 1 : 42
+U A_min > 0.1 q (q>=100): 105 explained with denominator <= 2 : 58
+U A_min > 0.1 q (q>=100): 105 explained with denominator <= 3 : 79
+U A_min > 0.1 q (q>=100): 105 explained with denominator <= 4 : 90
+U A_min > 0.1 q (q>=100): 105 explained with denominator <= 6 : 100
+U A_min > 0.1 q (q>=100): 105 explained with denominator <= 12 : 105
+U A_min > 0.1 q (q>=100): 105 explained with denominator <= 40 : 105
+U not explained with denominator <= 40 : []
+
+real	0m18.991s
+user	0m0.015s
+sys	0m0.062s

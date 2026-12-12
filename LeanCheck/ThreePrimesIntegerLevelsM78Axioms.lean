@@ -1,0 +1,2 @@
+import LeanCheck.ThreePrimesIntegerLevelsM78
+#print axioms ThreePrimesIntegerLevelsM78.integer_window_levels

@@ -1,0 +1,3 @@
+import LeanCheck.ThreePrimesLevelsWindowM77
+#print axioms ThreePrimesLevelsWindowM77.broken_link
+#print axioms ThreePrimesLevelsWindowM77.window_levels

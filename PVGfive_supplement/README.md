@@ -427,3 +427,9 @@ Results (`runs_2026-12-08/`):
 - `bigtest.py` on g(118098,78732): **-84060, -41142, -26836, 65314, -80508, -66202 are excluded** (|A_t| = 59049 or 29525; ternary pairs 774840978 or 387440172; hits 0; `runs_2026-12-10/bigtest_v10_out.txt`). Second program `bigtest2.py`: -84060, -26836, -80508 confirmed (1300 s each; `bigtest2_v10_w17_out.txt`); -41142, 65314, -66202 pending at the time of writing.
 - `bigtest.py` on the 88-bit gcd g(9728,12451840) (w' = 17): **-92150 and 77844 are excluded** (|A_t| = 11831680; ternary pairs 295731295 resp. 591462400; hits 0; `bigtest_w17_out.txt`); `bigtest2.py`: -92150 confirmed (200 s), 77844 pending.
 - 5 of the 18 integers remain open: -85836, -71530, -42918, -28612, -14306.
+
+### (2,2) for |t| <= 300000 (11 December 2026, 21:28 to 22:20 Phoenix)
+
+- `certify_range2.py` for |t| <= 300000 (3 workers; `cert300000_out_*.txt` not uploaded: 600001 lines): 39 integers are not excluded by the pool; `uncert300.py` lists them with the cutoffs (`runs_2026-12-10/uncert300_out.txt`).
+- Heavy gcds on the new integers (`bigtest.py`, `test22_gcd.py`, `verify_class2.py`; outputs `e300_*.txt`): the 88-bit gcd (w' = 17) excludes -288980, -276450, 144046, 183412, 195942, 222778, 233532, 235308, 247838; g(118098,78732) (v' = 10) excludes -123426, -154276, 288092; g(12352,131072) (w' = 16) excludes -215030 (and passes -154276, which g(118098,78732) excludes). Second programs (`bigtest2.py`, first program `test22_gcd.py` for -215030): see `runs_2026-12-10/e300b2_*.txt` when finished.
+- **13 integers with |t| <= 300000 remain open**: -14306, -28612, -42918, -71530, -85836, -128754, -184300, -198606, -241524, -257508, 169994, 282764, 294596.

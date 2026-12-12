@@ -1,0 +1,2 @@
+import LeanCheck.ThreePrimesLatticeM80
+#print axioms ThreePrimesLatticeM80.lattice_y

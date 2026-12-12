@@ -432,3 +432,11 @@ The proposition of the working article on the window constant: two levels `q`, `
 - `K_lower`: if every real window `(x, K x]`, `x >= x0`, contains an integer `k` for which a predicate `W` holds that implies both tests (for example "`k` is a witness"), `K > 0` and `x0 <= r q + t - 1`, then `(1 - r) q' + t' < K (r q + t)`.
 
 Not in the module: the passage to the levels `p ^ (j ^ 2)` and to the bound `K > rho u (1 - 1 / (r q))` (arithmetic), and the lists of pairs of levels (computer-assisted). Axiom file: `propext`, `Classical.choice`, `Quot.sound` only. Typechecked with Lean 4.35.0 and Mathlib; Claude, 12 December 2026.
+
+## The lattice step of the complete list of pairs of levels (`ThreePrimesLatticeM80`)
+
+Lemma 5.6 of the working article lists all pairs of levels `q = p ^ (a ^ 2) < q' = p' ^ (b ^ 2)` of two different bases with `q' / q <= 19` and `b >= 5`: they correspond to integer points `(a, b)` of a lattice, and the reduction below makes the enumeration finite. Here `theta` is real, `(p0, q0)`, `(p1, q1)` are two consecutive convergent vectors of `theta` (determinant `p0 q1 - p1 q0 = +-1`, `q0, q1 > 0`, `|q0 theta - p0| q1 < 1`).
+
+- `lattice_y`: if `(a, b)` are integers with `q0 <= b < q1`, `b theta - a > 0` and `b (b theta - a) <= 5 / 2`, then `(a, b) = x (p0, q0) + y (p1, q1)` with integers `x`, `y` and `|y| <= 3` (Cramer's rule: `y = +-(b p0 - a q0) = +-(q0 delta - b delta0)`, `delta = b theta - a`, `delta0 = q0 theta - p0`).
+
+Not in the module: the numerical hypothesis `b (b theta - a) < 2.07` for the pairs of levels with `q' / q <= 19` (inequalities for the logarithms of `2, 3, 5`) and the computer enumeration of the candidates for `b < 10 ^ 80`. Axiom file: `propext`, `Classical.choice`, `Quot.sound` only. Typechecked with Lean 4.35.0 and Mathlib; Claude, 12 December 2026.

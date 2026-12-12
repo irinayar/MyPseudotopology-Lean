@@ -1,0 +1,13 @@
+range  q-range    empirical T quartiles (25,50,75%)   model quartiles   empirical U   model
+ 101- 199  n=50  T emp [8, 13, 18] model [9, 13, 18] | U emp [11, 14, 17] model [9, 13, 18]
+ 201- 399  n=100  T emp [14, 20, 27] model [13, 19, 25] | U emp [13, 17, 25] model [13, 19, 25]
+ 401- 699  n=150  T emp [17, 25, 35] model [17, 25, 35] | U emp [18, 25, 33] model [17, 25, 35]
+ 701- 999  n=150  T emp [19, 30, 43] model [22, 31, 43] | U emp [23, 31, 43] model [22, 31, 43]
+1001-1999  n=500  T emp [29, 41, 57] model [29, 41, 58] | U emp [29, 42, 57] model [29, 41, 58]
+2001-4999  n=1500  T emp [44, 64, 89] model [43, 63, 88] | U emp [43, 62, 87] model [43, 63, 88]
+5001-9999  n=2500  T emp [64, 93, 129] model [64, 93, 128] | U emp [64, 93, 129] model [64, 93, 128]
+10001-20001  n=5001  T emp [89, 131, 180] model [91, 131, 181] | U emp [91, 132, 184] model [91, 131, 181]
+
+real	0m2.391s
+user	0m0.000s
+sys	0m0.030s

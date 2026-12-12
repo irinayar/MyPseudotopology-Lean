@@ -1,0 +1,10 @@
+G(0.5), G(1), G(2) = 0.84802 0.69604 0.43258
+model quantile 0.10 of A_min/sqrt(q): 0.4775
+model quantile 0.25 of A_min/sqrt(q): 0.7550
+model quantile 0.50 of A_min/sqrt(q): 1.0864
+model quantile 0.75 of A_min/sqrt(q): 1.4816
+model quantile 0.90 of A_min/sqrt(q): 2.1453
+
+real	0m16.966s
+user	0m0.061s
+sys	0m0.000s

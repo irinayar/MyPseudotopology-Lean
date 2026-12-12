@@ -422,3 +422,13 @@ These modules join `ThreePrimesChainsM74` (chains of linked levels `p ^ (j ^ 2)`
 - `ThreePrimesIntegerLevelsM78.integer_window_levels`: for shifts `ts c` in `[0, 1]` (in the article `(1, 0, 0)` for the bases `(2, 3, 5)`), an enumeration in which every pair (base `c`, index `a >= 1`) occurs, and the gap hypothesis (from some index on every broken link has `r lev (i + 1) - (1 - r) lev i > 2`), for every `K > rho ^ 3` there is `k0` such that every integer `k >= k0` has an integer `k'` with `k < k' <= K k` outside all shifted zones `[r q + ts c, (1 - r) q + ts c]` (part (c)).
 
 Not in these modules: the evaluation of the cutoff `q_0(r)` (the hypothesis of `ThreePrimesChainsM74`) and the gap hypothesis itself (a lower bound for a linear form in three logarithms, by the theorem of Matveev). Axiom files: `propext`, `Classical.choice`, `Quot.sound` only. Typechecked with Lean 4.35.0 and Mathlib; Claude, 11 December 2026.
+
+## A witness-free stretch from two linked levels (`ThreePrimesTwoLevelsM79`)
+
+The proposition of the working article on the window constant: two levels `q`, `q'` with shifts `t`, `t'` whose zones of order 0 overlap, `r q' + t' <= (1 - r) q + t`, leave no witness in `[r q + t, (1 - r) q' + t']`, so every constant `K` which works from `x0 <= r q + t - 1` satisfies `(1 - r) q' + t' < K (r q + t)`. Here `nrm x = |x - round x|` is the distance to the nearest integer.
+
+- `nrm_ge`: if `r <= x <= 1 - r` then `r <= nrm x` (the dead zone of order 0).
+- `not_both`: if `r q' + t' <= (1 - r) q + t`, no real `k` with `r q + t <= k <= (1 - r) q' + t'` has both `nrm ((k - t) / q) < r` and `nrm ((k - t') / q') < r`.
+- `K_lower`: if every real window `(x, K x]`, `x >= x0`, contains an integer `k` for which a predicate `W` holds that implies both tests (for example "`k` is a witness"), `K > 0` and `x0 <= r q + t - 1`, then `(1 - r) q' + t' < K (r q + t)`.
+
+Not in the module: the passage to the levels `p ^ (j ^ 2)` and to the bound `K > rho u (1 - 1 / (r q))` (arithmetic), and the lists of pairs of levels (computer-assisted). Axiom file: `propext`, `Classical.choice`, `Quot.sound` only. Typechecked with Lean 4.35.0 and Mathlib; Claude, 12 December 2026.

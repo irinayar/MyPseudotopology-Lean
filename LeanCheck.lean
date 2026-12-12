@@ -1153,6 +1153,8 @@ import LeanCheck.ThreePrimesLevelsWindowM77
 import LeanCheck.ThreePrimesLevelsWindowM77Axioms
 import LeanCheck.ThreePrimesIntegerLevelsM78
 import LeanCheck.ThreePrimesIntegerLevelsM78Axioms
+import LeanCheck.ThreePrimesTwoLevelsM79
+import LeanCheck.ThreePrimesTwoLevelsM79Axioms
 import LeanCheck.TwoPrimesCircuitQ
 import LeanCheck.TwoPrimesRecordsQ
 import LeanCheck.TwoPrimesBohmQ

@@ -1,0 +1,4 @@
+import LeanCheck.ThreePrimesTwoLevelsM79
+#print axioms ThreePrimesTwoLevelsM79.nrm_ge
+#print axioms ThreePrimesTwoLevelsM79.not_both
+#print axioms ThreePrimesTwoLevelsM79.K_lower

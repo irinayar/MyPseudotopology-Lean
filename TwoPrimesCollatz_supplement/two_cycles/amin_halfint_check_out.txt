@@ -1,0 +1,1 @@
+configurations tested: 799949 ; lower bound violated: 0 ; cases with k0 in range (exact claimed): 618 ; of which A_min != k0: 0 ; cases without the odd integer: 799331

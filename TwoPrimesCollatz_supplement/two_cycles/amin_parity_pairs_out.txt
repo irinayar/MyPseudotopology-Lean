@@ -1,0 +1,11 @@
+x = 0.4784  k = 10  pairs     41  single   19  equal parity     20  rho = -0.024
+x = 0.4784  k = 11  pairs     83  single   36  equal parity     38  rho = -0.084
+x = 0.4784  k = 12  pairs    169  single   70  equal parity     76  rho = -0.101
+x = 0.4784  k = 13  pairs    340  single  141  equal parity    157  rho = -0.076
+x = 0.4784  k = 14  pairs    680  single  283  equal parity    327  rho = -0.038
+x = 0.4784  k = 15  pairs   1358  single  570  equal parity    668  rho = -0.016
+x = 0.4784  k = 16  pairs   2725  single 1127  equal parity   1347  rho = -0.011
+x = 0.4784  k = 17  pairs   5446  single 2255  equal parity   2679  rho = -0.016
+x = 0.4784  k = 18  pairs  10902  single 4511  equal parity   5429  rho = -0.004
+x = 0.4784  k = 19  pairs  21799  single 9024  equal parity  10877  rho = -0.002
+x = 0.4784  k = 20  pairs  43575  single 18073  equal parity  21786  rho = -0.000

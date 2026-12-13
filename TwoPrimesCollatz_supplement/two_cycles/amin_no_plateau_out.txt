@@ -1,16 +1,11 @@
-Q = 2^15 eps = 0.020 (x = 0.8492): new 405 (predicted 402.4)  good 374 (predicted 371.1)  claim A^T(q) = s violated 0, repeated q 0;  exact count 10366 >= bound 10331.4 (ratio 1.0033)  [C1 = 10362.7]
-Q = 2^15 eps = 0.050 (x = 0.8742): new 1026 (predicted 1020.9)  good 840 (predicted 831.1)  claim A^T(q) = s violated 0, repeated q 0;  exact count 10984 >= bound 10791.4 (ratio 1.0179)  [C1 = 10981.2]
-Q = 2^15 eps = 0.100 (x = 0.9158): new 2093 (predicted 2091.7)  good 1347 (predicted 1365.6)  claim A^T(q) = s violated 0, repeated q 0;  exact count 12032 >= bound 11325.9 (ratio 1.0623)  [C1 = 12051.9]
-Q = 2^15 eps = 0.200 (x = 0.9991): new 4375 (predicted 4382.5)  good 1697 (predicted 1704.3)  claim A^T(q) = s violated 0, repeated q 0;  exact count 14158 >= bound 11664.6 (ratio 1.2138)  [C1 = 14342.8]
-Q = 2^15 eps = 0.300 (x = 1.0823): new 6863 (predicted 6872.6)  good 1258 (predicted 1260.7)  claim A^T(q) = s violated 0, repeated q 0;  exact count 16260 >= bound 11220.9 (ratio 1.4491)  [C1 = 16832.9]
-
-real	0m19.386s
-user	0m0.031s
-sys	0m0.015s
-Q = 2^12 eps = 0.020 (x = 0.8492): new 51 (predicted 50.3)  good 49 (predicted 46.4)  claim A^T(q) = s violated 0, repeated q 0;  exact count 1294 >= bound 1291.4 (ratio 1.0020)  [C1 = 1295.3]
-Q = 2^12 eps = 0.050 (x = 0.8742): new 129 (predicted 127.6)  good 108 (predicted 103.9)  claim A^T(q) = s violated 0, repeated q 0;  exact count 1371 >= bound 1348.9 (ratio 1.0164)  [C1 = 1372.7]
-Q = 2^12 eps = 0.100 (x = 0.9158): new 262 (predicted 261.5)  good 176 (predicted 170.7)  claim A^T(q) = s violated 0, repeated q 0;  exact count 1503 >= bound 1415.7 (ratio 1.0616)  [C1 = 1506.5]
-Q = 2^12 eps = 0.200 (x = 0.9991): new 548 (predicted 547.8)  good 208 (predicted 213.0)  claim A^T(q) = s violated 0, repeated q 0;  exact count 1770 >= bound 1458.1 (ratio 1.2139)  [C1 = 1792.8]
-Q = 2^12 eps = 0.300 (x = 1.0823): new 862 (predicted 859.1)  good 163 (predicted 157.6)  claim A^T(q) = s violated 0, repeated q 0;  exact count 2040 >= bound 1402.6 (ratio 1.4544)  [C1 = 2104.1]
-Q = 2^18 eps = 0.050 (x = 0.8742): new 8172 (predicted 8167.4)  good 6666 (predicted 6648.8)  claim A^T(q) = s violated 0, repeated q 0;  exact count 87834 >= bound 86331.0 (ratio 1.0174)  [C1 = 87849.6]
-Q = 2^18 eps = 0.100 (x = 0.9158): new 16722 (predicted 16733.3)  good 10882 (predicted 10925.0)  claim A^T(q) = s violated 0, repeated q 0;  exact count 96211 >= bound 90607.2 (ratio 1.0618)  [C1 = 96415.5]
+Q = 2^12 eps = 0.020 (x = 0.8492): new 51 (predicted 50.3)  good 48 (predicted 46.4)  claim A^T(q) = s violated 0, repeated q 0;  exact count 1294 >= bound 1291.4 (ratio 1.0020)  [C1 = 1295.3]
+Q = 2^12 eps = 0.050 (x = 0.8742): new 129 (predicted 127.6)  good 105 (predicted 103.9)  claim A^T(q) = s violated 0, repeated q 0;  exact count 1371 >= bound 1348.9 (ratio 1.0164)  [C1 = 1372.7]
+Q = 2^12 eps = 0.100 (x = 0.9158): new 262 (predicted 261.5)  good 164 (predicted 170.7)  claim A^T(q) = s violated 0, repeated q 0;  exact count 1503 >= bound 1415.7 (ratio 1.0616)  [C1 = 1506.5]
+Q = 2^12 eps = 0.200 (x = 0.9991): new 548 (predicted 547.8)  good 191 (predicted 213.0)  claim A^T(q) = s violated 0, repeated q 0;  exact count 1770 >= bound 1458.1 (ratio 1.2139)  [C1 = 1792.8]
+Q = 2^12 eps = 0.300 (x = 1.0823): new 862 (predicted 859.1)  good 138 (predicted 157.6)  claim A^T(q) = s violated 0, repeated q 0;  exact count 2040 >= bound 1402.6 (ratio 1.4544)  [C1 = 2104.1]
+Q = 2^15 eps = 0.020 (x = 0.8492): new 404 (predicted 402.4)  good 369 (predicted 371.1)  claim A^T(q) = s violated 0, repeated q 0;  exact count 10366 >= bound 10331.4 (ratio 1.0033)  [C1 = 10362.7]
+Q = 2^15 eps = 0.050 (x = 0.8742): new 1026 (predicted 1020.9)  good 831 (predicted 831.1)  claim A^T(q) = s violated 0, repeated q 0;  exact count 10984 >= bound 10791.4 (ratio 1.0179)  [C1 = 10981.2]
+Q = 2^15 eps = 0.100 (x = 0.9158): new 2093 (predicted 2091.7)  good 1328 (predicted 1365.6)  claim A^T(q) = s violated 0, repeated q 0;  exact count 12032 >= bound 11325.9 (ratio 1.0623)  [C1 = 12051.9]
+Q = 2^15 eps = 0.200 (x = 0.9991): new 4375 (predicted 4382.5)  good 1655 (predicted 1704.3)  claim A^T(q) = s violated 0, repeated q 0;  exact count 14158 >= bound 11664.6 (ratio 1.2138)  [C1 = 14342.8]
+Q = 2^15 eps = 0.300 (x = 1.0823): new 6863 (predicted 6872.6)  good 1189 (predicted 1260.7)  claim A^T(q) = s violated 0, repeated q 0;  exact count 16260 >= bound 11220.9 (ratio 1.4491)  [C1 = 16832.9]
+Q = 2^18 eps = 0.050 (x = 0.8742): new 8172 (predicted 8167.4)  good 6634 (predicted 6648.8)  claim A^T(q) = s violated 0, repeated q 0;  exact count 87834 >= bound 86331.0 (ratio 1.0174)  [C1 = 87849.6]

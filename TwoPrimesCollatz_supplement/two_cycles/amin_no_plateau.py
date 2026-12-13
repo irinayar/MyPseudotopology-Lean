@@ -1,5 +1,5 @@
 """Fractions just above the proved range: x0 = sqrt(ln 2).  For 0 < eps < sqrt(2) - 1 call a reduced fraction r = p/s (s >= 2) with q = floor(2^r) in [Q, 2Q) and
-sqrt(q ln 2) < s <= (1 + eps) sqrt(2^r ln 2) 'new', and 'good' if both Farey parents of p/s (denominators b, d = s - b, b = p^-1 mod s) are <= s/(1+eps)^2.
+sqrt(q ln 2) < s <= (1 + eps) sqrt(q ln 2) 'new', and 'good' if both Farey parents of p/s (denominators b, d = s - b, b = p^-1 mod s) are <= s/(1+eps)^2 - 1.
 Claim of the draft (Proposition 'no plateau'): the window of q then contains no fraction of denominator < s, so A^T(q) = s > sqrt(q ln 2), and different good fractions give different q.
 This program (a) checks the claim A^T(q) = s exactly (integer powers) for ALL good fractions of an octave, (b) counts the good fractions and compares with the main term
 (3 / pi^2) ((1+eps)^2 - 1) (2 (1+eps)^-2 - 1) Q, (c) compares the lower bound  3/pi^2 + that  with the exact fraction of q with A^T(q) <= (1+eps) sqrt(ln 2) sqrt(q).
@@ -28,11 +28,10 @@ for eps in epss:
             if gcd(p, s) != 1: continue
             q = floor_pow2(p, s)
             if q < Q or q >= 2 * Q: continue
-            r2 = 2.0 ** (p / s)
-            if not (s > math.sqrt(q * L2) and s <= (1 + eps) * math.sqrt(r2 * L2)): continue
+            if not (s > math.sqrt(q * L2) and s <= (1 + eps) * math.sqrt(q * L2)): continue
             new += 1
             b = pow(p, -1, s); d = s - b
-            if max(b, d) <= s / (1 + eps) ** 2:
+            if max(b, d) <= s / (1 + eps) ** 2 - 1:
                 good += 1
                 if q in qs: dup += 1
                 qs.add(q)

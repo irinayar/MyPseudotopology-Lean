@@ -1,0 +1,1 @@
+odd q, Q=2^15, x=0.9: T 5656, U 5978, sum 11634, deviation 161.0, in binomial sd: 2.99

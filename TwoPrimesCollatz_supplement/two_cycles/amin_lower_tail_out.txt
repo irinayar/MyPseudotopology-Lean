@@ -1,0 +1,13 @@
+x = 0.4784 (10%), 0.7550 (25%), 0.8 ... ; sqrt(ln 2) = 0.8326; formula c(x) = 3 x^2 / (pi^2 ln 2) = 0.43853 x^2
+Q = 2^14  x = 0.4784  T: all 1645 (pred 1644.4, diff +0.6)  odd 819 (pred 822.2, diff -3.2)   U: all 1645 (pred 1644.4, diff +0.6)  odd 827 (pred 822.2, diff +4.8)
+Q = 2^14  x = 0.7550  T: all 4100 (pred 4095.5, diff +4.5)  odd 2041 (pred 2047.8, diff -6.8)   U: all 4100 (pred 4095.5, diff +4.5)  odd 2060 (pred 2047.8, diff +12.2)
+Q = 2^14  x = 0.8300  T: all 4951 (pred 4949.6, diff +1.4)  odd 2481 (pred 2474.8, diff +6.2)   U: all 4951 (pred 4949.6, diff +1.4)  odd 2471 (pred 2474.8, diff -3.8)
+Q = 2^14  x = 0.9000  T: all 5806 (pred 5819.7, diff -13.7)  odd 2889 (pred 2909.9, diff -20.9)   U: all 5806 (pred 5819.7, diff -13.7)  odd 2918 (pred 2909.9, diff +8.1)
+Q = 2^15  x = 0.4784  T: all 3288 (pred 3288.7, diff -0.7)  odd 1600 (pred 1644.4, diff -44.4)   U: all 3288 (pred 3288.7, diff -0.7)  odd 1689 (pred 1644.4, diff +44.6)
+Q = 2^15  x = 0.7550  T: all 8190 (pred 8191.1, diff -1.1)  odd 4011 (pred 4095.5, diff -84.5)   U: all 8190 (pred 8191.1, diff -1.1)  odd 4180 (pred 4095.5, diff +84.5)
+Q = 2^15  x = 0.8300  T: all 9899 (pred 9899.2, diff -0.2)  odd 4836 (pred 4949.6, diff -113.6)   U: all 9900 (pred 9899.2, diff +0.8)  odd 5065 (pred 4949.6, diff +115.4)
+Q = 2^15  x = 0.9000  T: all 11633 (pred 11639.4, diff -6.4)  odd 5656 (pred 5819.7, diff -163.7)   U: all 11634 (pred 11639.4, diff -5.4)  odd 5978 (pred 5819.7, diff +158.3)
+Q = 2^16  x = 0.4784  T: all 6579 (pred 6577.5, diff +1.5)  odd 3365 (pred 3288.7, diff +76.3)   U: all 6579 (pred 6577.5, diff +1.5)  odd 3215 (pred 3288.7, diff -73.7)
+Q = 2^16  x = 0.7550  T: all 16379 (pred 16382.1, diff -3.1)  odd 8294 (pred 8191.1, diff +102.9)   U: all 16379 (pred 16382.1, diff -3.1)  odd 8086 (pred 8191.1, diff -105.1)
+Q = 2^16  x = 0.8300  T: all 19800 (pred 19798.5, diff +1.5)  odd 9995 (pred 9899.2, diff +95.8)   U: all 19800 (pred 19798.5, diff +1.5)  odd 9806 (pred 9899.2, diff -93.2)
+Q = 2^16  x = 0.9000  T: all 23258 (pred 23278.8, diff -20.8)  odd 11729 (pred 11639.4, diff +89.6)   U: all 23259 (pred 23278.8, diff -19.8)  odd 11531 (pred 11639.4, diff -108.4)

@@ -52,3 +52,14 @@ Imports `PGSevenSieve`. `PGSevenDivergeAxioms.lean` prints the axioms of `PG.Sev
 | Remark 3.19 (`rem:infiniteP`): for every set `P` of odd primes with property (U), the sum of `1/q` over the other odd primes diverges, with no set-theoretic hypothesis | `PG.SevenDiverge.not_hasU_of_summable` (uses `PG.SevenSieve.sieve_core` and `exists_avoid`) | `InC P t` means `t ≠ 0` and every prime factor of `t` lies in `P`; `HasU P` means that for every integer `δ ≠ 0` there are finitely many pairs `(t, t')` with `InC P t`, `InC P t'` and `t' - t = δ`. If the reciprocals of the odd primes outside `P` form a summable family, then `¬ HasU P`: the sieve with `M = 2` and the shifts `1`, `3` gives arbitrarily large odd `y` with `y`, `y + 2` free of omitted prime factors. |
 
 Not formalized: Lemma 3.16, Theorem 3.17 and Corollary 3.18 (they rest on Matveev's lower bound for linear forms in logarithms, which is not in Mathlib).
+
+## `PGSevenBanach` (13 December 2026)
+
+Imports `PGSevenSieve`. `PGSevenBanachAxioms.lean` prints the axioms of 4 declarations: `propext`, `Classical.choice`, `Quot.sound`. No `sorry`.
+
+| Article | Declaration | What is formalized |
+|---|---|---|
+| Proposition 3.13, the half used in Corollary 3.14: if `∑ 1/q` over the omitted odd primes diverges, the complement `C` of `T_P` among the odd integers has upper Banach density `0` | `PG.SevenBanach.window_count`, `totient_ratio_le`, `not_posBanach_of_not_summable` | `PosBanach A` means: there is `δ > 0` such that for arbitrarily large `L` some window `[a, a + L)` contains at least `δ L` elements of `A` (positive upper Banach density). If no element of `A` is divisible by a prime of a set `Q` with non-summable reciprocal family, then `¬ PosBanach A`. A window of length `L` has at most `φ(m)(L/m + 1)` integers coprime to `m = ∏ q`; `φ(m)/m ≤ exp(-∑ 1/q)`. |
+| Corollary 3.14 (`cor:banachTP`), Question 5.46 of PGsix for every `T_P` with `Q ≠ ∅` | `PG.SevenBanach.cor314` | If `PosBanach {n | Odd n ∧ n ∉ TP P}` and some odd prime is omitted by `P`, then `V_E` for `E ∪ {0} = 2ℤ ∪ T_P` is not the vicinity filter of a pseudotopological group convergence on `ℤ`. Uses `PG.SevenSieve.qdiverges`. |
+
+Not formalized: the exact value of the upper Banach density and the natural density in the convergent case (Proposition 3.13), and the equivalence of `PosBanach` with the usual definition by a limit.

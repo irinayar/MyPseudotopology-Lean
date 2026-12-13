@@ -1,0 +1,6 @@
+odd q in [20003, 40001]: 10000 values per repetition, 100 repetitions, seed 20261212
+quantile                  10%      25%      50%      75%      90%
+model mean T            0.478    0.755    1.086    1.482    2.144
+model s.d. T           0.0067   0.0062   0.0061   0.0102   0.0349
+model mean U            0.478    0.755    1.087    1.481    2.141
+model s.d. U           0.0075   0.0062   0.0066   0.0089   0.0270

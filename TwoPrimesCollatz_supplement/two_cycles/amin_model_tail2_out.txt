@@ -1,4 +1,4 @@
-fast G equals the direct sum on 8 test cases
+fast G equals the direct sum for N = 1..50 and l = 0.0001, 0.01, 0.04, 0.2, 0.7 (250 cases)
 range odd q in [20003, 100001]
 c = 0.10  T: model expected 33.3   exact count 31   deviation -0.40 Poisson s.d.
 c = 0.10  U: model expected 33.3   exact count 31   deviation -0.40 Poisson s.d.
@@ -7,7 +7,7 @@ c = 0.15  U: model expected 14.7   exact count 14   deviation -0.18 Poisson s.d.
 c = 0.20  T: model expected 8.1   exact count 7   deviation -0.40 Poisson s.d.
 c = 0.20  U: model expected 8.1   exact count 8   deviation -0.05 Poisson s.d.
 
-fast G equals the direct sum on 8 test cases
+fast G equals the direct sum for N = 1..50 and l = 0.0001, 0.01, 0.04, 0.2, 0.7 (250 cases)
 range odd q in [100, 100001]
 c = 0.10  T: model expected 154.2   exact count 154   deviation -0.01 Poisson s.d.
 c = 0.10  U: model expected 153.9   exact count 136   deviation -1.44 Poisson s.d.

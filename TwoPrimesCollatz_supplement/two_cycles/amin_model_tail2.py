@@ -12,6 +12,7 @@ for fn in sys.argv[3:]:
 missing = [q for q in range(QLO | 1, QHI + 1, 2) if q not in data]
 assert not missing, missing[:5]
 def G(N, l):
+    if N == 1: return max(0.0, 1.0 - l)      # the single Farey gap of length 1 (pair b = d = 1); the loop below needs N >= 2
     s = 0.0; inv = 1.0 / l
     bmax = N - 1 if inv >= N * N / 4.0 else N
     for b in range(1, bmax + 1):
@@ -29,10 +30,10 @@ def Gslow(N, l):
                 v = 1.0 / (b * d) - l
                 if v > 0: s += v
     return s
-for (N, q) in ((10, 101), (30, 301), (60, 601), (200, 2001)):
-    for l in (math.log2(1 + 1.0 / q), math.log2(q / (q - 1.0))):
-        assert abs(G(N, l) - Gslow(N, l)) < 1e-12, (N, q)
-print("fast G equals the direct sum on 8 test cases")
+for N in range(1, 51):
+    for l in (0.0001, 0.01, 0.04, 0.2, 0.7):
+        assert abs(G(N, l) - Gslow(N, l)) < 1e-12, (N, l)
+print("fast G equals the direct sum for N = 1..50 and l = 0.0001, 0.01, 0.04, 0.2, 0.7 (250 cases)")
 print("range odd q in [%d, %d]" % (QLO, QHI))
 for c in (0.10, 0.15, 0.20):
     for kind, idx in (("T", 0), ("U", 1)):

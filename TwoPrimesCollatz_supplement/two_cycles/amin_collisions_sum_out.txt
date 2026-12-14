@@ -1,0 +1,4 @@
+x = 0.90  octaves 14..23:  max |N - F Q|/sqrt(Q) = 0.064  rms = 0.028;   collisions: max relative error |n - N - E Q|/(E Q) = 0.231 (k >= 18: 0.072)
+x = 1.00  octaves 14..23:  max |N - F Q|/sqrt(Q) = 0.144  rms = 0.066;   collisions: max relative error |n - N - E Q|/(E Q) = 0.076 (k >= 18: 0.023)
+x = 1.25  octaves 14..23:  max |N - F Q|/sqrt(Q) = 0.353  rms = 0.208;   collisions: max relative error |n - N - E Q|/(E Q) = 0.037 (k >= 18: 0.004)
+x = 1.50  octaves 14..23:  max |N - F Q|/sqrt(Q) = 0.342  rms = 0.176;   collisions: max relative error |n - N - E Q|/(E Q) = 0.006 (k >= 18: 0.002)

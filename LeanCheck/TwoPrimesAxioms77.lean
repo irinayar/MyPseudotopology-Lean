@@ -10,6 +10,7 @@ import LeanCheck.TwoPrimesTwoCycleQ2
 import LeanCheck.TwoPrimesWindowsQ
 import LeanCheck.TwoPrimesNearPowersQ
 import LeanCheck.TwoPrimesFareyQ
+import LeanCheck.TwoPrimesTqDualQ
 
 #print axioms TwoPrimesQ.steps_plus
 #print axioms TwoPrimesQ.steps_minus
@@ -71,3 +72,10 @@ import LeanCheck.TwoPrimesFareyQ
 #print axioms TwoPrimesFareyQ.mediant_det_left
 #print axioms TwoPrimesFareyQ.mediant_det_right
 #print axioms TwoPrimesFareyQ.neighbour_exists
+#print axioms TwoPrimesTqQ.path_iff
+#print axioms TwoPrimesTqQ.dual
+#print axioms TwoPrimesTqQ.cycle13
+#print axioms TwoPrimesTqQ.cycle13_id
+#print axioms TwoPrimesTqQ.cycle17
+#print axioms TwoPrimesTqQ.cycle17_id
+#print axioms TwoPrimesTqQ.cycle_T3

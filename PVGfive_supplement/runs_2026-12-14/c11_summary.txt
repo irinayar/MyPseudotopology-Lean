@@ -1,0 +1,4 @@
+second program t -198606 done Sun 23:38  hits: 0  parts: 12
+second program t -241524 done Mon 03:36  hits: 0  parts: 12
+second program t 282764 done Mon 06:55  hits: 0  parts: 12
+second program t -184300 done Mon 10:10  hits: 0  parts: 12

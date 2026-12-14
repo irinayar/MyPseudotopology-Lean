@@ -3,4 +3,4 @@ t -184300 done 16:17  hits: 0  parts: 10
 t -198606 done 19:24  hits: 0  parts: 10
 t -241524 done 23:00  hits: 0  parts: 10
 restart after the 00:00 reboot: 282764 (10 parts) and confirmation of 169994 started Sun 10:39
-t 282764 done Sun 20:2x (10 parts, 3.41703e11 pairs, hits: 0; wall time included the 13:05-19:45 sleep)
+t 282764 done Sun before 20:28 (10 parts, 3.41703e11 pairs, hits: 0; wall time included the 13:05-19:45 sleep)

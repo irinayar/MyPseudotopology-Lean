@@ -440,3 +440,12 @@ Lemma 5.6 of the working article lists all pairs of levels `q = p ^ (a ^ 2) < q'
 - `lattice_y`: if `(a, b)` are integers with `q0 <= b < q1`, `b theta - a > 0` and `b (b theta - a) <= 5 / 2`, then `(a, b) = x (p0, q0) + y (p1, q1)` with integers `x`, `y` and `|y| <= 3` (Cramer's rule: `y = +-(b p0 - a q0) = +-(q0 delta - b delta0)`, `delta = b theta - a`, `delta0 = q0 theta - p0`).
 
 Not in the module: the numerical hypothesis `b (b theta - a) < 2.07` for the pairs of levels with `q' / q <= 19` (inequalities for the logarithms of `2, 3, 5`) and the computer enumeration of the candidates for `b < 10 ^ 80`. Axiom file: `propext`, `Classical.choice`, `Quot.sound` only. Typechecked with Lean 4.35.0 and Mathlib; Claude, 12 December 2026.
+
+## The covering step of the multiples of a convergent (`ThreePrimesCoveringM81`)
+
+Propositions 5.8 and 5.9 of the working article (unbounded partial quotients, and partial quotients `>= 100` infinitely often, of `sqrt(ln p' / ln p)`) use the multiples `g (p_n, q_n)` of a convergent: the pair of levels `g (p_n, q_n)` has `ln (q' / q) = g^2 L`, where `L = L_0 > 0` is small when the next partial quotient is large. The squares `g^2 L` have gaps `(2 g + 1) L`, and the step below finds the multiple that lands in a prescribed interval.
+
+- `gap`: if `0 < L < t` there is a natural number `g >= 1` with `g^2 L < t <= (g + 1)^2 L`; hence `0 < t - g^2 L <= (2 g + 1) L` (Proposition 5.8, with `t = ln rho`).
+- `covering`: if `0 < t1`, `0 < L`, `36 L < t1` and `(49 / 36) t1 <= t2`, there is a natural number `g >= 7` with `t1 <= g^2 L <= t2` (Proposition 5.9, with `t1 = ln 2.75`, `t2 = ln 4`).
+
+Not in the module: the size of `L_0` in terms of the partial quotient, the identity `q_n delta_n = 1 / M_n`, and the bound of Matveev for the overlap of the two levels (analytic inputs). Axiom file: `propext`, `Classical.choice`, `Quot.sound` only. Typechecked with Lean 4.35.0 and Mathlib (0 errors, 0 warnings); Claude, 14 December 2026.

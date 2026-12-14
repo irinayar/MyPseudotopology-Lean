@@ -1157,6 +1157,8 @@ import LeanCheck.ThreePrimesTwoLevelsM79
 import LeanCheck.ThreePrimesTwoLevelsM79Axioms
 import LeanCheck.ThreePrimesLatticeM80
 import LeanCheck.ThreePrimesLatticeM80Axioms
+import LeanCheck.ThreePrimesCoveringM81
+import LeanCheck.ThreePrimesCoveringM81Axioms
 import LeanCheck.TwoPrimesCircuitQ
 import LeanCheck.TwoPrimesRecordsQ
 import LeanCheck.TwoPrimesBohmQ

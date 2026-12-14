@@ -1,0 +1,8 @@
+fast G equals the direct sum for N = 1..50 and l = 0.0001, 0.01, 0.04, 0.2, 0.7 (250 cases)
+range odd q in [100003, 300001]
+c = 0.10  T: model expected 22.7   exact count 19   deviation -0.78 Poisson s.d.
+c = 0.10  U: model expected 22.7   exact count 21   deviation -0.36 Poisson s.d.
+c = 0.15  T: model expected 10.0   exact count 8   deviation -0.64 Poisson s.d.
+c = 0.15  U: model expected 10.0   exact count 12   deviation +0.62 Poisson s.d.
+c = 0.20  T: model expected 5.6   exact count 4   deviation -0.66 Poisson s.d.
+c = 0.20  U: model expected 5.6   exact count 6   deviation +0.19 Poisson s.d.

@@ -1,0 +1,8 @@
+partial quotients computed: 10010  time 36.4
+k= 0 t= 36.4
+k= 2000 t= 38.3
+k= 4000 t= 44.4
+k= 6000 t= 54.5
+k= 8000 t= 67.2
+parity 0 min over k<=9999 at index 6540: value 0.0002987161253356107188614025  (A has 3384 digits)
+parity 1 min over k<=9999 at index 4311: value 0.0000842384618276788867489024  (A has 2235 digits)

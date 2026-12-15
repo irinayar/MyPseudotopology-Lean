@@ -1,0 +1,35 @@
+tests 4000 violations 0
+closest case (smallest true-minus-bound margin): (3, 905, 571) margin 8173.9048402576106605551074555231349014967165738876209210408761775295437281179271
+
+Cycle-length consequence  m < (A/q) * exp(g(q,A))  with L = ceil(A log2 q):
+q=   3 A=     5 L=       8  g(q,A)=    8173.895   log10(bound on m) ~ 3.550e+03
+q=   3 A=    20 L=      32  g(q,A)=    8173.895   log10(bound on m) ~ 3.551e+03
+q=   3 A=   100 L=     159  g(q,A)=    8173.895   log10(bound on m) ~ 3.551e+03
+q=   3 A=   665 L=    1055  g(q,A)=    8173.895   log10(bound on m) ~ 3.552e+03
+q=   3 A=  1000 L=    1585  g(q,A)=    8173.895   log10(bound on m) ~ 3.552e+03
+q=   3 A= 10000 L=   15850  g(q,A)=    8173.895   log10(bound on m) ~ 3.553e+03
+q=   5 A=     5 L=      12  g(q,A)=   11974.540   log10(bound on m) ~ 5.200e+03
+q=   5 A=    20 L=      47  g(q,A)=   11974.540   log10(bound on m) ~ 5.201e+03
+q=   5 A=   100 L=     233  g(q,A)=   11974.540   log10(bound on m) ~ 5.202e+03
+q=   5 A=   665 L=    1545  g(q,A)=   11974.540   log10(bound on m) ~ 5.203e+03
+q=   5 A=  1000 L=    2322  g(q,A)=   11974.540   log10(bound on m) ~ 5.203e+03
+q=   5 A= 10000 L=   23220  g(q,A)=   11974.540   log10(bound on m) ~ 5.204e+03
+q=  11 A=     5 L=      18  g(q,A)=   17840.821   log10(bound on m) ~ 7.748e+03
+q=  11 A=    20 L=      70  g(q,A)=   17840.821   log10(bound on m) ~ 7.748e+03
+q=  11 A=   100 L=     346  g(q,A)=   17840.821   log10(bound on m) ~ 7.749e+03
+q=  11 A=   665 L=    2301  g(q,A)=   17840.821   log10(bound on m) ~ 7.750e+03
+q=  11 A=  1000 L=    3460  g(q,A)=   17840.821   log10(bound on m) ~ 7.750e+03
+q=  11 A= 10000 L=   34595  g(q,A)=   17840.821   log10(bound on m) ~ 7.751e+03
+q= 999 A=     5 L=      50  g(q,A)=   51387.639   log10(bound on m) ~ 2.232e+04
+q= 999 A=    20 L=     200  g(q,A)=   51387.639   log10(bound on m) ~ 2.232e+04
+q= 999 A=   100 L=     997  g(q,A)=   51387.639   log10(bound on m) ~ 2.232e+04
+q= 999 A=   665 L=    6627  g(q,A)=   51387.639   log10(bound on m) ~ 2.232e+04
+q= 999 A=  1000 L=    9965  g(q,A)=   51387.639   log10(bound on m) ~ 2.232e+04
+q= 999 A= 10000 L=   99644  g(q,A)=   51387.639   log10(bound on m) ~ 2.232e+04
+
+Remark rem:weak, exact recomputation at A = q_1999:
+  digits of q_1999: 1032
+  ln(q_1999)        = 2374.147357
+  ln(delta_+) lower bound (exact A) = -2382.618492
+  g(3, L, q_1999)   = 104579032.039880
+  ratio g / |lower bound| = 43892.478961

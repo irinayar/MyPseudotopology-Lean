@@ -1,0 +1,5 @@
+partial quotients computed: 10005  time 19.2
+convergents checked: + 5000, - 5000, time 19.2s
+parity +: smallest ln(delta_lower)-ln(rhin_bound) = 4.660  (A has 1 digits);  theorem holds here iff this is > 0
+parity -: smallest ln(delta_lower)-ln(rhin_bound) = 5.066  (A has 1 digits);  theorem holds here iff this is > 0
+Theorem thm:rhin holds throughout iff BOTH margins above are > 0.

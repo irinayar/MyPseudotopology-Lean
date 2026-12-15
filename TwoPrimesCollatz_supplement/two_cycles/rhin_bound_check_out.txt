@@ -1,0 +1,18 @@
+alpha = ln3/ln2        = 1.5849625007
+ln(alpha)              = 0.4605607482   (paper prints 0.46057)
+check: matches to 4 decimal places (SdW print 0.46057, one unit above the true 0.46056) -- PASS
+
+exp(13.3*0.46057) / 3   = 152.470131  (T_3 coefficient, before rounding up; literal SdW constant)
+alpha^13.3 / 3          = 152.451370  (for comparison only, not used in the articles Theorem)
+rounded-up coefficients 152.48 (T_3), 152.81 (U_3) checked for A in {1,2,3,10,1000,10^6}: PASS
+
+At A = q_1999 (1032 digits):
+  exact computed lower bound on ln(delta_+)     = -2382.618
+  Rhin-based lower bound on ln(delta_+)         = -31582.285
+  last nights generic (any q) lower bound      = -104579032.040
+  Rhin is weaker than exact by a factor (in the exponent) of 13.26
+  Rhin improves on the generic bound by a factor (in the exponent) of 3311.3
+
+Sanity at K = 9.024e8 (a value known, by Crandall's lemma, to be a valid lower bound on K for any
+nontrivial cycle): the resulting upper bound on the least element is about 10^130.2 (a large but finite
+number, consistent with -- not contradicting -- the known exact lower bound xmin > 5.7646e18).

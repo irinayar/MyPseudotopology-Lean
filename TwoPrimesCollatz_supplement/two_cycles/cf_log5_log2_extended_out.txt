@@ -1,0 +1,7 @@
+partial quotients computed: 10005  time 18.1
+ranking time 18.1
+checked top 40 candidates for parity 0, time 18.2
+checked top 40 candidates for parity 1, time 18.3
+delta_- min over k<=10000: at index 2834, value 0.0000028401906230600331522015, A digits 1441
+delta_+ min over k<=10000: at index 2239, value 0.0000162674206842337388198314, A digits 1134
+total time 18.3

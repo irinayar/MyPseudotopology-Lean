@@ -1,0 +1,5 @@
+partial quotients computed: 10005  time 17.3
+tail scan time 19.0
+delta_+ tail (k=3000..9999): smallest ratio lower_bound/claimed_record = 2.03464928540276406307874075940878630371914591725102298781914
+delta_- tail (k=3000..9999): smallest ratio lower_bound/claimed_record = 214.613356567255444618593489334636842824550891567736646394111
+both > 1 means no k in 3000..9999 can beat the claimed record for that parity

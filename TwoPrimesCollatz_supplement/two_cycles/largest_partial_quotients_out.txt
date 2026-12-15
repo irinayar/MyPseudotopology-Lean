@@ -1,0 +1,11 @@
+terms computed: 10000  time 35.4
+six largest partial quotients (index, value):
+  a_4312 = 8228
+  a_2764 = 4878
+  a_528 = 3308
+  a_3392 = 3095
+  a_330 = 2436
+  a_6541 = 2319
+terms > 100: 138
+terms > 1000: 16
+terms > 10000: 0

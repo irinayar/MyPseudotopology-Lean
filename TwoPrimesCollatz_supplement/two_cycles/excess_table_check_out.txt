@@ -1,0 +1,16 @@
+self-test odd q<=3001, mismatches 0
+2 T: q=5 excess 0.2671 | U: q=7 excess 0.5740  t=0s
+3 T: q=9 excess 0.8808 | U: q=15 excess 0.8014  t=0s
+4 T: q=17 excess 0.1082 | U: q=31 excess 0.2562  t=0s
+5 T: q=33 excess 0.5631 | U: q=63 excess 0.1659  t=0s
+6 T: q=65 excess 0.4727 | U: q=127 excess 0.9852  t=0s
+7 T: q=129 excess 0.2920 | U: q=255 excess 0.6237  t=0s
+8 T: q=257 excess 0.9306 | U: q=511 excess 0.9009  t=0s
+9 T: q=513 excess 0.2077 | U: q=1023 excess 0.4552  t=0s
+10 T: q=1025 excess 0.7621 | U: q=2047 excess 0.5639  t=0s
+11 T: q=2049 excess 0.8707 | U: q=4095 excess 0.7811  t=1s
+12 T: q=4097 excess 0.0880 | U: q=8191 excess 0.2157  t=2s
+13 T: q=8193 excess 0.5226 | U: q=16383 excess 0.0849  t=3s
+14 T: q=16385 excess 0.3917 | U: q=32767 excess 0.8232  t=7s
+15 T: q=32769 excess 0.1300 | U: q=65535 excess 0.2998  t=15s
+16 T: q=65537 excess 0.6066 | U: q=131071 excess 0.2529  t=27s

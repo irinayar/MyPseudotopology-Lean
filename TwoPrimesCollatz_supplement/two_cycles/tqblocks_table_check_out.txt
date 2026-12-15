@@ -1,0 +1,18 @@
+admissible primes <=107: [3, 5, 11, 13, 19, 29, 37, 53, 59, 61, 67, 83, 101, 107] 14
+3 a= 1 L2/(q-1)=3.500 best q*lambda >= 1.0000 cut-down 1.000
+5 a= 3 L2/(q-1)=3.250 best q*lambda >= 0.8696 cut-down 0.869
+11 a= 5 L2/(q-1)=3.500 best q*lambda >= 0.7857 cut-down 0.785
+13 a= 3 L2/(q-1)=3.583 best q*lambda >= 0.7536 cut-down 0.753
+19 a= 3 L2/(q-1)=3.222 best q*lambda >= 0.8000 cut-down 0.800
+29 a= 1 L2/(q-1)=3.964 best q*lambda >= 0.6629 cut-down 0.662
+37 a= 1 L2/(q-1)=3.972 best q*lambda >= 0.7048 cut-down 0.704
+53 a= 36 L2/(q-1)=3.288 best q*lambda >= 0.7465 cut-down 0.746
+59 a= 8 L2/(q-1)=3.931 best q*lambda >= 0.6277 cut-down 0.627
+61 a= 36 L2/(q-1)=3.750 best q*lambda >= 0.6630 cut-down 0.663
+67 a= 10 L2/(q-1)=3.742 best q*lambda >= 0.6678 cut-down 0.667
+83 a= 48 L2/(q-1)=3.061 best q*lambda >= 0.6614 cut-down 0.661
+101 a= 92 L2/(q-1)=3.110 best q*lambda >= 0.6495 cut-down 0.649
+107 a= 13 L2/(q-1)=3.858 best q*lambda >= 0.5232 cut-down 0.523
+primes with Fermat quotient 1: [3, 29, 37]
+max L4/(4(q-1)) for q<=37: 1.5625
+[3, 29, 37]

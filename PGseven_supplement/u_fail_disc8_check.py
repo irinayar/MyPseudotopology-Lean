@@ -35,7 +35,7 @@ print('identity ok')
 
 # gcd check for n even: gcd(n-3,n+1) should be 1
 import math
-bad2=[n for n in range(0,2000,2) if math.gcd(n-3,n+1)!=1]
+bad2=[n for n in range(0,3001,2) if math.gcd(n-3,n+1)!=1]
 print('gcd violations (n even)', bad2[:5])
 
 # residue existence: for p=3, safe class is n=0 mod3 among n even (just check 0 mod3 avoids both)

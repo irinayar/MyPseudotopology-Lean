@@ -1,0 +1,4 @@
+import Mathlib
+import LeanCheck.PGSevenUfailsMod3
+
+#print axioms PG.SevenUfailsMod3.one_mod_three_of_dvd_sq_add_mul_add_sq

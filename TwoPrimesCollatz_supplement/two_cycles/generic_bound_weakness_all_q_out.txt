@@ -1,0 +1,8 @@
+q=    3  k= 4311  A digits= 2235  ln(delta_exact)=    -5153.76  ln(delta_generic)=-g= -490748399.20  weaker by factor 95221.4x  M=5145.578  g=4.9075e+08
+q=    5  k= 2239  A digits= 1134  ln(delta_exact)=    -2620.37  ln(delta_generic)=-g= -185046570.10  weaker by factor 70618.6x  M=2610.540  g=1.8505e+08
+q=   11  k= 7677  A digits= 3875  ln(delta_exact)=    -8931.78  ln(delta_generic)=-g=-3221024764.79  weaker by factor 360625.3x  M=8922.959  g=3.2210e+09
+q=   13  k= 8769  A digits= 4489  ln(delta_exact)=   -10342.52  ln(delta_generic)=-g=-4622932926.90  weaker by factor 446983.0x  M=10335.854  g=4.6229e+09
+q=   19  k= 8519  A digits= 4395  ln(delta_exact)=   -10130.54  ln(delta_generic)=-g=-5088238332.74  weaker by factor 502267.2x  M=10120.674  g=5.0882e+09
+q=  181  k= 6133  A digits= 3149  ln(delta_exact)=    -7258.98  ln(delta_generic)=-g=-4611412934.98  weaker by factor 635270.5x  M=7251.120  g=4.6114e+09
+q= 1093  k= 1023  A digits=  518  ln(delta_exact)=    -1198.57  ln(delta_generic)=-g= -167637886.81  weaker by factor 139864.6x  M=1191.700  g=1.6764e+08
+total time 280.5

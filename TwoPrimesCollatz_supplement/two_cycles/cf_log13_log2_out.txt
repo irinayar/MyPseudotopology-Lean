@@ -1,0 +1,5 @@
+partial quotients 2010 first 24: [3, 1, 2, 2, 1, 22, 23, 1, 9, 149, 1, 2, 1, 9, 1, 91, 3, 3, 10, 2, 1, 1, 5, 4] time 1.2
+evaluation done, time 1.4
+delta_- min over k<=2000: at index 972, value 0.0001346401319235883336972669, A digits 520
+delta_+ min over k<=2000: at index 967, value 0.0010874385702727570842318576, A digits 515
+total time 1.4

@@ -1,0 +1,5 @@
+partial quotients computed: 10005  time 28.1
+tail scan 6699..9999, time 28.1s
+delta_+ tail: smallest ln(lower_bound)-ln(claimed record) = 1.7102725044836316
+delta_- tail: smallest ln(lower_bound)-ln(claimed record) = 0.6223773803115531
+both > 0 means no k in this range can beat the claimed record for that parity

@@ -1,0 +1,7 @@
+partial quotients computed: 10005  time 17.8
+ranking (rigorous) time 17.8
+parity 0: checked top 15, best true value at k=5240; certificate: smallest unchecked ln(lb)=-6.520939320067555, ln(best true value)=-9.97307046140059
+parity 1: checked top 15, best true value at k=1023; certificate: smallest unchecked ln(lb)=-6.420086429526691, ln(best true value)=-8.072077253289864
+delta_- RIGOROUS min over k<=10000: at index 5240, value 0.0000466391397108145476059131, A digits 2709
+delta_+ RIGOROUS min over k<=10000: at index 1023, value 0.0003121342253260766019443462, A digits 518
+total time 36.4

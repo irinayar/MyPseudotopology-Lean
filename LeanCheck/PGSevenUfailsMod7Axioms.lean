@@ -1,0 +1,3 @@
+import LeanCheck.PGSevenUfailsMod7
+#print axioms PG.SevenUfailsMod7.legendreSym_neg_seven
+#print axioms PG.SevenUfailsMod7.one_two_four_mod_seven_of_dvd

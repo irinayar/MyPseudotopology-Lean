@@ -1,0 +1,2 @@
+import LeanCheck.PGSevenNegQReciprocity
+#print axioms PG.SevenNegQReciprocity.legendreSym_neg_of_three_mod_four

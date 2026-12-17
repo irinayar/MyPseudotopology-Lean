@@ -1,0 +1,12 @@
+q=5: computed 30005 terms in 102.1s; largest in first 10000: 244049; largest in new range (10000-29999): 55648 (does not exceed the first-10000 largest); top5 new: [(17503, 55648), (26072, 15343), (18286, 11614), (18176, 11167), (26748, 11119)]
+
+q=11: computed 30005 terms in 96.9s; largest in first 10000: 86143; largest in new range (10000-29999): 179400 (EXCEEDS the first-10000 largest); top5 new: [(28476, 179400), (27883, 25868), (21428, 20383), (16677, 15814), (21604, 15661)]
+
+q=13: computed 30005 terms in 99.6s; largest in first 10000: 5147; largest in new range (10000-29999): 57672 (EXCEEDS the first-10000 largest); top5 new: [(25717, 57672), (15448, 43874), (25982, 12114), (27770, 8279), (17913, 6708)]
+
+q=19: computed 30005 terms in 99.4s; largest in first 10000: 64343; largest in new range (10000-29999): 110369 (EXCEEDS the first-10000 largest); top5 new: [(17371, 110369), (20321, 11353), (10667, 3133), (14666, 2889), (12459, 2554)]
+
+q=181: computed 30005 terms in 99.5s; largest in first 10000: 34563; largest in new range (10000-29999): 19988 (does not exceed the first-10000 largest); top5 new: [(16604, 19988), (21246, 10745), (11205, 7921), (27317, 4987), (29462, 4710)]
+
+q=1093: computed 30005 terms in 142.9s; largest in first 10000: 14860; largest in new range (10000-29999): 23649 (EXCEEDS the first-10000 largest); top5 new: [(19534, 23649), (16453, 16432), (26061, 12835), (15718, 9849), (22231, 7262)]
+

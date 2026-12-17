@@ -1,0 +1,24 @@
+q=11 parity 0: best at k=8744, certificate ratio=82.93361249481893
+q=11 parity 1: best at k=28475, certificate ratio=176.6687980785911
+q=11 delta_- RIGOROUS min over k<=30000: at index 8744, value 0.0000080464153979668214066303, A digits 4431 -- NEW RECORD (old=8.046415397966822e-06)
+q=11 delta_+ RIGOROUS min over k<=30000: at index 28475, value 0.0000038636772557062232149853, A digits 14646 -- NEW RECORD (old=4.4631835897369924e-05)
+q=11 total time 246.0s
+
+q=13 parity 0: best at k=25716, certificate ratio=72.62640106007267
+q=13 parity 1: best at k=15447, certificate ratio=32.62921916390661
+q=13 delta_- RIGOROUS min over k<=30000: at index 25716, value 0.0000120184554041864290633539, A digits 13213 -- NEW RECORD (old=0.00013464013192358834)
+q=13 delta_+ RIGOROUS min over k<=30000: at index 15447, value 0.0000157981792539151013465859, A digits 7894 -- NEW RECORD (old=0.0003820059187871829)
+q=13 total time 334.2s
+
+q=19 parity 0: best at k=17370, certificate ratio=152.22455190202405
+q=19 parity 1: best at k=8519, certificate ratio=47.566437016789685
+q=19 delta_- RIGOROUS min over k<=30000: at index 17370, value 0.0000062802277643820954461903, A digits 8933 -- NEW RECORD (old=1.0772441276598039e-05)
+q=19 delta_+ RIGOROUS min over k<=30000: at index 8519, value 0.0000156366573110128178649911, A digits 4395 -- NEW RECORD (old=1.5636657311012824e-05)
+q=19 total time 347.2s
+
+q=1093 parity 0: best at k=16452, certificate ratio=13.675464609104148
+q=1093 parity 1: best at k=19533, certificate ratio=29.289238038161994
+q=1093 delta_- RIGOROUS min over k<=30000: at index 16452, value 0.0000421799524605744647859321, A digits 8470 -- NEW RECORD (old=4.663913971081455e-05)
+q=1093 delta_+ RIGOROUS min over k<=30000: at index 19533, value 0.0000293096323942767230181963, A digits 10061 -- NEW RECORD (old=0.0003121342253260766)
+q=1093 total time 263.3s
+

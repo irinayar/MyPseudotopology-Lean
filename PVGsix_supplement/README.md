@@ -46,17 +46,30 @@ number quoted in the article are here.
   range: each tests only the candidates the closed form itself predicts, and says
   nothing about any other, unrelated integer in that range.
 
+- `shift_families_vs_g_gprime_gpp.py` -- a later addition: for each of the eighteen
+  `n = 3` exceptions, builds three explicit CRT-based infinite families of much
+  larger triples (a `g'`-only shift, a `g`-only shift, and a single combined shift
+  valid for even `k` that passes both at once) and tests all three, by residue only
+  -- never by computing the actual astronomically large integer `t_k` -- against
+  `g`, `g'` and `g''` together. Reproduces the article's own findings: all three
+  families pass `g` and `g'` as proven, and in every case tried here are *also* not
+  excluded by `g''` either, confirming an explicit infinite family evades all three
+  moduli at once (not a counterexample to any bounded-range theorem; these `t_k` are
+  tens of millions of digits already at the smallest `k` tried).
+
 ## What is checked here and what is not
 
 The closed form is checked exactly at the ranges above; it is not proved to
-continue, and it is not shown why every integer of this form must pass `g` and `g'`
-directly, nor why no `n = 3` representation outside this form can occur. A later
-turn (not in this batch of scripts) also ruled out one candidate explanation for
-why the closed form passes `g'` -- that it is simply outside the image of the
-powers of `2` modulo `3^11`, the cheap first filter in `test_t13_big` -- and found
-it false: every candidate checked lands inside that image, so the real mechanism is
-still unidentified. See `PVGsix.tex` for the exact wording and the article's own
-scope caveats, repeated identically in each script's docstring above.
+continue, and it is not shown why no `n = 3` representation outside this form can
+occur. One candidate explanation for why the closed form passes `g'` -- that it is
+simply outside the image of the powers of `2` modulo `3^11`, the cheap first filter
+in `test_t13_big` -- was ruled out: every candidate checked lands inside that image.
+The real mechanism was later found and verified directly (see `PVGsix.tex`): an
+explicit Chinese-remainder-theorem period construction, proving why the family
+passes `g'` and separately `g` (and, combined, both at once for even shift
+parameters) -- not formalized in Lean, for the same large-exponent reason given
+below. See `PVGsix.tex` for the exact wording and the article's own scope caveats,
+repeated identically in each script's docstring above.
 
 The companion Lean module `LeanCheck/PVGSixClosedForm.lean` formalizes the finite
 half of the closed-form claim (the enumeration-matches-eighteen-known-values fact

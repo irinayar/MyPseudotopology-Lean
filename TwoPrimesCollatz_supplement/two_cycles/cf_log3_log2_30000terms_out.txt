@@ -1,0 +1,12 @@
+partial quotients computed: 30005  time 182.0
+five largest partial quotients in the NEW range (indices 10000-29999):
+  a_21150 = 59599
+  a_18287 = 24477
+  a_25719 = 9053
+  a_11589 = 7379
+  a_26282 = 4774
+in the new range: 276 of 20000 exceed 100, 32 exceed 1000
+previous record (first 10000 terms): a_4312 = 8228
+largest in new range: 59599 (EXCEEDS the previous record)
+largest over all 30000 terms: 59599
+total time 182.0

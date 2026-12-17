@@ -449,3 +449,12 @@ Propositions 5.8 and 5.9 of the working article (unbounded partial quotients, an
 - `covering`: if `0 < t1`, `0 < L`, `36 L < t1` and `(49 / 36) t1 <= t2`, there is a natural number `g >= 7` with `t1 <= g^2 L <= t2` (Proposition 5.9, with `t1 = ln 2.75`, `t2 = ln 4`).
 
 Not in the module: the size of `L_0` in terms of the partial quotient, the identity `q_n delta_n = 1 / M_n`, and the bound of Matveev for the overlap of the two levels (analytic inputs). Axiom file: `propext`, `Classical.choice`, `Quot.sound` only. Typechecked with Lean 4.35.0 and Mathlib (0 errors, 0 warnings); Claude, 14 December 2026.
+
+## Sharpened gap and covering bounds (`ThreePrimesTightGapM82`)
+
+The article's proofs of Propositions 5.8 and 5.9 were tightened on 17 December 2026 (ChatGPT's audit of 16 December): the looser gap `(2 g + 1) L` and the uniform ratio `(7/6)^2` for all `g >= 7` are replaced by a sharper gap and a split at `g = 7` versus `g >= 8`. This module proves the sharpened bounds directly over the reals (unlike the earlier private naturals-only draft `M82Grid`), reusing the witnesses of `ThreePrimesCoveringM81.gap` and `.covering`.
+
+- `gap2`: for `0 < L < t`, with `g` the witness of `ThreePrimesCoveringM81.gap` (`g >= 1`, `g^2 L < t <= (g+1)^2 L`): `0 < t - g^2 L <= 2 sqrt(t L) - L` (Proposition 5.8, sharpened). Certificate: `4 t L - (d + L)^2 = w ((2 g + 1) L - d) >= 0`, `d = t - g^2 L`, `w = (2 g - 1) L + d`, both factors nonnegative since `g >= 1`.
+- `covering2`: for `0 < t1`, `0 < L`, `36 L < t1`, `64 t1 <= 49 t2` and `49 L <= t2`, there is a natural number `g >= 7` with `t1 <= g^2 L <= t2` (Proposition 5.9, sharpened): `g = 7` directly (using `49 L <= t2`) if `t1 <= 49 L`, else `g >= 8` (ratio `(8/7)^2` instead of `(7/6)^2`, using `64 t1 <= 49 t2`).
+
+Not in the module: the analytic inputs behind `L_0`, `t1`, `t2` (the size of the partial quotient, the identity `q_n delta_n = 1 / M_n`, the bound of Matveev), as for M81. Axiom file: `propext`, `Classical.choice`, `Quot.sound` only. Typechecked with Lean 4.35.0 and Mathlib (0 errors, targeted build; a full-repository rebuild was not attempted in this environment); Claude, 17 December 2026.

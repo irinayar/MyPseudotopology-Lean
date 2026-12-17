@@ -1,0 +1,3 @@
+import LeanCheck.ThreePrimesTightGapM82
+#print axioms ThreePrimesTightGapM82.gap2
+#print axioms ThreePrimesTightGapM82.covering2

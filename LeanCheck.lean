@@ -1173,3 +1173,5 @@ import LeanCheck.TwoPrimesNearPowersQ
 import LeanCheck.TwoPrimesFareyQ
 import LeanCheck.TwoPrimesTqDualQ
 import LeanCheck.TwoPrimesAxioms77
+import LeanCheck.PVGSixClosedForm
+import LeanCheck.PVGSixClosedFormAxioms

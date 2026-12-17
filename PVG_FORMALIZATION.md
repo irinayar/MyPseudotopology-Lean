@@ -1354,3 +1354,20 @@ Lemmas: `testBit_rotM`, `foldl_or_testBit`, `setOf_mem`, `sumSet_mem`. Axioms: `
 residues of `2^n` whose classes modulo `3^(v+1)` add up to `t` (`sumClass`, built from `classMask`), the mask of the sums of two
 residues of `3^m` whose classes modulo `2^(w+2)` add up to `-t`, the second shifted by `t` (`rotM`), and `A &&& B = 0` by `decide +kernel`.
 Lemmas: `classMask_mem`, `sumClass_mem`, `res22`. Axioms: `propext`, `Classical.choice`, `Quot.sound`.
+
+## The n=3 closed form matches the census exactly, at |t| <= 10,000,000 (`PVGSixClosedForm`, 17 December 2026)
+
+PVG V's census of the `(1,3)` case (one limit of `2^n`, three of `3^m`) up to `|t| <= 10,000,000` finds eighteen
+exceptions with `n = 3` that survive both `g` and `g'` but are excluded by a third modulus `g''` on direct test
+(the lift lemma that handles every other survivor needs `n >= 4` for `g'`, so does not apply to these). Every
+one of the eighteen has `t = 8 - S` for `S = 3^a + 3^b + 3^c` (`a <= b <= c`, repeats allowed) with `3^11 | S`.
+`PVGSix.ClosedForm.closed_form_triples_eq_known` and `closed_form_t_eq_known`: enumerating all triples
+`a <= b <= c < 21` (large enough for every exponent occurring below `10,000,000`) with `3^11 | (3^a+3^b+3^c)`
+and `|8 - (3^a+3^b+3^c)| <= 10,000,000` gives *exactly* these eighteen triples, in the same order, with exactly
+the same eighteen values of `t` quoted in the article. This is the finite half of the closed-form claim, checked
+by `decide` over a list of `21^3 = 9261` triples (small Nat arithmetic, no modular reduction against a
+large prime). It does **not** formalize the `g`/`g'`/`g''` exclusion tests themselves (those moduli and the
+resulting pair-sum sets are far too large for this project's `decide` method -- the article's own remark
+on the branch `w >= 24` explains why), nor the further claim, checked only by direct Python test beyond the
+census (see `PVGsix_supplement/verify_15_new_30m.py` and its three successors), that the same closed form keeps
+predicting genuine survivors out to `|t| <= 1,000,000,000`. Axioms: `propext`, `Classical.choice`, `Quot.sound`.

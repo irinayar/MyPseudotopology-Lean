@@ -1,0 +1,3 @@
+import LeanCheck.PGSevenUfailsMod43
+#print axioms PG.SevenUfailsMod43.legendreSym_neg_fortythree
+#print axioms PG.SevenUfailsMod43.qr_mod_fortythree_of_dvd

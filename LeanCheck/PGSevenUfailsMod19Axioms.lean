@@ -1,0 +1,3 @@
+import LeanCheck.PGSevenUfailsMod19
+#print axioms PG.SevenUfailsMod19.legendreSym_neg_nineteen
+#print axioms PG.SevenUfailsMod19.qr_mod_nineteen_of_dvd

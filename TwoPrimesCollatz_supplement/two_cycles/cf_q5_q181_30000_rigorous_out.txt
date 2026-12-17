@@ -1,0 +1,12 @@
+q=5 parity 0: best at k=2834, certificate ratio=243.1628053850716
+q=5 parity 1: best at k=2239, certificate ratio=29.82131720657879
+q=5 delta_- RIGOROUS min over k<=30000: at index 2834, value 0.0000028401906230600331522015, A digits 1441 -- SAME INDEX as old, unchanged (old index 2834, old value 0.0000028401906230600331522015)
+q=5 delta_+ RIGOROUS min over k<=30000: at index 2239, value 0.0000162674206842337388198314, A digits 1134 -- SAME INDEX as old, unchanged (old index 2239, old value 0.0000162674206842337388198314)
+q=5 total time 297.4s
+
+q=181 parity 0: best at k=6458, certificate ratio=37.97556339255892
+q=181 parity 1: best at k=16603, certificate ratio=16.030946012496234
+q=181 delta_- RIGOROUS min over k<=30000: at index 6458, value 0.0000200537446574362426801322, A digits 3315 -- SAME INDEX as old, unchanged (old index 6458, old value 0.0000200537446574362426801322)
+q=181 delta_+ RIGOROUS min over k<=30000: at index 16603, value 0.0000346762210696681115285635, A digits 8535 -- NEW RECORD (old index 6133, old value 0.0001167311710105712715514725)
+q=181 total time 229.7s
+

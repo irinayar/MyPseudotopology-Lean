@@ -1177,3 +1177,6 @@ import LeanCheck.TwoPrimesTqDualQ
 import LeanCheck.TwoPrimesAxioms77
 import LeanCheck.PVGSixClosedForm
 import LeanCheck.PVGSixClosedFormAxioms
+
+import LeanCheck.TwoPrimesCollatzRhin
+import LeanCheck.TwoPrimesCollatzRhinAxioms

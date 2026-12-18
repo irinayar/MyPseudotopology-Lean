@@ -1,0 +1,3 @@
+import LeanCheck.ThreePrimesNineRadM83
+#print axioms ThreePrimesNineRadM83.bridge_three
+#print axioms ThreePrimesNineRadM83.no_witness_in_range

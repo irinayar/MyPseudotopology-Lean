@@ -1161,6 +1161,8 @@ import LeanCheck.ThreePrimesCoveringM81
 import LeanCheck.ThreePrimesCoveringM81Axioms
 import LeanCheck.ThreePrimesTightGapM82
 import LeanCheck.ThreePrimesTightGapM82Axioms
+import LeanCheck.ThreePrimesNineRadM83
+import LeanCheck.ThreePrimesNineRadM83Axioms
 import LeanCheck.TwoPrimesCircuitQ
 import LeanCheck.TwoPrimesRecordsQ
 import LeanCheck.TwoPrimesBohmQ

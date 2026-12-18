@@ -1,0 +1,3 @@
+import LeanCheck.PGEightUfailsMod163
+#print axioms PG.EightUfailsMod163.legendreSym_neg_onesixtythree
+#print axioms PG.EightUfailsMod163.qr_mod_onesixtythree_of_dvd

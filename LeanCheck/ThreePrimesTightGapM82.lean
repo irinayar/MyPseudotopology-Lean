@@ -13,10 +13,17 @@ article (17 December 2026), reusing the same witnesses.
   (`g ≥ 1`, `g² L < t ≤ (g+1)² L`): `0 < t - g² L ≤ 2 √(t L) - L` (replaces the looser
   `(2 g + 1) L`). The certificate is `4 t L - (d + L)² = w ((2 g + 1) L - d) ≥ 0`,
   `d = t - g² L`, `w = (2 g - 1) L + d`, both factors nonnegative since `g ≥ 1`.
-* `covering2`: for `0 < t₁`, `0 < L`, `36 L < t₁`, `64 t₁ ≤ 49 t₂` and `49 L ≤ t₂`, there is
+* `covering2`: for `0 < t₁`, `0 < L`, `64 t₁ ≤ 49 t₂` and `49 L ≤ t₂`, there is
   `g ≥ 7` with `t₁ ≤ g² L ≤ t₂`: sharpens `ThreePrimesCoveringM81.covering`'s hypothesis on
-  `t₂` from `(49/36) t₁ ≤ t₂` to the two smaller ones above, by splitting `g = 7` (direct,
-  using `49 L ≤ t₂`) from `g ≥ 8` (ratio `(8/7)²` instead of `(7/6)²`, using `64 t₁ ≤ 49 t₂`).
+  `t₂` from `(49/36) t₁ ≤ t₂` to the two smaller ones above, by splitting `t₁ ≤ 49 L` (take
+  `g = 7` directly, using `49 L ≤ t₂`) from `49 L < t₁` (the least `g` with `t₁ ≤ g² L` is then
+  forced `≥ 8` by `49 L < t₁ ≤ g² L`, and the ratio `(8/7)²` with `64 t₁ ≤ 49 t₂` bounds it above).
+  ChatGPT's review of 17 December 2026 found that this direct construction drops the separate
+  hypothesis `36 L < t₁` used by the module's first version (it forced the lower bound `g ≥ 7`
+  by excluding `g ≤ 6` from a minimal-witness argument; the direct case split makes that
+  exclusion unnecessary, since the `g = 7` case is asserted outright and the `g ≥ 8` case
+  follows straight from `49 L < t₁`), independently re-checked here by rewriting the proof
+  this way and confirming it still typechecks.
 
 Independently cross-checked against ChatGPT's draft `M82Grid` (naturals only, private,
 17 December): the same two certificates, confirmed by hand algebra and 7000 exact-rational
@@ -60,38 +67,36 @@ theorem gap2 (t L : ℝ) (hL : 0 < L) (hLt : L < t) :
     nlinarith [sq_nonneg (d + L - 2 * Real.sqrt (t * L)), hsq]
   linarith
 
-theorem covering2 (t₁ t₂ L : ℝ) (h1 : 0 < t₁) (hL : 0 < L) (hlow : 36 * L < t₁)
+theorem covering2 (t₁ t₂ L : ℝ) (h1 : 0 < t₁) (hL : 0 < L)
     (hratio : 64 * t₁ ≤ 49 * t₂) (hbase : 49 * L ≤ t₂) :
     ∃ g : ℕ, 7 ≤ g ∧ t₁ ≤ (g : ℝ) ^ 2 * L ∧ (g : ℝ) ^ 2 * L ≤ t₂ := by
   classical
-  have hex : ∃ n : ℕ, t₁ ≤ (n : ℝ) ^ 2 * L := by
-    obtain ⟨n, hn⟩ := exists_nat_ge (t₁ / L)
-    refine ⟨n + 1, ?_⟩
-    have h1' : t₁ ≤ (n : ℝ) * L := by
-      have := (div_le_iff₀ hL).mp hn
+  by_cases hcase : t₁ ≤ 49 * L
+  · exact ⟨7, le_refl 7, by push_cast; linarith, by push_cast; linarith [hbase]⟩
+  · push_neg at hcase
+    have hex : ∃ n : ℕ, t₁ ≤ (n : ℝ) ^ 2 * L := by
+      obtain ⟨n, hn⟩ := exists_nat_ge (t₁ / L)
+      refine ⟨n + 1, ?_⟩
+      have h1' : t₁ ≤ (n : ℝ) * L := by
+        have := (div_le_iff₀ hL).mp hn
+        linarith
+      have hn0 : (0 : ℝ) ≤ n := Nat.cast_nonneg n
+      push_cast
+      nlinarith [mul_pos hL hL, mul_nonneg hn0 hL.le]
+    let g := Nat.find hex
+    have hg : t₁ ≤ (g : ℝ) ^ 2 * L := Nat.find_spec hex
+    have hmin : ∀ m : ℕ, m < g → (m : ℝ) ^ 2 * L < t₁ := by
+      intro m hm
+      exact lt_of_not_ge (Nat.find_min hex hm)
+    have hg8 : 8 ≤ g := by
+      by_contra h
+      have hg7 : g ≤ 7 := by omega
+      have hgr : (g : ℝ) ≤ 7 := by exact_mod_cast hg7
+      have hg0 : (0 : ℝ) ≤ g := Nat.cast_nonneg g
+      have hsq : (g : ℝ) ^ 2 ≤ 49 := by nlinarith
+      have : (g : ℝ) ^ 2 * L ≤ 49 * L := mul_le_mul_of_nonneg_right hsq hL.le
       linarith
-    have hn0 : (0 : ℝ) ≤ n := Nat.cast_nonneg n
-    push_cast
-    nlinarith [mul_pos hL hL, mul_nonneg hn0 hL.le]
-  let g := Nat.find hex
-  have hg : t₁ ≤ (g : ℝ) ^ 2 * L := Nat.find_spec hex
-  have hmin : ∀ m : ℕ, m < g → (m : ℝ) ^ 2 * L < t₁ := by
-    intro m hm
-    exact lt_of_not_ge (Nat.find_min hex hm)
-  have hg7 : 7 ≤ g := by
-    by_contra h
-    have hg6 : g ≤ 6 := by omega
-    have hgr : (g : ℝ) ≤ 6 := by exact_mod_cast hg6
-    have hg0 : (0 : ℝ) ≤ g := Nat.cast_nonneg g
-    have hsq : (g : ℝ) ^ 2 ≤ 36 := by nlinarith
-    have : (g : ℝ) ^ 2 * L ≤ 36 * L := mul_le_mul_of_nonneg_right hsq hL.le
-    linarith
-  refine ⟨g, hg7, hg, ?_⟩
-  rcases eq_or_lt_of_le hg7 with heq | hgt
-  · have hgeq : (g : ℝ) = 7 := by exact_mod_cast heq.symm
-    rw [hgeq]
-    nlinarith [hbase]
-  · have hg8 : 8 ≤ g := hgt
+    refine ⟨g, by omega, hg, ?_⟩
     have hm : ((g - 1 : ℕ) : ℝ) ^ 2 * L < t₁ := hmin (g - 1) (by omega)
     have hc : ((g - 1 : ℕ) : ℝ) = (g : ℝ) - 1 := by
       rw [Nat.cast_sub (by omega)]; simp

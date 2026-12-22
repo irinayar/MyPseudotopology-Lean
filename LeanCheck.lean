@@ -1185,3 +1185,6 @@ import LeanCheck.TwoPrimesCollatzRhinAxioms
 
 import LeanCheck.ThreePrimesBufferedWaitM85
 import LeanCheck.ThreePrimesBufferedWaitM85Axioms
+
+import LeanCheck.ThreePrimesCyclicIdentityM86
+import LeanCheck.ThreePrimesCyclicIdentityM86Axioms

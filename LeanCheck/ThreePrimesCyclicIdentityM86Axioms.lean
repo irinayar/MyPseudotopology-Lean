@@ -1,0 +1,2 @@
+import LeanCheck.ThreePrimesCyclicIdentityM86
+#print axioms ThreePrimesCyclicIdentityM86.cyclic_interleave

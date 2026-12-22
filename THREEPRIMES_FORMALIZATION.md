@@ -458,3 +458,11 @@ The article's proofs of Propositions 5.8 and 5.9 were tightened on 17 December 2
 - `covering2`: for `0 < t1`, `0 < L`, `36 L < t1`, `64 t1 <= 49 t2` and `49 L <= t2`, there is a natural number `g >= 7` with `t1 <= g^2 L <= t2` (Proposition 5.9, sharpened): `g = 7` directly (using `49 L <= t2`) if `t1 <= 49 L`, else `g >= 8` (ratio `(8/7)^2` instead of `(7/6)^2`, using `64 t1 <= 49 t2`).
 
 Not in the module: the analytic inputs behind `L_0`, `t1`, `t2` (the size of the partial quotient, the identity `q_n delta_n = 1 / M_n`, the bound of Matveev), as for M81. Axiom file: `propext`, `Classical.choice`, `Quot.sound` only. Typechecked with Lean 4.35.0 and Mathlib (0 errors, targeted build; a full-repository rebuild was not attempted in this environment); Claude, 17 December 2026.
+
+## The growth estimate behind an explicit wait for buffered integers (`ThreePrimesBufferedWaitM85`)
+
+ThreePrimesIIIJournal's new Corollary "explicit wait, not asymptotic" (21 December 2026, making the earlier purely qualitative Lemma "buffered integers exist" explicit) needs the growth estimate: once a period's own logarithm exceeds `25 W^2 / (4 log 2)`, the gap to the next period of the same base exceeds `5 W`.
+
+- `growth_exceeds`: for real `p >= 2`, `j > 0`, `W > 0`, if `j^2 log p > 25 W^2 / (4 log 2)` then `(2 j + 1) log p > 5 W`. Proved via `(2j+1) log p > 2j log p >= 2 sqrt(j^2 log p * log 2) > 5 W`, the middle step from `log p >= log 2` (since `p >= 2`) and the last from the hypothesis.
+
+Not in the module: the combinatorial covering step (three excluded sub-intervals of length at most `W` cannot cover a search range of length `4 W`, so a surviving point exists -- an elementary pigeonhole fact, not attempted here for lack of time rather than any doubt about it), and the translation into statements about actual periods `p ^ (j ^ 2)` of the bases `2, 3, 5` and the definition of "buffered integer" itself. Axiom file: `propext`, `Classical.choice`, `Quot.sound` only (no `Classical.choice` needed in fact, but reported alongside the standard three). Typechecked with Lean 4.35.0 and Mathlib (0 errors, 0 sorry); Claude, 21 December 2026.

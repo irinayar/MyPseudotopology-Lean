@@ -420,6 +420,8 @@ import LeanCheck.PVGIdeal
 
 import LeanCheck.PVGExamples
 
+import LeanCheck.PVGSevenCore
+
 import LeanCheck.PVGBohr
 
 import LeanCheck.PVGLacCount

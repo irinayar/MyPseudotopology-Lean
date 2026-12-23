@@ -490,3 +490,12 @@ ThreePrimesIV's Corollary "the prime-power generalisation" (§5.9) asserts in pa
 - `geomF_eq_cyclotomic`: for `p` prime, `∑ k ∈ range p, X^(k * p^n) = cyclotomic (p^(n+1)) ℚ`. Proved directly from Mathlib's own `Polynomial.cyclotomic_prime_pow_eq_geom_sum`, not re-derived from Eisenstein.
 
 This is only the sub-identity used to identify `F` with a cyclotomic polynomial, not the corollary's own full bidirectional block-equality criterion (`B(z) = 0` for a polynomial `B` at a primitive `p^(n+1)`-th root of unity `z` iff `B`'s coefficients are periodic with period `m`): an initial attempt at that fuller criterion needed index-reindexing lemmas (`Finset.sum_mul_sum`-style reshaping of a double sum into a single sum over `range (p*m)`) that were not assembled cleanly in one pass, so the module was scoped down to this complete, honestly-bounded sub-fact rather than left with a placeholder step; the fuller criterion is left for a later module. Axiom file: `propext`, `Classical.choice`, `Quot.sound` only. Typechecked with Lean 4.35.0 and Mathlib (0 errors, 0 sorry, targeted build); Claude, 23 December 2026.
+
+## The order-two case of the integer-denominator floor (`ThreePrimesIntFloorM89`)
+
+ThreePrimesIV's Lemma "a corrected integer-denominator floor, by cyclotomic order" (§5.9) gives a floor `M^(-2)` on `|P_r|^2` at order `m = 2` (where the relevant root of unity is `z = -1`, so no conjugate-pairing or resultant argument is needed at all), and a sharper `M^(-φ(m))` for `m > 2` (needing the field norm of `A(ζ)` in the cyclotomic field).
+
+- `int_floor_order_two`: for `A : Polynomial ℤ`, if `A.eval (-1) ≠ 0` then `1 ≤ |A.eval (-1)|` (an ordinary integer fact, needing no casting).
+- `rat_floor_order_two`: for any nonzero integer `a` and positive integer `M`, `1/M^2 ≤ (a/M)^2`. Stated for a general nonzero integer rather than re-mentioning the polynomial `A`, since `int_floor_order_two` already reduces the article's `A.eval (-1)` to exactly this.
+
+Only the `m = 2` case is formalised here; the `m > 2` case (needing `Algebra.norm`-style machinery over a cyclotomic field extension, not yet assembled) is left for a later module. Axiom file: `propext`, `Classical.choice`, `Quot.sound` only. Typechecked with Lean 4.35.0 and Mathlib (0 errors, 0 sorry, targeted build); Claude, 23 December 2026.

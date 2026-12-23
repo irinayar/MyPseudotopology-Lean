@@ -1,0 +1,3 @@
+import LeanCheck.ThreePrimesIntFloorM89
+#print axioms ThreePrimesIntFloorM89.int_floor_order_two
+#print axioms ThreePrimesIntFloorM89.rat_floor_order_two

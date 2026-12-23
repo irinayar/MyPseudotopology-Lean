@@ -1200,3 +1200,6 @@ import LeanCheck.ThreePrimesIntFloorM89Axioms
 
 import LeanCheck.ThreePrimesRedistLowerM90
 import LeanCheck.ThreePrimesRedistLowerM90Axioms
+
+import LeanCheck.ThreePrimesRedistUpperM91
+import LeanCheck.ThreePrimesRedistUpperM91Axioms

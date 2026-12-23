@@ -1,0 +1,4 @@
+import LeanCheck.ThreePrimesRedistUpperM91
+#print axioms ThreePrimesRedistUpperM91.pointwise_identity
+#print axioms ThreePrimesRedistUpperM91.sum_pos_eq_sum_neg
+#print axioms ThreePrimesRedistUpperM91.excess_achieved

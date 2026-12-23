@@ -1,0 +1,2 @@
+import LeanCheck.ThreePrimesPowerBlockM88
+#print axioms ThreePrimesPowerBlockM88.geomF_eq_cyclotomic

@@ -1,0 +1,2 @@
+import LeanCheck.ThreePrimesVandermondeRowsM96
+#print axioms ThreePrimesVandermondeRowsM96.linearIndependent_vandermonde_rows

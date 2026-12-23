@@ -1217,3 +1217,6 @@ import LeanCheck.ThreePrimesVandermondeMomentsM94Axioms
 
 import LeanCheck.ThreePrimesDigitSumInjM95
 import LeanCheck.ThreePrimesDigitSumInjM95Axioms
+
+import LeanCheck.ThreePrimesVandermondeRowsM96
+import LeanCheck.ThreePrimesVandermondeRowsM96Axioms

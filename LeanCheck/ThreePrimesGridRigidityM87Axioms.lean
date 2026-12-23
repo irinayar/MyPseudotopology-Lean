@@ -1,0 +1,2 @@
+import LeanCheck.ThreePrimesGridRigidityM87
+#print axioms ThreePrimesGridRigidityM87.prime_grid_rigidity_core

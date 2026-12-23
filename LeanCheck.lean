@@ -1188,3 +1188,6 @@ import LeanCheck.ThreePrimesBufferedWaitM85Axioms
 
 import LeanCheck.ThreePrimesCyclicIdentityM86
 import LeanCheck.ThreePrimesCyclicIdentityM86Axioms
+
+import LeanCheck.ThreePrimesGridRigidityM87
+import LeanCheck.ThreePrimesGridRigidityM87Axioms

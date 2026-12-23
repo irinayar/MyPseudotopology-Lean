@@ -1,0 +1,2 @@
+import LeanCheck.ThreePrimesRedistLowerM90
+#print axioms ThreePrimesRedistLowerM90.excess_le_total_cost

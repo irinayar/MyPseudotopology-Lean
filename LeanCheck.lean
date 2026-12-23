@@ -1197,3 +1197,6 @@ import LeanCheck.ThreePrimesPowerBlockM88Axioms
 
 import LeanCheck.ThreePrimesIntFloorM89
 import LeanCheck.ThreePrimesIntFloorM89Axioms
+
+import LeanCheck.ThreePrimesRedistLowerM90
+import LeanCheck.ThreePrimesRedistLowerM90Axioms

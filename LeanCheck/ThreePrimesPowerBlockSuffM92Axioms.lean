@@ -1,0 +1,3 @@
+import LeanCheck.ThreePrimesPowerBlockSuffM92
+#print axioms ThreePrimesPowerBlockSuffM92.sum_range_mul
+#print axioms ThreePrimesPowerBlockSuffM92.sufficiency

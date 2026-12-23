@@ -95,7 +95,8 @@ def check_n16_groups_of_four():
         key = frozenset((a, b))
         assert pair_count.get(key, 0) == 2, (a, b, pair_count.get(key, 0))
 
-    print("n=16 construction: 48 distinct triples, 80-row schedule, degree 15, every pair co-occurs 2/80=3/16 PASS")
+    print("n=16 construction: 48 distinct triples, 80-row schedule; "
+          "vertex marginal 15/80=3/16, pair co-occurrence 2/80=1/40 PASS")
 
 
 def check_n22_gap():
@@ -123,18 +124,43 @@ def check_n22_gap():
 
 
 def check_biased_triple_bound_integrality():
-    """Proposition 3.53: n(n+2)/6 is an integer exactly when n = 0 or 4
-    (mod 12), among multiples of 4, and fails at n = 8 (mod 12)."""
-    ok_residues = set()
-    fail_residues = set()
+    """Proposition 3.53's own equality criterion is scoped to n = 4g (the
+    construction needs groups of four to exist at all): among multiples of
+    4, n(n+2)/6 is an integer exactly at n = 0 or 4 (mod 12), failing at
+    n = 8 (mod 12). Separately (not a claim of Proposition 3.53 itself,
+    which never asserts anything about n not divisible by 4): taken as a
+    bare arithmetic quantity over ALL even n, n(n+2)/6 is an integer at the
+    four residues 0, 4, 6, 10 (mod 12), failing at 2, 8 -- the n = 6, 10
+    cases are integers but, lacking a groups-of-four partition, are NOT
+    claimed attained by Proposition 3.53's own construction (n=6's true
+    minimum support is Proposition 3.51's own 10, strictly above the
+    bare bound's value of 8 there)."""
+    ok_mult4 = set()
+    fail_mult4 = set()
     for n in range(4, 200, 4):
         if (n * (n + 2)) % 6 == 0:
-            ok_residues.add(n % 12)
+            ok_mult4.add(n % 12)
         else:
-            fail_residues.add(n % 12)
-    assert ok_residues == {0, 4}, ok_residues
-    assert fail_residues == {8}, fail_residues
-    print("Biased-triple-bound integrality: integer exactly at n = 0,4 (mod 12), fails at n = 8 (mod 12) PASS")
+            fail_mult4.add(n % 12)
+    assert ok_mult4 == {0, 4}, ok_mult4
+    assert fail_mult4 == {8}, fail_mult4
+
+    ok_all_even = set()
+    fail_all_even = set()
+    for n in range(2, 200, 2):
+        if (n * (n + 2)) % 6 == 0:
+            ok_all_even.add(n % 12)
+        else:
+            fail_all_even.add(n % 12)
+    assert ok_all_even == {0, 4, 6, 10}, ok_all_even
+    assert fail_all_even == {2, 8}, fail_all_even
+
+    print("Biased-triple-bound integrality: among multiples of 4, integer "
+          "exactly at n = 0,4 (mod 12), fails at n = 8 (mod 12); over all "
+          "even n as a bare arithmetic quantity, integer at 0,4,6,10 (mod "
+          "12), fails at 2,8 -- the n=6,10 cases are integer but not "
+          "claimed attained, since no groups-of-four partition exists "
+          "there PASS")
 
 
 def check_n12_latin_square_design():

@@ -1209,3 +1209,6 @@ import LeanCheck.ThreePrimesPowerBlockSuffM92Axioms
 
 import LeanCheck.ThreePrimesPowerBlockNecM93
 import LeanCheck.ThreePrimesPowerBlockNecM93Axioms
+
+import LeanCheck.ThreePrimesVandermondeMomentsM94
+import LeanCheck.ThreePrimesVandermondeMomentsM94Axioms

@@ -1,0 +1,3 @@
+import LeanCheck.ThreePrimesVandermondeMomentsM94
+#print axioms ThreePrimesVandermondeMomentsM94.powerSum_eq_mulVec_transpose
+#print axioms ThreePrimesVandermondeMomentsM94.moments_determine_weights

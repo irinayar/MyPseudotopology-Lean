@@ -1214,3 +1214,6 @@ import LeanCheck.ThreePrimesPowerBlockNecM93Axioms
 
 import LeanCheck.ThreePrimesVandermondeMomentsM94
 import LeanCheck.ThreePrimesVandermondeMomentsM94Axioms
+
+import LeanCheck.ThreePrimesDigitSumInjM95
+import LeanCheck.ThreePrimesDigitSumInjM95Axioms

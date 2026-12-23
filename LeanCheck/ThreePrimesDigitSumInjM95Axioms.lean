@@ -1,0 +1,3 @@
+import LeanCheck.ThreePrimesDigitSumInjM95
+#print axioms ThreePrimesDigitSumInjM95.sum_lt_pow
+#print axioms ThreePrimesDigitSumInjM95.digitSum_inj

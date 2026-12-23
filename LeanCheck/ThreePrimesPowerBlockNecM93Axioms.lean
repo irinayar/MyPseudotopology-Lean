@@ -1,0 +1,3 @@
+import LeanCheck.ThreePrimesPowerBlockNecM93
+#print axioms ThreePrimesPowerBlockNecM93.coeff_sum_monomials
+#print axioms ThreePrimesPowerBlockNecM93.necessity

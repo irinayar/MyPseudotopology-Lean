@@ -1,0 +1,2 @@
+import LeanCheck.ThreePrimesVanishIffSupportM102
+#print axioms ThreePrimesVanishIffSupportM102.eval_prod_linear_eq_zero_iff

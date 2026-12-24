@@ -1232,3 +1232,6 @@ import LeanCheck.ThreePrimesConjSumM99Axioms
 
 import LeanCheck.ThreePrimesCrossTermEqM100
 import LeanCheck.ThreePrimesCrossTermEqM100Axioms
+
+import LeanCheck.ThreePrimesVanishOnSupportM101
+import LeanCheck.ThreePrimesVanishOnSupportM101Axioms

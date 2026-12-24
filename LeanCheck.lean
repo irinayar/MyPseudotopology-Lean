@@ -1241,3 +1241,12 @@ import LeanCheck.ThreePrimesVanishIffSupportM102Axioms
 
 import LeanCheck.ThreePrimesIdentifiabilityM103
 import LeanCheck.ThreePrimesIdentifiabilityM103Axioms
+
+import LeanCheck.ThreePrimesIdentifiabilityFinalM104
+import LeanCheck.ThreePrimesIdentifiabilityFinalM104Axioms
+
+import LeanCheck.ThreePrimesConjugatePairRedundancyM105
+import LeanCheck.ThreePrimesConjugatePairRedundancyM105Axioms
+
+import LeanCheck.ThreePrimesZeroMomentsZeroWeightsM106
+import LeanCheck.ThreePrimesZeroMomentsZeroWeightsM106Axioms

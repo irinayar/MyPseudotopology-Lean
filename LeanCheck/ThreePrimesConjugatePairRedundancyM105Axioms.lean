@@ -1,0 +1,4 @@
+import LeanCheck.ThreePrimesConjugatePairRedundancyM105
+
+#print axioms ThreePrimesConjugatePairRedundancyM105.vanish_at_r_iff_vanish_at_reflected
+#print axioms ThreePrimesConjugatePairRedundancyM105.self_paired_moment_real

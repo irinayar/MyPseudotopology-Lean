@@ -1,0 +1,3 @@
+import LeanCheck.ThreePrimesIdentifiabilityFinalM104
+
+#print axioms ThreePrimesIdentifiabilityFinalM104.eq_of_matching_moments

@@ -1,0 +1,3 @@
+import LeanCheck.ThreePrimesZeroMomentsZeroWeightsM106
+
+#print axioms ThreePrimesZeroMomentsZeroWeightsM106.zero_moments_zero_weights

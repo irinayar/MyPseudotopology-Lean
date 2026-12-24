@@ -1223,3 +1223,6 @@ import LeanCheck.ThreePrimesVandermondeRowsM96Axioms
 
 import LeanCheck.ThreePrimesQuadFormExpandM97
 import LeanCheck.ThreePrimesQuadFormExpandM97Axioms
+
+import LeanCheck.ThreePrimesUnitCircleExponentM98
+import LeanCheck.ThreePrimesUnitCircleExponentM98Axioms

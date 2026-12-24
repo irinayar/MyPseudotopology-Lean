@@ -1,0 +1,2 @@
+import LeanCheck.ThreePrimesUnitCircleExponentM98
+#print axioms ThreePrimesUnitCircleExponentM98.unitCircle_pow_mul_conj_pow

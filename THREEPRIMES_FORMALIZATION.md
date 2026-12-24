@@ -577,3 +577,12 @@ Continues `ThreePrimesQuadFormExpandM97`: formalises the next step of the identi
 - `unitCircle_pow_mul_conj_pow`: proved by a case split on `b ≤ a`, in each case writing the larger exponent as the difference plus the smaller one (`omega`), then using `z * conj z = 1` to cancel a matched pair of powers.
 
 This module needed one real fix, a repeat of a lesson from earlier today (M93): a `rw` using the decomposition `a = (a-b)+b` was first applied to the whole goal, which silently rewrote the *other* occurrence of `a` too (inside the goal's own `z^(a-b)` on the right-hand side, via `a` appearing inside the subtraction), corrupting it; the fix was `conv_lhs => rw [...]` to target only the intended occurrence (replacing a `push_neg` call at the same time with the equivalent, non-deprecated `simp only [not_le]`, though that alone was only a style warning, not the actual bug). Axiom file: `propext`, `Classical.choice`, `Quot.sound` only. Typechecked with Lean 4.35.0 and Mathlib (0 errors, 0 sorry, only a deprecation-style import warning, targeted build); Claude, 23 December 2026.
+
+## Conjugating a weighted power sum, and the real-weight case (`ThreePrimesConjSumM99`)
+
+Continues `ThreePrimesQuadFormExpandM97` and `ThreePrimesUnitCircleExponentM98` toward the identifiability lemma's closing step (§5.9), "$Q_{-m}=\overline{Q_m}$... since $q$ is real": for any finite weight function `w : ℕ → ℂ`, any `z : ℂ`, and any `m : ℕ`, conjugating `∑_x w_x·z^(m·x)` gives `∑_x conj(w_x)·(conj z)^(m·x)` -- a general fact about `starRingEnd` distributing over a finite sum and a power, with no assumption on `w` at all. When `w` is real-valued on the range in question (the article's own hypothesis on `q`), this specialises directly to the article's own stated identity, with the conjugation moving onto `z` alone.
+
+- `conj_sum_pow`: the general fact, via `map_sum`, `map_mul`, `map_pow`.
+- `conj_sum_pow_real`: the real-weight specialisation, an immediate corollary.
+
+This module built clean on the very first attempt -- no missing imports, no wrong-direction rewrites, no namespace surprises -- the shortest and smoothest of the three modules feeding into this one lemma, likely because it needed nothing beyond `starRingEnd`'s own, already very well-behaved ring-homomorphism API. Axiom file: `propext`, `Classical.choice`, `Quot.sound` only. Typechecked with Lean 4.35.0 and Mathlib (0 errors, 0 sorry, only deprecation-style import warnings, targeted build); Claude, 23 December 2026.

@@ -1,0 +1,3 @@
+import LeanCheck.ThreePrimesConjSumM99
+#print axioms ThreePrimesConjSumM99.conj_sum_pow
+#print axioms ThreePrimesConjSumM99.conj_sum_pow_real

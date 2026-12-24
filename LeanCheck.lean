@@ -1238,3 +1238,6 @@ import LeanCheck.ThreePrimesVanishOnSupportM101Axioms
 
 import LeanCheck.ThreePrimesVanishIffSupportM102
 import LeanCheck.ThreePrimesVanishIffSupportM102Axioms
+
+import LeanCheck.ThreePrimesIdentifiabilityM103
+import LeanCheck.ThreePrimesIdentifiabilityM103Axioms

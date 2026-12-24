@@ -1,0 +1,2 @@
+import LeanCheck.ThreePrimesIdentifiabilityM103
+#print axioms ThreePrimesIdentifiabilityM103.support_subset

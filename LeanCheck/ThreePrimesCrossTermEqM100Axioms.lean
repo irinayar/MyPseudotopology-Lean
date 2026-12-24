@@ -1,0 +1,2 @@
+import LeanCheck.ThreePrimesCrossTermEqM100
+#print axioms ThreePrimesCrossTermEqM100.crossterm_eq

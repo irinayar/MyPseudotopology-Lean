@@ -1229,3 +1229,6 @@ import LeanCheck.ThreePrimesUnitCircleExponentM98Axioms
 
 import LeanCheck.ThreePrimesConjSumM99
 import LeanCheck.ThreePrimesConjSumM99Axioms
+
+import LeanCheck.ThreePrimesCrossTermEqM100
+import LeanCheck.ThreePrimesCrossTermEqM100Axioms

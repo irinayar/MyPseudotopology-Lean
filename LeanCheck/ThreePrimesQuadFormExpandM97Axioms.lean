@@ -1,0 +1,2 @@
+import LeanCheck.ThreePrimesQuadFormExpandM97
+#print axioms ThreePrimesQuadFormExpandM97.quadform_expand

@@ -1184,6 +1184,10 @@ import LeanCheck.PVGSixClosedFormAxioms
 
 import LeanCheck.TwoPrimesCollatzRhin
 import LeanCheck.TwoPrimesCollatzRhinAxioms
+import LeanCheck.TwoPrimesCollatzIVReciprocal
+import LeanCheck.TwoPrimesCollatzIVReciprocalAxioms
+import LeanCheck.TwoPrimesCollatzIVCycles
+import LeanCheck.TwoPrimesCollatzIVCyclesAxioms
 
 import LeanCheck.ThreePrimesBufferedWaitM85
 import LeanCheck.ThreePrimesBufferedWaitM85Axioms

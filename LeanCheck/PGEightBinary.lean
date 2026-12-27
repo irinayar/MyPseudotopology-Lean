@@ -14,11 +14,12 @@ all but finitely many `x ∈ E` have `d • x ∈ (E ∪ {0}) \ F`.
 * `testII_of_addClosed`: if `E ∪ {0}` is closed under addition, test (II) holds (the cases
   `S = {1,2,3,...}` and, once `E ∪ {0}` is known to be the even-weight subgroup, `S` = even
   numbers).
-* `testII_weight_ge_two`: test (II) holds for `S = {2,3,4,...}` (the third case of the
-  sufficiency part of Theorem `thm:binarysupport`).
+* `testII_weight_ge_two`: test (II) holds for `S = {2,3,4,...}` (the case with odd part
+  `{3,5,7,...}` of the sufficiency part of Theorem `thm:binarysupport`).
 
-The necessity part of Theorem `thm:binarysupport` and the remaining sufficiency case
-`S = {2,4,6,...} ∪ {3,5,7,...}` are not formalized here.
+The necessity part of Theorem `thm:binarysupport` and the sufficiency case `S = {2,4,6,...}`
+(that the even-weight vectors form a subgroup, to which `testII_of_addClosed` then applies)
+are not formalized here.
 -/
 
 set_option autoImplicit false

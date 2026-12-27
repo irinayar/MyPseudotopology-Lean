@@ -1250,3 +1250,6 @@ import LeanCheck.ThreePrimesConjugatePairRedundancyM105Axioms
 
 import LeanCheck.ThreePrimesZeroMomentsZeroWeightsM106
 import LeanCheck.ThreePrimesZeroMomentsZeroWeightsM106Axioms
+
+import LeanCheck.PVGEightSupport
+import LeanCheck.PVGEightSupportAxioms

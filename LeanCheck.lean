@@ -1188,6 +1188,8 @@ import LeanCheck.TwoPrimesCollatzIVReciprocal
 import LeanCheck.TwoPrimesCollatzIVReciprocalAxioms
 import LeanCheck.TwoPrimesCollatzIVCycles
 import LeanCheck.TwoPrimesCollatzIVCyclesAxioms
+import LeanCheck.TwoPrimesCollatzIVSmallPeriods
+import LeanCheck.TwoPrimesCollatzIVSmallPeriodsAxioms
 
 import LeanCheck.ThreePrimesBufferedWaitM85
 import LeanCheck.ThreePrimesBufferedWaitM85Axioms

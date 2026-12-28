@@ -19,9 +19,21 @@ when such a law exists. (For odd `n ≥ 3` there is none, and Lean's convention 
 | Proposition `prop:supportfloor`, the general bounds | `IsBoundaryLaw.lower_four`, `IsBoundaryLaw.lower_two` | At least `n + 3` patterns if `4` divides `n` and `n ≥ 8`; at least `n + 4` if `n ≡ 2 (mod 4)` and `n ≥ 6`. |
 | Summary | `S_six`, `S_twelve`, `S_fourteen` | `S 6 = 10`, `15 ≤ S 12 ≤ 18`, `18 ≤ S 14 ≤ 22`. |
 
+## At least `n + 8` patterns for `n ≡ 2 (mod 4)` (`PVGEightTwoModFour`, 27 December 2026)
+
+`IsPairLaw s p`: as `IsBoundaryLaw`, but the bits need not be fair. In the article the theorem is stated for
+balanced patterns; here balance is proved (`IsPairLaw.balanced`) from the pair correlations.
+
+| Article | Declaration | What is formalized |
+|---|---|---|
+| Theorem `thm:supporttwomodfour`, the bound for `P_x` | `IsPairLaw.atom` | `p x ≤ (n - 2) / ((n - 1)(n + 2))` for every used pattern. |
+| The same, one pair of sites | `IsPairLaw.colSum_bound`, `IsPairLaw.colSum_parity`, `IsPairLaw.colSum_total`, `IsPairLaw.agree_card` | Every two sites agree in at least `(n + 6)/2` used patterns. |
+| The same, main statement | `IsPairLaw.lower`, `IsPairLaw.lower_classes` | At least `n + 8` patterns, and at least `n + 8` classes `{x, -x}`, if `n ≡ 2 (mod 4)` and `n ≥ 10`. |
+| Summary | `S_lower_twomodfour`, `S_ten`, `S_fourteen_eq`, `S_eighteen`, `S_twentytwo`, `S_twentysix` | `S n ≥ n + 8`; `S 10 = 18`, `S 14 = 22`, `26 ≤ S 18 ≤ 30`, `30 ≤ S 22 ≤ 34`, `34 ≤ S 26 ≤ 42`. |
+
 ## Not formalized
 
-The sharper lower bounds of the article: `S(8) = 14`, `S(10) = 18`, `S(12) = 18`, `S(14) ≥ 21`, the
-eigenvalue argument in `prop:supportfloor`, and `S(n) - n → ∞`. The existence of the matrix `C` for every
+The sharper lower bounds of the article for `n ≡ 0 (mod 4)`: `S(8) = 14`, `S(12) = 18`, the bounds for `16` and
+`24` sites; and `S(n) - n → ∞`. The existence of the matrix `C` for every
 odd prime power, and of Hadamard matrices beyond the explicit ones used here (orders 4, 8, 12, 16).
 The section on containment posets and forest entropy.

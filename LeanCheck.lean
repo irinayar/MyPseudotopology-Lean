@@ -1257,3 +1257,6 @@ import LeanCheck.ThreePrimesZeroMomentsZeroWeightsM106Axioms
 
 import LeanCheck.PVGEightSupport
 import LeanCheck.PVGEightSupportAxioms
+
+import LeanCheck.PVGEightTwoModFour
+import LeanCheck.PVGEightTwoModFourAxioms

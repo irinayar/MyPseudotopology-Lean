@@ -65,6 +65,48 @@ theorem half_prod_gt (δ : ℝ) (hδ0 : 0 < δ) (hδ : δ < 1 / 2) (q : ℕ → 
   have hpow : 0 < (1 / 2 : ℝ) ^ n := by positivity
   nlinarith
 
+/-- Uniform margin: all finite products stay at least `δ + c` with `c > 0` independent of `n`,
+so their infimum (the density of `C`, Proposition 3.13 of PGseven) is strictly greater than `δ`. -/
+theorem half_prod_margin (δ : ℝ) (hδ0 : 0 < δ) (hδ : δ < 1 / 2) (q : ℕ → ℝ)
+    (hq : ∀ k, 2 ^ (k + 1) / (1 - 2 * δ) < q k) :
+    0 < (1 - 2 * δ) / 2 - 1 / q 0 ∧
+    ∀ n, δ + ((1 - 2 * δ) / 2 - 1 / q 0) / 2 ≤ 1 / 2 * ∏ k ∈ Finset.range n, (1 - 1 / q k) := by
+  have hε : 0 < 1 - 2 * δ := by linarith
+  have hqpos : ∀ k, 0 < q k := fun k => lt_trans (by positivity) (hq k)
+  have hbound : ∀ k, 1 / q k < (1 - 2 * δ) * (1 / 2) ^ (k + 1) := by
+    intro k
+    have h := hq k
+    rw [div_lt_iff₀ hε] at h
+    rw [div_lt_iff₀ (hqpos k)]
+    have : (1 / 2 : ℝ) ^ (k + 1) * 2 ^ (k + 1) = 1 := by
+      rw [← mul_pow]; norm_num
+    nlinarith [pow_pos (by norm_num : (0 : ℝ) < 1 / 2) (k + 1)]
+  have h0 : 0 < (1 - 2 * δ) / 2 - 1 / q 0 := by
+    have := hbound 0; norm_num at this ⊢; linarith
+  refine ⟨h0, fun n => ?_⟩
+  have hle1 : ∀ k, 1 / q k ≤ 1 := fun k => by
+    have := hbound k
+    have : (1 / 2 : ℝ) ^ (k + 1) ≤ 1 := pow_le_one₀ (by norm_num) (by norm_num)
+    nlinarith
+  have hsum : ∑ k ∈ Finset.range n, 1 / q k ≤ 1 / q 0 + (1 - 2 * δ) / 2 := by
+    cases n with
+    | zero => simp; linarith [inv_pos.2 (hqpos 0)]
+    | succ m =>
+      rw [Finset.sum_range_succ']
+      have hgeo : ∑ k ∈ Finset.range m, (1 - 2 * δ) * (1 / 2) ^ (k + 2)
+          = (1 - 2 * δ) / 2 * (1 - (1 / 2) ^ m) := by
+        induction m with
+        | zero => simp
+        | succ m ih => rw [Finset.sum_range_succ, ih]; ring
+      have := Finset.sum_le_sum (s := Finset.range m) fun k (_ : k ∈ Finset.range m) =>
+        (hbound (k + 1)).le
+      have hpow : 0 < (1 / 2 : ℝ) ^ m := by positivity
+      simp only [show ∀ k : ℕ, k + 1 + 1 = k + 2 from fun k => rfl] at this
+      nlinarith
+  have hprod := one_sub_sum_le_prod (Finset.range n) (fun k => 1 / q k)
+    (fun k _ => (one_div_pos.2 (hqpos k)).le) (fun k _ => hle1 k)
+  linarith
+
 /-- Long gaps: `n, n+2, …, n+2(L-1)` each have a prime factor in `Q`. -/
 theorem long_gap (Q : Set ℕ) (hQ : Q.Infinite) (hQp : ∀ q ∈ Q, q.Prime ∧ q ≠ 2) (L : ℕ) :
     ∃ n : ℕ, Odd n ∧ ∀ i < L, ∃ q ∈ Q, q ∣ n + 2 * i := by

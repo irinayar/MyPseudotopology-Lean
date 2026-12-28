@@ -15,3 +15,6 @@ Expected: propext, Classical.choice, Quot.sound (or a subset). -/
 #print axioms TwoPrimesCollatzIVSmallPeriods.no_window_minus
 #print axioms TwoPrimesCollatzIVSmallPeriods.iterate_identity
 #print axioms TwoPrimesCollatzIVSmallPeriods.cycle_identity
+#print axioms TwoPrimesCollatzIVSmallPeriods.window_plus
+#print axioms TwoPrimesCollatzIVSmallPeriods.window_minus
+#print axioms TwoPrimesCollatzIVSmallPeriods.window_unique

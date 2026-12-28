@@ -22,6 +22,9 @@ is `2^(a_i) x_(i+1) = q x_i + e` with `L = ∑ a_i`.
   `∏ 2^(a_i) x_(i+1) = 2^L ∏ x_i` (for `U_q` the factors are `q x_i - 1`).
 * `endpoint_plus`, `endpoint_minus`: if `2^L = (q+1)^A` (`e = 1`), respectively
   `2^L = (q-1)^A` (`e = -1`), every state equals `1`.
+* `window_plus`, `window_minus`: the windows themselves (Lemma 2.1 of SC), `q^A < 2^L ≤ (q+1)^A`
+  and `(q-1)^A ≤ 2^L < q^A`, for a cycle with positive states.
+* `window_unique`: the window determines `q`.
 * `no_window_plus`, `no_window_minus`: if `L < A` and `q ≥ 3` then `q^A ≤ 2^L` and
   `(q-1)^A ≤ 2^L` both fail.
 
@@ -158,6 +161,59 @@ theorem endpoint_minus {p : ℕ} (hx : ∀ i < A, 1 ≤ x i) (hper : x A = x 0)
   rw [prod_identity_minus hper, hend, prod_mul_distrib, prod_const,
     card_range] at hstrict
   exact lt_irrefl _ hstrict
+
+/-- The window of Lemma 2.1 of SC for `T_q`: a cycle with positive states has
+`q^A < 2^L ≤ (q+1)^A`. -/
+theorem window_plus (hA : 0 < A) (hq : 1 ≤ q) (hx : ∀ i < A, 1 ≤ x i) (hper : x A = x 0)
+    (hcyc : ∀ i < A, 2 ^ a i * x (i + 1) = q * x i + 1) :
+    q ^ A < 2 ^ (∑ i ∈ range A, a i) ∧ 2 ^ (∑ i ∈ range A, a i) ≤ (q + 1) ^ A := by
+  have hP : 0 < ∏ i ∈ range A, x i :=
+    prod_pos fun i hi => by have := hx i (mem_range.mp hi); omega
+  have hid := prod_identity_plus hper hcyc
+  constructor
+  · have hlt : ∏ i ∈ range A, (q * x i) < ∏ i ∈ range A, (q * x i + 1) :=
+      prod_lt_prod_of_nonempty₀
+        (fun i hi => Nat.mul_pos (by omega) (by have := hx i (mem_range.mp hi); omega))
+        (fun i _ => Nat.lt_succ_self _) (nonempty_range_iff.mpr (by omega))
+    rw [hid, prod_mul_distrib, prod_const, card_range] at hlt
+    exact Nat.lt_of_mul_lt_mul_right hlt
+  · have hle : ∏ i ∈ range A, (q * x i + 1) ≤ ∏ i ∈ range A, ((q + 1) * x i) :=
+      prod_le_prod
+        (fun i hi => by have := hx i (mem_range.mp hi); nlinarith)
+    rw [hid, prod_mul_distrib, prod_const, card_range] at hle
+    exact Nat.le_of_mul_le_mul_right hle hP
+
+/-- The window of Lemma 2.1 of SC for `U_q`, `q = p + 1`: a cycle with positive states has
+`(q-1)^A ≤ 2^L < q^A`. -/
+theorem window_minus {p : ℕ} (hA : 0 < A) (hp : 1 ≤ p) (hx : ∀ i < A, 1 ≤ x i)
+    (hper : x A = x 0) (hcyc : ∀ i < A, 2 ^ a i * x (i + 1) + 1 = (p + 1) * x i) :
+    p ^ A ≤ 2 ^ (∑ i ∈ range A, a i) ∧ 2 ^ (∑ i ∈ range A, a i) < (p + 1) ^ A := by
+  have hP : 0 < ∏ i ∈ range A, x i :=
+    prod_pos fun i hi => by have := hx i (mem_range.mp hi); omega
+  have hid := prod_identity_minus (a := a) hper
+  constructor
+  · have hle : ∏ i ∈ range A, (p * x i) ≤ ∏ i ∈ range A, (2 ^ a i * x (i + 1)) :=
+      prod_le_prod
+        (fun i hi => by
+          have := hcyc i (mem_range.mp hi); have := hx i (mem_range.mp hi); nlinarith)
+    rw [hid, prod_mul_distrib, prod_const, card_range] at hle
+    exact Nat.le_of_mul_le_mul_right hle hP
+  · have hlt : ∏ i ∈ range A, (2 ^ a i * x (i + 1)) < ∏ i ∈ range A, ((p + 1) * x i) :=
+      prod_lt_prod_of_nonempty₀
+        (fun i hi => by
+          have := hcyc i (mem_range.mp hi); have := hx i (mem_range.mp hi); nlinarith)
+        (fun i hi => by have := hcyc i (mem_range.mp hi); omega)
+        (nonempty_range_iff.mpr (by omega))
+    rw [hid, prod_mul_distrib, prod_const, card_range] at hlt
+    exact Nat.lt_of_mul_lt_mul_right hlt
+
+/-- The windows determine the multiplier: `p^A ≤ N < (p+1)^A` has at most one solution `p`
+(for `U_q` take `p = q - 1`, `N = 2^L`; for `T_q` take `p = q`, `N = 2^L - 1`). -/
+theorem window_unique {A N p p' : ℕ} (hA : A ≠ 0) (h1 : p ^ A ≤ N) (h2 : N < (p + 1) ^ A)
+    (h1' : p' ^ A ≤ N) (h2' : N < (p' + 1) ^ A) : p = p' := by
+  have a := (Nat.pow_lt_pow_iff_left hA).mp (lt_of_le_of_lt h1 h2')
+  have b := (Nat.pow_lt_pow_iff_left hA).mp (lt_of_le_of_lt h1' h2)
+  omega
 
 /-- Periods above the length: `L < A`, `q ≥ 3` give `2^L < q^A`. -/
 theorem no_window_plus {L : ℕ} (hq : 3 ≤ q) (hLA : L < A) : ¬ q ^ A ≤ 2 ^ L := by

@@ -1262,3 +1262,6 @@ import LeanCheck.PVGEightSupportAxioms
 
 import LeanCheck.PVGEightTwoModFour
 import LeanCheck.PVGEightTwoModFourAxioms
+
+import LeanCheck.PVGEightDivFour
+import LeanCheck.PVGEightDivFourAxioms

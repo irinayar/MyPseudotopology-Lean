@@ -31,9 +31,19 @@ balanced patterns; here balance is proved (`IsPairLaw.balanced`) from the pair c
 | The same, main statement | `IsPairLaw.lower`, `IsPairLaw.lower_classes` | At least `n + 8` patterns, and at least `n + 8` classes `{x, -x}`, if `n ≡ 2 (mod 4)` and `n ≥ 10`. |
 | Summary | `S_lower_twomodfour`, `S_ten`, `S_fourteen_eq`, `S_eighteen`, `S_twentytwo`, `S_twentysix` | `S n ≥ n + 8`; `S 10 = 18`, `S 14 = 22`, `26 ≤ S 18 ≤ 30`, `30 ≤ S 22 ≤ 34`, `34 ≤ S 26 ≤ 42`. |
 
+## At least `n + 4` patterns for `4 ∣ n` (`PVGEightDivFour`, 28 December 2026)
+
+| Article | Declaration | What is formalized |
+|---|---|---|
+| Proposition `prop:supportfloor`, the bound for `p_x` | `IsBoundaryLaw.excess_moment`, `IsBoundaryLaw.atom_four` | `p x ≤ n / ((n - 1)(n + 4))` for every used pattern. |
+| Theorem `thm:supportplusfour`, Step 1, without vectors | `IsBoundaryLaw.pair_moment`, `IsBoundaryLaw.grp_mass`, `IsBoundaryLaw.grp_disjoint`, `IsBoundaryLaw.orthogonal_card`, `IsBoundaryLaw.flat_card` | The patterns with products `0` and `-4` with all others lie in at most three groups. There are at most `3 (n + 4) / 4` of them. |
+| The same, Step 2 | `IsBoundaryLaw.lower_four_strong`, `S_lower_four_strong` | At least `n + 4` patterns if `4` divides `n` and `n ≥ 12`. |
+| Proposition `prop:supportfloor`, 16 and 24 sites | `S_sixteen`, `S_twentyfour` | `20 ≤ S 16 ≤ 26`, `28 ≤ S 24 ≤ 34`. |
+| Summary | `S_twelve'`, `S_twenty`, `S_twentyeight` | `16 ≤ S 12 ≤ 18`, `24 ≤ S 20 ≤ 30`, `32 ≤ S 28 ≤ 38`. |
+
 ## Not formalized
 
-The sharper lower bounds of the article for `n ≡ 0 (mod 4)`: `S(8) = 14`, `S(12) = 18`, the bounds for `16` and
-`24` sites; and `S(n) - n → ∞`. The existence of the matrix `C` for every
+For `n ≡ 0 (mod 4)`: `S(8) = 14`, `S(12) = 18` and `S(n) ≥ n + 5`. For `n ≡ 2 (mod 4)`: `S(n) ≥ n + 9` and
+`S(n) ≥ n + 10`. Also `S(n) - n → ∞`. The existence of the matrix `C` for every
 odd prime power, and of Hadamard matrices beyond the explicit ones used here (orders 4, 8, 12, 16).
 The section on containment posets and forest entropy.

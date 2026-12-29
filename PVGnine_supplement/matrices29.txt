@@ -1,0 +1,10 @@
+at least 5 classes with three equal signs, 6 for the other patterns
+C_ij = -7 impossible: 16 sums from -2 to -2 cannot give -44
+C_ij = -5  C_ik+C_jk in [-4, 0]  C_ik-C_jk in [-10, -6, -2, 2, 6, 10]
+C_ij = -3  C_ik+C_jk in [-6, -2, 2]  C_ik-C_jk in [-8, -4, 0, 4, 8]
+C_ij = -1  C_ik+C_jk in [-8, -4, 0, 4]  C_ik-C_jk in [-6, -2, 2, 6]
+C_ij = 1  C_ik+C_jk in [-10, -6, -2, 2, 6]  C_ik-C_jk in [-4, 0, 4]
+C_ij = 3  C_ik+C_jk in [-12, -8, -4, 0, 4, 8]  C_ik-C_jk in [-2, 2]
+C_ij = 5  C_ik+C_jk in [-14, -10, -6, -2, 2, 6, 10]  C_ik-C_jk in [0]
+matrices29_d6.json 5298 checked 5298 Counter({True: 5298}) unfinished 42
+5298 structures, violations 0 , at least 5265 different up to permutations of the sites

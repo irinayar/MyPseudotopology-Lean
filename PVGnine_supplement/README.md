@@ -31,3 +31,17 @@ The matrices are numbered from 0, in the order of `structures_18.json`.
 |---|---|
 | `python order3.py`, then `python order3_check.py` | Counts the matrices, of the 569, that have an automorphism of order 3 which preserves the two parts, for each number of cycles. 51 of them have one with at least four cycles. |
 | `python propositions.py` | Numerical checks of the propositions on ordered sites and on reports. |
+| `python pins.py` | Numerical checks of the propositions on pins and on errors in the reports: random small graphs and random joint laws of the missing edges and of the errors. |
+
+## Laws with 29 classes
+
+These programs do not prove anything that the article needs. They test the proposition on 29 classes and show that its conditions allow many matrices.
+
+| Command | What it does |
+|---|---|
+| `python values29.py` | The possible entries of `C`, from the counts for three sites and the row sums, in integers. |
+| `python list29.py 6 3 4` | Searches for matrices with 15 sites in one part and 3 in the other, at most 3 seconds for each choice of the block sizes, 4 processes. Uses floating-point numbers with a tolerance. The recorded run left 42 of 528 cases unfinished, so the list `matrices29_d6.json` is not complete. How many matrices are found depends on the speed of the computer. |
+| `python check29.py 100000 matrices29_d6.json` | Exact check of the row sums, the counts for three sites and the positive semidefinite matrix for every matrix in the list. |
+| `python entries29.py matrices29_d6.json` | Checks the entries, the triples of negative pairs and the inequality for the two parts. Counts different matrices by a number that does not depend on the order of the sites. |
+
+`matrices29.txt` contains the outputs of the first, third and fourth program.

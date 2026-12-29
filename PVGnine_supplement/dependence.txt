@@ -1,0 +1,7 @@
+smallest and largest success, 200 trees, violations 0
+extra pins, violations 0
+dependent errors of two pins, violations 0
+6 sites, eigenvalues and weights, violations 0
+10 sites, eigenvalues and weights, violations 0
+14 sites, eigenvalues and weights, violations 0
+18 sites, eigenvalues and weights, violations 0

@@ -53,3 +53,8 @@ These programs do not prove anything that the article needs. They test the propo
 | `python setsearch.py 60 30 8` | Local search with this test, 60 seconds, 30 classes, 8 starts. It does not find the known law with 30 classes. So nothing follows from its results. |
 
 The outputs are in the `.txt` files with the same names.
+
+| Command | What it does |
+|---|---|
+| `python same29.py matrices29_d6.json` | Integers only. An exact search shows that no two of the 5298 matrices are equal up to a permutation of the sites. Then it counts the matrices for which some balanced class can have the probability 4/85. |
+| `python dependence.py` | Checks of the statements on dependent missing edges, extra pins and dependent errors of two pins, and of the relation between eigenvalues and probabilities on the known laws with 6, 10, 14 and 18 sites. Partly in floating point. |

@@ -1,0 +1,3 @@
+control: 300 shuffled copies recognised
+5298 matrices, 5269 values of the invariant, 5298 different up to permutations; 0 repeated
+smallest t: {0: 3536, 1: 1762} ; classes with t=0: 226460 ; t<0 occurs: False

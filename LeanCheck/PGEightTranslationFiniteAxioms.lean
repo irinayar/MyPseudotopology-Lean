@@ -1,0 +1,3 @@
+import LeanCheck.PGEightTranslationFinite
+
+#print axioms PG.EightTranslationFinite.translationFinite_iff

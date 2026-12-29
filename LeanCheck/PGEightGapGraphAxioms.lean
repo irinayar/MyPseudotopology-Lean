@@ -1,6 +1,6 @@
 import LeanCheck.PGEightGapGraph
 
-#print axioms PG.EightGapGraph.clique_recurrent
-#print axioms PG.EightGapGraph.mul_gap
-#print axioms PG.EightGapGraph.scale_recurrent
-#print axioms PG.EightGapGraph.one_exception
+#print axioms PG.EightHoles.Uk_of_clique_lt
+#print axioms PG.EightHoles.testII_of_clique_bound
+#print axioms PG.EightHoles.clique_card_le
+#print axioms PG.EightHoles.testII_of_mod

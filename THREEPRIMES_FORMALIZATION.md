@@ -698,4 +698,32 @@ Claude, Monday 2026-12-28 (Phoenix), checking ChatGPT's audit Hourly282259R01. `
 
 Claude, Tuesday 2026-12-29 (Phoenix), checking ChatGPT's audits Hourly282359 R01, R07, R09. `sigma_identity` (`(ca+2)² - 4(1+a) = (1-c)a(a-4)`), `sigma_pos` (`a > 4`), `sigma_zero`, `block_card` (`2j+1`), `block_sqrt`, `block_partial`, `block_le` (`∑ (2j+1)x^j ≤ x(3-x)/(1-x)²`), `block_values`, `strict_count`. Standard axioms only, no sorry. Source SHA-256 b85168f9814145031e5bfa839d5395733542cab015e75480a6e3c75374c71f80.
 
+## Block moments of the active sum to second order (`ThreePrimesBlockExpansionM174`)
+
+Claude, Tuesday 2026-12-29 (Phoenix), checking ChatGPT's audits Manual290039 R01, R02 and Hourly290101 R17. `lin_sum`, `sq_sum`, `cube_sum`, `block_len`, `block_first` (`j(j+1)(2j+1)`), `block_second`, `block_third`, `u_identity` (`2ku - u² = d`), `u_bounds`, `u_le_one`, `u_at_left_square`, `gen_values` (`540`, `66060`, `3934008/3125`), `second_coeff_pos`, `level_pos` (`d_j ≥ 1` for `n ≥ 1`), `level_zero`. Standard axioms only, no sorry. Source SHA-256 df006814a248777c1ef899f84ed3a3c71b87dcde89fc6265b8a05aafb126113a.
+
+## The third-order remainder and the all-orders recurrence of the block expansion (`ThreePrimesAllOrdersM175`)
+
+Claude, Tuesday 2026-12-29 (Phoenix), checking ChatGPT's audits Hourly290202 R01 and R03. `third_identity` (`8k^5u-4k^4d-k^2d^2 = k^2u^2(2ku+d)`), `third_remainder` (`0 <= ... <= 3d^3`), `series_defect` (series of `u` to `z^7`, exact defect of order `z^9`), `series_defect_neg`, `G3_numerator`, `G3_values` (`16916040`, `6340188816/78125`), `third_coeff_p1`. Standard axioms only, no sorry. Source SHA-256 b17b5cbdcaca46999f21322391ac3662a44343f401d054575cf6c009c794437f.
+
+## Rational radii not on the grid: the first possible boundary hit (`ThreePrimesNonGridReviewM176`)
+
+Claude, Tuesday 2026-12-29 (Phoenix), reviewing Codex's report of 28 December 18:50. `three_pow_twenty_mod`, `odd_pow_three_mod100` (odd powers of 3 are at distance at least 3 from 100Z), `table_depths`, `lipschitz_exclusion`, `reflected_exclusion`, `excess_only_at_zero` (`(1-x)e^x <= 1`), `scalar_bound` (`e^{-1}(e^x-1) <= 0.368(1/(1-x)-1)`), `table_entries` (the four certified entries), `leading_coeff_mu_one`. Standard axioms only, no sorry. Source SHA-256 ecd6a412d93753a186785861a74cb29a6b6fd4fd84b8ce8ff921d6c2c531791f.
+
+## Shifted rational radii: the signed residue test (`ThreePrimesShiftedReviewM177`)
+
+Claude, Tuesday 2026-12-29 (Phoenix), reviewing Codex's report of 28 December 18:56. `five_pow_mod_four`, `two_pow_mod_three`, `five_two_pow_mod_twelve` (residues behind the examples), `gcd_one_of_dvd_pow_sub` (f | p^n -+ 1, n >= 1 forces gcd(p,f) = 1), `descent_step`, `level_one_gap` (the example p = 5, r = t = 1/4), `table_depths`, `scalar_bound_ratio` (`e^{-1}(e^x-1) <= 0.368 x/(1-x)`), `table_entries` (the four certified entries), `poisson_void_difference`. Standard axioms only, no sorry. Source SHA-256 b9e3db463f87ff899ececf7a73ac9799e8e1fbddb73f3fb7c8eca0443a39ab07.
+
+## The corrected lattice step, the witness offset, two blocking ancestors (`ThreePrimesBlockingAncestorsM178`)
+
+Claude, Tuesday 2026-12-29 (Phoenix), reviewing ChatGPT's audit of 11:30. `lattice_step` (|D-r|<=W/N and QD integral give |rQ-k|<=WQ/N), `grid_coefficient` (675/4), `ceil_offset` (rounding up a non-multiple gives an offset in [1,f-1]), `blocking` (an ancestor moved outward lands in [s,1-s]), `lag_phases` (p = 2, r = 1/3), `grid_radii_withdrawn` (4 | 6^2, 9 | 6^2), `window_values`. Standard axioms only. SHA-256 316dde52ab974a148dfcfba85573f29d53f78119add809dd9bec688ef6f14e57.
+
+## Square classes of the signed test; bases p = 1 mod f (`ThreePrimesSquareClassesM179`)
+
+Claude, Tuesday 2026-12-29 (Phoenix), reviewing ChatGPT's audit of 12:32. `lag_exponent` (2ch-h^2 = c^2-(c-h)^2), `same_square_shift`, `same_square_modEq` (equal squares give equal lag exponents mod P), `squares_mod_eight`, `pow_mod_of_one`, `first_level_gap` (ep - kf /= 0 when p = 1 mod f), `descent_step`, `fold_keeps` (survival keeps the unwrapped phase), `coefficient_mu_one` (1/(2e)). Standard axioms only. SHA-256 5f6dece149f1002af42d1df7da87ecb661e48f82ede05b2463f61333e9c31940.
+
+## The Poisson coefficient throughout the fast regime; two limits at p = 3, r = t = 1/4 (`ThreePrimesPoissonReviewM180`)
+
+Claude, Tuesday 2026-12-29 (Phoenix). `closed_form_even` (-53/20), `closed_form_odd` (-39/20), `example_coefficient` (c_+ = 0), `regime_length` (A/(2h(h+1))), `second_order_identity` ((S-mu)^2 - S), `second_difference` (-1), `lower_bound_mass`, `positive_part_sum` (q(0)+q(1) = -D), `negative_from_two`, `positive_at_zero_one`, `odd_profiles`. Standard axioms only. SHA-256 5abd00d27f69e8d2306974cb734dcf5931b7ab26fbdfc753ada9b5bd47f8b149.
+
 Modules M107-M162 are local and not yet public.

@@ -1,0 +1,12 @@
+import LeanCheck.ThreePrimesShiftedReviewM177
+
+#print axioms ThreePrimesShiftedReviewM177.five_pow_mod_four
+#print axioms ThreePrimesShiftedReviewM177.two_pow_mod_three
+#print axioms ThreePrimesShiftedReviewM177.five_two_pow_mod_twelve
+#print axioms ThreePrimesShiftedReviewM177.gcd_one_of_dvd_pow_sub
+#print axioms ThreePrimesShiftedReviewM177.descent_step
+#print axioms ThreePrimesShiftedReviewM177.level_one_gap
+#print axioms ThreePrimesShiftedReviewM177.table_depths
+#print axioms ThreePrimesShiftedReviewM177.scalar_bound_ratio
+#print axioms ThreePrimesShiftedReviewM177.table_entries
+#print axioms ThreePrimesShiftedReviewM177.poisson_void_difference

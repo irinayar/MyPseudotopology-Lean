@@ -1,0 +1,11 @@
+import LeanCheck.ThreePrimesNonGridReviewM176
+
+#print axioms ThreePrimesNonGridReviewM176.three_pow_twenty_mod
+#print axioms ThreePrimesNonGridReviewM176.odd_pow_three_mod100
+#print axioms ThreePrimesNonGridReviewM176.table_depths
+#print axioms ThreePrimesNonGridReviewM176.lipschitz_exclusion
+#print axioms ThreePrimesNonGridReviewM176.reflected_exclusion
+#print axioms ThreePrimesNonGridReviewM176.excess_only_at_zero
+#print axioms ThreePrimesNonGridReviewM176.scalar_bound
+#print axioms ThreePrimesNonGridReviewM176.table_entries
+#print axioms ThreePrimesNonGridReviewM176.leading_coeff_mu_one

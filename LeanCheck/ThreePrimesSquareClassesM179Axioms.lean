@@ -1,0 +1,11 @@
+import LeanCheck.ThreePrimesSquareClassesM179
+
+#print axioms ThreePrimesSquareClassesM179.lag_exponent
+#print axioms ThreePrimesSquareClassesM179.same_square_shift
+#print axioms ThreePrimesSquareClassesM179.same_square_modEq
+#print axioms ThreePrimesSquareClassesM179.squares_mod_eight
+#print axioms ThreePrimesSquareClassesM179.pow_mod_of_one
+#print axioms ThreePrimesSquareClassesM179.first_level_gap
+#print axioms ThreePrimesSquareClassesM179.descent_step
+#print axioms ThreePrimesSquareClassesM179.fold_keeps
+#print axioms ThreePrimesSquareClassesM179.coefficient_mu_one

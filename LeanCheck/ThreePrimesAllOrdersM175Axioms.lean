@@ -1,0 +1,9 @@
+import LeanCheck.ThreePrimesAllOrdersM175
+
+#print axioms ThreePrimesAllOrdersM175.third_identity
+#print axioms ThreePrimesAllOrdersM175.third_remainder
+#print axioms ThreePrimesAllOrdersM175.series_defect
+#print axioms ThreePrimesAllOrdersM175.series_defect_neg
+#print axioms ThreePrimesAllOrdersM175.G3_numerator
+#print axioms ThreePrimesAllOrdersM175.G3_values
+#print axioms ThreePrimesAllOrdersM175.third_coeff_p1

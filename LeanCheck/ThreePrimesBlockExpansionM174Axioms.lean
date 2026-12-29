@@ -1,0 +1,17 @@
+import LeanCheck.ThreePrimesBlockExpansionM174
+
+#print axioms ThreePrimesBlockExpansionM174.lin_sum
+#print axioms ThreePrimesBlockExpansionM174.sq_sum
+#print axioms ThreePrimesBlockExpansionM174.cube_sum
+#print axioms ThreePrimesBlockExpansionM174.block_len
+#print axioms ThreePrimesBlockExpansionM174.block_first
+#print axioms ThreePrimesBlockExpansionM174.block_second
+#print axioms ThreePrimesBlockExpansionM174.block_third
+#print axioms ThreePrimesBlockExpansionM174.u_identity
+#print axioms ThreePrimesBlockExpansionM174.u_bounds
+#print axioms ThreePrimesBlockExpansionM174.u_le_one
+#print axioms ThreePrimesBlockExpansionM174.u_at_left_square
+#print axioms ThreePrimesBlockExpansionM174.gen_values
+#print axioms ThreePrimesBlockExpansionM174.second_coeff_pos
+#print axioms ThreePrimesBlockExpansionM174.level_pos
+#print axioms ThreePrimesBlockExpansionM174.level_zero

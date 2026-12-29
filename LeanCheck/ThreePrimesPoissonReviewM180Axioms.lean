@@ -1,0 +1,13 @@
+import LeanCheck.ThreePrimesPoissonReviewM180
+
+#print axioms ThreePrimesPoissonReviewM180.closed_form_even
+#print axioms ThreePrimesPoissonReviewM180.closed_form_odd
+#print axioms ThreePrimesPoissonReviewM180.example_coefficient
+#print axioms ThreePrimesPoissonReviewM180.regime_length
+#print axioms ThreePrimesPoissonReviewM180.second_order_identity
+#print axioms ThreePrimesPoissonReviewM180.second_difference
+#print axioms ThreePrimesPoissonReviewM180.lower_bound_mass
+#print axioms ThreePrimesPoissonReviewM180.positive_part_sum
+#print axioms ThreePrimesPoissonReviewM180.negative_from_two
+#print axioms ThreePrimesPoissonReviewM180.positive_at_zero_one
+#print axioms ThreePrimesPoissonReviewM180.odd_profiles

@@ -1,0 +1,9 @@
+import LeanCheck.ThreePrimesBlockingAncestorsM178
+
+#print axioms ThreePrimesBlockingAncestorsM178.lattice_step
+#print axioms ThreePrimesBlockingAncestorsM178.grid_coefficient
+#print axioms ThreePrimesBlockingAncestorsM178.ceil_offset
+#print axioms ThreePrimesBlockingAncestorsM178.blocking
+#print axioms ThreePrimesBlockingAncestorsM178.lag_phases
+#print axioms ThreePrimesBlockingAncestorsM178.grid_radii_withdrawn
+#print axioms ThreePrimesBlockingAncestorsM178.window_values

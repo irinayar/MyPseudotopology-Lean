@@ -1,0 +1,10 @@
+import LeanCheck.ThreePrimesUniformSumM170
+
+#print axioms ThreePrimesUniformSumM170.abel_pow
+#print axioms ThreePrimesUniformSumM170.count_iff
+#print axioms ThreePrimesUniformSumM170.nonzero_range
+#print axioms ThreePrimesUniformSumM170.partial_sum
+#print axioms ThreePrimesUniformSumM170.partial_le
+#print axioms ThreePrimesUniformSumM170.R_at_24
+#print axioms ThreePrimesUniformSumM170.uniform_constant
+#print axioms ThreePrimesUniformSumM170.active_iff

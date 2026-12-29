@@ -1280,6 +1280,9 @@ import LeanCheck.ThreePrimesRefinedConstantM168Axioms
 import LeanCheck.ThreePrimesJointConstantM169
 import LeanCheck.ThreePrimesJointConstantM169Axioms
 
+import LeanCheck.ThreePrimesUniformSumM170
+import LeanCheck.ThreePrimesUniformSumM170Axioms
+
 import LeanCheck.PVGEightSupport
 import LeanCheck.PVGEightSupportAxioms
 

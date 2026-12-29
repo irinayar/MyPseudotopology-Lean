@@ -682,4 +682,8 @@ Claude, Monday 2026-12-28 (Phoenix). `rec_tail`, `rec_bound` (each early-level t
 
 Claude, Monday 2026-12-28 (Phoenix). `joint_prod_le` (joint product over disjoint ranges at most the product of `u`), `ratio_le`, `level_two` (`18/19`, `17/19`), `joint_constant` (`(52/9)(18/19)(1368/1207) = 7488/1207`), `joint_lt` (`< 6.21`), `joint_improves` (ratio `1224/1387` to M168), `factor_split`. Standard axioms only, no sorry. Source SHA-256 7ca88058fa7d547dd7c21ab8806df80a1ac27c5626cc6af54c40527870449009.
 
+## A uniform constant 71/12 for the active level sum of the rate (`ThreePrimesUniformSumM170`)
+
+Claude, Monday 2026-12-28 (Phoenix). `abel_pow`, `count_iff` (`j - sqrt(j²-n) ≥ e+1` iff `e < j` and `2je < n + e²`), `nonzero_range`, `partial_sum`, `partial_le` (`∑ (i+1)² (2/3)^i ≤ 45`), `R_at_24`, `uniform_constant` (`(7488/1207)(71/12) = 44304/1207`), `active_iff`. Standard axioms only, no sorry. Source SHA-256 acd0ac0bb1ff67603bf62ea022f65b78f8ed305ddccdc2330e1d9994a2689bf8.
+
 Modules M107-M162 are local and not yet public.

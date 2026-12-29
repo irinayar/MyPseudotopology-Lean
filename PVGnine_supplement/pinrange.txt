@@ -1,0 +1,2 @@
+entropy range of two pins, violations 0
+extra pins and stability, violations 0

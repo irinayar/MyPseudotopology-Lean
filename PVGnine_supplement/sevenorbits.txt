@@ -1,0 +1,25 @@
+control passed
+no orbit is constant on a cycle
+  five cycles: pairs of groups 1540 possible 70
+  possible direction patterns 150 ; masses fixed at 22.5 for the four orbits of the small groups in all of them: True
+  patterns in which the two free orbits can be different: 0
+  six cycles: x.y of two different directions, values mod 3: [1, 2]
+one orbit constant on every cycle, 5 cycles: rows 284 , sets of rows 1161559 , with balanced columns 146601
+  different cases 413
+  constants per orbit (0, 0, 0, 0, 0, 0, 5) | moments possible False | with exactly 8 fixed classes False : 8
+  constants per orbit (0, 0, 0, 0, 0, 1, 4) | moments possible False | with exactly 8 fixed classes False : 34
+  constants per orbit (0, 0, 0, 0, 0, 2, 3) | moments possible False | with exactly 8 fixed classes False : 66
+  constants per orbit (0, 0, 0, 0, 1, 1, 3) | moments possible False | with exactly 8 fixed classes False : 77
+  constants per orbit (0, 0, 0, 0, 1, 2, 2) | moments possible False | with exactly 8 fixed classes False : 166
+  constants per orbit (0, 0, 0, 1, 1, 1, 2) | moments possible False | with exactly 8 fixed classes False : 62
+  time 50
+one orbit constant on every cycle, 6 cycles: rows 284 , sets of rows 1863825 , with balanced columns 28340
+  different cases 314
+  constants per orbit (0, 0, 0, 0, 0, 0, 6) | moments possible False | with exactly 8 fixed classes False : 3
+  constants per orbit (0, 0, 0, 0, 0, 2, 4) | moments possible False | with exactly 8 fixed classes False : 29
+  constants per orbit (0, 0, 0, 0, 1, 1, 4) | moments possible False | with exactly 8 fixed classes False : 25
+  constants per orbit (0, 0, 0, 0, 1, 2, 3) | moments possible False | with exactly 8 fixed classes False : 101
+  constants per orbit (0, 0, 0, 0, 2, 2, 2) | moments possible False | with exactly 8 fixed classes False : 52
+  constants per orbit (0, 0, 0, 1, 1, 1, 3) | moments possible False | with exactly 8 fixed classes False : 12
+  constants per orbit (0, 0, 0, 1, 1, 2, 2) | moments possible False | with exactly 8 fixed classes False : 92
+time 60 s

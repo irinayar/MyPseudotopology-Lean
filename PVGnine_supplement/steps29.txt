@@ -1,0 +1,10 @@
+sizes of the groups: one constant orbit [(2, 2, 2)] , no constant orbit [(2, 2, 3)]
+h_p zero -> possible numbers of zero pairs [1, 2, 3]
+h_p not zero -> possible numbers of zero pairs [2, 3]
+pairs of groups with equal sums 3000 , exceptions 0
+split cycles 1 : sums of the split entries []
+split cycles 2 : sums of the split entries [0]
+split cycles 3 : sums of the split entries [-3, 3]
+split cycles 4 : sums of the split entries [0]
+split cycles 5 : sums of the split entries [-3, 3]
+split cycles 6 : sums of the split entries [0]

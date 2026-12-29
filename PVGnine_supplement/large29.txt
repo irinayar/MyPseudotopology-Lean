@@ -1,0 +1,1 @@
+5298 matrices; largest number of such classes: number of matrices {0: 1762, 1: 462, 2: 1020, 3: 933, 4: 686, 5: 271, 6: 158, 7: 1, 8: 5}

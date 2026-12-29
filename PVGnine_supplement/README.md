@@ -58,3 +58,7 @@ The outputs are in the `.txt` files with the same names.
 |---|---|
 | `python same29.py matrices29_d6.json` | Integers only. An exact search shows that no two of the 5298 matrices are equal up to a permutation of the sites. Then it counts the matrices for which some balanced class can have the probability 4/85. |
 | `python dependence.py` | Checks of the statements on dependent missing edges, extra pins and dependent errors of two pins, and of the relation between eigenvalues and probabilities on the known laws with 6, 10, 14 and 18 sites. Partly in floating point. |
+| `python steps29.py` | Exact checks, with fractions, of the finite facts in the proof of the proposition on the remaining symmetric cases with 29 classes. |
+| `python sevenorbits.py` | A second look at the case of 7 orbits and 8 fixed classes with five or six cycles: goes through all possible sums on the triples and tests the moments by linear programs in floating point. It finds no case. The proposition has a proof by hand; this is only a check. About one minute. |
+| `python large29.py matrices29_d6.json` | Integers only. For each of the 5298 matrices, the largest number of classes that can have the probability 4/85 at the same time. |
+| `python pinrange.py` | Numerical checks of the range of the entropy that two pins leave, of the bounds for extra pins, and of the stability statement. |

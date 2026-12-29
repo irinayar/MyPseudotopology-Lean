@@ -1,0 +1,5 @@
+6 sites: known law with 10 classes, value 36/5 = n^2/(n-1), all rows equal
+10 sites: known law with 18 classes, value 100/9 = n^2/(n-1), all rows equal
+14 sites: known law with 22 classes, value 196/13 = n^2/(n-1), all rows equal
+18 sites: known law with 30 classes, value 324/17 = n^2/(n-1), all rows equal
+80 random sets with random weights: the identity holds

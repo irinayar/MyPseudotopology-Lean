@@ -1,0 +1,62 @@
+3 c 1 (a,b) (6, 11) mass of the orbits
+3 c 1 (a,b) (7, 8) rank, equality
+3 c 1 (a,b) (8, 5) rank
+3 c 1 (a,b) (9, 2) rank
+3 c 2 (a,b) (6, 11) mass of the orbits
+3 c 2 (a,b) (7, 8) mass of the orbits
+3 c 2 (a,b) (8, 5) rank, equality
+3 c 2 (a,b) (9, 2) rank
+3 c 3 (a,b) (6, 11) mass of the orbits
+3 c 3 (a,b) (7, 8) mass of the orbits
+3 c 3 (a,b) (8, 5) trace: 1/2 < 7/12
+3 c 3 (a,b) (9, 2) rank, equality
+3 c 4 (a,b) (6, 11) trace: 1/2 < 7/12
+3 c 4 (a,b) (7, 8) left
+3 c 4 (a,b) (8, 5) left
+3 c 4 (a,b) (9, 2) left
+3 c 5 (a,b) (6, 11) only 10 fixed classes
+3 c 5 (a,b) (7, 8) left
+3 c 5 (a,b) (8, 5) left
+3 c 5 (a,b) (9, 2) left
+3 c 6 (a,b) (6, 11) only 10 fixed classes
+3 c 6 (a,b) (7, 8) left
+3 c 6 (a,b) (8, 5) left
+3 c 6 (a,b) (9, 2) left
+5 c 1 (a,b) (4, 9) rank, equality
+5 c 1 (a,b) (5, 4) rank
+5 c 2 (a,b) (4, 9) two cycles: 25/17 > 15/17
+5 c 2 (a,b) (5, 4) rank, equality
+5 c 3 (a,b) (4, 9) only 0 fixed classes
+5 c 3 (a,b) (5, 4) only 0 fixed classes
+7 c 1 (a,b) (3, 8) rank, equality
+7 c 1 (a,b) (4, 1) rank
+7 c 2 (a,b) (3, 8) only 6 fixed classes
+7 c 2 (a,b) (4, 1) rank, equality
+11 c 1 (a,b) (2, 7) only 0 fixed classes
+13 c 1 (a,b) (2, 3) rank, equality
+left (a,b,c): [(7, 8, 4), (8, 5, 4), (9, 2, 4), (7, 8, 5), (8, 5, 5), (9, 2, 5), (7, 8, 6), (8, 5, 6), (9, 2, 6)]
+c 3 orbits 56 fixed 8 mass fixed 0.1054 cross 1.0361 >= 0.3365
+c 3 orbits 55 fixed 9 mass fixed 0.0843 cross 0.8919 >= 0.2754
+c 3 orbits 54 fixed 10 mass fixed 0.1022 cross 1.0913 >= 0.3273
+c 3 orbits 57 fixed 7 mass fixed 0.0695 cross 0.7836 >= 0.2307
+c 3 orbits 58 fixed 6 mass fixed 0.0429 cross 0.5434 >= 0.1466
+c 3 orbits 56 fixed 8 mass fixed 0.0586 cross 0.6075 >= 0.1969
+c 4 orbits 52 fixed 0 mass fixed 0.0000 cross 0.0000 >= 0.0000
+c 4 orbits 48 fixed 4 mass fixed 0.0661 cross 0.6830 >= 0.2203
+c 4 orbits 48 fixed 4 mass fixed 0.0363 cross 0.4853 >= 0.1247
+c 4 orbits 51 fixed 1 mass fixed 0.0244 cross 0.2429 >= 0.0851
+c 4 orbits 49 fixed 3 mass fixed 0.0418 cross 0.4714 >= 0.1428
+c 4 orbits 49 fixed 3 mass fixed 0.0344 cross 0.4265 >= 0.1185
+c 5 orbits 46 fixed 0 mass fixed 0.0000 cross 0.0000 >= 0.0000
+c 5 orbits 45 fixed 1 mass fixed 0.0101 cross 0.1419 >= 0.0356
+c 5 orbits 45 fixed 1 mass fixed 0.0038 cross 0.0601 >= 0.0134
+c 5 orbits 46 fixed 0 mass fixed 0.0000 cross 0.0000 >= 0.0000
+c 5 orbits 46 fixed 0 mass fixed 0.0000 cross 0.0000 >= 0.0000
+c 5 orbits 46 fixed 0 mass fixed 0.0000 cross 0.0000 >= 0.0000
+c 6 orbits 46 fixed 0 mass fixed 0.0000 cross 0.0000 >= 0.0000
+c 6 orbits 45 fixed 1 mass fixed 0.0106 cross 0.1479 >= 0.0375
+c 6 orbits 46 fixed 0 mass fixed 0.0000 cross 0.0000 >= 0.0000
+c 6 orbits 46 fixed 0 mass fixed 0.0000 cross 0.0000 >= 0.0000
+c 6 orbits 46 fixed 0 mass fixed 0.0000 cross 0.0000 >= 0.0000
+c 6 orbits 45 fixed 1 mass fixed 0.0213 cross 0.2308 >= 0.0742
+largest error of the identities 3.3e-09, smallest slack of the inequalities 0.0000

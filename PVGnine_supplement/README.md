@@ -45,3 +45,11 @@ These programs do not prove anything that the article needs. They test the propo
 | `python entries29.py matrices29_d6.json` | Checks the entries, the triples of negative pairs and the inequality for the two parts. Counts different matrices by a number that does not depend on the order of the sites. |
 
 `matrices29.txt` contains the outputs of the first, third and fourth program.
+
+| Command | What it does |
+|---|---|
+| `python symmetry29.py` | Goes through the cases in the theorem on laws with 29 classes and a symmetry of odd prime order, with integers and fractions. Then it tests the identities of the proof on random invariant boundary laws, in floating point. The theorem has a proof by hand; this is only a check. |
+| `python settest.py` | Exact check of the test for a set of classes: the known laws on 6, 10, 14 and 18 sites, and 80 random sets. |
+| `python setsearch.py 60 30 8` | Local search with this test, 60 seconds, 30 classes, 8 starts. It does not find the known law with 30 classes. So nothing follows from its results. |
+
+The outputs are in the `.txt` files with the same names.

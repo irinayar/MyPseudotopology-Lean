@@ -1192,6 +1192,8 @@ import LeanCheck.TwoPrimesCollatzIVSmallPeriods
 import LeanCheck.TwoPrimesCollatzIVSmallPeriodsAxioms
 import LeanCheck.TwoPrimesCollatzIVSufficiency
 import LeanCheck.TwoPrimesCollatzIVSufficiencyAxioms
+import LeanCheck.TwoPrimesCollatzIVDistinctWindow
+import LeanCheck.TwoPrimesCollatzIVDistinctWindowAxioms
 
 import LeanCheck.ThreePrimesBufferedWaitM85
 import LeanCheck.ThreePrimesBufferedWaitM85Axioms

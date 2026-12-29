@@ -1320,3 +1320,5 @@ import LeanCheck.PVGEightPairAgreeAxioms
 
 import LeanCheck.PVGEightTriangle
 import LeanCheck.PVGEightTriangleAxioms
+
+import LeanCheck.PVGJournal

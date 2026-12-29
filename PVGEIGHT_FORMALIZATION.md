@@ -102,6 +102,17 @@ The proofs are short and use no computer search. They replace the bound `n + 5` 
 
 The proof uses no computer search.
 
+## At least `n + 9` patterns for `4 ∣ n`, `n ≥ 16` (one module, 28 December 2026)
+
+| Module | Declaration | What is formalized |
+|---|---|---|
+| `PVGEightPairAgree` | `IsBoundaryLaw.agree_five` | For `4 ∣ n` and `n ≥ 16`, every two sites agree in at least `n / 2 + 3` used patterns. |
+| `PVGEightPairAgree` | `IsBoundaryLaw.not_eight` | There is no law with exactly `n + 8` patterns. |
+| `PVGEightPairAgree` | `IsBoundaryLaw.lower_nine_four`, `S_lower_nine_four` | At least `n + 9` patterns if `4 ∣ n` and `n ≥ 16`. |
+| `PVGEightPairAgree` | `S_sixteen_nine`, `S_twenty_nine`, `S_twentyfour_nine`, `S_twentyeight_nine` | `25 ≤ S 16 ≤ 26`, `29 ≤ S 20 ≤ 30`, `33 ≤ S 24 ≤ 34`, `37 ≤ S 28 ≤ 38`. |
+
+The proof uses no computer search.
+
 ## Not formalized
 
 For `n ≡ 2 (mod 4)`: `S(n) ≥ n + 10`. Also the explicit bounds of Theorem `thm:supportgrowth`. The existence of the matrix `C` for every

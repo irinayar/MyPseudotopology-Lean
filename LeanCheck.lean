@@ -1296,3 +1296,6 @@ import LeanCheck.PVGEightPlusSevenAxioms
 import LeanCheck.PVGEightSites
 import LeanCheck.PVGEightPlusEight
 import LeanCheck.PVGEightPlusEightAxioms
+
+import LeanCheck.PVGEightPairAgree
+import LeanCheck.PVGEightPairAgreeAxioms

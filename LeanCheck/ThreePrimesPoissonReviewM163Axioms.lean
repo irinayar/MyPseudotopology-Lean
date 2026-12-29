@@ -1,0 +1,13 @@
+import LeanCheck.ThreePrimesPoissonReviewM163
+
+#print axioms ThreePrimesPoissonReviewM163.l1_normalise
+#print axioms ThreePrimesPoissonReviewM163.K_two
+#print axioms ThreePrimesPoissonReviewM163.K_three
+#print axioms ThreePrimesPoissonReviewM163.K_four
+#print axioms ThreePrimesPoissonReviewM163.K_bound
+#print axioms ThreePrimesPoissonReviewM163.ball_two
+#print axioms ThreePrimesPoissonReviewM163.obstruction_two
+#print axioms ThreePrimesPoissonReviewM163.obstruction_three
+#print axioms ThreePrimesPoissonReviewM163.obstruction_gap
+#print axioms ThreePrimesPoissonReviewM163.obstruction_earlier
+#print axioms ThreePrimesPoissonReviewM163.grid_count

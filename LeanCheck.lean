@@ -1259,6 +1259,12 @@ import LeanCheck.ThreePrimesConjugatePairRedundancyM105Axioms
 import LeanCheck.ThreePrimesZeroMomentsZeroWeightsM106
 import LeanCheck.ThreePrimesZeroMomentsZeroWeightsM106Axioms
 
+import LeanCheck.ThreePrimesPoissonReviewM163
+import LeanCheck.ThreePrimesPoissonReviewM163Axioms
+
+import LeanCheck.ThreePrimesRateStepM164
+import LeanCheck.ThreePrimesRateStepM164Axioms
+
 import LeanCheck.PVGEightSupport
 import LeanCheck.PVGEightSupportAxioms
 

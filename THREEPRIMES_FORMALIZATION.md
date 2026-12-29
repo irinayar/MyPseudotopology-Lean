@@ -653,3 +653,13 @@ A small, reusable building block for the dimension-count assembly's own hardest 
 - `zero_moments_zero_weights`: distinct nodes `v : Fin n → K`, vanishing power sums `∑_i c_i·(v_i)^m = 0` for every `m < n`, forces `c = 0` -- a one-line corollary of `moments_determine_weights`, stated and named separately so the real-to-complex bridge module (not yet written) can cite the homogeneous case directly, without re-deriving it from the two-weight-vector form each time.
 
 This module needed no debugging at all: once stated, `moments_determine_weights hv (c' := 0) (fun m => by simpa using hmatch m)` closed it directly. Axiom file: `propext`, `Classical.choice`, `Quot.sound` only. Typechecked with Lean 4.35.0 and Mathlib (0 errors, 0 sorry, only deprecation-style import warnings, targeted build); Claude, 24 December 2026.
+
+## Poisson bounds at the critical scale, finite steps of the review (`ThreePrimesPoissonReviewM163`)
+
+Claude, Monday 2026-12-28 (Phoenix). Finite steps of Claude's review of Codex's Poisson bounds for the bin counts of levels near the boundary of the strict ball (ThreePrimes, prime-square metric at the critical scale): `l1_normalise` (children to parents, `∑ |n/S - q/T| ≤ (∑ |n - q| + |S - T|)/T`), the ternary counts `K_two`, `K_three`, `K_four` (17, 2753, 4013873) and `K_bound` (`2·3^j K_j ≤ 2^j 3^{j²}`), `ball_two` (brute-force count 17 at depth 2, `r = 1/3`), `obstruction_two`, `obstruction_three`, `obstruction_gap` (`j ≥ 2`; false at `j = 1`), `obstruction_earlier` (the residue `Q_j/3 - 3`), `grid_count`. Not formalised: the coupling, the Poisson approximation, the assembly. Axioms: `propext`, `Classical.choice`, `Quot.sound` only (the three `K` values by `decide +kernel`: `propext` only); no `sorry`.
+
+## The rate for rational radii, explicit sum bound (`ThreePrimesRateStepM164`)
+
+Claude, Monday 2026-12-28 (Phoenix). The inequalities of the rate `O(b^a/N)` (`a = √(log_p N)`, `b = 1/(2r)`) with Claude's explicit bound `∑_{a≤j≤m} b^{j-⌊√(j²-a²)⌋} ≤ b^{a+1}/(1-b^{-1/2}) + m b^{1+a/2}`: `sqrt_gap` (`x - √(x²-a²) ≤ a²/x`), `inv_shift` (`a²/(a+y) ≤ a - y/2`), `inv_far`, `exponent_bound`, `depth_choice` (`p^{k²} p^n ≤ p^{j²}`), `geom_le`, `near_sum`, `near_term`. Not formalised: the bounds on the products of `L_i` and `(B_i+1)/L_i`. Axioms: `propext`, `Classical.choice`, `Quot.sound` only; no `sorry`.
+
+Modules M107-M162 and M165 are local and not yet public.

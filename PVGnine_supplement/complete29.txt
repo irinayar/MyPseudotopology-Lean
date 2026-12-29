@@ -1,0 +1,9 @@
+(7, 8) two cycles: tables tested 114624 left 150 in the list 150 only here 0 only in the list 0
+(7, 8) 3 cycles: 3354 smaller tables, missing 0
+(7, 8) 4 cycles: 5516 smaller tables, missing 0
+(8, 5) two cycles: tables tested 430422 left 413 in the list 413 only here 0 only in the list 0
+(8, 5) 3 cycles: 18549 smaller tables, missing 0
+(8, 5) 4 cycles: 28532 smaller tables, missing 0
+(9, 2) two cycles: tables tested 863712 left 472 in the list 472 only here 0 only in the list 0
+(9, 2) 3 cycles: 13800 smaller tables, missing 0
+(9, 2) 4 cycles: 15416 smaller tables, missing 0

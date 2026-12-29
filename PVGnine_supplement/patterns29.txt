@@ -1,0 +1,4 @@
+matrices 5298
+(a) choices of d: 22341 matrices with a choice: 5295
+(b) choices of d: 18228 matrices with a choice: 5040
+(c) choices of d: 7621 matrices with a choice: 2128

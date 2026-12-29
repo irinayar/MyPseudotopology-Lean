@@ -1,0 +1,4 @@
+two cycles: 792 rows, 84 left, 10 up to symmetry 5.8
+three cycles: 19566 rows, 1734 left, 53 up to symmetry 50.0
+four cycles: 92130 rows, 5472 left, 200 up to symmetry 174.0
+signs and fixed sites: 1600 cases, 85636 nodes, 81334 refuted, open leaves 0 737.1

@@ -1,0 +1,4 @@
+1 classes with u>5: 1 [(1, [1, -1, -1])]
+2 classes with u>5: 1 [(1, [1, -1, -1, 1])]
+3 classes with u>5: 1 [(1, [1, -1, -1, 1])]
+pins ok

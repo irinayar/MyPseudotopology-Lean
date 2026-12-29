@@ -1,0 +1,4 @@
+cycles 4 orbits 8082 fixed classes 64 ok
+cycles 5 orbits 8100 fixed classes 10 ok
+cycles 6 orbits 8100 fixed classes 10 ok
+900 random sets ok

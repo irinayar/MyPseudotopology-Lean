@@ -35,7 +35,7 @@ The matrices are numbered from 0, in the order of `structures_18.json`.
 
 ## Laws with 29 classes
 
-These programs do not prove anything that the article needs. They test the proposition on 29 classes and show that its conditions allow many matrices.
+The programs of this section only check statements with a proof by hand, or show that the conditions allow many matrices. The theorem on symmetries of odd prime order uses a program; see the section "Symmetries of laws with 29 classes".
 
 | Command | What it does |
 |---|---|
@@ -62,3 +62,20 @@ The outputs are in the `.txt` files with the same names.
 | `python sevenorbits.py` | A second look at the case of 7 orbits and 8 fixed classes with five or six cycles: goes through all possible sums on the triples and tests the moments by linear programs in floating point. It finds no case. The proposition has a proof by hand; this is only a check. About one minute. |
 | `python large29.py matrices29_d6.json` | Integers only. For each of the 5298 matrices, the largest number of classes that can have the probability 4/85 at the same time. |
 | `python pinrange.py` | Numerical checks of the range of the entropy that two pins leave, of the bounds for extra pins, and of the stability statement. |
+
+## Symmetries of laws with 29 classes
+
+The theorem that a law with 29 classes on 18 sites has no symmetry of odd prime order depends on `search29.py`. Compile the C file first; the command is in its first lines. Every discarded table has a certificate with integers. The files `pos_a_b_c.pkl` with the remaining tables are written to the current folder.
+
+| Command | What it does |
+|---|---|
+| `python search29.py rows a b c 8` | All tables with `c` cycles for `a` orbits and `b` fixed classes, from the tables with `c-1` cycles, with 8 processes. Run it for (7,8), (8,5), (9,2) and `c` = 2, 3, 4, 5. No table is left for `c` = 5. The longest step takes about 15 minutes. |
+| `python search29.py sites a b 4 8` | Adds the six fixed sites to the tables with four cycles. The last number must be 0: no law. |
+| `python complete29.py 8` | Tests that `search29.py` does not lose tables: a second listing of all tables with two cycles from the patterns, and the comparison of the lists for 2, 3 and 4 cycles. |
+| `python control29.py` | Compares the tables, the equations and the canonical forms with direct computations on patterns. |
+| `python seven29.py 8` | Another program for (7,8) with four cycles, with integer certificates. About 15 minutes. |
+| `python order2.py` | The inequalities for symmetries of order 2 with one, two and three transpositions, with linear programs in floating point. The proposition for one and two has a proof by hand; this is only a check. |
+| `python patterns29.py matrices29_d6.json 8` | Laws with exactly 29 patterns: three tests for the sums of the bits, for the 5298 matrices. The last test uses rounded numbers. About six minutes. |
+| `python details29.py` | Exact checks of the class with probability above 1/34 in the three matrices of the main theorem, and of the loss function in the proposition on pins. |
+
+The outputs are in the `.txt` files with the same names.

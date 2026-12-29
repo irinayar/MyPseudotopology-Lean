@@ -1,0 +1,15 @@
+(7, 8) cycles 2 from 2 candidates [902, 890, 890] left up to symmetry 150 {(1, 1): 87, (0, 0): 63} 3.1
+(7, 8) cycles 3 from 150 candidates [768781, 239581, 175881] left up to symmetry 1118 {(1, 1, 1): 624, (0, 0, 0): 494} 31.0
+(7, 8) cycles 4 from 1118 candidates [2285782, 349345, 137777] left up to symmetry 1379 {(1, 1, 1, 1): 802, (0, 0, 0, 0): 577} 123.8
+(7, 8) cycles 4 fixed sites 6 patterns 1379 site vectors 3516280 left 332 laws or undecided 0 62.6
+(7, 8) cycles 5 from 1379 candidates [103160, 72244, 29940] left up to symmetry 0 {} 74.5
+(8, 5) cycles 2 from 3 candidates [7961, 7606, 7600] left up to symmetry 413 {(0, 0): 40, (1, 1): 227, (2, 1): 44, (2, 2): 102} 5.5
+(8, 5) cycles 3 from 413 candidates [29317147, 6744896, 2143883] left up to symmetry 6183 {(0, 0, 0): 202, (1, 1, 1): 3957, (2, 1, 1): 1108, (2, 2, 2): 588, (2, 2, 1): 328} 513.1
+(8, 5) cycles 4 from 6183 candidates [13772427, 2773320, 408509] left up to symmetry 7133 {(0, 0, 0, 0): 74, (1, 1, 1, 1): 4544, (2, 1, 1, 1): 1636, (2, 2, 2, 2): 482, (2, 2, 1, 1): 397} 615.9
+(8, 5) cycles 4 fixed sites 6 patterns 7133 site vectors 578444 left 474 laws or undecided 0 14.7
+(8, 5) cycles 5 from 7133 candidates [460614, 217603, 35229] left up to symmetry 0 {} 305.2
+(9, 2) cycles 2 from 3 candidates [30998, 27160, 27085] left up to symmetry 472 {(1, 1): 93, (3, 1): 17, (3, 2): 44, (3, 3): 59, (2, 1): 63, (2, 2): 196} 7.7
+(9, 2) cycles 3 from 472 candidates [154266153, 45690099, 3332851] left up to symmetry 4600 {(1, 1, 1): 530, (3, 1, 1): 88, (3, 2, 2): 706, (3, 2, 1): 21, (3, 3, 1): 22, (3, 3, 2): 151, (3, 3, 3): 197, (2, 1, 1): 445, (2, 2, 1): 400, (2, 2, 2): 2040} 1157.5
+(9, 2) cycles 4 from 4600 candidates [3646558, 1087158, 98627] left up to symmetry 3854 {(1, 1, 1, 1): 158, (3, 1, 1, 1): 15, (3, 2, 2, 2): 919, (3, 3, 3, 3): 112, (3, 3, 2, 2): 250, (3, 3, 1, 1): 8, (2, 1, 1, 1): 38, (2, 2, 1, 1): 26, (2, 2, 2, 2): 2318, (2, 2, 2, 1): 10} 407.3
+(9, 2) cycles 4 fixed sites 6 patterns 3854 site vectors 156908 left 30 laws or undecided 0 29.3
+(9, 2) cycles 5 from 3854 candidates [77404, 39034, 1383] left up to symmetry 0 {} 180.9

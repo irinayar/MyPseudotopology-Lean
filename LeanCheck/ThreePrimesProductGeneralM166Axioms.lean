@@ -1,0 +1,19 @@
+import LeanCheck.ThreePrimesProductGeneralM166
+
+#print axioms ThreePrimesProductGeneralM166.factor_le_three
+#print axioms ThreePrimesProductGeneralM166.half_le_ratio
+#print axioms ThreePrimesProductGeneralM166.factor_tail
+#print axioms ThreePrimesProductGeneralM166.ratio_tail
+#print axioms ThreePrimesProductGeneralM166.prod_one_add_le_exp
+#print axioms ThreePrimesProductGeneralM166.one_sub_sum_le_prod
+#print axioms ThreePrimesProductGeneralM166.geom_tail
+#print axioms ThreePrimesProductGeneralM166.shift_le
+#print axioms ThreePrimesProductGeneralM166.tail_upper
+#print axioms ThreePrimesProductGeneralM166.tail_lower
+#print axioms ThreePrimesProductGeneralM166.level_shift
+#print axioms ThreePrimesProductGeneralM166.prod_upper_general
+#print axioms ThreePrimesProductGeneralM166.prod_lower_general
+#print axioms ThreePrimesProductGeneralM166.lower_instance
+#print axioms ThreePrimesProductGeneralM166.upper_instance
+#print axioms ThreePrimesProductGeneralM166.c_improves
+#print axioms ThreePrimesProductGeneralM166.main_constant_new

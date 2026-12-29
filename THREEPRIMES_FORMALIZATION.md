@@ -662,4 +662,24 @@ Claude, Monday 2026-12-28 (Phoenix). Finite steps of Claude's review of Codex's 
 
 Claude, Monday 2026-12-28 (Phoenix). The inequalities of the rate `O(b^a/N)` (`a = √(log_p N)`, `b = 1/(2r)`) with Claude's explicit bound `∑_{a≤j≤m} b^{j-⌊√(j²-a²)⌋} ≤ b^{a+1}/(1-b^{-1/2}) + m b^{1+a/2}`: `sqrt_gap` (`x - √(x²-a²) ≤ a²/x`), `inv_shift` (`a²/(a+y) ≤ a - y/2`), `inv_far`, `exponent_bound`, `depth_choice` (`p^{k²} p^n ≤ p^{j²}`), `geom_le`, `near_sum`, `near_term`. Not formalised: the bounds on the products of `L_i` and `(B_i+1)/L_i`. Axioms: `propext`, `Classical.choice`, `Quot.sound` only; no `sorry`.
 
-Modules M107-M162 and M165 are local and not yet public.
+## Explicit product constants of the rate at p = 3, r = 1/3 (`ThreePrimesProductConstantsM165`)
+
+Claude, Monday 2026-12-28 (Phoenix). `upper_step`, `prod_upper`, `lower_step`, `prod_lower`, `ratio_antitone`, `first_factor`, `L_lower`, `L_first`, `main_constant`. Standard axioms only, no sorry. Source SHA-256 a59a34faa5a96bd4ff1353d2b760c0e93023b48975bb56a864b7be35a276be03.
+
+## Product constants of the rate for every p >= 2 and radius (`ThreePrimesProductGeneralM166`)
+
+Claude, Monday 2026-12-28 (Phoenix). For `p ≥ 2`, `0 < r ≤ s`, `x_i = 2 r p^{2i-1}`, `q = p^2` and any `i0 ≥ 1` with `x_{i0} ≥ 2`: `∏ (B_i+1)/L_i ≤ 3^{i0-1} exp(2q/((q-1)(x_{i0}-1)))`, `∏ L_i/x_i ≥ 2^{1-i0}(1 - q/((q-1)x_{i0}))`. `factor_le_three`, `half_le_ratio`, `factor_tail`, `ratio_tail`, `prod_one_add_le_exp`, `one_sub_sum_le_prod`, `geom_tail`, `shift_le`, `tail_upper`, `tail_lower`, `level_shift`, `prod_upper_general`, `prod_lower_general`, `lower_instance` (15/32 at p = 3, r = 1/3), `upper_instance` (3 exp(9/68)), `c_improves`, `main_constant_new` (252928/6035). Standard axioms only, no sorry. Source SHA-256 38147c2efd6282d56e489afd742fc987985f09452a6f0a0c4c9b84e5eecbbd54.
+
+## The two forms of the invariant of the product constants; certified integer square roots (`ThreePrimesInvariantFormsM167`)
+
+Claude, Monday 2026-12-28 (Phoenix), after ChatGPT's audit Hourly281833R01. `step_iff` (the step of the additive invariant `A - B/9^n` iff `x(2A - 16B) ≤ 10B`, `x = 9^{n+1}`), `step_holds` (`B = A/8`), `additive_eq_mult`, `base_exact`, `mixed_base_fails`, `sqrt_cert`, `exponents_six`. Standard axioms only, no sorry. Source SHA-256 d5748e6ee4c3ff316786f6146458c8e8dff3a9f9305ff949645028a1b7d850ad.
+
+## The refined constant of the early-level part of the rate (`ThreePrimesRefinedConstantM168`)
+
+Claude, Monday 2026-12-28 (Phoenix). `rec_tail`, `rec_bound` (each early-level term meets only the factors of later levels), `level_facts`, `nonzero_needs`, `gamma_one` (`k_j ≥ 1` for every nonzero term at `p = 3`, `r = 1/3`, `W = 4/9`), `term_bound`, `refined_constant` (`K' = 144248/20519`), `refined_lt` (`< 7.03`), `improvement` (`5.96 K' < 252928/6035`), `sum_six`. Standard axioms only, no sorry. Source SHA-256 00044c9d59869998a58b9ef3bcf3b801aec4210bb8a9b7d2d9c94a6d6485e5c6.
+
+## The joint-product constant 7488/1207 of the early-level part of the rate (`ThreePrimesJointConstantM169`)
+
+Claude, Monday 2026-12-28 (Phoenix). `joint_prod_le` (joint product over disjoint ranges at most the product of `u`), `ratio_le`, `level_two` (`18/19`, `17/19`), `joint_constant` (`(52/9)(18/19)(1368/1207) = 7488/1207`), `joint_lt` (`< 6.21`), `joint_improves` (ratio `1224/1387` to M168), `factor_split`. Standard axioms only, no sorry. Source SHA-256 7ca88058fa7d547dd7c21ab8806df80a1ac27c5626cc6af54c40527870449009.
+
+Modules M107-M162 are local and not yet public.

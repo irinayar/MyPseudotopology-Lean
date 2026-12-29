@@ -1,0 +1,9 @@
+import LeanCheck.ThreePrimesJointConstantM169
+
+#print axioms ThreePrimesJointConstantM169.joint_prod_le
+#print axioms ThreePrimesJointConstantM169.ratio_le
+#print axioms ThreePrimesJointConstantM169.level_two
+#print axioms ThreePrimesJointConstantM169.joint_constant
+#print axioms ThreePrimesJointConstantM169.joint_lt
+#print axioms ThreePrimesJointConstantM169.joint_improves
+#print axioms ThreePrimesJointConstantM169.factor_split

@@ -1,0 +1,9 @@
+import LeanCheck.ThreePrimesInvariantFormsM167
+
+#print axioms ThreePrimesInvariantFormsM167.step_iff
+#print axioms ThreePrimesInvariantFormsM167.step_holds
+#print axioms ThreePrimesInvariantFormsM167.additive_eq_mult
+#print axioms ThreePrimesInvariantFormsM167.base_exact
+#print axioms ThreePrimesInvariantFormsM167.mixed_base_fails
+#print axioms ThreePrimesInvariantFormsM167.sqrt_cert
+#print axioms ThreePrimesInvariantFormsM167.exponents_six

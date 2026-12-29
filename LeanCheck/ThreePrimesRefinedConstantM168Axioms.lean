@@ -1,0 +1,12 @@
+import LeanCheck.ThreePrimesRefinedConstantM168
+
+#print axioms ThreePrimesRefinedConstantM168.rec_tail
+#print axioms ThreePrimesRefinedConstantM168.rec_bound
+#print axioms ThreePrimesRefinedConstantM168.level_facts
+#print axioms ThreePrimesRefinedConstantM168.term_bound
+#print axioms ThreePrimesRefinedConstantM168.refined_constant
+#print axioms ThreePrimesRefinedConstantM168.refined_lt
+#print axioms ThreePrimesRefinedConstantM168.improvement
+#print axioms ThreePrimesRefinedConstantM168.gamma_one
+#print axioms ThreePrimesRefinedConstantM168.nonzero_needs
+#print axioms ThreePrimesRefinedConstantM168.sum_six

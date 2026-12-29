@@ -1265,6 +1265,21 @@ import LeanCheck.ThreePrimesPoissonReviewM163Axioms
 import LeanCheck.ThreePrimesRateStepM164
 import LeanCheck.ThreePrimesRateStepM164Axioms
 
+import LeanCheck.ThreePrimesProductConstantsM165
+import LeanCheck.ThreePrimesProductConstantsM165Axioms
+
+import LeanCheck.ThreePrimesProductGeneralM166
+import LeanCheck.ThreePrimesProductGeneralM166Axioms
+
+import LeanCheck.ThreePrimesInvariantFormsM167
+import LeanCheck.ThreePrimesInvariantFormsM167Axioms
+
+import LeanCheck.ThreePrimesRefinedConstantM168
+import LeanCheck.ThreePrimesRefinedConstantM168Axioms
+
+import LeanCheck.ThreePrimesJointConstantM169
+import LeanCheck.ThreePrimesJointConstantM169Axioms
+
 import LeanCheck.PVGEightSupport
 import LeanCheck.PVGEightSupportAxioms
 

@@ -1,0 +1,11 @@
+import LeanCheck.ThreePrimesProductConstantsM165
+
+#print axioms ThreePrimesProductConstantsM165.upper_step
+#print axioms ThreePrimesProductConstantsM165.prod_upper
+#print axioms ThreePrimesProductConstantsM165.lower_step
+#print axioms ThreePrimesProductConstantsM165.prod_lower
+#print axioms ThreePrimesProductConstantsM165.ratio_antitone
+#print axioms ThreePrimesProductConstantsM165.first_factor
+#print axioms ThreePrimesProductConstantsM165.L_lower
+#print axioms ThreePrimesProductConstantsM165.L_first
+#print axioms ThreePrimesProductConstantsM165.main_constant

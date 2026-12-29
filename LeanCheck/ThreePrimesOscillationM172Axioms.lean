@@ -1,0 +1,7 @@
+import LeanCheck.ThreePrimesOscillationM172
+
+#print axioms ThreePrimesOscillationM172.gap_antitone
+#print axioms ThreePrimesOscillationM172.lead_sqrt
+#print axioms ThreePrimesOscillationM172.excess_eq
+#print axioms ThreePrimesOscillationM172.second_level
+#print axioms ThreePrimesOscillationM172.asymptotic_constant

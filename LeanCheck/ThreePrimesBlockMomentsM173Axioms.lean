@@ -1,0 +1,11 @@
+import LeanCheck.ThreePrimesBlockMomentsM173
+
+#print axioms ThreePrimesBlockMomentsM173.sigma_identity
+#print axioms ThreePrimesBlockMomentsM173.sigma_pos
+#print axioms ThreePrimesBlockMomentsM173.sigma_zero
+#print axioms ThreePrimesBlockMomentsM173.block_card
+#print axioms ThreePrimesBlockMomentsM173.block_sqrt
+#print axioms ThreePrimesBlockMomentsM173.block_partial
+#print axioms ThreePrimesBlockMomentsM173.block_le
+#print axioms ThreePrimesBlockMomentsM173.block_values
+#print axioms ThreePrimesBlockMomentsM173.strict_count

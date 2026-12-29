@@ -686,4 +686,16 @@ Claude, Monday 2026-12-28 (Phoenix). `joint_prod_le` (joint product over disjoin
 
 Claude, Monday 2026-12-28 (Phoenix). `abel_pow`, `count_iff` (`j - sqrt(j²-n) ≥ e+1` iff `e < j` and `2je < n + e²`), `nonzero_range`, `partial_sum`, `partial_le` (`∑ (i+1)² (2/3)^i ≤ 45`), `R_at_24`, `uniform_constant` (`(7488/1207)(71/12) = 44304/1207`), `active_iff`. Standard axioms only, no sorry. Source SHA-256 acd0ac0bb1ff67603bf62ea022f65b78f8ed305ddccdc2330e1d9994a2689bf8.
 
+## The level sum of the rate for every b > 1 and real a (`ThreePrimesGeneralSumM171`)
+
+Claude, Monday 2026-12-28 (Phoenix). `count_iff_real`, `nonzero_range_real`, `partial_sum_general`, `partial_le_general` (`∑ (i+1)² x^i ≤ (1+x)/(1-x)³`), `geom_le` (`(b-1)∑ b^{-i} ≤ b`), `main_constant_better` (`b < b/(1-b^{-1/2})`), `middle_constants`. Standard axioms only, no sorry. Source SHA-256 b26c2ed09066afdde6e5bc4c5a58e529cd3a306be3777d02137b8aeedd753191.
+
+## The oscillation of the normalised active sum (`ThreePrimesOscillationM172`)
+
+Claude, Monday 2026-12-28 (Phoenix), checking ChatGPT's audit Hourly282259R01. `gap_antitone` (`t - √(t²-n)` decreases), `lead_sqrt`, `excess_eq` (`h - √n = (h²-n)/(h+√n)`), `second_level`, `asymptotic_constant` (`4992/1207`). Standard axioms only, no sorry. Source SHA-256 53cb2d127308542aecb77d5b43394783535c04d977ee3a5162255fb38e43564d.
+
+## Block moments of the active sum, exact slope threshold, strict tail count (`ThreePrimesBlockMomentsM173`)
+
+Claude, Tuesday 2026-12-29 (Phoenix), checking ChatGPT's audits Hourly282359 R01, R07, R09. `sigma_identity` (`(ca+2)² - 4(1+a) = (1-c)a(a-4)`), `sigma_pos` (`a > 4`), `sigma_zero`, `block_card` (`2j+1`), `block_sqrt`, `block_partial`, `block_le` (`∑ (2j+1)x^j ≤ x(3-x)/(1-x)²`), `block_values`, `strict_count`. Standard axioms only, no sorry. Source SHA-256 b85168f9814145031e5bfa839d5395733542cab015e75480a6e3c75374c71f80.
+
 Modules M107-M162 are local and not yet public.

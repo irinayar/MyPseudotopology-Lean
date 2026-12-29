@@ -1,0 +1,9 @@
+import LeanCheck.ThreePrimesGeneralSumM171
+
+#print axioms ThreePrimesGeneralSumM171.count_iff_real
+#print axioms ThreePrimesGeneralSumM171.nonzero_range_real
+#print axioms ThreePrimesGeneralSumM171.partial_sum_general
+#print axioms ThreePrimesGeneralSumM171.partial_le_general
+#print axioms ThreePrimesGeneralSumM171.geom_le
+#print axioms ThreePrimesGeneralSumM171.main_constant_better
+#print axioms ThreePrimesGeneralSumM171.middle_constants

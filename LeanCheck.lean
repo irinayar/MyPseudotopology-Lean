@@ -1282,6 +1282,12 @@ import LeanCheck.ThreePrimesJointConstantM169Axioms
 
 import LeanCheck.ThreePrimesUniformSumM170
 import LeanCheck.ThreePrimesUniformSumM170Axioms
+import LeanCheck.ThreePrimesGeneralSumM171
+import LeanCheck.ThreePrimesGeneralSumM171Axioms
+import LeanCheck.ThreePrimesOscillationM172
+import LeanCheck.ThreePrimesOscillationM172Axioms
+import LeanCheck.ThreePrimesBlockMomentsM173
+import LeanCheck.ThreePrimesBlockMomentsM173Axioms
 
 import LeanCheck.PVGEightSupport
 import LeanCheck.PVGEightSupportAxioms

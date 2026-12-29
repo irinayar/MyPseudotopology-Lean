@@ -90,6 +90,18 @@ module uses a computer search.
 The proofs are short and use no computer search. They replace the bound `n + 5` of
 `PVGEightPlusFive`.
 
+## At least `n + 8` patterns for `4 ∣ n`, `n ≥ 16` (two modules, 28 December 2026)
+
+| Module | Declaration | What is formalized |
+|---|---|---|
+| `PVGEightSites` | `no_cover` | Sets with whole weights, also of the intersections, do not cover a set of the weight `2 + ε`. |
+| `PVGEightSites` | `Sites.main` | Weighted balanced patterns on `4 ν ≥ 16` sites with the distances `0, 1, 2, 3` and the total weight `4 + 1 / ν` exist at most for 20 sites, and then there are at least 21 patterns. |
+| `PVGEightPlusEight` | `IsBoundaryLaw.not_seven` | There is no law with exactly `n + 7` patterns. |
+| `PVGEightPlusEight` | `IsBoundaryLaw.lower_eight`, `S_lower_eight` | At least `n + 8` patterns if `4 ∣ n` and `n ≥ 16`. |
+| `PVGEightPlusEight` | `S_sixteen_eight`, `S_twenty_eight`, `S_twentyfour_eight`, `S_twentyeight_eight` | `24 ≤ S 16 ≤ 26`, `28 ≤ S 20 ≤ 30`, `32 ≤ S 24 ≤ 34`, `36 ≤ S 28 ≤ 38`. |
+
+The proof uses no computer search.
+
 ## Not formalized
 
 For `n ≡ 2 (mod 4)`: `S(n) ≥ n + 10`. Also the explicit bounds of Theorem `thm:supportgrowth`. The existence of the matrix `C` for every

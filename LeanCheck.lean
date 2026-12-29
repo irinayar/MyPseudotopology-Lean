@@ -1284,3 +1284,7 @@ import LeanCheck.PVGEightGrowthAxioms
 
 import LeanCheck.PVGEightPlusSeven
 import LeanCheck.PVGEightPlusSevenAxioms
+
+import LeanCheck.PVGEightSites
+import LeanCheck.PVGEightPlusEight
+import LeanCheck.PVGEightPlusEightAxioms

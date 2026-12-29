@@ -1194,6 +1194,8 @@ import LeanCheck.TwoPrimesCollatzIVSufficiency
 import LeanCheck.TwoPrimesCollatzIVSufficiencyAxioms
 import LeanCheck.TwoPrimesCollatzIVDistinctWindow
 import LeanCheck.TwoPrimesCollatzIVDistinctWindowAxioms
+import LeanCheck.TwoPrimesCollatzIVWords
+import LeanCheck.TwoPrimesCollatzIVWordsAxioms
 
 import LeanCheck.ThreePrimesBufferedWaitM85
 import LeanCheck.ThreePrimesBufferedWaitM85Axioms

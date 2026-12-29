@@ -1,0 +1,15 @@
+import LeanCheck.TwoPrimesCollatzIVWords
+
+#print axioms TwoPrimesCollatzIVWords.suffix_dvd
+#print axioms TwoPrimesCollatzIVWords.suffix_dvd_two
+#print axioms TwoPrimesCollatzIVWords.suffix_residue
+#print axioms TwoPrimesCollatzIVWords.two_pow_dvd_sub
+#print axioms TwoPrimesCollatzIVWords.cycle_two_pow_dvd
+#print axioms TwoPrimesCollatzIVWords.common_dvd
+#print axioms TwoPrimesCollatzIVWords.dvd_two_pow_sub
+#print axioms TwoPrimesCollatzIVWords.cycle_dvd_two_pow_sub
+#print axioms TwoPrimesCollatzIVWords.ascent_lt
+#print axioms TwoPrimesCollatzIVWords.descent_gt
+#print axioms TwoPrimesCollatzIVWords.descent_count
+#print axioms TwoPrimesCollatzIVWords.midpoint_identity
+#print axioms TwoPrimesCollatzIVWords.midpoint_dvd

@@ -1,0 +1,57 @@
+1622 3 (16, 4, 11) 7 {'heavy sets': 4257, 'counting conditions': 3702, 'eigenvalue tests': 1986} 361 {'impossible': 360, 'impossible (orbits)': 1} EXCLUDED cpu 27 time 20
+222 1 (14, 2, 10) 3 {'heavy sets': 2986, 'counting conditions': 2326, 'eigenvalue tests': 1156} 351 {'impossible': 346, 'impossible (orbits)': 5} EXCLUDED cpu 44 time 41
+1565 3 (20, 4, 10) 7 {'heavy sets': 15677, 'counting conditions': 12539, 'eigenvalue tests': 5342} 3287 {'impossible': 3287} EXCLUDED cpu 123 time 79
+1403 3 (22, 4, 9) 7 {'heavy sets': 11785, 'counting conditions': 7281, 'eigenvalue tests': 2870} 440 {'impossible': 440} EXCLUDED cpu 28 time 87
+300 1 (13, 2, 10) 3 {'heavy sets': 2700, 'counting conditions': 2026, 'eigenvalue tests': 996} 185 {'impossible': 183, 'impossible (orbits)': 2} EXCLUDED cpu 74 time 168
+1221 3 (20, 4, 10) 7 {'heavy sets': 19450, 'counting conditions': 16336, 'eigenvalue tests': 8140} 1470 {'impossible': 1466, 'impossible (orbits)': 4} EXCLUDED cpu 94 time 178
+1614 3 (28, 8, 10) 22 {'heavy sets': 15298, 'counting conditions': 14116, 'eigenvalue tests': 8375} 984 {'impossible': 984} EXCLUDED cpu 71 time 181
+1420 3 (42, 8, 8) 22 {'heavy sets': 71797, 'counting conditions': 42189, 'eigenvalue tests': 18882} 993 {'impossible': 993} EXCLUDED cpu 104 time 214
+1271 3 (36, 8, 9) 22 {'heavy sets': 75048, 'counting conditions': 71610, 'eigenvalue tests': 37312} 4073 {'impossible': 4073} EXCLUDED cpu 221 time 302
+1491 3 (36, 8, 9) 22 {'heavy sets': 58980, 'counting conditions': 52119, 'eigenvalue tests': 22660} 1663 {'impossible': 1663} EXCLUDED cpu 121 time 343
+1588 3 (36, 8, 9) 22 {'heavy sets': 61871, 'counting conditions': 54461, 'eigenvalue tests': 23819} 7615 {'impossible': 7615} EXCLUDED cpu 360 time 503
+1195 3 (40, 0, 8) 1 {'heavy sets': 83579, 'counting conditions': 64872, 'eigenvalue tests': 8880} 94 {'impossible': 94} EXCLUDED cpu 43 time 555
+982 3 (40, 0, 8) 1 {'heavy sets': 88779, 'counting conditions': 63144, 'eigenvalue tests': 11136} 73 {'impossible': 73} EXCLUDED cpu 44 time 557
+979 3 (40, 0, 8) 1 {'heavy sets': 92871, 'counting conditions': 66600, 'eigenvalue tests': 18480} 41 {'impossible': 41} EXCLUDED cpu 45 time 558
+983 3 (40, 0, 8) 1 {'heavy sets': 93643, 'counting conditions': 70536, 'eigenvalue tests': 16296} 133 {'impossible': 133} EXCLUDED cpu 50 time 562
+981 3 (40, 0, 8) 1 {'heavy sets': 100515, 'counting conditions': 71448, 'eigenvalue tests': 12096} 22 {'impossible': 22} EXCLUDED cpu 47 time 564
+1453 3 (20, 4, 10) 7 {'heavy sets': 15586, 'counting conditions': 12375, 'eigenvalue tests': 5204} 961 {'impossible': 961} EXCLUDED cpu 55 time 589
+1270 3 (40, 0, 8) 1 {'heavy sets': 89278, 'counting conditions': 65736, 'eigenvalue tests': 6192} 38 {'impossible': 38} EXCLUDED cpu 44 time 597
+1272 3 (40, 0, 8) 1 {'heavy sets': 88742, 'counting conditions': 67080, 'eigenvalue tests': 8496} 68 {'impossible': 68} EXCLUDED cpu 46 time 603
+1982 5 (13, 3, 10) 6 {'heavy sets': 3518, 'counting conditions': 2922, 'eigenvalue tests': 1278} 257 {'impossible': 255, 'impossible (orbits)': 2} EXCLUDED cpu 46 time 611
+2050 5 (13, 3, 10) 6 {'heavy sets': 3017, 'counting conditions': 2189, 'eigenvalue tests': 1023} 230 {'impossible': 230} EXCLUDED cpu 20 time 618
+2174 5 (13, 3, 10) 6 {'heavy sets': 3067, 'counting conditions': 2290, 'eigenvalue tests': 1063} 594 {'impossible': 594} EXCLUDED cpu 33 time 630
+1222 3 (20, 0, 9) 1 {'heavy sets': 4775, 'counting conditions': 1834, 'eigenvalue tests': 268} 28 {'impossible': 28} EXCLUDED cpu 5 time 630
+1098 3 (20, 0, 9) 1 {'heavy sets': 5041, 'counting conditions': 2090, 'eigenvalue tests': 408} 52 {'impossible': 52} EXCLUDED cpu 7 time 631
+859 3 (20, 0, 9) 1 {'heavy sets': 6404, 'counting conditions': 2786, 'eigenvalue tests': 864} 17 {'impossible': 17} EXCLUDED cpu 5 time 631
+860 3 (20, 0, 9) 1 {'heavy sets': 5856, 'counting conditions': 2382, 'eigenvalue tests': 628} 48 {'impossible': 48} EXCLUDED cpu 7 time 633
+861 3 (20, 0, 9) 1 {'heavy sets': 5825, 'counting conditions': 2522, 'eigenvalue tests': 914} 88 {'impossible': 88} EXCLUDED cpu 8 time 635
+957 3 (20, 0, 9) 1 {'heavy sets': 6511, 'counting conditions': 2870, 'eigenvalue tests': 960} 26 {'impossible': 26} EXCLUDED cpu 6 time 636
+1007 3 (20, 0, 9) 1 {'heavy sets': 7680, 'counting conditions': 3350, 'eigenvalue tests': 1796} 35 {'impossible': 35} EXCLUDED cpu 7 time 638
+2225 5 (12, 3, 10) 6 {'heavy sets': 2257, 'counting conditions': 1870, 'eigenvalue tests': 933} 181 {'impossible': 181} EXCLUDED cpu 18 time 647
+564 1 (13, 2, 10) 4 {'heavy sets': 3501, 'counting conditions': 2532, 'eigenvalue tests': 996} 550 {'impossible': 550} EXCLUDED cpu 29 time 659
+123 1 (13, 2, 10) 3 {'heavy sets': 2463, 'counting conditions': 1771, 'eigenvalue tests': 996} 313 {'impossible': 313} EXCLUDED cpu 18 time 665
+243 1 (13, 2, 10) 3 {'heavy sets': 2402, 'counting conditions': 1708, 'eigenvalue tests': 996} 313 {'impossible': 313} EXCLUDED cpu 18 time 671
+362 1 (13, 2, 10) 4 {'heavy sets': 3424, 'counting conditions': 2370, 'eigenvalue tests': 973} 973 {'impossible': 973} EXCLUDED cpu 48 time 693
+388 1 (13, 2, 10) 4 {'heavy sets': 3458, 'counting conditions': 2416, 'eigenvalue tests': 977} 977 {'impossible': 977} EXCLUDED cpu 44 time 718
+570 1 (14, 2, 10) 3 {'heavy sets': 2891, 'counting conditions': 2075, 'eigenvalue tests': 1171} 607 {'impossible': 607} EXCLUDED cpu 28 time 729
+578 1 (14, 2, 10) 3 {'heavy sets': 2994, 'counting conditions': 2040, 'eigenvalue tests': 1157} 352 {'impossible': 352} EXCLUDED cpu 20 time 735
+644 1 (14, 2, 10) 4 {'heavy sets': 4102, 'counting conditions': 2899, 'eigenvalue tests': 1179} 1179 {'impossible': 1179} EXCLUDED cpu 51 time 756
+723 1 (14, 2, 10) 3 {'heavy sets': 2980, 'counting conditions': 2118, 'eigenvalue tests': 1200} 362 {'impossible': 362} EXCLUDED cpu 19 time 762
+760 1 (14, 2, 10) 3 {'heavy sets': 2764, 'counting conditions': 2023, 'eigenvalue tests': 1160} 600 {'impossible': 600} EXCLUDED cpu 28 time 773
+800 1 (13, 2, 10) 4 {'heavy sets': 3529, 'counting conditions': 2541, 'eigenvalue tests': 996} 550 {'impossible': 550} EXCLUDED cpu 30 time 786
+1223 3 (13, 2, 10) 4 {'heavy sets': 3021, 'counting conditions': 2058, 'eigenvalue tests': 876} 200 {'impossible': 200} EXCLUDED cpu 16 time 796
+1232 3 (13, 2, 10) 4 {'heavy sets': 3495, 'counting conditions': 2482, 'eigenvalue tests': 996} 550 {'impossible': 550} EXCLUDED cpu 30 time 806
+1253 3 (13, 2, 10) 4 {'heavy sets': 3374, 'counting conditions': 2373, 'eigenvalue tests': 976} 976 {'impossible': 976} EXCLUDED cpu 44 time 824
+1454 3 (13, 2, 10) 4 {'heavy sets': 3358, 'counting conditions': 2340, 'eigenvalue tests': 955} 955 {'impossible': 955} EXCLUDED cpu 44 time 843
+1471 3 (13, 2, 10) 4 {'heavy sets': 3368, 'counting conditions': 2302, 'eigenvalue tests': 954} 954 {'impossible': 954} EXCLUDED cpu 44 time 863
+2088 5 (13, 2, 10) 3 {'heavy sets': 2074, 'counting conditions': 1467, 'eigenvalue tests': 876} 121 {'impossible': 121} EXCLUDED cpu 10 time 871
+2095 5 (13, 2, 10) 3 {'heavy sets': 2377, 'counting conditions': 1743, 'eigenvalue tests': 996} 313 {'impossible': 313} EXCLUDED cpu 18 time 877
+2137 5 (13, 2, 10) 3 {'heavy sets': 2285, 'counting conditions': 1654, 'eigenvalue tests': 957} 530 {'impossible': 530} EXCLUDED cpu 25 time 886
+440 1 (13, 2, 10) 4 {'heavy sets': 3550, 'counting conditions': 2570, 'eigenvalue tests': 954} 528 {'impossible': 525, 'impossible (orbits)': 3} EXCLUDED cpu 41 time 903
+1249 3 (13, 2, 10) 4 {'heavy sets': 3240, 'counting conditions': 2344, 'eigenvalue tests': 875} 199 {'impossible': 198, 'impossible (orbits)': 1} EXCLUDED cpu 18 time 905
+244 1 (13, 2, 10) 4 {'heavy sets': 3656, 'counting conditions': 2742, 'eigenvalue tests': 996} 550 {'impossible': 545, 'impossible (orbits)': 5} EXCLUDED cpu 58 time 926
+413 1 (13, 2, 10) 4 {'heavy sets': 3551, 'counting conditions': 2608, 'eigenvalue tests': 956} 956 {'impossible': 950, 'impossible (orbits)': 6} EXCLUDED cpu 74 time 964
+573 1 (16, 2, 10) 4 {'heavy sets': 7845, 'counting conditions': 5866, 'eigenvalue tests': 1936} 1074 {'impossible': 1069, 'impossible (orbits)': 5} EXCLUDED cpu 76 time 990
+1274 3 (13, 2, 10) 4 {'heavy sets': 3631, 'counting conditions': 2665, 'eigenvalue tests': 974} 539 {'impossible': 534, 'impossible (orbits)': 5} EXCLUDED cpu 62 time 1011
+398 1 (14, 2, 10) 4 {'heavy sets': 4218, 'counting conditions': 3148, 'eigenvalue tests': 1156} 620 {'impossible': 617, 'impossible (orbits)': 3} EXCLUDED cpu 50 time 1025
+975 3 (40, 0, 8) 1 {'heavy sets': 133013, 'counting conditions': 132972, 'eigenvalue tests': 48608} 79 {'impossible': 67, 'impossible (orbits)': 12} EXCLUDED cpu 1249 time 1186

@@ -1,0 +1,5 @@
+d = 9 structures 8 found 9 times; in the list 8 equal 38 s
+d = 7 structures 27 found 66 times; in the list 27 equal 101 s
+d = 5 structures 101 found 336 times; in the list 101 equal 211 s
+d = 3 structures 287 found 1049 times; in the list 287 equal 443 s
+d = 1 structures 437 found 1752 times; in the list 437 equal 1059 s

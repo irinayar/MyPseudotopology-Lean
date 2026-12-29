@@ -1,0 +1,1 @@
+60 matrices, exact and floating-point delta agree; delta: number of matrices [(3, 2), (4, 1), (8, 9), (9, 11), (10, 36), (11, 1)]

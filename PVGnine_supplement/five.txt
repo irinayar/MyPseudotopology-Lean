@@ -1,0 +1,4 @@
+1694 sites [10, 11, 12, 13, 14] total 96 classes that may have p>5: [('+++++++++---------', 'p<=8', 'term<=72')] other bounds [3.0, 5.0]
+332 sites [8, 9, 10, 17, 18] total 24 classes that may have p>5: [('+++++++---------++', 'p<=8', 'term<=0')] other bounds [3.0, 5.0]
+927 sites [9, 10, 11, 12, 18] total 48 classes that may have p>5: [('++++++++---------+', 'p<=8', 'term<=24')] other bounds [3.0, 5.0]
+True True True

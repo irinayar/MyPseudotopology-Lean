@@ -1,0 +1,22 @@
+   seed 11 orbit test, violation 2.9103830456733705e-15 M preserved True group generators 0
+   seed 11 orbit test, violation 2.9103830456733705e-15 M preserved True group generators 0
+   seed 11 orbit test, violation 3.880510727564494e-15 M preserved True group generators 0
+   seed 11 orbit test, violation 3.880510727564494e-15 M preserved True group generators 0
+   seed 11 orbit test, violation 1.7763568394002505e-15 M preserved True group generators 1
+   seed 11 orbit test, violation 3.552713678800501e-15 M preserved True group generators 0
+   seed 11 orbit test, violation 0.2514927195523549 M preserved False group generators 2
+   seed 11 orbit test, violation 3.880510727564494e-15 M preserved True group generators 0
+   seed 11 orbit test, violation 3.552713678800501e-15 M preserved True group generators 0
+   seed 11 orbit test, violation 3.552713678800501e-15 M preserved True group generators 0
+10 examples; largest relative violation 5.684341886080802e-15 {'not usable': 61, 'rows for l': 332, 'bounds by the program': 2, 'small': 16, 'orbit tests': 10, 'orbits smaller than classes': 2, 'orbit tests with M preserved': 9, 'left': 10, 'orbit: left': 10, 'orbit tests with M not preserved': 1}
+   seed 12 orbit test, violation 3.880510727564494e-15 M preserved True group generators 0
+   seed 12 orbit test, violation 2.4253192047278086e-15 M preserved True group generators 0
+   seed 12 orbit test, violation 3.880510727564494e-15 M preserved True group generators 0
+   seed 12 orbit test, violation 2.4253192047278086e-15 M preserved True group generators 0
+4 examples; largest relative violation 5.684341886080802e-15 {'not usable': 103, 'rows for l': 75, 'bounds by the program': 1, 'small': 6, 'orbit tests': 4, 'orbits smaller than classes': 0, 'orbit tests with M preserved': 4, 'left': 4, 'orbit: left': 4}
+   seed 13 orbit test, violation 3.552713678800501e-15 M preserved True group generators 0
+   seed 13 orbit test, violation 2.4253192047278086e-15 M preserved True group generators 0
+   seed 13 orbit test, violation 0.4627075859295956 M preserved False group generators 2
+   seed 13 orbit test, violation 2.9103830456733705e-15 M preserved True group generators 0
+   seed 13 orbit test, violation 2.0240002756072046 M preserved False group generators 1
+5 examples; largest relative violation 3.552713678800501e-15 {'not usable': 101, 'rows for l': 156, 'bounds by the program': 1, 'small': 10, 'orbit tests': 5, 'orbits smaller than classes': 2, 'orbit tests with M preserved': 3, 'left': 5, 'orbit: left': 5, 'orbit tests with M not preserved': 2}

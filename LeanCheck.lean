@@ -1265,3 +1265,11 @@ import LeanCheck.PVGEightTwoModFourAxioms
 
 import LeanCheck.PVGEightDivFour
 import LeanCheck.PVGEightDivFourAxioms
+
+import LeanCheck.PVGEightLine
+import LeanCheck.PVGEightReduced
+import LeanCheck.PVGEightCount
+import LeanCheck.PVGEightFrame
+import LeanCheck.PVGEightBridge
+import LeanCheck.PVGEightPlusFive
+import LeanCheck.PVGEightPlusFiveAxioms

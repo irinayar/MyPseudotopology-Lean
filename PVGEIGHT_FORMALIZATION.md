@@ -41,9 +41,24 @@ balanced patterns; here balance is proved (`IsPairLaw.balanced`) from the pair c
 | Proposition `prop:supportfloor`, 16 and 24 sites | `S_sixteen`, `S_twentyfour` | `20 ≤ S 16 ≤ 26`, `28 ≤ S 24 ≤ 34`. |
 | Summary | `S_twelve'`, `S_twenty`, `S_twentyeight` | `16 ≤ S 12 ≤ 18`, `24 ≤ S 20 ≤ 30`, `32 ≤ S 28 ≤ 38`. |
 
+## At least `n + 5` patterns for `4 ∣ n`, `n ≥ 16` (six modules, 28 December 2026)
+
+| Module | Declaration | What is formalized |
+|---|---|---|
+| `PVGEightBridge` | `rel`, `IsBoundaryLaw.rel_finrank` | The relations between the scaled patterns form a space of dimension at most `|s| - n + 1`. |
+| `PVGEightBridge` | `vec`, `IsBoundaryLaw.vec_mem`, `vec_inner`, `IsBoundaryLaw.clique` | Every used pattern gives a vector in that space. If `n / 4 + 1` used patterns have pairwise products `-4`, then `n / 4` is odd. |
+| `PVGEightReduced` | `pathfree_card`, `low_card`, `planar_card` | A space of dimension `D` contains at most `D` short vectors of this kind. In dimension `3` at most five have squared length below `2`. |
+| `PVGEightCount` | `Red.unsat`, `Red.four`, `Red.three`, `Red.two`, `Red.one_card`, `Red.one_false` | The cases of `0`, `1`, `2` and `3` groups. |
+| `PVGEightLine` | `line_false` | The case of three groups: numbers with prescribed products and two prescribed sums do not exist. |
+| `PVGEightFrame` | `frame_false` | There is no such family of `n + 4` vectors in dimension at most `5`. |
+| `PVGEightPlusFive` | `IsBoundaryLaw.frame`, `IsBoundaryLaw.lower_five`, `S_lower_five` | Theorem `thm:supportplusfour` for `n ≥ 16`: at least `n + 5` patterns if `4` divides `n`. |
+| `PVGEightPlusFive` | `S_sixteen'`, `S_twenty'`, `S_twentyfour'`, `S_twentyeight'` | `21 ≤ S 16 ≤ 26`, `25 ≤ S 20 ≤ 30`, `29 ≤ S 24 ≤ 34`, `33 ≤ S 28 ≤ 38`. |
+
+The proof uses no computer search.
+
 ## Not formalized
 
-For `n ≡ 0 (mod 4)`: `S(8) = 14`, `S(12) = 18` and `S(n) ≥ n + 5`. For `n ≡ 2 (mod 4)`: `S(n) ≥ n + 9` and
+For `n ≡ 0 (mod 4)`: `S(8) = 14`, `S(12) = 18`. For `n ≡ 2 (mod 4)`: `S(n) ≥ n + 9` and
 `S(n) ≥ n + 10`. Also `S(n) - n → ∞`. The existence of the matrix `C` for every
 odd prime power, and of Hadamard matrices beyond the explicit ones used here (orders 4, 8, 12, 16).
 The section on containment posets and forest entropy.

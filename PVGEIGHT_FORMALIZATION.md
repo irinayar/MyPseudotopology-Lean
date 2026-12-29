@@ -56,9 +56,30 @@ balanced patterns; here balance is proved (`IsPairLaw.balanced`) from the pair c
 
 The proof uses no computer search.
 
+## At least `n + 9` patterns for `n ≡ 2 (mod 4)`, `n ≥ 18` (two modules, 28 December 2026)
+
+| Module | Declaration | What is formalized |
+|---|---|---|
+| `PVGEightBlocks` | `gram_two`, `IsPairLaw.blocks_card`, `IsPairLaw.sites` | With exactly `n + 8` patterns, `n = 4 m + 2`, `m ≥ 4`, two sites have product sum `2` or `-2`. The sites fall into blocks of `m - 1`, so `n = 18` or `n = 30`. |
+| `PVGEightPlusNine` | `IsPairLaw.not_eighteen`, `IsPairLaw.not_thirty` | These two cases do not occur. |
+| `PVGEightPlusNine` | `IsPairLaw.lower_nine`, `IsPairLaw.lower_nine_classes`, `S_lower_nine` | Theorem `thm:supportplusnine`: at least `n + 9` patterns, and at least `n + 9` classes `{x, -x}`. Fairness is not assumed. |
+| `PVGEightPlusNine` | `S_eighteen'`, `S_twentytwo'`, `S_twentysix'` | `27 ≤ S 18 ≤ 30`, `31 ≤ S 22 ≤ 34`, `35 ≤ S 26 ≤ 42`. |
+
+## The difference `S(n) - n` tends to infinity (three modules, 28 December 2026)
+
+| Module | Declaration | What is formalized |
+|---|---|---|
+| `PVGEightEven` | `bal_law`, `hasLaw_even`, `IsBoundaryLaw.even_card` | A boundary law on `n ≥ 2` sites exists if and only if `n` is even. |
+| `PVGEightGrowthVectors` | `det_step`, `nonint_card`, `Sys.step`, `Sys.bound` | Vectors with integral products in a space of dimension at most `k`: the number `n` is at most `grow k`. |
+| `PVGEightGrowth` | `IsBoundaryLaw.grow` | A law on `n` sites with at most `n + k - 1` patterns has `n ≤ grow k`. |
+| `PVGEightGrowth` | `S_grow`, `tendsto_S_sub` | `S(n) - n → ∞` along the even numbers. |
+
+The bound `grow k` is much larger than the one in Theorem `thm:supportgrowth` of the article. No
+module uses a computer search.
+
 ## Not formalized
 
-For `n ≡ 0 (mod 4)`: `S(8) = 14`, `S(12) = 18`. For `n ≡ 2 (mod 4)`: `S(n) ≥ n + 9` and
-`S(n) ≥ n + 10`. Also `S(n) - n → ∞`. The existence of the matrix `C` for every
+For `n ≡ 0 (mod 4)`: `S(8) = 14`, `S(12) = 18`. For `n ≡ 2 (mod 4)`: `S(n) ≥ n + 10`. Also the
+explicit bounds of Theorem `thm:supportgrowth`. The existence of the matrix `C` for every
 odd prime power, and of Hadamard matrices beyond the explicit ones used here (orders 4, 8, 12, 16).
 The section on containment posets and forest entropy.

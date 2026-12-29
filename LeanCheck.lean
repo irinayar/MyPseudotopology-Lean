@@ -1273,3 +1273,11 @@ import LeanCheck.PVGEightFrame
 import LeanCheck.PVGEightBridge
 import LeanCheck.PVGEightPlusFive
 import LeanCheck.PVGEightPlusFiveAxioms
+
+import LeanCheck.PVGEightBlocks
+import LeanCheck.PVGEightPlusNine
+import LeanCheck.PVGEightPlusNineAxioms
+import LeanCheck.PVGEightGrowthVectors
+import LeanCheck.PVGEightEven
+import LeanCheck.PVGEightGrowth
+import LeanCheck.PVGEightGrowthAxioms

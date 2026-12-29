@@ -1,0 +1,25 @@
+import LeanCheck.TwoPrimesCollatzIVSufficiency
+
+/-! # Axioms used by `TwoPrimesCollatzIVSufficiency`
+
+Expected: propext, Classical.choice, Quot.sound (or a subset). -/
+
+#print axioms TwoPrimesCollatzIVSufficiency.shift_identity
+#print axioms TwoPrimesCollatzIVSufficiency.sum_shift
+#print axioms TwoPrimesCollatzIVSufficiency.sufficiency
+#print axioms TwoPrimesCollatzIVSufficiency.two_pow_odd_inj
+#print axioms TwoPrimesCollatzIVSufficiency.states_determine
+#print axioms TwoPrimesCollatzIVSufficiency.distinct_of_primitive
+#print axioms TwoPrimesCollatzIVSufficiency.two_cycle_dvd
+#print axioms TwoPrimesCollatzIVSufficiency.two_cycle_gap
+#print axioms TwoPrimesCollatzIVSufficiency.d_mod_eight
+#print axioms TwoPrimesCollatzIVSufficiency.prime_class
+#print axioms TwoPrimesCollatzIVSufficiency.class_seven_count
+#print axioms TwoPrimesCollatzIVSufficiency.class_seven_parity
+#print axioms TwoPrimesCollatzIVSufficiency.divisible_length_plus
+#print axioms TwoPrimesCollatzIVSufficiency.divisible_length_minus
+#print axioms TwoPrimesCollatzIVSufficiency.not_dvd_length_plus
+#print axioms TwoPrimesCollatzIVSufficiency.not_dvd_length_minus
+#print axioms TwoPrimesCollatzIVSufficiency.two_pow_residue
+#print axioms TwoPrimesCollatzIVSufficiency.prime_class_square
+#print axioms TwoPrimesCollatzIVSufficiency.constant_word

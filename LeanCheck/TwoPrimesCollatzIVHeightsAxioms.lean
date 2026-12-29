@@ -1,0 +1,18 @@
+import LeanCheck.TwoPrimesCollatzIVHeights
+
+#print axioms TwoPrimesCollatzIVHeights.const_exponent_iter
+#print axioms TwoPrimesCollatzIVHeights.const_exponent
+#print axioms TwoPrimesCollatzIVHeights.not_two_pow_succ_dvd_sub
+#print axioms TwoPrimesCollatzIVHeights.odd_dvd_two_pow_sub_one
+#print axioms TwoPrimesCollatzIVHeights.suffix_packing
+#print axioms TwoPrimesCollatzIVHeights.exponent_le
+#print axioms TwoPrimesCollatzIVHeights.height_le
+#print axioms TwoPrimesCollatzIVHeights.u3_class_two
+#print axioms TwoPrimesCollatzIVHeights.t3_class_one
+#print axioms TwoPrimesCollatzIVHeights.suffix_realize
+#print axioms TwoPrimesCollatzIVHeights.C_nonneg
+#print axioms TwoPrimesCollatzIVHeights.C_le
+#print axioms TwoPrimesCollatzIVHeights.chain_height
+#print axioms TwoPrimesCollatzIVHeights.forward_height
+#print axioms TwoPrimesCollatzIVHeights.pred_class_inj
+#print axioms TwoPrimesCollatzIVHeights.pred_class_surj

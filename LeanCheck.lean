@@ -1196,6 +1196,8 @@ import LeanCheck.TwoPrimesCollatzIVDistinctWindow
 import LeanCheck.TwoPrimesCollatzIVDistinctWindowAxioms
 import LeanCheck.TwoPrimesCollatzIVWords
 import LeanCheck.TwoPrimesCollatzIVWordsAxioms
+import LeanCheck.TwoPrimesCollatzIVHeights
+import LeanCheck.TwoPrimesCollatzIVHeightsAxioms
 
 import LeanCheck.ThreePrimesBufferedWaitM85
 import LeanCheck.ThreePrimesBufferedWaitM85Axioms

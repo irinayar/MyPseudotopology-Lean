@@ -46,19 +46,19 @@ theorem gap_comm (s : Finset (V → ℤ)) (ν : ℕ) (i j : V) : gap s ν i j = 
 
 /-- The weighted distance of two sites. -/
 theorem IsBoundaryLaw.dev_sep (h : IsBoundaryLaw s p) {ν : ℕ} (hn : Fintype.card V = 4 * ν)
-    (h2 : 2 ≤ ν) (i j : V) : ∑ x ∈ s, dev V p x * sp i j x = gap s ν i j := by
+    (h2 : 2 ≤ ν) (i j : V) : ∑ x ∈ s, dev V p x * sepBy i j x = gap s ν i j := by
   have m2 : (2 : ℝ) ≤ ν := by exact_mod_cast h2
   by_cases hij : i = j
-  · subst hij; rw [gap_self]; simp [sp]
+  · subst hij; rw [gap_self]; simp [sepBy]
   have c := (h.separate hn h2 hij).1
   have a := h.isPairLaw.mass_agree (by omega) hij
   set E := s.filter fun x => x i ≠ x j with hE
   have t : ∑ x ∈ agree s i j, p x + ∑ x ∈ E, p x = 1 := by
     rw [agree, hE, sum_filter_add_sum_filter_not, h.total]
-  have e : ∑ x ∈ s, dev V p x * sp i j x = ∑ x ∈ E, dev V p x := by
+  have e : ∑ x ∈ s, dev V p x * sepBy i j x = ∑ x ∈ E, dev V p x := by
     rw [hE, sum_filter]
     refine sum_congr rfl fun x _ => ?_
-    unfold sp; by_cases q : x i = x j <;> simp [q]
+    unfold sepBy; by_cases q : x i = x j <;> simp [q]
   have hn' : (Fintype.card V : ℝ) = 4 * ν := by rw [hn]; push_cast; ring
   have b : (∑ x ∈ E, p x) * (2 * (4 * (ν : ℝ) - 1)) = 4 * ν := by
     rw [hn'] at a

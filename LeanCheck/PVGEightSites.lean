@@ -21,23 +21,23 @@ namespace PVGEight
 variable {V : Type*} [Fintype V] [DecidableEq V]
 
 /-- `1` if the pattern separates the two sites, `0` if not. -/
-def sp (i j : V) (x : V → ℤ) : ℝ := if x i = x j then 0 else 1
+def sepBy (i j : V) (x : V → ℤ) : ℝ := if x i = x j then 0 else 1
 
 omit [Fintype V] [DecidableEq V] in
-theorem sp_nonneg (i j : V) (x : V → ℤ) : 0 ≤ sp i j x := by
-  unfold sp; split_ifs <;> norm_num
+theorem sepBy_nonneg (i j : V) (x : V → ℤ) : 0 ≤ sepBy i j x := by
+  unfold sepBy; split_ifs <;> norm_num
 omit [Fintype V] [DecidableEq V] in
-theorem sp_le (i j : V) (x : V → ℤ) : sp i j x ≤ 1 := by
-  unfold sp; split_ifs <;> norm_num
+theorem sepBy_le (i j : V) (x : V → ℤ) : sepBy i j x ≤ 1 := by
+  unfold sepBy; split_ifs <;> norm_num
 omit [Fintype V] [DecidableEq V] in
-theorem sp_eq_zero {i j : V} {x : V → ℤ} : sp i j x = 0 ↔ x i = x j := by
-  unfold sp; split_ifs with h <;> simp [h]
+theorem sepBy_eq_zero {i j : V} {x : V → ℤ} : sepBy i j x = 0 ↔ x i = x j := by
+  unfold sepBy; split_ifs with h <;> simp [h]
 omit [Fintype V] [DecidableEq V] in
-theorem sp_eq_one {i j : V} {x : V → ℤ} : sp i j x = 1 ↔ x i ≠ x j := by
-  unfold sp; split_ifs with h <;> simp [h]
+theorem sepBy_eq_one {i j : V} {x : V → ℤ} : sepBy i j x = 1 ↔ x i ≠ x j := by
+  unfold sepBy; split_ifs with h <;> simp [h]
 omit [Fintype V] [DecidableEq V] in
-theorem sp_or (i j : V) (x : V → ℤ) : sp i j x = 0 ∨ sp i j x = 1 := by
-  unfold sp; split_ifs <;> simp
+theorem sepBy_or (i j : V) (x : V → ℤ) : sepBy i j x = 0 ∨ sepBy i j x = 1 := by
+  unfold sepBy; split_ifs <;> simp
 
 /-- Weighted balanced patterns with the distances `0, 1, 2, 3`. -/
 structure Sites (N : Finset (V → ℤ)) (D : (V → ℤ) → ℝ) (δ : V → V → ℕ) (ν : ℕ) : Prop where
@@ -46,7 +46,7 @@ structure Sites (N : Finset (V → ℤ)) (D : (V → ℤ) → ℝ) (δ : V → V
   sign : ∀ x ∈ N, ∀ i, x i = 1 ∨ x i = -1
   pos : ∀ x ∈ N, 0 < D x
   total : ∑ x ∈ N, D x = 4 + 1 / (ν : ℝ)
-  dist : ∀ i j, ∑ x ∈ N, D x * sp i j x = δ i j
+  dist : ∀ i j, ∑ x ∈ N, D x * sepBy i j x = δ i j
   le : ∀ i j, δ i j ≤ 3
   even : ∀ i j k, Even (δ i j + δ j k + δ i k)
   row : ∀ i, ∑ j, δ i j = 8 * ν + 2
@@ -147,38 +147,38 @@ theorem vanish (h : Sites N D δ ν) {φ : (V → ℤ) → ℝ} (nn : ∀ x ∈ 
 
 omit [DecidableEq V] in
 theorem inter (h : Sites N D δ ν) (i k l : V) :
-    ∑ x ∈ N, D x * (sp i k x * sp i l x) = ((δ i k : ℝ) + δ i l - δ k l) / 2 := by
+    ∑ x ∈ N, D x * (sepBy i k x * sepBy i l x) = ((δ i k : ℝ) + δ i l - δ k l) / 2 := by
   rw [← h.dist, ← h.dist, ← h.dist, ← sum_add_distrib, ← sum_sub_distrib, sum_div]
   refine sum_congr rfl fun x hx => ?_
   rcases h.sign x hx i with a | a <;> rcases h.sign x hx k with b | b <;>
-    rcases h.sign x hx l with c | c <;> simp [sp, a, b, c]
+    rcases h.sign x hx l with c | c <;> simp [sepBy, a, b, c]
 
 omit [DecidableEq V] in
 theorem self (h : Sites N D δ ν) (i : V) : δ i i = 0 := by
   have := h.dist i i
-  simp only [sp, ite_true, mul_zero, sum_const_zero] at this
+  simp only [sepBy, ite_true, mul_zero, sum_const_zero] at this
   exact_mod_cast this.symm
 
 omit [DecidableEq V] in
 theorem comm (h : Sites N D δ ν) (i j : V) : δ i j = δ j i := by
   have a := h.dist i j
   have b := h.dist j i
-  have : ∀ x : V → ℤ, sp i j x = sp j i x := fun x => by simp only [sp, eq_comm]
+  have : ∀ x : V → ℤ, sepBy i j x = sepBy j i x := fun x => by simp only [sepBy, eq_comm]
   simp only [this] at a
   exact_mod_cast a.symm.trans b
 
 omit [DecidableEq V] in
 theorem tri (h : Sites N D δ ν) (i j k : V) : δ j k ≤ δ i j + δ i k := by
   have a := h.inter i j k
-  have : 0 ≤ ∑ x ∈ N, D x * (sp i j x * sp i k x) := sum_nonneg fun x hx =>
-    mul_nonneg (h.pos x hx).le (mul_nonneg (sp_nonneg _ _ _) (sp_nonneg _ _ _))
+  have : 0 ≤ ∑ x ∈ N, D x * (sepBy i j x * sepBy i k x) := sum_nonneg fun x hx =>
+    mul_nonneg (h.pos x hx).le (mul_nonneg (sepBy_nonneg _ _ _) (sepBy_nonneg _ _ _))
   rw [a] at this
   exact_mod_cast (by linarith : (δ j k : ℝ) ≤ δ i j + δ i k)
 
 omit [DecidableEq V] in
 theorem zero (h : Sites N D δ ν) {i j : V} (e : δ i j = 0) {x : V → ℤ} (hx : x ∈ N) :
     x i = x j :=
-  sp_eq_zero.mp (h.vanish (fun x _ => sp_nonneg i j x) (by rw [h.dist, e]; simp) hx)
+  sepBy_eq_zero.mp (h.vanish (fun x _ => sepBy_nonneg i j x) (by rw [h.dist, e]; simp) hx)
 
 omit [DecidableEq V] in
 theorem zero_eq (h : Sites N D δ ν) {i j : V} (e : δ i j = 0) (k : V) : δ i k = δ j k := by
@@ -189,7 +189,7 @@ theorem zero_eq (h : Sites N D δ ν) {i j : V} (e : δ i j = 0) (k : V) : δ i 
 omit [DecidableEq V] in
 /-- A set of weight `1` is contained in the others or disjoint from them. -/
 theorem atom (h : Sites N D δ ν) {i j : V} (e : δ i j = 1) (k : V) :
-    (∀ x ∈ N, sp i j x * sp i k x = 0) ∨ (∀ x ∈ N, sp i j x * sp i k x = sp i j x) := by
+    (∀ x ∈ N, sepBy i j x * sepBy i k x = 0) ∨ (∀ x ∈ N, sepBy i j x * sepBy i k x = sepBy i j x) := by
   have a := h.inter i j k
   have p := h.even i j k
   have t1 := h.tri i j k
@@ -199,12 +199,12 @@ theorem atom (h : Sites N D δ ν) {i j : V} (e : δ i j = 1) (k : V) :
   obtain ⟨m, hm⟩ := p
   rcases (by omega : δ j k = 1 + δ i k ∨ δ i k = 1 + δ j k) with c | c
   · left; intro x hx
-    refine h.vanish (φ := fun x => sp i j x * sp i k x)
-      (fun x _ => mul_nonneg (sp_nonneg _ _ _) (sp_nonneg _ _ _)) ?_ hx
+    refine h.vanish (φ := fun x => sepBy i j x * sepBy i k x)
+      (fun x _ => mul_nonneg (sepBy_nonneg _ _ _) (sepBy_nonneg _ _ _)) ?_ hx
     rw [a, c]; push_cast; linarith
   · right; intro x hx
-    have := h.vanish (φ := fun x => sp i j x - sp i j x * sp i k x)
-      (fun x _ => by nlinarith [sp_nonneg i j x, sp_le i k x]) (by
+    have := h.vanish (φ := fun x => sepBy i j x - sepBy i j x * sepBy i k x)
+      (fun x _ => by nlinarith [sepBy_nonneg i j x, sepBy_le i k x]) (by
         simp only [mul_sub, sum_sub_distrib]
         rw [a, h.dist, e, c]; push_cast; linarith) hx
     linarith
@@ -219,36 +219,36 @@ theorem nbr (h : Sites N D δ ν) {i j k : V} (e : δ i j = 1) (f : δ i k = 1) 
   obtain ⟨m, hm⟩ := h.even i j k
   have d2 : δ j k = 2 := by omega
   -- the two sets of weight one are disjoint
-  have dis : ∀ x ∈ N, sp i j x * sp i k x = 0 := fun x hx =>
-    h.vanish (φ := fun x => sp i j x * sp i k x)
-      (fun x _ => mul_nonneg (sp_nonneg _ _ _) (sp_nonneg _ _ _))
+  have dis : ∀ x ∈ N, sepBy i j x * sepBy i k x = 0 := fun x hx =>
+    h.vanish (φ := fun x => sepBy i j x * sepBy i k x)
+      (fun x _ => mul_nonneg (sepBy_nonneg _ _ _) (sepBy_nonneg _ _ _))
       (by rw [h.inter, e, f, d2]; norm_num) hx
   set X := N.filter fun x => x i = x j ∧ x i = x k with hX
   let F : V → Finset (V → ℤ) := fun l => X.filter fun x => x i ≠ x l
-  have ind : ∀ x ∈ N, (if x i = x j ∧ x i = x k then (1 : ℝ) else 0) = 1 - sp i j x - sp i k x := by
+  have ind : ∀ x ∈ N, (if x i = x j ∧ x i = x k then (1 : ℝ) else 0) = 1 - sepBy i j x - sepBy i k x := by
     intro x hx
     have := dis x hx
-    unfold sp at this ⊢
+    unfold sepBy at this ⊢
     split_ifs at this ⊢ <;> simp_all
   refine no_cover (X := X) (D := D) (ε := 1 / (ν : ℝ)) (fun x hx => h.pos x (mem_filter.mp hx).1)
     (by positivity) ?_ ?_ F (fun l => filter_subset _ _) ?_ ?_
   · rw [div_lt_one (by linarith)]; linarith
-  · have : ∑ x ∈ X, D x = ∑ x ∈ N, (D x - D x * sp i j x - D x * sp i k x) := by
+  · have : ∑ x ∈ X, D x = ∑ x ∈ N, (D x - D x * sepBy i j x - D x * sepBy i k x) := by
       rw [hX, sum_filter]
       refine sum_congr rfl fun x hx => ?_
       have := ind x hx
       split_ifs at this ⊢ <;> linear_combination D x * this
     rw [this, sum_sub_distrib, sum_sub_distrib, h.total, h.dist, h.dist, e, f]; push_cast; ring
   · intro l l'
-    have : ∑ x ∈ F l ∩ F l', D x = ∑ x ∈ N, (D x * (sp i l x * sp i l' x)
-        - D x * (sp i j x * sp i l x * sp i l' x) - D x * (sp i k x * sp i l x * sp i l' x)) := by
+    have : ∑ x ∈ F l ∩ F l', D x = ∑ x ∈ N, (D x * (sepBy i l x * sepBy i l' x)
+        - D x * (sepBy i j x * sepBy i l x * sepBy i l' x) - D x * (sepBy i k x * sepBy i l x * sepBy i l' x)) := by
       have : F l ∩ F l' = N.filter fun x => (x i = x j ∧ x i = x k) ∧ x i ≠ x l ∧ x i ≠ x l' := by
         ext x; simp only [F, hX, mem_inter, mem_filter]; tauto
       rw [this, sum_filter]
       refine sum_congr rfl fun x hx => ?_
       have a := ind x hx
-      have b : (if x i ≠ x l ∧ x i ≠ x l' then (1 : ℝ) else 0) = sp i l x * sp i l' x := by
-        unfold sp; by_cases a : x i = x l <;> by_cases b : x i = x l' <;> simp [a, b]
+      have b : (if x i ≠ x l ∧ x i ≠ x l' then (1 : ℝ) else 0) = sepBy i l x * sepBy i l' x := by
+        unfold sepBy; by_cases a : x i = x l <;> by_cases b : x i = x l' <;> simp [a, b]
       have c : (if (x i = x j ∧ x i = x k) ∧ x i ≠ x l ∧ x i ≠ x l' then D x else 0)
           = D x * ((if x i = x j ∧ x i = x k then (1 : ℝ) else 0)
             * (if x i ≠ x l ∧ x i ≠ x l' then (1 : ℝ) else 0)) := by
@@ -260,7 +260,7 @@ theorem nbr (h : Sites N D δ ν) {i j k : V} (e : δ i j = 1) (f : δ i k = 1) 
       rw [c, a, b]; ring
     rw [this, sum_sub_distrib, sum_sub_distrib]
     -- each of the three sums is a whole number
-    have whole : ∀ a b, ∃ z : ℤ, ∑ x ∈ N, D x * (sp i a x * sp i b x) = z := by
+    have whole : ∀ a b, ∃ z : ℤ, ∑ x ∈ N, D x * (sepBy i a x * sepBy i b x) = z := by
       intro a b
       obtain ⟨q, hq⟩ := h.even i a b
       refine ⟨(q : ℤ) - δ a b, ?_⟩
@@ -268,7 +268,7 @@ theorem nbr (h : Sites N D δ ν) {i j k : V} (e : δ i j = 1) (f : δ i k = 1) 
       have : (δ i a : ℝ) + δ a b + δ i b = q + q := by exact_mod_cast hq
       push_cast; linarith
     have three : ∀ a, δ i a = 1 →
-        ∃ z : ℤ, ∑ x ∈ N, D x * (sp i a x * sp i l x * sp i l' x) = z := by
+        ∃ z : ℤ, ∑ x ∈ N, D x * (sepBy i a x * sepBy i l x * sepBy i l' x) = z := by
       intro a ha
       rcases h.atom ha l with q | q
       · refine ⟨0, ?_⟩
@@ -417,7 +417,7 @@ theorem no_one (h : Sites N D δ ν) (i j : V) : δ i j ≠ 1 := by
   obtain ⟨x, hx, hxe⟩ : ∃ x ∈ N, x i = x j := by
     by_contra hc; push Not at hc
     have q := h.dist i j
-    rw [e, sum_congr rfl fun x hx => by rw [sp_eq_one.mpr (hc x hx), mul_one], h.total] at q
+    rw [e, sum_congr rfl fun x hx => by rw [sepBy_eq_one.mpr (hc x hx), mul_one], h.total] at q
     norm_num at q
   -- it does not separate any two sites at the distance one
   have key : ∀ k l, δ i k = 0 ∨ δ i k = 2 → δ k l = 1 → x k = x l := by
@@ -446,30 +446,30 @@ theorem no_one (h : Sites N D δ ν) (i j : V) : δ i j ≠ 1 := by
         rcases (by omega : δ j l = 0 ∨ δ j l = 2) with q | q
         · have := h.zero_eq q k; rw [h.comm l k] at this; omega
         · exact q
-      have s : sp i l x + sp i k x * sp i j x - sp i l x * sp i k x - sp i l x * sp i j x = 0 := by
-        refine h.vanish (φ := fun x => sp i l x + sp i k x * sp i j x - sp i l x * sp i k x
-          - sp i l x * sp i j x) (fun y _ => ?_) ?_ hx
-        · rcases sp_or i l y with a | a <;> rcases sp_or i k y with b | b <;>
-            rcases sp_or i j y with c | c <;> simp only [a, b, c] <;> norm_num
+      have s : sepBy i l x + sepBy i k x * sepBy i j x - sepBy i l x * sepBy i k x - sepBy i l x * sepBy i j x = 0 := by
+        refine h.vanish (φ := fun x => sepBy i l x + sepBy i k x * sepBy i j x - sepBy i l x * sepBy i k x
+          - sepBy i l x * sepBy i j x) (fun y _ => ?_) ?_ hx
+        · rcases sepBy_or i l y with a | a <;> rcases sepBy_or i k y with b | b <;>
+            rcases sepBy_or i j y with c | c <;> simp only [a, b, c] <;> norm_num
         · simp only [mul_add, mul_sub, sum_sub_distrib, sum_add_distrib]
           rw [h.dist, h.inter, h.inter, h.inter, h.comm k j, h.comm l k, h.comm l j, i3, hk, e, j3,
             hl, j2]
           norm_num
-      rw [sp_eq_zero.mpr hxe] at s
-      have s' : sp i l x * (1 - sp i k x) = 0 := by linarith
+      rw [sepBy_eq_zero.mpr hxe] at s
+      have s' : sepBy i l x * (1 - sepBy i k x) = 0 := by linarith
       -- the set of `k` is contained in the set of `l`
-      have r : sp i k x - sp i k x * sp i l x = 0 :=
-        h.vanish (φ := fun x => sp i k x - sp i k x * sp i l x)
-          (fun y _ => by nlinarith [sp_nonneg i k y, sp_le i l y]) (by
+      have r : sepBy i k x - sepBy i k x * sepBy i l x = 0 :=
+        h.vanish (φ := fun x => sepBy i k x - sepBy i k x * sepBy i l x)
+          (fun y _ => by nlinarith [sepBy_nonneg i k y, sepBy_le i l y]) (by
             simp only [mul_sub, sum_sub_distrib]
             rw [h.dist, h.inter, hk, i3, hl]; norm_num) hx
       by_cases q : x i = x k
-      · rw [sp_eq_zero.mpr q] at s'
-        have : sp i l x = 0 := by linarith
-        rw [← q, sp_eq_zero.mp this]
-      · rw [sp_eq_one.mpr q] at r
-        have : sp i l x = 1 := by linarith
-        have := sp_eq_one.mp this
+      · rw [sepBy_eq_zero.mpr q] at s'
+        have : sepBy i l x = 0 := by linarith
+        rw [← q, sepBy_eq_zero.mp this]
+      · rw [sepBy_eq_one.mpr q] at r
+        have : sepBy i l x = 1 := by linarith
+        have := sepBy_eq_one.mp this
         rcases h.sign x hx i with a | a <;> rcases h.sign x hx k with b | b <;>
           rcases h.sign x hx l with c | c <;> simp_all
   have con : ∀ k, ∀ l ∈ unit δ k, x l = x k := by
@@ -561,19 +561,19 @@ theorem many (h : Sites N D δ ν) (h1 : ∀ i j, δ i j ≠ 1) (i : V) (v : ν 
       have c : δ j l ≠ 0 := fun q => hn ((unit_zero h1).mpr q)
       obtain ⟨m, hm⟩ := h.even i j l
       have := h.le j l; omega
-    have pos : 0 < ∑ x ∈ N, D x * ((1 - sp i j x) * (1 - sp i l x)) := by
-      have : ∑ x ∈ N, D x * ((1 - sp i j x) * (1 - sp i l x)) = ∑ x ∈ N, D x
-          - ∑ x ∈ N, D x * sp i j x - ∑ x ∈ N, D x * sp i l x
-          + ∑ x ∈ N, D x * (sp i j x * sp i l x) := by
+    have pos : 0 < ∑ x ∈ N, D x * ((1 - sepBy i j x) * (1 - sepBy i l x)) := by
+      have : ∑ x ∈ N, D x * ((1 - sepBy i j x) * (1 - sepBy i l x)) = ∑ x ∈ N, D x
+          - ∑ x ∈ N, D x * sepBy i j x - ∑ x ∈ N, D x * sepBy i l x
+          + ∑ x ∈ N, D x * (sepBy i j x * sepBy i l x) := by
         rw [← sum_sub_distrib, ← sum_sub_distrib, ← sum_add_distrib]
         exact sum_congr rfl fun x _ => by ring
       rw [this, h.total, h.dist, h.dist, h.inter, d3 j hj, d3 l hl, two]; norm_num
     obtain ⟨x, hx, hp⟩ := exists_ne_zero_of_sum_ne_zero pos.ne'
-    have a : sp i j x ≠ 1 := fun q => hp (by rw [q]; ring)
-    have b : sp i l x ≠ 1 := fun q => hp (by rw [q]; ring)
+    have a : sepBy i j x ≠ 1 := fun q => hp (by rw [q]; ring)
+    have b : sepBy i l x ≠ 1 := fun q => hp (by rw [q]; ring)
     refine mem_biUnion.mpr ⟨x, hx, mem_filter.mpr ⟨hq, ?_, ?_⟩⟩
-    · exact (sp_eq_zero.mp ((sp_or i j x).resolve_right a)).symm
-    · exact (sp_eq_zero.mp ((sp_or i l x).resolve_right b)).symm
+    · exact (sepBy_eq_zero.mp ((sepBy_or i j x).resolve_right a)).symm
+    · exact (sepBy_eq_zero.mp ((sepBy_or i l x).resolve_right b)).symm
   have each : ∀ x ∈ N, (Q.filter fun q => x q.1 = x i ∧ x q.2 = x i).card ≤ 8 := by
     intro x hx
     set C := (odd δ i).filter fun j => x j = x i with hC

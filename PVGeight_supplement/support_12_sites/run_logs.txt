@@ -1,0 +1,214 @@
+### r17_0.log
+part 0: {'nodes': 4017, 'certificates': 1999, 'trivial': 0} found 0 still open 23 (cases 4) 50s
+### r17_1.log
+part 1: {'nodes': 2184, 'certificates': 1085, 'trivial': 0} found 0 still open 17 (cases 2) 50s
+### r17_2.log
+part 2: {'nodes': 3, 'certificates': 3, 'trivial': 0} found 0 still open 0 (cases 0) 0s
+### r17_3.log
+part 3: {'nodes': 2256, 'certificates': 1125, 'trivial': 0} found 0 still open 9 (cases 3) 50s
+### r17_4.log
+part 4: {'nodes': 2061, 'certificates': 1029, 'trivial': 0} found 0 still open 6 (cases 2) 50s
+### r17_5.log
+part 5: {'nodes': 3, 'certificates': 3, 'trivial': 0} found 0 still open 0 (cases 0) 0s
+### r17_6.log
+part 6: {'nodes': 1912, 'certificates': 955, 'trivial': 0} found 0 still open 5 (cases 1) 50s
+### r17_7.log
+part 7: {'nodes': 3, 'certificates': 3, 'trivial': 0} found 0 still open 0 (cases 0) 0s
+### r17_8.log
+part 8: {'nodes': 3, 'certificates': 3, 'trivial': 0} found 0 still open 0 (cases 0) 0s
+### r17_9.log
+part 9: {'nodes': 3, 'certificates': 3, 'trivial': 0} found 0 still open 0 (cases 0) 0s
+### r17b_0.log
+part 0: {'nodes': 4473, 'certificates': 2235, 'trivial': 0} found 0 still open 26 (cases 4) 52s
+### r17b_1.log
+part 1: {'nodes': 2444, 'certificates': 1224, 'trivial': 0} found 0 still open 13 (cases 2) 52s
+### r17b_3.log
+part 3: {'nodes': 1901, 'certificates': 955, 'trivial': 0} found 0 still open 0 (cases 0) 39s
+### r17b_4.log
+part 4: {'nodes': 2181, 'certificates': 1090, 'trivial': 0} found 0 still open 7 (cases 1) 52s
+### r17b_6.log
+part 6: {'nodes': 671, 'certificates': 338, 'trivial': 0} found 0 still open 0 (cases 0) 17s
+### r17c_0.log
+part 0: {'nodes': 4104, 'certificates': 2052, 'trivial': 0} found 0 still open 9 (cases 2) 52s
+### r17c_1.log
+part 1: {'nodes': 2253, 'certificates': 1122, 'trivial': 0} found 0 still open 14 (cases 2) 52s
+### r17c_10.log
+part 10: {'nodes': 4058, 'certificates': 2026, 'trivial': 0} found 0 still open 15 (cases 2) 52s
+### r17c_11.log
+part 11: {'nodes': 4081, 'certificates': 2039, 'trivial': 0} found 0 still open 11 (cases 2) 52s
+### r17c_12.log
+part 12: {'nodes': 2235, 'certificates': 1113, 'trivial': 0} found 0 still open 13 (cases 1) 52s
+### r17c_13.log
+part 13: {'nodes': 2239, 'certificates': 1115, 'trivial': 0} found 0 still open 13 (cases 1) 52s
+### r17c_14.log
+part 14: {'nodes': 414, 'certificates': 208, 'trivial': 0} found 0 still open 0 (cases 0) 12s
+### r17c_15.log
+part 15: {'nodes': 166, 'certificates': 84, 'trivial': 0} found 0 still open 0 (cases 0) 4s
+### r17c_4.log
+part 4: {'nodes': 923, 'certificates': 463, 'trivial': 0} found 0 still open 0 (cases 0) 25s
+### r17d_0.log
+part 0: {'nodes': 4147, 'certificates': 2074, 'trivial': 0} found 0 still open 8 (cases 2) 53s
+### r17d_1.log
+part 1: {'nodes': 2328, 'certificates': 1164, 'trivial': 0} found 0 still open 14 (cases 2) 53s
+### r17d_10.log
+part 10: {'nodes': 4199, 'certificates': 2100, 'trivial': 0} found 0 still open 14 (cases 2) 53s
+### r17d_11.log
+part 11: {'nodes': 4173, 'certificates': 2086, 'trivial': 0} found 0 still open 12 (cases 2) 53s
+### r17d_12.log
+part 12: {'nodes': 2415, 'certificates': 1206, 'trivial': 0} found 0 still open 16 (cases 1) 53s
+### r17d_13.log
+part 13: {'nodes': 2360, 'certificates': 1182, 'trivial': 0} found 0 still open 9 (cases 1) 53s
+### r17e_10_0.log
+part 0: {'nodes': 4110, 'certificates': 2054, 'trivial': 0} found 0 still open 17 (cases 2) 53s
+### r17e_10_10.log
+part 10: {'nodes': 3986, 'certificates': 1987, 'trivial': 0} found 0 still open 18 (cases 2) 53s
+### r17e_10_11.log
+part 11: {'nodes': 4180, 'certificates': 2091, 'trivial': 0} found 0 still open 13 (cases 2) 53s
+### r17e_10_12.log
+part 12: {'nodes': 2258, 'certificates': 1125, 'trivial': 0} found 0 still open 16 (cases 1) 53s
+### r17e_11_0.log
+part 0: {'nodes': 3895, 'certificates': 1950, 'trivial': 0} found 0 still open 12 (cases 2) 53s
+### r17e_11_10.log
+part 10: {'nodes': 3806, 'certificates': 1899, 'trivial': 0} found 0 still open 26 (cases 2) 53s
+### r17e_11_11.log
+part 11: {'nodes': 3997, 'certificates': 1995, 'trivial': 0} found 0 still open 20 (cases 2) 53s
+### r17e_11_12.log
+part 12: {'nodes': 2213, 'certificates': 1111, 'trivial': 0} found 0 still open 7 (cases 1) 53s
+### r17e_12_0.log
+part 0: {'nodes': 4140, 'certificates': 2071, 'trivial': 0} found 0 still open 10 (cases 2) 53s
+### r17e_12_10.log
+part 10: {'nodes': 4321, 'certificates': 2165, 'trivial': 0} found 0 still open 17 (cases 2) 53s
+### r17e_12_11.log
+part 11: {'nodes': 4201, 'certificates': 2102, 'trivial': 0} found 0 still open 17 (cases 2) 53s
+### r17e_12_12.log
+part 12: {'nodes': 863, 'certificates': 435, 'trivial': 0} found 0 still open 0 (cases 0) 21s
+### r17e_13_0.log
+part 0: {'nodes': 4183, 'certificates': 2092, 'trivial': 0} found 0 still open 9 (cases 2) 53s
+### r17e_13_10.log
+part 10: {'nodes': 4237, 'certificates': 2120, 'trivial': 0} found 0 still open 14 (cases 2) 53s
+### r17e_13_11.log
+part 11: {'nodes': 4384, 'certificates': 2194, 'trivial': 0} found 0 still open 13 (cases 2) 53s
+### r17e_14_0.log
+part 0: {'nodes': 4364, 'certificates': 2180, 'trivial': 0} found 0 still open 13 (cases 2) 53s
+### r17e_14_10.log
+part 10: {'nodes': 4242, 'certificates': 2119, 'trivial': 0} found 0 still open 18 (cases 2) 53s
+### r17e_14_11.log
+part 11: {'nodes': 4348, 'certificates': 2174, 'trivial': 0} found 0 still open 13 (cases 2) 53s
+### r17e_15_0.log
+part 0: {'nodes': 4364, 'certificates': 2182, 'trivial': 0} found 0 still open 13 (cases 2) 53s
+### r17e_15_10.log
+part 10: {'nodes': 4544, 'certificates': 2277, 'trivial': 0} found 0 still open 8 (cases 2) 53s
+### r17e_15_11.log
+part 11: {'nodes': 4053, 'certificates': 2033, 'trivial': 0} found 0 still open 0 (cases 0) 52s
+### r17e_16_0.log
+part 0: {'nodes': 4100, 'certificates': 2050, 'trivial': 0} found 0 still open 13 (cases 2) 53s
+### r17e_16_10.log
+part 10: {'nodes': 4144, 'certificates': 2069, 'trivial': 0} found 0 still open 14 (cases 2) 53s
+### r17e_17_0.log
+part 0: {'nodes': 4116, 'certificates': 2059, 'trivial': 0} found 0 still open 11 (cases 2) 53s
+### r17e_17_10.log
+part 10: {'nodes': 4111, 'certificates': 2055, 'trivial': 0} found 0 still open 15 (cases 2) 53s
+### r17e_18_0.log
+part 0: {'nodes': 4537, 'certificates': 2269, 'trivial': 0} found 0 still open 10 (cases 2) 53s
+### r17e_18_10.log
+part 10: {'nodes': 4501, 'certificates': 2253, 'trivial': 0} found 0 still open 10 (cases 2) 53s
+### r17e_19_0.log
+part 0: {'nodes': 4232, 'certificates': 2121, 'trivial': 0} found 0 still open 0 (cases 0) 52s
+### r17e_19_10.log
+part 10: {'nodes': 312, 'certificates': 161, 'trivial': 0} found 0 still open 0 (cases 0) 4s
+### r17e_1_0.log
+part 0: {'nodes': 4018, 'certificates': 2005, 'trivial': 0} found 0 still open 16 (cases 2) 53s
+### r17e_1_1.log
+part 1: {'nodes': 2358, 'certificates': 1181, 'trivial': 0} found 0 still open 10 (cases 2) 53s
+### r17e_1_10.log
+part 10: {'nodes': 4236, 'certificates': 2120, 'trivial': 0} found 0 still open 10 (cases 2) 53s
+### r17e_1_11.log
+part 11: {'nodes': 4001, 'certificates': 1998, 'trivial': 0} found 0 still open 17 (cases 2) 53s
+### r17e_1_12.log
+part 12: {'nodes': 2347, 'certificates': 1176, 'trivial': 0} found 0 still open 11 (cases 1) 53s
+### r17e_1_13.log
+part 13: {'nodes': 2383, 'certificates': 1192, 'trivial': 0} found 0 still open 8 (cases 1) 53s
+### r17e_2_0.log
+part 0: {'nodes': 3880, 'certificates': 1942, 'trivial': 0} found 0 still open 12 (cases 2) 53s
+### r17e_2_1.log
+part 1: {'nodes': 2197, 'certificates': 1097, 'trivial': 0} found 0 still open 13 (cases 2) 53s
+### r17e_2_10.log
+part 10: {'nodes': 3932, 'certificates': 1966, 'trivial': 0} found 0 still open 10 (cases 2) 53s
+### r17e_2_11.log
+part 11: {'nodes': 3997, 'certificates': 1999, 'trivial': 0} found 0 still open 16 (cases 2) 53s
+### r17e_2_12.log
+part 12: {'nodes': 2217, 'certificates': 1111, 'trivial': 0} found 0 still open 6 (cases 1) 53s
+### r17e_2_13.log
+part 13: {'nodes': 2187, 'certificates': 1095, 'trivial': 0} found 0 still open 5 (cases 1) 53s
+### r17e_3_0.log
+part 0: {'nodes': 3797, 'certificates': 1900, 'trivial': 0} found 0 still open 9 (cases 2) 53s
+### r17e_3_1.log
+part 1: {'nodes': 2149, 'certificates': 1076, 'trivial': 0} found 0 still open 10 (cases 2) 53s
+### r17e_3_10.log
+part 10: {'nodes': 3754, 'certificates': 1871, 'trivial': 0} found 0 still open 22 (cases 2) 53s
+### r17e_3_11.log
+part 11: {'nodes': 3739, 'certificates': 1872, 'trivial': 0} found 0 still open 11 (cases 2) 53s
+### r17e_3_12.log
+part 12: {'nodes': 2132, 'certificates': 1066, 'trivial': 0} found 0 still open 6 (cases 1) 53s
+### r17e_3_13.log
+part 13: {'nodes': 2162, 'certificates': 1078, 'trivial': 0} found 0 still open 11 (cases 1) 53s
+### r17e_4_0.log
+part 0: {'nodes': 3818, 'certificates': 1908, 'trivial': 0} found 0 still open 11 (cases 2) 53s
+### r17e_4_1.log
+part 1: {'nodes': 2142, 'certificates': 1071, 'trivial': 0} found 0 still open 10 (cases 2) 53s
+### r17e_4_10.log
+part 10: {'nodes': 3945, 'certificates': 1973, 'trivial': 0} found 0 still open 21 (cases 2) 53s
+### r17e_4_11.log
+part 11: {'nodes': 3750, 'certificates': 1875, 'trivial': 0} found 0 still open 11 (cases 2) 53s
+### r17e_4_12.log
+part 12: {'nodes': 2152, 'certificates': 1074, 'trivial': 0} found 0 still open 10 (cases 1) 53s
+### r17e_4_13.log
+part 13: {'nodes': 2166, 'certificates': 1085, 'trivial': 0} found 0 still open 7 (cases 1) 53s
+### r17e_5_0.log
+part 0: {'nodes': 3782, 'certificates': 1890, 'trivial': 0} found 0 still open 13 (cases 2) 53s
+### r17e_5_1.log
+part 1: {'nodes': 2124, 'certificates': 1063, 'trivial': 0} found 0 still open 8 (cases 2) 53s
+### r17e_5_10.log
+part 10: {'nodes': 3831, 'certificates': 1917, 'trivial': 0} found 0 still open 18 (cases 2) 53s
+### r17e_5_11.log
+part 11: {'nodes': 3762, 'certificates': 1879, 'trivial': 0} found 0 still open 15 (cases 2) 53s
+### r17e_5_12.log
+part 12: {'nodes': 2186, 'certificates': 1090, 'trivial': 0} found 0 still open 16 (cases 1) 53s
+### r17e_5_13.log
+part 13: {'nodes': 2116, 'certificates': 1060, 'trivial': 0} found 0 still open 3 (cases 1) 53s
+### r17e_6_0.log
+part 0: {'nodes': 3729, 'certificates': 1866, 'trivial': 0} found 0 still open 10 (cases 2) 53s
+### r17e_6_1.log
+part 1: {'nodes': 1786, 'certificates': 897, 'trivial': 0} found 0 still open 0 (cases 0) 43s
+### r17e_6_10.log
+part 10: {'nodes': 3759, 'certificates': 1881, 'trivial': 0} found 0 still open 15 (cases 2) 53s
+### r17e_6_11.log
+part 11: {'nodes': 3746, 'certificates': 1874, 'trivial': 0} found 0 still open 13 (cases 2) 53s
+### r17e_6_12.log
+part 12: {'nodes': 2145, 'certificates': 1075, 'trivial': 0} found 0 still open 11 (cases 1) 53s
+### r17e_6_13.log
+part 13: {'nodes': 931, 'certificates': 467, 'trivial': 0} found 0 still open 0 (cases 0) 23s
+### r17e_7_0.log
+part 0: {'nodes': 3650, 'certificates': 1821, 'trivial': 0} found 0 still open 18 (cases 2) 53s
+### r17e_7_10.log
+part 10: {'nodes': 3630, 'certificates': 1814, 'trivial': 0} found 0 still open 17 (cases 2) 53s
+### r17e_7_11.log
+part 11: {'nodes': 3582, 'certificates': 1791, 'trivial': 0} found 0 still open 13 (cases 2) 53s
+### r17e_7_12.log
+part 12: {'nodes': 2087, 'certificates': 1042, 'trivial': 0} found 0 still open 14 (cases 1) 53s
+### r17e_8_0.log
+part 0: {'nodes': 3967, 'certificates': 1984, 'trivial': 0} found 0 still open 17 (cases 2) 53s
+### r17e_8_10.log
+part 10: {'nodes': 3907, 'certificates': 1955, 'trivial': 0} found 0 still open 14 (cases 2) 53s
+### r17e_8_11.log
+part 11: {'nodes': 3812, 'certificates': 1903, 'trivial': 0} found 0 still open 19 (cases 2) 53s
+### r17e_8_12.log
+part 12: {'nodes': 2183, 'certificates': 1091, 'trivial': 0} found 0 still open 15 (cases 1) 53s
+### r17e_9_0.log
+part 0: {'nodes': 3954, 'certificates': 1978, 'trivial': 0} found 0 still open 15 (cases 2) 53s
+### r17e_9_10.log
+part 10: {'nodes': 3862, 'certificates': 1935, 'trivial': 0} found 0 still open 6 (cases 2) 53s
+### r17e_9_11.log
+part 11: {'nodes': 4008, 'certificates': 2006, 'trivial': 0} found 0 still open 15 (cases 2) 53s
+### r17e_9_12.log
+part 12: {'nodes': 2223, 'certificates': 1115, 'trivial': 0} found 0 still open 8 (cases 1) 53s

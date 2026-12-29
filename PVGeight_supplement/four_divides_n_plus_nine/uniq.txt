@@ -1,0 +1,6 @@
+blocks 9 classes 56 unique weights: True scale 1 classes used 22 allowed 16
+blocks 9 classes 36 unique weights: True scale 1 classes used 22 allowed 16
+blocks 9 classes 27 unique weights: True scale 1 classes used 22 allowed 16
+blocks 9 classes 42 unique weights: True scale 1 classes used 22 allowed 16
+blocks 9 classes 56 unique weights: True scale 1 classes used 22 allowed 16
+blocks 10 classes 41 unique weights: True scale 1 classes used 22 allowed 16

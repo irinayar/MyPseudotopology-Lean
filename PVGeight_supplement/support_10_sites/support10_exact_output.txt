@@ -1,0 +1,18 @@
+cases for x2: 3 [(0, 2, 2, 1), (1, 1, 1, 2), (1, 1, 2, 1)]
+x2 cells (0, 2, 2, 1) products 2 2 split 0 closed {'candidates': 60, 'nodes': 1, 'certificates': 1, 'count': 0} still open 0 0.0s
+cases for x2: 3 [(0, 2, 2, 1), (1, 1, 1, 2), (1, 1, 2, 1)]
+x2 cells (1, 1, 1, 2) products 2 2 split 0 open {'candidates': 59, 'nodes': 552, 'certificates': 177, 'count': 0} still open 199 6.0s
+cases for x2: 3 [(0, 2, 2, 1), (1, 1, 1, 2), (1, 1, 2, 1)]
+x2 cells (1, 1, 1, 2) products 2 2 work 0 closed {'candidates': 59, 'nodes': 76, 'certificates': 63, 'count': 0} still open 0 0.6s
+x2 cells (1, 1, 1, 2) products 2 2 work 1 closed {'candidates': 59, 'nodes': 156, 'certificates': 103, 'count': 0} still open 0 1.5s
+x2 cells (1, 1, 1, 2) products 2 2 work 2 closed {'candidates': 59, 'nodes': 78, 'certificates': 64, 'count': 0} still open 0 0.7s
+x2 cells (1, 1, 1, 2) products 2 2 work 3 closed {'candidates': 59, 'nodes': 151, 'certificates': 100, 'count': 0} still open 0 1.2s
+cases for x2: 3 [(0, 2, 2, 1), (1, 1, 1, 2), (1, 1, 2, 1)]
+x2 cells (1, 1, 2, 1) products 2 -2 split 0 open {'candidates': 60, 'nodes': 787, 'certificates': 94, 'count': 0} still open 600 9.0s
+cases for x2: 3 [(0, 2, 2, 1), (1, 1, 1, 2), (1, 1, 2, 1)]
+x2 cells (1, 1, 2, 1) products 2 -2 work 0 closed {'candidates': 60, 'nodes': 1804, 'certificates': 952, 'count': 0} still open 0 18.3s
+x2 cells (1, 1, 2, 1) products 2 -2 work 1 closed {'candidates': 60, 'nodes': 1398, 'certificates': 749, 'count': 0} still open 0 13.9s
+x2 cells (1, 1, 2, 1) products 2 -2 work 2 closed {'candidates': 60, 'nodes': 1726, 'certificates': 913, 'count': 0} still open 0 17.2s
+x2 cells (1, 1, 2, 1) products 2 -2 work 3 closed {'candidates': 60, 'nodes': 1386, 'certificates': 743, 'count': 0} still open 0 13.7s
+x2 cells (1, 1, 2, 1) products 2 -2 work 4 closed {'candidates': 60, 'nodes': 1738, 'certificates': 919, 'count': 0} still open 0 17.1s
+x2 cells (1, 1, 2, 1) products 2 -2 work 5 closed {'candidates': 60, 'nodes': 1586, 'certificates': 843, 'count': 0} still open 0 16.4s

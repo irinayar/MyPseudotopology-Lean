@@ -1,0 +1,8 @@
+singular with positive solutions: vertices 4 contribution 30 30.0
+singular with positive solutions: vertices 5 contribution 198/5 39.6
+singular with positive solutions: vertices 6 contribution 1767/43 41.093023255813954
+kept 50 different 30 same as first program True singular 178 of these with positive solutions 15
+36/17(3), 72/31(6), 3132/1049(8), 36/11(4), 27/8(5), 180/41(4), 180/37(12), 2574/509(9), 5205/1019(9), 1386/271(7), 36/7(12), 4944/929(12), 3294/577(5), 1557/262(9), 315/53(7), 6048/1013(14), 1260/211(14), 7308/1223(14), 1512/253(14), 9828/1643(14), 2016/337(14), 2232/373(6), 37632/6287(14), 1458/239(11), 288/47(10), 6198/989(10), 873/137(11), 73/11(5), 27/4(3), 1836/263(8)
+target 1 hits 0 four parts exceed 7: True
+target 4 hits 0 four parts exceed 7: True
+target 7 hits 0 four parts exceed 7: True

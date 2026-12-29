@@ -1,0 +1,14 @@
+odd m=3      n= 6 classes  10 n+8= 14  N(i,j): {4: 15}  least allowed 6  bound fails
+odd m=5      n=10 classes  18 n+8= 18  N(i,j): {8: 45}  least allowed 8  ok
+odd m=7      n=14 classes  22 n+8= 22  N(i,j): {10: 84, 12: 7}  least allowed 10  ok
+odd m=9      n=18 classes  30 n+8= 26  N(i,j): {14: 144, 16: 9}  least allowed 12  ok
+odd m=11     n=22 classes  34 n+8= 30  N(i,j): {16: 220, 20: 11}  least allowed 14  ok
+odd m=13     n=26 classes  42 n+8= 34  N(i,j): {20: 312, 24: 13}  least allowed 16  ok
+odd m=17     n=34 classes  54 n+8= 42  N(i,j): {26: 544, 32: 17}  least allowed 20  ok
+odd m=19     n=38 classes  58 n+8= 46  N(i,j): {28: 684, 36: 19}  least allowed 22  ok
+found        n=14 classes  22 n+8= 22  N(i,j): {10: 84, 12: 7}  least allowed 10  ok
+found        n=14 classes  22 n+8= 22  N(i,j): {10: 84, 12: 7}  least allowed 10  ok
+found        n=14 classes  22 n+8= 22  N(i,j): {10: 84, 12: 7}  least allowed 10  ok
+found        n=14 classes  22 n+8= 22  N(i,j): {10: 84, 12: 7}  least allowed 10  ok
+laws from the search: 4
+arithmetic of the proof checked for n = 10, 14, ..., 1998

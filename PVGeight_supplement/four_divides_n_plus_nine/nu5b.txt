@@ -1,0 +1,2 @@
+25 {'nu not an integer': 19, 'left': 6}
+[(('nu not an integer', '103/13'), 1), (('nu not an integer', '11/2'), 1), (('nu not an integer', '19/3'), 2), (('nu not an integer', '33/5'), 2), (('nu not an integer', '37/7'), 2), (('nu not an integer', '41/8'), 4), (('nu not an integer', '61/9'), 1), (('nu not an integer', '71/11'), 3), (('nu not an integer', '81/13'), 1), (('nu not an integer', '91/11'), 1), (('nu not an integer', '97/12'), 1), (5, 6)]

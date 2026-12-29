@@ -1,0 +1,15 @@
+OPEN ('38/3', 16, 12.666666666666673) ((1, 1, 1, 1, -1, -1, -1, -1, -1), (46, 1, 1, 1, 32, 465, 32, 32, 32), 5)
+OPEN ('15', 16, 15.0) ((1, 1, 1, 1, -1, -1, -1, -1, -1), (14, 33, 1, 1, 0, 2, 0, 0, 0), 5)
+OPEN ('59/4', 16, 14.75) ((1, 1, 1, -1, -1, -1, -1, -1, -1), (6, 33, 1, 0, 0, 2, 0, 0, 0), 5)
+OPEN ('16', 16, 15.999999999999998) ((1, 1, 1, 1, 1, -1, -1, -1, -1), (30, 33, 1, 1, 1, 2, 0, 0, 0), 5)
+OPEN ('38/3', 16, 12.666666666666664) ((1, 1, 1, 1, 1, -1, -1, -1, -1), (286, 1, 1, 1, 1, 256, 256, 256, 225), 5)
+OPEN ('16', 16, 16.0) ((1, 1, 1, 1, 1, -1, -1, -1, -1, -1), (94, 33, 1, 1, 1, 66, 929, 64, 64, 64), 5)
+n 20 structures 91 {'F': 29, 'C': 56, 'OPEN': 6} least count bound 49/3 allowed 16
+n 28 structures 21 {'N': 5, 'F': 15, 'C': 1} least count bound 36 allowed 20
+n 36 structures 3 {'F': 3} least count bound - allowed 24
+n 44 structures 25 {'F': 24, 'N': 1} least count bound - allowed 28
+n 52 structures 12 {'N': 9, 'F': 3} least count bound - allowed 32
+n 76 structures 1 {'N': 1} least count bound - allowed 44
+n 84 structures 2 {'N': 2} least count bound - allowed 48
+n 124 structures 1 {'N': 1} least count bound - allowed 68
+open 6

@@ -1,0 +1,5 @@
+structures 3581 classes of the hash 3270 isomorphic pairs 0
+[(('excluded', 1), 131), (('excluded', 3), 140), (('excluded', 5), 131), (('excluded', 7), 49), (('excluded', 9), 278), (('left', 1), 77), (('left', 3), 59), (('left', 5), 20), (('left', 7), 6), (('left', 9), 4), (('rank', 17), 895)] 23.6 s
+[(('excluded', 1), 132), (('excluded', 3), 136), (('excluded', 5), 129), (('excluded', 7), 46), (('excluded', 9), 275), (('left', 1), 76), (('left', 3), 63), (('left', 5), 22), (('left', 7), 9), (('left', 9), 7), (('rank', 17), 895)] 24.2 s
+[(('excluded', 1), 142), (('excluded', 3), 135), (('excluded', 5), 129), (('excluded', 7), 51), (('excluded', 9), 276), (('left', 1), 67), (('left', 3), 63), (('left', 5), 22), (('left', 7), 4), (('left', 9), 6), (('rank', 17), 895)] 24.5 s
+[(('excluded', 1), 131), (('excluded', 3), 148), (('excluded', 5), 135), (('excluded', 7), 51), (('excluded', 9), 279), (('left', 1), 78), (('left', 3), 50), (('left', 5), 17), (('left', 7), 4), (('left', 9), 3), (('rank', 17), 896)] 25.0 s

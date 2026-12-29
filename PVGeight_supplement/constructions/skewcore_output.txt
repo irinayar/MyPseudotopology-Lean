@@ -1,0 +1,5 @@
+sites  rows  2(n-1)  lower bound
+   30    46      58       34      core of order 15: 16 + 30
+   60    78     118       63      doubled: 46 + 32
+   78   118     154       82      core of order 39: 40 + 78
+  126   190     250      130      core of order 63: 64 + 126

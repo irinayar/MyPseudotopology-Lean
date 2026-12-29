@@ -1,0 +1,47 @@
+orbits of 2 special rows: 2
+orbits of 3 special rows: 6
+orbits of 4 special rows: 31
+part 0: {'nodes': 1816, 'certificates': 897, 'trivial': 0} found 0 still open 26 (cases 4) 32s
+part 1: {'nodes': 1059, 'certificates': 524, 'trivial': 0} found 0 still open 14 (cases 2) 32s
+part 2: {'nodes': 3, 'certificates': 3, 'trivial': 0} found 0 still open 0 (cases 0) 0s
+part 3: {'nodes': 903, 'certificates': 453, 'trivial': 0} found 0 still open 0 (cases 0) 27s
+part 4: {'nodes': 960, 'certificates': 478, 'trivial': 0} found 0 still open 7 (cases 2) 32s
+part 5: {'nodes': 3, 'certificates': 3, 'trivial': 0} found 0 still open 0 (cases 0) 0s
+part 6: {'nodes': 607, 'certificates': 305, 'trivial': 0} found 0 still open 0 (cases 0) 21s
+part 7: {'nodes': 3, 'certificates': 3, 'trivial': 0} found 0 still open 0 (cases 0) 0s
+part 8: {'nodes': 3, 'certificates': 3, 'trivial': 0} found 0 still open 0 (cases 0) 0s
+part 9: {'nodes': 3, 'certificates': 3, 'trivial': 0} found 0 still open 0 (cases 0) 0s
+part 0: {'nodes': 1455, 'certificates': 725, 'trivial': 0} found 0 still open 10 (cases 2) 38s
+part 1: {'nodes': 1844, 'certificates': 917, 'trivial': 0} found 0 still open 15 (cases 2) 38s
+part 2: {'nodes': 1841, 'certificates': 918, 'trivial': 0} found 0 still open 10 (cases 3) 38s
+part 3: {'nodes': 1842, 'certificates': 920, 'trivial': 0} found 0 still open 7 (cases 3) 38s
+part 4: {'nodes': 1858, 'certificates': 926, 'trivial': 0} found 0 still open 11 (cases 3) 38s
+part 5: {'nodes': 1837, 'certificates': 915, 'trivial': 0} found 0 still open 12 (cases 3) 38s
+part 6: {'nodes': 1871, 'certificates': 933, 'trivial': 0} found 0 still open 10 (cases 3) 38s
+part 7: {'nodes': 1705, 'certificates': 851, 'trivial': 0} found 0 still open 7 (cases 1) 38s
+part 8: {'nodes': 1638, 'certificates': 815, 'trivial': 0} found 0 still open 12 (cases 1) 38s
+part 9: {'nodes': 1333, 'certificates': 666, 'trivial': 0} found 0 still open 5 (cases 1) 38s
+part 0: {'nodes': 525, 'certificates': 267, 'trivial': 0} found 0 still open 0 (cases 0) 12s
+part 1: {'nodes': 511, 'certificates': 260, 'trivial': 0} found 0 still open 0 (cases 0) 14s
+part 10: {'nodes': 508, 'certificates': 258, 'trivial': 0} found 0 still open 0 (cases 0) 14s
+part 11: {'nodes': 818, 'certificates': 413, 'trivial': 0} found 0 still open 0 (cases 0) 20s
+part 2: {'nodes': 1167, 'certificates': 588, 'trivial': 0} found 0 still open 0 (cases 0) 34s
+part 3: {'nodes': 744, 'certificates': 376, 'trivial': 0} found 0 still open 0 (cases 0) 17s
+part 4: {'nodes': 546, 'certificates': 277, 'trivial': 0} found 0 still open 0 (cases 0) 14s
+part 5: {'nodes': 1582, 'certificates': 789, 'trivial': 0} found 0 still open 12 (cases 1) 40s
+part 6: {'nodes': 1148, 'certificates': 578, 'trivial': 0} found 0 still open 0 (cases 0) 34s
+part 7: {'nodes': 552, 'certificates': 280, 'trivial': 0} found 0 still open 0 (cases 0) 13s
+part 8: {'nodes': 604, 'certificates': 306, 'trivial': 0} found 0 still open 0 (cases 0) 16s
+part 9: {'nodes': 626, 'certificates': 317, 'trivial': 0} found 0 still open 0 (cases 0) 20s
+part 0: {'nodes': 191, 'certificates': 96, 'trivial': 0} found 0 still open 0 (cases 0) 6s
+part 1: {'nodes': 173, 'certificates': 87, 'trivial': 0} found 0 still open 0 (cases 0) 6s
+part 10: {'nodes': 1, 'certificates': 1, 'trivial': 0} found 0 still open 0 (cases 0) 0s
+part 11: {'nodes': 1, 'certificates': 1, 'trivial': 0} found 0 still open 0 (cases 0) 0s
+part 2: {'nodes': 187, 'certificates': 94, 'trivial': 0} found 0 still open 0 (cases 0) 7s
+part 3: {'nodes': 15, 'certificates': 8, 'trivial': 0} found 0 still open 0 (cases 0) 1s
+part 4: {'nodes': 29, 'certificates': 15, 'trivial': 0} found 0 still open 0 (cases 0) 1s
+part 5: {'nodes': 37, 'certificates': 19, 'trivial': 0} found 0 still open 0 (cases 0) 1s
+part 6: {'nodes': 9, 'certificates': 5, 'trivial': 0} found 0 still open 0 (cases 0) 0s
+part 7: {'nodes': 3, 'certificates': 2, 'trivial': 0} found 0 still open 0 (cases 0) 0s
+part 8: {'nodes': 5, 'certificates': 3, 'trivial': 0} found 0 still open 0 (cases 0) 0s
+part 9: {'nodes': 3, 'certificates': 2, 'trivial': 0} found 0 still open 0 (cases 0) 0s

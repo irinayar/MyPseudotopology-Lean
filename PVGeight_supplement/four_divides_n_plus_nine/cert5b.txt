@@ -1,0 +1,2 @@
+n 20 structures 5 {'F': 5} least count bound - allowed 16
+open 0

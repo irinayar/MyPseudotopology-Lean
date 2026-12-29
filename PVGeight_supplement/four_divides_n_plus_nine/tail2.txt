@@ -1,0 +1,9 @@
+A with 10 blocks, free 5 , sum 5 , at most 17 blocks in all
+A with 9 blocks, free 4 , sum 5 , at most 16 blocks in all
+A with 8 blocks, free 3 , sum 5 , at most 15 blocks in all
+A with 8 blocks, free 3 , sum 5 , at most 15 blocks in all
+A with 6 blocks, free 2 , sum 6 , at most 16 blocks in all
+A with 5 blocks, free 1 , sum 6 , at most 15 blocks in all
+A with 4 blocks, free 0 , sum 6 , at most 14 blocks in all
+A with 3 blocks, free 0 , sum 7 , at most 16 blocks in all
+largest number of blocks 17

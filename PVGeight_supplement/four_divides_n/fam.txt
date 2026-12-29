@@ -1,0 +1,5 @@
+3 4 solutions 1 numbers of sites [20]
+4 4 solutions 7 numbers of sites [20]
+3 5 solutions 0 numbers of sites []
+4 5 solutions 10 numbers of sites [20]
+5 5 solutions 51 numbers of sites [20]

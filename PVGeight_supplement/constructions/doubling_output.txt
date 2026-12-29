@@ -1,0 +1,15 @@
+sites  rows  2(n-1)  lower bound  how
+    4     6       6        6      known
+    6    10      10       10      known
+    8    14      14       11      known
+   10    18      18       14      known
+    8    14      14       11      4 sites (6 rows) + Hadamard matrix of order 8
+   12    18      22       15      6 sites (10 rows) + Hadamard matrix of order 8
+   16    26      30       19      8 sites (14 rows) + Hadamard matrix of order 12
+   20    30      38       23      10 sites (18 rows) + Hadamard matrix of order 12
+   24    34      46       27      12 sites (18 rows) + Hadamard matrix of order 16
+   32    46      62       35      16 sites (26 rows) + Hadamard matrix of order 20
+   40    54      78       43      20 sites (30 rows) + Hadamard matrix of order 24
+   48    62      94       51      24 sites (34 rows) + Hadamard matrix of order 28
+   64    82     126       67      32 sites (46 rows) + Hadamard matrix of order 36
+  128   150     254      131      64 sites (82 rows) + Hadamard matrix of order 68

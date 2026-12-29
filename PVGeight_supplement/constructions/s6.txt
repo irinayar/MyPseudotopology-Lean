@@ -1,0 +1,13 @@
+rank of the linear conditions 15 patterns 20
+  0.0s support 10
+best 10 exact check True frequencies {10: 755}
+1/10 +++---
+1/10 ++--+-
+1/10 +-++--
+1/10 +--+-+
+1/10 +---++
+1/10 -++--+
+1/10 -+-++-
+1/10 -+-+-+
+1/10 --+++-
+1/10 --+-++

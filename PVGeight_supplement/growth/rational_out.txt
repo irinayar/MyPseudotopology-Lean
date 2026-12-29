@@ -1,0 +1,9 @@
+n 4 rows 6 k 3 c {1: 3} exact: Gram matrix, sums, mass, fairness, pair correlations ok; entries +-1: 24 of 24 max denominator 1
+n 36 rows 46 k 11 c {1: 3, 9: 8} exact: Gram matrix, sums, mass, fairness, pair correlations ok; entries +-1: 106 of 1656 max denominator 5
+n 100 rows 110 k 11 c {1: 3, 5: 4, 25: 4} exact: Gram matrix, sums, mass, fairness, pair correlations ok; entries +-1: 86 of 11000 max denominator 585
+j 0 k 3 digits of n 1 ok
+j 1 k 11 digits of n 3 ok
+j 2 k 19 digits of n 7 ok
+j 3 k 27 digits of n 19 ok
+j 4 k 35 digits of n 55 ok
+j 5 k 43 digits of n 163 ok

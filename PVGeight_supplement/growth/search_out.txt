@@ -1,0 +1,7 @@
+Output of triples36.py (kind of group of order 9, seed, number of first simplices tried, histogram of the number of +-1 vectors in the 8-dimensional rest).
+One further run (kind 33, seed 1) stopped with a memory error and gave no result.
+9 2 x1 tried 38 triples with n pm-vectors in the rest {0: 767}
+33 3 x1 tried 34 triples with n pm-vectors in the rest {0: 694}
+33 2 x1 tried 34 triples with n pm-vectors in the rest {0: 766}
+9 3 x1 tried 39 triples with n pm-vectors in the rest {0: 670}
+9 1 x1 tried 40 triples with n pm-vectors in the rest {0: 534}

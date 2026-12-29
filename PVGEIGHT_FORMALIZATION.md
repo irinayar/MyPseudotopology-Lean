@@ -113,8 +113,22 @@ The proof uses no computer search.
 
 The proof uses no computer search.
 
+## The structure of a law with `n + 10` patterns, `n ≡ 2 (mod 4)` (one module, 29 December 2026)
+
+Let `n = 4 m + 2` with `m ≥ 4`, and suppose that a law with all correlations `-1 / (n - 1)` uses exactly `n + 10` patterns. Fairness is not assumed.
+
+| Module | Declaration | What is formalized |
+|---|---|---|
+| `PVGEightTriangle` | `IsPairLaw.gram_low_ten`, `IsPairLaw.gram_high_ten` | For two different sites the sum of the products of the values, over the used patterns, is between `-4` and `4`. |
+| `PVGEightTriangle` | `IsPairLaw.no_triangle_gram` | The rule for three sites, in terms of these sums. |
+| `PVGEightTriangle` | `IsPairLaw.structure_ten` | The sums are `4 S i j + c i * c j - 1` with signs `c i` and `S i j` in `{-1, 0, 1}`, with `S i j ≥ 0` between the two parts; the row sums satisfy `4 ∑ S i j + c i * ∑ c j = -10`; and no three sites are joined pairwise. |
+
+This is a part of Proposition `prop:tenmore` (a), and (d), for patterns. The article states them for classes `{x, -x}`; since fairness is not assumed here, one pattern can be taken from each class. The condition `Q ⪰ 0` is not in the module. The proof uses no computer search.
+
+The programs for the results that use a computer are in [`PVGeight_supplement`](PVGeight_supplement/README.md).
+
 ## Not formalized
 
-For `n ≡ 2 (mod 4)`: `S(n) ≥ n + 10`. Also the explicit bounds of Theorem `thm:supportgrowth`. The existence of the matrix `C` for every
+For `n ≡ 2 (mod 4)`: `S(n) ≥ n + 10`. Also the parts of Proposition `prop:tenmore` that are not listed above. Also the explicit bounds of Theorem `thm:supportgrowth`. The existence of the matrix `C` for every
 odd prime power, and of Hadamard matrices beyond the explicit ones used here (orders 4, 8, 12, 16).
 The section on containment posets and forest entropy.

@@ -77,9 +77,21 @@ The proof uses no computer search.
 The bound `grow k` is much larger than the one in Theorem `thm:supportgrowth` of the article. No
 module uses a computer search.
 
+## At least `n + 7` patterns for `4 ∣ n`, `n ≥ 16` (one module, 28 December 2026)
+
+| Module | Declaration | What is formalized |
+|---|---|---|
+| `PVGEightPlusSeven` | `IsBoundaryLaw.lower_six`, `S_lower_six` | At least `n + 6` patterns if `4 ∣ n` and `n ≥ 8`. |
+| `PVGEightPlusSeven` | `S_eight`, `S_twelve_eq` | `S 8 = 14` and `S 12 = 18`. |
+| `PVGEightPlusSeven` | `IsBoundaryLaw.six_sites` | Exactly `n + 6` patterns are possible only for `n = 8` and `n = 12`. |
+| `PVGEightPlusSeven` | `IsBoundaryLaw.lower_seven`, `S_lower_seven` | At least `n + 7` patterns if `4 ∣ n` and `n ≥ 16`. |
+| `PVGEightPlusSeven` | `S_sixteen''`, `S_twenty''`, `S_twentyfour''`, `S_twentyeight''` | `23 ≤ S 16 ≤ 26`, `27 ≤ S 20 ≤ 30`, `31 ≤ S 24 ≤ 34`, `35 ≤ S 28 ≤ 38`. |
+
+The proofs are short and use no computer search. They replace the bound `n + 5` of
+`PVGEightPlusFive`.
+
 ## Not formalized
 
-For `n ≡ 0 (mod 4)`: `S(8) = 14`, `S(12) = 18`. For `n ≡ 2 (mod 4)`: `S(n) ≥ n + 10`. Also the
-explicit bounds of Theorem `thm:supportgrowth`. The existence of the matrix `C` for every
+For `n ≡ 2 (mod 4)`: `S(n) ≥ n + 10`. Also the explicit bounds of Theorem `thm:supportgrowth`. The existence of the matrix `C` for every
 odd prime power, and of Hadamard matrices beyond the explicit ones used here (orders 4, 8, 12, 16).
 The section on containment posets and forest entropy.

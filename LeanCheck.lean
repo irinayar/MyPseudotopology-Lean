@@ -1281,3 +1281,6 @@ import LeanCheck.PVGEightGrowthVectors
 import LeanCheck.PVGEightEven
 import LeanCheck.PVGEightGrowth
 import LeanCheck.PVGEightGrowthAxioms
+
+import LeanCheck.PVGEightPlusSeven
+import LeanCheck.PVGEightPlusSevenAxioms

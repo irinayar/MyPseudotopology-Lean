@@ -1,0 +1,7 @@
+'PG.V5.dichotomy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PG.V5.Weight.group_base' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PG.V5.Weight.hausdorff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PG.V5.Weight.admissible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PG.V5.Weight.converges' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PG.V5.Weight.only_discrete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PG.V5.Weight.counterexample' depends on axioms: [propext, Classical.choice, Quot.sound]

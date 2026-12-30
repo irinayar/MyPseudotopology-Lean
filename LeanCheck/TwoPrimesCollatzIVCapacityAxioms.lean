@@ -1,0 +1,14 @@
+import LeanCheck.TwoPrimesCollatzIVCapacity
+
+#print axioms TwoPrimesCollatzIVCapacity.step_coprime
+#print axioms TwoPrimesCollatzIVCapacity.length_le_sum
+#print axioms TwoPrimesCollatzIVCapacity.C_sharp
+#print axioms TwoPrimesCollatzIVCapacity.chain_height_plus
+#print axioms TwoPrimesCollatzIVCapacity.chain_height_minus
+#print axioms TwoPrimesCollatzIVCapacity.pred_neg
+#print axioms TwoPrimesCollatzIVCapacity.exponent_unique
+#print axioms TwoPrimesCollatzIVCapacity.pow_sum_le
+#print axioms TwoPrimesCollatzIVCapacity.good_of_letters
+#print axioms TwoPrimesCollatzIVCapacity.good_append
+#print axioms TwoPrimesCollatzIVCapacity.mem_words
+#print axioms TwoPrimesCollatzIVCapacity.card_good_mul_le

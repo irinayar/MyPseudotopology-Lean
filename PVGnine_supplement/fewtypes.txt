@@ -1,0 +1,7 @@
+2 patterns: 1 types, 771891120 ordered tuples, both counts agree 0 s
+3 patterns: 2 types, 3859455600000 ordered tuples, both counts agree 0 s
+4 patterns: 6 types, 5835496867200000 ordered tuples, both counts agree 0 s
+5 patterns: 18 types, 2563950594965760000 ordered tuples, both counts agree 1 s
+6 patterns: 90 types, 316503344884446720000 ordered tuples, both counts agree 9 s
+7 patterns: 221 types, 10605740120683868160000 ordered tuples, both counts agree 40 s
+8 patterns: 211 types, 89842077310472847360000 ordered tuples, both counts agree 85 s

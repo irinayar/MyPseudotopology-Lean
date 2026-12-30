@@ -1,0 +1,5 @@
+70 matrices; 1 with all special entries -6; for these the second eigenvalue of FEF^T is at least 7.759
+g 2 rest 16 29 others 3 6 all 6 8
+g 6 rest 8 37 others 2 7 all 6 8
+g -2 rest 24 21 others 5 4 all 7 7
+g -6 rest 32 13 others 6 3 all 7 7

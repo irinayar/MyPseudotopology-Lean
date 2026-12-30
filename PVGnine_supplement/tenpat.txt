@@ -1,0 +1,11 @@
+type 0 solutions with the first pair 324 automorphisms 64 signs 30
+type 1 solutions with the first pair 2304 automorphisms 9 signs 10
+type 2 solutions with the first pair 3456 automorphisms 6 signs 10
+type 3 solutions with the first pair 1296 automorphisms 16 signs 10
+type 4 solutions with the first pair 144 automorphisms 144 signs 10
+labelled sets 1316700 must be 1316700
+type 0 numbers of z [(234, 24), (290, 6)] largest bound 4.01244 failures 0
+type 1 numbers of z [(216, 1), (244, 9)] largest bound 3.01152 failures 0
+type 2 numbers of z [(230, 6), (258, 4)] largest bound 4.00776 failures 0
+type 3 numbers of z [(230, 8), (286, 2)] largest bound 3.0134 failures 0
+type 4 numbers of z [(230, 9), (342, 1)] largest bound 3.01152 failures 0

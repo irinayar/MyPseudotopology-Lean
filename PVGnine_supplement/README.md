@@ -35,7 +35,7 @@ The matrices are numbered from 0, in the order of `structures_18.json`.
 
 ## Laws with 29 classes
 
-The programs of this section only check statements with a proof by hand, or show that the conditions allow many matrices. The theorem on symmetries of odd prime order uses a program; see the section "Symmetries of laws with 29 classes".
+The programs of this section only check statements with a proof by hand, or show that the conditions allow many matrices. The statements on symmetries of odd prime order, on symmetries with three transpositions and on ten classes with the probability 4/85 use programs; see the section "Symmetries of laws with 29 classes".
 
 | Command | What it does |
 |---|---|
@@ -77,5 +77,7 @@ The theorem that a law with 29 classes on 18 sites has no symmetry of odd prime 
 | `python order2.py` | The inequalities for symmetries of order 2 with one, two and three transpositions, with linear programs in floating point. The proposition for one and two has a proof by hand; this is only a check. |
 | `python patterns29.py matrices29_d6.json 8` | Laws with exactly 29 patterns: three tests for the sums of the bits, for the 5298 matrices. The last test uses rounded numbers. About six minutes. |
 | `python details29.py` | Exact checks of the class with probability above 1/34 in the three matrices of the main theorem, and of the loss function in the proposition on pins. |
+| `python swap29.py` | **Used in a proof.** Symmetries of order 2 with exactly three transpositions. All vectors of the numbers of pairs, and then all tables of signs, are excluded with integer certificates. The four tables that are left are excluded by hand in the article. 20 seconds. |
+| `python designs.py`, then `python tenpat.py` | **Used in a proof.** At most nine classes have the probability 4/85 if the law uses exactly 29 patterns. Compile `designs.c` first; the command is in its first line. The first program lists the possible sets of ten patterns with pairwise products -2. The second one sorts them into five types, checks with the orders of the automorphism groups that no type is missing, and finds an integer certificate for every other pattern. Three minutes, 14 processes. |
 
 The outputs are in the `.txt` files with the same names.

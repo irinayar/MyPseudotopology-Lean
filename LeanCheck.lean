@@ -1200,6 +1200,8 @@ import LeanCheck.TwoPrimesCollatzIVHeights
 import LeanCheck.TwoPrimesCollatzIVHeightsAxioms
 import LeanCheck.TwoPrimesCollatzIVCapacity
 import LeanCheck.TwoPrimesCollatzIVCapacityAxioms
+import LeanCheck.TwoPrimesCollatzIVEntropy
+import LeanCheck.TwoPrimesCollatzIVEntropyAxioms
 
 import LeanCheck.ThreePrimesBufferedWaitM85
 import LeanCheck.ThreePrimesBufferedWaitM85Axioms

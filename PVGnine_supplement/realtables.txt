@@ -1,0 +1,4 @@
+tables 4888
+tables of six patterns: 4435 by counting, 4435 by integer programming, the same tables: True
+tables of no six patterns: 453
+matrices up to permutations of the 16 columns: 1123578, at most 5905 for one table

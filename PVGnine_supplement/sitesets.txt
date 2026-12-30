@@ -1,0 +1,12 @@
+sets 11973 excluded 7283 left 4690
+number of inequalities in an exclusion: {1: 1185, 2: 1922, 3: 1906, 4: 1344, 5: 618, 6: 308}  largest |b| 23
+pairs with product 2:
+  0:    78 sets,    41 left
+  1:   439 sets,   240 left
+  2:   386 sets,   328 left
+  3:  2032 sets,   856 left
+  4:  2835 sets,  1353 left
+  5:  3535 sets,  1137 left
+  6:  2077 sets,   617 left
+  7:   574 sets,   102 left
+  8:    17 sets,    16 left

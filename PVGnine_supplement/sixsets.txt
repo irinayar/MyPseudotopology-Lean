@@ -1,0 +1,13 @@
+2 patterns: 3 tables, 0 excluded, 3 left
+3 patterns: 10 tables, 4 excluded (largest proved bound 20.9600, needed 21), 6 left
+4 patterns: 58 tables, 42 excluded (largest proved bound 28.9600, needed 29), 16 left
+5 patterns: 404 tables, 378 excluded (largest proved bound 36.9600, needed 37), 26 left
+6 patterns: 2247 tables, 2214 excluded (largest proved bound 44.9743, needed 45), 33 left
+time 32
+2 patterns: 6 types, ordered tuples 121080960 and 121080960 equal time 37
+3 patterns: 38 types, ordered tuples 665812847700 and 665812847700 equal time 37
+4 patterns: 485 types, ordered tuples 1091963340468000 and 1091963340468000 equal time 37
+5 patterns: 4998 types, ordered tuples 379276313263848000 and 379276313263848000 equal time 48
+6 patterns: 11973 types, ordered tuples 12989888357125680000 and 12989888357125680000 equal time 247
+patterns with x_i=1 (up to the common sign): {1: 61, 2: 4531, 3: 7381}
+pairs with product 2: {0: 78, 1: 439, 2: 386, 3: 2032, 4: 2835, 5: 3535, 6: 2077, 7: 574, 8: 17}  with product -6: {0: 7769, 1: 4018, 2: 186}

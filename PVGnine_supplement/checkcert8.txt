@@ -1,0 +1,1 @@
+8 patterns: 211 types. excluded: 211. Smallest relative margins (type): 8.93e-04 (145) 8.47e-03 (126) 9.66e-03 (1) 5 s

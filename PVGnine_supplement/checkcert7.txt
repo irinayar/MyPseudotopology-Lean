@@ -1,0 +1,1 @@
+7 patterns: 221 types. excluded: 218. no certificate: 3 [204, 216, 218]. Smallest relative margins (type): 3.16e-04 (117) 4.43e-04 (201) 6.55e-04 (90) 11 s

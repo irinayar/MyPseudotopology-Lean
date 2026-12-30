@@ -66,8 +66,8 @@ def job(X):
     if ROUNDS and excluded(A,b,U,N): return info,'certificate with bounds',round(time.time()-t0)
     tr=[]
     for k in range(ROUNDS):
-        U=better(A,b,U,N); tr.append(round(int(np.sort(U)[-N:].sum())/Q,2))
-        if tr[-1]<TOT or excluded(A,b,U,N): return info+(tr,),'certificate after %d rounds'%(k+1),round(time.time()-t0)
+        U=better(A,b,U,N); top=int(np.sort(U)[-N:].sum()); tr.append(round(top/Q,2))
+        if top<TOT*Q or excluded(A,b,U,N): return info+(tr,),'certificate after %d rounds'%(k+1),round(time.time()-t0)
     return info+(tr,),'OPEN',round(time.time()-t0)
 if __name__=='__main__':
     r=int(sys.argv[1]); st=int(sys.argv[2]) if len(sys.argv)>2 else 1; L=pickle.load(open(f'types{r}.pkl','rb')); I=[int(x) for x in sys.argv[5].split(',')] if len(sys.argv)>5 else range(0,len(L),st); J=[matrix(L[i]) for i in I]; t0=time.time(); C=Counter(); np_=int(sys.argv[3]) if len(sys.argv)>3 else 15

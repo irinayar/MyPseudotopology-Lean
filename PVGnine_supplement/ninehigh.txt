@@ -1,0 +1,2 @@
+438 cases, largest bound for v_z+v_w: 10425/754 13.826259946949602 ; with r,h<=3: 695/54 12.87037037037037
+13101 examples from 211 types; largest error of the formula 9.7e-12 , 362 of the cases met

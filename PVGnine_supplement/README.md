@@ -65,7 +65,7 @@ The outputs are in the `.txt` files with the same names.
 
 ## Symmetries of laws with 29 classes
 
-The theorem that a law with 29 classes on 18 sites has no symmetry of odd prime order depends on `search29.py`. Compile the C file first; the command is in its first lines. Every discarded table has a certificate with integers. The files `pos_a_b_c.pkl` with the remaining tables are written to the current folder.
+The theorem that a law with 29 classes on 18 sites has no symmetry of odd prime order depends on `search29.py`. Compile the C file first; the command is in its first lines. Every discarded table has a certificate with integers. The program checks that the multipliers are small enough for 64-bit integers; a table is not discarded otherwise. The files `pos_a_b_c.pkl` with the remaining tables are written to the current folder.
 
 | Command | What it does |
 |---|---|

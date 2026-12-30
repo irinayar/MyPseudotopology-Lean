@@ -30,17 +30,24 @@ def nxtw(E,k,a,b,lo,hi):
         out=np.zeros((cap,a+b),np.int8); n=li.nextw(P,len(E),a,b,k,g,out,cap,lo,hi)
         if n<=cap: return out[:n]
         cap=n
-Q=1<<20
+Q=1<<20; BIG=float(1<<46)      # multipliers below 2^46 keep all sums below 2^63: |A|<=3, |h|<=170, fewer than 200 equations, at most 24 unknown numbers
+def small(y):
+    "proposed multipliers are finite and small enough for 64-bit integers; otherwise nothing is discarded"
+    ok=bool(np.isfinite(y).all()) and float(np.abs(y).max())<BIG
+    if not ok: print('large multipliers, case kept',file=sys.stderr,flush=True)
+    return ok
 def refuted(A,h,y):
     "integers: y.h > 8*sum of the positive parts of y^T A, so A x = h has no solution with 0<=x<=8"
     return (y*h).sum(-1)>8*np.maximum(0,np.einsum('...i,...ij->...j',y,A)).sum(-1)
 def linear(A,h):
     "stack of systems; False where the residual of the least-squares solution is a certificate"
     z=np.linalg.pinv(A,rcond=1e-9)@h; r=h-(A@z[:,:,None])[:,:,0]; m=np.abs(r).max(1); ok=m<1e-6
-    i=np.nonzero(~ok)[0]; y=np.rint(r[i]/m[i,None]*Q).astype(np.int64); ok[i]=~refuted(A[i].astype(np.int64),h.astype(np.int64),y); return ok
+    i=np.nonzero(~ok)[0]; y=r[i]/m[i,None]*Q
+    if len(i) and not small(y): return np.ones(len(ok),bool)
+    y=np.rint(y).astype(np.int64); ok[i]=~refuted(A[i].astype(np.int64),h.astype(np.int64),y); return ok
 def lpkeep(A,h):
     m,n=A.shape; r=linprog(np.r_[-h,np.full(n,8.)],A_ub=np.hstack([A.T,-np.eye(n)]),b_ub=np.zeros(n),bounds=[(-1,1)]*m+[(0,None)]*n,method='highs')
-    if r.status!=0 or -r.fun<1e-6: return True
+    if r.status!=0 or -r.fun<1e-6 or not small(r.x[:m]*Q): return True
     return not refuted(A.astype(np.int64),h.astype(np.int64),np.rint(r.x[:m]*Q).astype(np.int64))
 ZR=np.array([1,1,0,-1,-1,0,0,0]); ZW=np.array([0,1,1,0,-1,-1,0,0])                        # zeta^e = ZR + ZW*omega
 QS=np.arange(1,6001)
@@ -50,6 +57,7 @@ def positive(A,h):
     m,n=A.shape; r=linprog(np.r_[np.zeros(n),-1],A_eq=np.hstack([A,np.zeros((m,1))]),b_eq=h,A_ub=np.hstack([-np.eye(n),np.ones((n,1))]),b_ub=np.zeros(n),bounds=[(None,8)]*n+[(None,None)],method='highs')
     if r.status!=0 or -r.fun>1e-7: return True
     y=r.eqlin.marginals; Ai=A.astype(np.int64); f=h.astype(np.int64)
+    if not small(y*QS[-1]): return True
     for s in (1,-1):
         for q in QS[np.argsort(np.abs(s*y*QS[:,None]-np.rint(s*y*QS[:,None])).max(1),kind='stable')[:6]]:
             v=np.rint(s*y*q).astype(np.int64); g=v@Ai
@@ -69,7 +77,7 @@ def ranges(E,a):
     for j in range(w):
         for sg in (1,-1):
             c=np.zeros(w); c[j]=sg; r=linprog(c,A_eq=A,b_eq=h,bounds=[(0,8)]*w,method='highs')
-            if r.status!=0: continue
+            if r.status!=0 or not small(r.eqlin.marginals*R): continue
             y=np.rint(r.eqlin.marginals*R).astype(np.int64); g=y@Ai; g[j]-=sg*R; b=(int(y@hh)-8*int(np.maximum(0,g).sum()))/R    # sg*x_j >= b
             if sg>0: lo[j]=max(0.,b-1e-6)
             else: hi[j]=min(8.,-b+1e-6)

@@ -1,0 +1,10 @@
+formula for the mean: equal in 20 random cases
+2 patterns: 8 tables, 0 excluded, 8 left time 4
+3 patterns: 116 tables, 58 excluded (largest proved bound 15.83335, needed 16), 58 left time 4
+4 patterns: 1945 tables, 1314 excluded (largest proved bound 23.98585, needed 24), 631 left time 5
+5 patterns: 15327 tables, 10579 excluded (largest proved bound 31.99990, needed 32), 4748 left time 18
+6 patterns: 330376 tables, 320996 excluded (largest proved bound 39.99995, needed 40), 9380 left time 388
+6 patterns: 9380 tables, 4492 excluded (largest proved bound 39.99984, needed 40), 4888 left with the sites i,j time 456
+sum of u: [(6, 803), (7, 1429), (8, 1480), (9, 1012), (10, 160), (11, 4)]
+products that occur: [-10, -6, -2, 2, 6, 10, 14]
+pairs with a positive product: [(3, 1), (4, 25), (5, 234), (6, 947), (7, 1611), (8, 1362), (9, 573), (10, 121), (11, 12), (12, 2)]

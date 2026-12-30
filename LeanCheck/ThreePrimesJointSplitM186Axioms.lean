@@ -1,0 +1,15 @@
+import LeanCheck.ThreePrimesJointSplitM186
+
+#print axioms ThreePrimesJointSplitM186.sum_three
+#print axioms ThreePrimesJointSplitM186.second_lower
+#print axioms ThreePrimesJointSplitM186.far_close
+#print axioms ThreePrimesJointSplitM186.far_pair_neg
+#print axioms ThreePrimesJointSplitM186.mixed_pair_neg
+#print axioms ThreePrimesJointSplitM186.near_triple_neg
+#print axioms ThreePrimesJointSplitM186.q_step
+#print axioms ThreePrimesJointSplitM186.max_vertex
+#print axioms ThreePrimesJointSplitM186.min_vertex_one
+#print axioms ThreePrimesJointSplitM186.min_vertex_two
+#print axioms ThreePrimesJointSplitM186.other_vertices
+#print axioms ThreePrimesJointSplitM186.exceptional_point
+#print axioms ThreePrimesJointSplitM186.exceptional_value

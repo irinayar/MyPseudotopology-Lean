@@ -1,0 +1,13 @@
+import LeanCheck.ThreePrimesPhaseAuditM182
+
+#print axioms ThreePrimesPhaseAuditM182.half_phase
+#print axioms ThreePrimesPhaseAuditM182.family_tail
+#print axioms ThreePrimesPhaseAuditM182.window_start
+#print axioms ThreePrimesPhaseAuditM182.window_full
+#print axioms ThreePrimesPhaseAuditM182.phase_mean
+#print axioms ThreePrimesPhaseAuditM182.truncation_bound
+#print axioms ThreePrimesPhaseAuditM182.ratio_lipschitz
+#print axioms ThreePrimesPhaseAuditM182.second_branch
+#print axioms ThreePrimesPhaseAuditM182.branches_meet
+#print axioms ThreePrimesPhaseAuditM182.drop_values
+#print axioms ThreePrimesPhaseAuditM182.arc_excludes

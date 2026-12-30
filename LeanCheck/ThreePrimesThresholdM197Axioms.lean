@@ -1,0 +1,11 @@
+import LeanCheck.ThreePrimesThresholdM197
+
+#print axioms ThreePrimesThresholdM197.union_spans
+#print axioms ThreePrimesThresholdM197.limits
+#print axioms ThreePrimesThresholdM197.other_cases
+#print axioms ThreePrimesThresholdM197.finite_strict
+#print axioms ThreePrimesThresholdM197.inversion_count
+#print axioms ThreePrimesThresholdM197.remainder_deriv
+#print axioms ThreePrimesThresholdM197.c_gt_one
+#print axioms ThreePrimesThresholdM197.cost_counts
+#print axioms ThreePrimesThresholdM197.jump_limits

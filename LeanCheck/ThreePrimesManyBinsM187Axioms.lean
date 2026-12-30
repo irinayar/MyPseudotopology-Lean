@@ -1,0 +1,17 @@
+import LeanCheck.ThreePrimesManyBinsM187
+
+#print axioms ThreePrimesManyBinsM187.band_values
+#print axioms ThreePrimesManyBinsM187.fine_mass
+#print axioms ThreePrimesManyBinsM187.total_five
+#print axioms ThreePrimesManyBinsM187.q_step
+#print axioms ThreePrimesManyBinsM187.cut_one_bound
+#print axioms ThreePrimesManyBinsM187.far_pair
+#print axioms ThreePrimesManyBinsM187.middle_single
+#print axioms ThreePrimesManyBinsM187.big_bin_range
+#print axioms ThreePrimesManyBinsM187.pair_negative
+#print axioms ThreePrimesManyBinsM187.pair_counterexample
+#print axioms ThreePrimesManyBinsM187.pair_change
+#print axioms ThreePrimesManyBinsM187.repaired_margin
+#print axioms ThreePrimesManyBinsM187.isolated_mass
+#print axioms ThreePrimesManyBinsM187.gap_numbers
+#print axioms ThreePrimesManyBinsM187.relaxation_point

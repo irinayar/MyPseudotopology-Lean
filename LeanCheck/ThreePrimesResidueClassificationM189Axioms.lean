@@ -1,0 +1,16 @@
+import LeanCheck.ThreePrimesResidueClassificationM189
+
+#print axioms ThreePrimesResidueClassificationM189.q_values
+#print axioms ThreePrimesResidueClassificationM189.zero_and_outer
+#print axioms ThreePrimesResidueClassificationM189.outer_pair
+#print axioms ThreePrimesResidueClassificationM189.middle_single
+#print axioms ThreePrimesResidueClassificationM189.period_four
+#print axioms ThreePrimesResidueClassificationM189.terminal_poly
+#print axioms ThreePrimesResidueClassificationM189.bands_x0
+#print axioms ThreePrimesResidueClassificationM189.residue_test
+#print axioms ThreePrimesResidueClassificationM189.bin_value_examples
+#print axioms ThreePrimesResidueClassificationM189.residue_zero_positive
+#print axioms ThreePrimesResidueClassificationM189.higher_totals
+#print axioms ThreePrimesResidueClassificationM189.bin_value_between
+#print axioms ThreePrimesResidueClassificationM189.lower_from_terms
+#print axioms ThreePrimesResidueClassificationM189.scans_above

@@ -1,0 +1,13 @@
+import LeanCheck.ThreePrimesHorizonM194
+
+#print axioms ThreePrimesHorizonM194.margin_625
+#print axioms ThreePrimesHorizonM194.horizon_values
+#print axioms ThreePrimesHorizonM194.horizon_bounds
+#print axioms ThreePrimesHorizonM194.earlier_farther
+#print axioms ThreePrimesHorizonM194.decode_unique_finite
+#print axioms ThreePrimesHorizonM194.endpoint_tie
+#print axioms ThreePrimesHorizonM194.budget_closed
+#print axioms ThreePrimesHorizonM194.run_bijection
+#print axioms ThreePrimesHorizonM194.fair_distributions
+#print axioms ThreePrimesHorizonM194.fair_mean
+#print axioms ThreePrimesHorizonM194.fair_saving

@@ -1,0 +1,11 @@
+import LeanCheck.ThreePrimesTiedModeM185
+
+#print axioms ThreePrimesTiedModeM185.mass_ratio
+#print axioms ThreePrimesTiedModeM185.lower_mode_slope
+#print axioms ThreePrimesTiedModeM185.second_order
+#print axioms ThreePrimesTiedModeM185.other_mode_flat
+#print axioms ThreePrimesTiedModeM185.mean_one_distance
+#print axioms ThreePrimesTiedModeM185.indicator_expansion
+#print axioms ThreePrimesTiedModeM185.overlap_seven
+#print axioms ThreePrimesTiedModeM185.example_seven
+#print axioms ThreePrimesTiedModeM185.zero_bad_all_fail

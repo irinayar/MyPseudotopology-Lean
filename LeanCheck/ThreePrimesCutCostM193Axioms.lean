@@ -1,0 +1,10 @@
+import LeanCheck.ThreePrimesCutCostM193
+
+#print axioms ThreePrimesCutCostM193.cost_polys
+#print axioms ThreePrimesCutCostM193.cost_total
+#print axioms ThreePrimesCutCostM193.budget_two_blocks
+#print axioms ThreePrimesCutCostM193.tail_max
+#print axioms ThreePrimesCutCostM193.separation_value
+#print axioms ThreePrimesCutCostM193.constants_compare
+#print axioms ThreePrimesCutCostM193.decode_unique
+#print axioms ThreePrimesCutCostM193.brute_values

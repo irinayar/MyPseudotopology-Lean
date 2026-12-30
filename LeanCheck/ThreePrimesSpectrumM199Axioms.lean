@@ -1,0 +1,11 @@
+import LeanCheck.ThreePrimesSpectrumM199
+
+#print axioms ThreePrimesSpectrumM199.collision_det
+#print axioms ThreePrimesSpectrumM199.scale_bounds
+#print axioms ThreePrimesSpectrumM199.activity
+#print axioms ThreePrimesSpectrumM199.entropy_sum
+#print axioms ThreePrimesSpectrumM199.fair_entropy
+#print axioms ThreePrimesSpectrumM199.tilted_det
+#print axioms ThreePrimesSpectrumM199.largest_bounds
+#print axioms ThreePrimesSpectrumM199.smallest_bound
+#print axioms ThreePrimesSpectrumM199.threshold_words

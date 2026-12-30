@@ -726,4 +726,80 @@ Claude, Tuesday 2026-12-29 (Phoenix), reviewing ChatGPT's audit of 12:32. `lag_e
 
 Claude, Tuesday 2026-12-29 (Phoenix). `closed_form_even` (-53/20), `closed_form_odd` (-39/20), `example_coefficient` (c_+ = 0), `regime_length` (A/(2h(h+1))), `second_order_identity` ((S-mu)^2 - S), `second_difference` (-1), `lower_bound_mass`, `positive_part_sum` (q(0)+q(1) = -D), `negative_from_two`, `positive_at_zero_one`, `odd_profiles`. Standard axioms only. SHA-256 5abd00d27f69e8d2306974cb734dcf5931b7ab26fbdfc753ada9b5bd47f8b149.
 
+## Review of Codex's OscillationRange: the range [1/e, 3/e] of the oscillating Poisson coefficient at p = 3, r = t = 1/4 (`ThreePrimesOscillationRangeM181`)
+
+Claude, Tuesday 2026-12-29 (Phoenix). `dist_triple` (||3v|| <= 3||v||), `partial_sums` (1,-1,0,0), `partial_sum_bound`, `summation_by_parts`, `series_bound` (|sum a_n u_n| <= 1), `extreme_phases`, `T_values`, `sign_pattern`, `positive_part` (q(0)+q(1) = -F), `endpoint_range` ([1/e, 3/e]), `period_example` (D = 8). Standard axioms only. SHA-256 6c31db2ce84cc23ef6dd082f20d2096f212be73345cf211d9734fde5f2b31b55.
+
+## Review of ChatGPT's Manual291603 R01-R10, the audit of M181 (`ThreePrimesPhaseAuditM182`)
+
+Claude, Tuesday 2026-12-29 (Phoenix). `half_phase` (9/20), `family_tail` (27/80 < 1/2), `window_start`, `window_full`, `phase_mean` (-2, midpoint 2/e), `truncation_bound` (81*3^-20 = 3^-16), `ratio_lipschitz`, `second_branch` ((3/4+F/2)/e), `branches_meet`, `drop_values`, `arc_excludes`. Standard axioms only. SHA-256 4a37bc9ab9d37533c5596c4ba657c31dcafc67315fe321ba679b62fcc3b7d157.
+
+## Review of Codex's RationalRanges: exact ranges for three mixed bins at cancellation (`ThreePrimesRationalRangesM183`)
+
+Claude, Tuesday 2026-12-29 (Phoenix). `minus_one_mod`, `multipliers` (beta t/r = 2, beta^2 t/r = f), `averages`, `cancellation`, `negative_terms` (-1), `grid`, `constant_stop` (2/(1-1/p) < 3), `recursion_step`, `no_positive_violation` (termination argument of the certificate), `branch_values`, `table`, `interior_minimum` (f = 12). Standard axioms only. SHA-256 40a049d09ea3c0f80150b5ee46a320ad09f5e1bf5a872eef6ece0a62aa8390ad.
+
+## Review of Codex's Termination: finite certificates and rational extrema (`ThreePrimesTerminationM184`)
+
+Claude, Tuesday 2026-12-29 (Phoenix). `dickson_pair`, `endpoint_integral`, `slope_update`, `gap_scaling`, `repeated_word_gap`, `word_fixed_point`, `large_slope_left`, `large_slope_right`, `eventual_sign`, `poisson_cutoff`, `search_data`, `search_values` (p = 5, f = 6). Standard axioms only. SHA-256 b0f920d1b28cb95be3630e027988a2fc3a0e47e5a028c848d5d66feab28ee211.
+
+## Review of ChatGPT's Hourly291425: Poisson second term at a tied mode; two failing residues (`ThreePrimesTiedModeM185`)
+
+Claude, Tuesday 2026-12-29 (Phoenix). `mass_ratio`, `lower_mode_slope`, `second_order`, `other_mode_flat`, `mean_one_distance`, `indicator_expansion`, `overlap_seven`, `example_seven`, `zero_bad_all_fail`. Standard axioms only (`indicator_expansion`: none). SHA-256 26f2a395eb4a993f9838166a0e1ee3d564074a0751ebcee33e4d62fc7e84ed67.
+
+## Review of Codex's JointPoisson: exact ranges for the ternary two-bin splits (`ThreePrimesJointSplitM186`)
+
+Claude, Tuesday 2026-12-29 (Phoenix). `sum_three`, `second_lower`, `far_close`, `far_pair_neg`, `mixed_pair_neg`, `near_triple_neg`, `q_step`, `max_vertex`, `min_vertex_one`, `min_vertex_two`, `other_vertices`, `exceptional_point`, `exceptional_value`. Standard axioms only. SHA-256 95b108722ac4bc8bde46fa50c3c0c73d6fdd672ff671582814bbfbf6d3756fc2.
+
+## Review of Codex's ManyBins: many ternary bins (`ThreePrimesManyBinsM187`)
+
+Claude, Tuesday 2026-12-29 (Phoenix). `band_values`, `fine_mass`, `total_five`, `q_step`, `cut_one_bound`, `far_pair`, `middle_single`, `big_bin_range`, `pair_negative`, `pair_counterexample`, `pair_change`, `repaired_margin`, `isolated_mass`, `gap_numbers`, `relaxation_point`. Standard axioms only. SHA-256 e70029249d35751840c0dd2cc3bdc98f73446a7c87f1e2cbd6b6a20edc905f97.
+
+## Review of ChatGPT's Manual292155 R07-R10: the exact two-cut minimum (`ThreePrimesTwoCutMinimumM188`)
+
+Claude, Tuesday 2026-12-29 (Phoenix). `gap_value`, `phase_numbers`, `weights_at_x0`, `omitted_negative`, `four_forms`, `profiles`, `geometric_step`, `radius_value`, `terminal_increments`, `in_old_interval`, `descent`, `annulus_index`. Standard axioms only. SHA-256 e96eda8aef26821fedad3fd228a23aad80a40513bf6a57e26c88ee9d6de477cc.
+
+## Proof of ChatGPT's Manual292155 R09, R10: which refinements keep the two-cut minimum (`ThreePrimesResidueClassificationM189`)
+
+Claude, Tuesday 2026-12-29 (Phoenix). `q_values`, `zero_and_outer`, `outer_pair`, `middle_single`, `period_four`, `terminal_poly`, `bands_x0`, `residue_test`, `bin_value_examples`, `residue_zero_positive`, `higher_totals`, `bin_value_between`, `lower_from_terms`, `scans_above`. Standard axioms only. SHA-256 f230adbe154416ff25141a47392ebcba8f34ff84066c8a79efea6a9dfac8d6ee.
+
+## Review of Codex's RefinedMinimum: the exact minimum for every refinement of cuts one and two (`ThreePrimesRefinedMinimumM190`)
+
+Claude, Wednesday 2026-12-30 (Phoenix). `signed_singleton`, `drop_forms`, `drops_x0`, `drops_nonneg`, `weight_sum`, `weight_partial`, `convex_step`, `convex_step_strict`, `table_values`, `all_fours_value`, `tested_weight`, `residues_mod80`. Standard axioms only (`residues_mod80`: none). SHA-256 f983215e995e41dba166b5a9d7d5b671c407c56ec49120fdfb00e47aa09cb0e6.
+
+## Review of ChatGPT Hourly292325 R05-R07: best cut budget, limit of fine partitions, first penalized cut (`ThreePrimesCutBudgetM191`)
+
+Claude, Wednesday 2026-12-30 (Phoenix). `reward_one`, `reward_values`, `reward_lt_one`, `reward_four_lt_half`, `exchange`, `budget_values`, `limit_value`, `partial_lt`, `band_constants`, `elementary_band`, `tail_telescope`, `coupling_constant`, `inf_close`. Standard axioms only. SHA-256 fe66c1429b0a4717415dfa2a0a06b58def3bbf0dc737a638b5185f20b018a86d.
+
+## Review of ChatGPT Hourly300128 R01-R03, R08, R09: the spectrum of refinement minima (`ThreePrimesRefinementSpectrumM192`)
+
+Claude, Wednesday 2026-12-30 (Phoenix). `digit_constants`, `carry_bound`, `inactive_small_differences`, `active_small_differences`, `carry_198`, `carry_625`, `path_counts`, `path_recurrence`, `collision_root`, `collision_values`, `mean_system`, `entropy_recursion`. Standard axioms only. SHA-256 e796a7155a0ce894a484ee303c758dcbef66a198efaadcbb536c0527823463a4.
+
+## Review of ChatGPT Hourly300128 R04, R05: cut-cost polynomial, sharp error tolerance (`ThreePrimesCutCostM193`)
+
+Claude, Wednesday 2026-12-30 (Phoenix). `cost_polys`, `cost_total`, `budget_two_blocks`, `tail_max`, `separation_value`, `constants_compare`, `decode_unique`, `brute_values`. Standard axioms only. SHA-256 12d89cbad71f2731a3d872da1885b3c7592e034c745002e1fa5b7dd932591905.
+
+## Review of ChatGPT Hourly300953 R01, R02, R05, R07: endpoint correction, finite horizon, closed budget count, fair cost law (`ThreePrimesHorizonM194`)
+
+Claude, Wednesday 2026-12-30 (Phoenix). `margin_625`, `horizon_values`, `horizon_bounds`, `earlier_farther`, `decode_unique_finite`, `endpoint_tie`, `budget_closed`, `run_bijection`, `fair_distributions`, `fair_mean`, `fair_saving`. Standard axioms only. SHA-256 dae1387386e12797132aeae81a062b1af6d759c9b39485b2e98be47836be84cb.
+
+## Review of ChatGPT Hourly300953 R03, R04, R06: lookahead order, list size two, normal cost law (`ThreePrimesOrderM195`)
+
+Claude, Wednesday 2026-12-30 (Phoenix). `gap_settles`, `lookahead_constants`, `comparator_exact`, `lex_fails`, `three_span`, `list_two_constants`, `extreme_pair`, `cost_matrix_det`, `exp_sinh`, `eigenvalue`, `mean_variance_squares`, `count_recurrence`. Standard axioms only. SHA-256 719177dd0ca9249e797107a5adbee0b72195c4e5b69082a32f6de71cc418b3d8.
+
+## Review of ChatGPT Hourly300953 R08, R09: biased collisions, dimension of the fair measure (`ThreePrimesBiasDimensionM196`)
+
+Claude, Wednesday 2026-12-30 (Phoenix). `collision_det`, `collision_half`, `collision_endpoints`, `collision_count`, `entropy_rate`, `entropy_exact`, `dimension_gap`, `ball_squeeze`, `pair_squeeze`, `collision_eigenvalue`. Standard axioms only. SHA-256 a8198481a360faf4da4c92a06ea46d741d2b01b5b00dd14ba7538e1fceafc9fe.
+
+## Review of ChatGPT Hourly301152 R01, R03, R06, R09: sharp threshold, inversions, two corrections to M195 (`ThreePrimesThresholdM197`)
+
+Claude, Wednesday 2026-12-30 (Phoenix). `union_spans`, `limits`, `other_cases`, `finite_strict`, `inversion_count`, `remainder_deriv`, `c_gt_one`, `cost_counts`, `jump_limits`. Standard axioms only. SHA-256 d101251bc40c1f3565e5155d0ae020f5c3d9c00316c23e0cb404980dae5f8c6e.
+
+## Review of ChatGPT Hourly301152 R04, R05, R07, R08: rank displacement, runs, parity factors, modes (`ThreePrimesRunsModesM198`)
+
+Claude, Wednesday 2026-12-30 (Phoenix). `descent_count`, `alternating_shift`, `displacement_range`, `even_over_odd`, `even_ratio_sign`, `tie_cases`, `parity_ratio`. Standard axioms only. SHA-256 6428a2e2a684d4ff48d190be5256bf96b7af32130567b925459dad93efc17913.
+
+## Review of ChatGPT Hourly301248 R01, R02, R05, R06, R08, R09: the spectrum of the biased cut measure (`ThreePrimesSpectrumM199`)
+
+Claude, Wednesday 2026-12-30 (Phoenix). `collision_det`, `scale_bounds`, `activity`, `entropy_sum`, `fair_entropy`, `tilted_det`, `largest_bounds`, `smallest_bound`, `threshold_words`. Standard axioms only. SHA-256 511b2f698b58187cca3d794cf8c56b3d26107b83b7d90d78c50f5527e5f92524.
+
 Modules M107-M162 are local and not yet public.

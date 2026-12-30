@@ -1,0 +1,14 @@
+import LeanCheck.ThreePrimesRefinementSpectrumM192
+
+#print axioms ThreePrimesRefinementSpectrumM192.digit_constants
+#print axioms ThreePrimesRefinementSpectrumM192.carry_bound
+#print axioms ThreePrimesRefinementSpectrumM192.inactive_small_differences
+#print axioms ThreePrimesRefinementSpectrumM192.active_small_differences
+#print axioms ThreePrimesRefinementSpectrumM192.carry_198
+#print axioms ThreePrimesRefinementSpectrumM192.carry_625
+#print axioms ThreePrimesRefinementSpectrumM192.path_counts
+#print axioms ThreePrimesRefinementSpectrumM192.path_recurrence
+#print axioms ThreePrimesRefinementSpectrumM192.collision_root
+#print axioms ThreePrimesRefinementSpectrumM192.collision_values
+#print axioms ThreePrimesRefinementSpectrumM192.mean_system
+#print axioms ThreePrimesRefinementSpectrumM192.entropy_recursion

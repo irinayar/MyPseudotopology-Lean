@@ -1,0 +1,14 @@
+import LeanCheck.ThreePrimesTerminationM184
+
+#print axioms ThreePrimesTerminationM184.dickson_pair
+#print axioms ThreePrimesTerminationM184.endpoint_integral
+#print axioms ThreePrimesTerminationM184.slope_update
+#print axioms ThreePrimesTerminationM184.gap_scaling
+#print axioms ThreePrimesTerminationM184.repeated_word_gap
+#print axioms ThreePrimesTerminationM184.word_fixed_point
+#print axioms ThreePrimesTerminationM184.large_slope_left
+#print axioms ThreePrimesTerminationM184.large_slope_right
+#print axioms ThreePrimesTerminationM184.eventual_sign
+#print axioms ThreePrimesTerminationM184.poisson_cutoff
+#print axioms ThreePrimesTerminationM184.search_data
+#print axioms ThreePrimesTerminationM184.search_values

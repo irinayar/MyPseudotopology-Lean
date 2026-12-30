@@ -1,0 +1,15 @@
+import LeanCheck.ThreePrimesCutBudgetM191
+
+#print axioms ThreePrimesCutBudgetM191.reward_one
+#print axioms ThreePrimesCutBudgetM191.reward_values
+#print axioms ThreePrimesCutBudgetM191.reward_lt_one
+#print axioms ThreePrimesCutBudgetM191.reward_four_lt_half
+#print axioms ThreePrimesCutBudgetM191.exchange
+#print axioms ThreePrimesCutBudgetM191.budget_values
+#print axioms ThreePrimesCutBudgetM191.limit_value
+#print axioms ThreePrimesCutBudgetM191.partial_lt
+#print axioms ThreePrimesCutBudgetM191.band_constants
+#print axioms ThreePrimesCutBudgetM191.elementary_band
+#print axioms ThreePrimesCutBudgetM191.tail_telescope
+#print axioms ThreePrimesCutBudgetM191.coupling_constant
+#print axioms ThreePrimesCutBudgetM191.inf_close

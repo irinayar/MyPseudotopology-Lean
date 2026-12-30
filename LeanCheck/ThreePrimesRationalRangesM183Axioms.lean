@@ -1,0 +1,14 @@
+import LeanCheck.ThreePrimesRationalRangesM183
+
+#print axioms ThreePrimesRationalRangesM183.minus_one_mod
+#print axioms ThreePrimesRationalRangesM183.multipliers
+#print axioms ThreePrimesRationalRangesM183.averages
+#print axioms ThreePrimesRationalRangesM183.cancellation
+#print axioms ThreePrimesRationalRangesM183.negative_terms
+#print axioms ThreePrimesRationalRangesM183.grid
+#print axioms ThreePrimesRationalRangesM183.constant_stop
+#print axioms ThreePrimesRationalRangesM183.recursion_step
+#print axioms ThreePrimesRationalRangesM183.no_positive_violation
+#print axioms ThreePrimesRationalRangesM183.branch_values
+#print axioms ThreePrimesRationalRangesM183.table
+#print axioms ThreePrimesRationalRangesM183.interior_minimum

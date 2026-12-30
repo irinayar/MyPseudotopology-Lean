@@ -1,0 +1,14 @@
+import LeanCheck.ThreePrimesTwoCutMinimumM188
+
+#print axioms ThreePrimesTwoCutMinimumM188.gap_value
+#print axioms ThreePrimesTwoCutMinimumM188.phase_numbers
+#print axioms ThreePrimesTwoCutMinimumM188.weights_at_x0
+#print axioms ThreePrimesTwoCutMinimumM188.omitted_negative
+#print axioms ThreePrimesTwoCutMinimumM188.four_forms
+#print axioms ThreePrimesTwoCutMinimumM188.profiles
+#print axioms ThreePrimesTwoCutMinimumM188.geometric_step
+#print axioms ThreePrimesTwoCutMinimumM188.radius_value
+#print axioms ThreePrimesTwoCutMinimumM188.terminal_increments
+#print axioms ThreePrimesTwoCutMinimumM188.in_old_interval
+#print axioms ThreePrimesTwoCutMinimumM188.descent
+#print axioms ThreePrimesTwoCutMinimumM188.annulus_index

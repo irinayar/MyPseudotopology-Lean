@@ -1,0 +1,14 @@
+import LeanCheck.ThreePrimesRefinedMinimumM190
+
+#print axioms ThreePrimesRefinedMinimumM190.signed_singleton
+#print axioms ThreePrimesRefinedMinimumM190.drop_forms
+#print axioms ThreePrimesRefinedMinimumM190.drops_x0
+#print axioms ThreePrimesRefinedMinimumM190.drops_nonneg
+#print axioms ThreePrimesRefinedMinimumM190.weight_sum
+#print axioms ThreePrimesRefinedMinimumM190.weight_partial
+#print axioms ThreePrimesRefinedMinimumM190.convex_step
+#print axioms ThreePrimesRefinedMinimumM190.convex_step_strict
+#print axioms ThreePrimesRefinedMinimumM190.table_values
+#print axioms ThreePrimesRefinedMinimumM190.all_fours_value
+#print axioms ThreePrimesRefinedMinimumM190.tested_weight
+#print axioms ThreePrimesRefinedMinimumM190.residues_mod80

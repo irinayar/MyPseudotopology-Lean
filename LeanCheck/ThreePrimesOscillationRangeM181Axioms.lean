@@ -1,0 +1,13 @@
+import LeanCheck.ThreePrimesOscillationRangeM181
+
+#print axioms ThreePrimesOscillationRangeM181.dist_triple
+#print axioms ThreePrimesOscillationRangeM181.partial_sums
+#print axioms ThreePrimesOscillationRangeM181.partial_sum_bound
+#print axioms ThreePrimesOscillationRangeM181.summation_by_parts
+#print axioms ThreePrimesOscillationRangeM181.series_bound
+#print axioms ThreePrimesOscillationRangeM181.extreme_phases
+#print axioms ThreePrimesOscillationRangeM181.T_values
+#print axioms ThreePrimesOscillationRangeM181.sign_pattern
+#print axioms ThreePrimesOscillationRangeM181.positive_part
+#print axioms ThreePrimesOscillationRangeM181.endpoint_range
+#print axioms ThreePrimesOscillationRangeM181.period_example

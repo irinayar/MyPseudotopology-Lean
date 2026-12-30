@@ -1,0 +1,9 @@
+import LeanCheck.ThreePrimesRunsModesM198
+
+#print axioms ThreePrimesRunsModesM198.descent_count
+#print axioms ThreePrimesRunsModesM198.alternating_shift
+#print axioms ThreePrimesRunsModesM198.displacement_range
+#print axioms ThreePrimesRunsModesM198.even_over_odd
+#print axioms ThreePrimesRunsModesM198.even_ratio_sign
+#print axioms ThreePrimesRunsModesM198.tie_cases
+#print axioms ThreePrimesRunsModesM198.parity_ratio

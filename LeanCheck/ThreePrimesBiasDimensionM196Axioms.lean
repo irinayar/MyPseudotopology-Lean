@@ -1,0 +1,12 @@
+import LeanCheck.ThreePrimesBiasDimensionM196
+
+#print axioms ThreePrimesBiasDimensionM196.collision_det
+#print axioms ThreePrimesBiasDimensionM196.collision_half
+#print axioms ThreePrimesBiasDimensionM196.collision_endpoints
+#print axioms ThreePrimesBiasDimensionM196.collision_count
+#print axioms ThreePrimesBiasDimensionM196.entropy_rate
+#print axioms ThreePrimesBiasDimensionM196.entropy_exact
+#print axioms ThreePrimesBiasDimensionM196.dimension_gap
+#print axioms ThreePrimesBiasDimensionM196.ball_squeeze
+#print axioms ThreePrimesBiasDimensionM196.pair_squeeze
+#print axioms ThreePrimesBiasDimensionM196.collision_eigenvalue

@@ -1,0 +1,9 @@
+matrix 204 : 1784 other patterns; bounds proved, smallest and largest for one pattern 0.0 2.2716
+matrix 216 : 1764 other patterns; bounds proved, smallest and largest for one pattern 0.0 2.2716
+matrix 218 : 1760 other patterns; bounds proved, smallest and largest for one pattern 0.0 2.2716
+matrix 204 : pairs of sites with four possible sites k: 64 ; joined sets: 65467 ; rejected at once: 46534 ; steps: 19167 ; complete sets of twelve: 0 ; seconds 952
+   EXCLUDED
+matrix 216 : pairs of sites with four possible sites k: 73 ; joined sets: 18250 ; rejected at once: 15493 ; steps: 2818 ; complete sets of twelve: 0 ; seconds 258
+   EXCLUDED
+matrix 218 : pairs of sites with four possible sites k: 71 ; joined sets: 15908 ; rejected at once: 14108 ; steps: 1822 ; complete sets of twelve: 0 ; seconds 152
+   EXCLUDED

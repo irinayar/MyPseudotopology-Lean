@@ -1,0 +1,3 @@
+oversized false contradiction: accepted, true = (False, False)
+true contradiction: accepted, true = (True, True)
+random combinations with multipliers up to 10^13: the check agrees with Python integers; false 3009  true 991

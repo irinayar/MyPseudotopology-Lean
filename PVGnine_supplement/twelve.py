@@ -82,17 +82,18 @@ class Checker:
             q=~q; v=w[q]; j=iw[q]; x=C[v,4]; ok=(x>=0)&(x<12); x=x*ok; A[v]=C[v,10:]; o[v]=ok&fine[j]&~neg[v]&(A[v]>=0).all(1)&(A[v]<=W[j,x]).all(1); B[v]=80
         w=np.nonzero(kind==7)[0]; o[w]=code[ev[w]]==7
         if not o.all(): s.err.append(('constraint',int((~o).sum())))
-        M=(1<<31)-1; V=np.c_[A,B]; big=np.abs(V).max(1)>(1<<27)
-        Sl=np.zeros((ne,13),np.int64); Sh=np.zeros((ne,13),np.int64)
-        st=np.r_[0,np.cumsum(cn)]; Zl=np.r_[np.zeros((1,13),np.int64),np.cumsum(V*lam_lo[:,None],axis=0)]; Zh=np.r_[np.zeros((1,13),np.int64),np.cumsum(V*lam_hi[:,None],axis=0)]   # differences are right also after wrap-around
-        Sl=Zl[st[1:]]-Zl[st[:-1]]; Sh=Zh[st[1:]]-Zh[st[:-1]]; Sh=Sh+(Sl>>31); Sl=Sl&M; hard=(np.abs(Sh)>(1<<27)).any(1); T_=(Sh<<31)+Sl
-        ok=8*np.minimum(T_[:,:12],0).sum(1)>T_[:,12]
-        for e in np.nonzero(need&(hard|(np.bincount(ev[big],minlength=ne)>0)))[0]:
-            z=[0]*13
-            for t in range(st[e],st[e+1]):
-                l=int(lam_lo[t])+(int(lam_hi[t])<<31)
-                for x in range(13): z[x]+=l*int(V[t,x])
-            ok[e]=8*sum(min(0,a) for a in z[:12])>z[12]
+        # exact arithmetic: a small entry in a condition and a multiplier with at most 13 digits are required, all sums are right modulo 2^64, and they are used only if they are known to be small
+        if (np.abs(C[:,4:])>(1<<20)).any() or (np.abs(C[:,1])>(1<<24)).any() or (lam_lo<0).any() or (lam_lo>>31).any() or (np.abs(lam_hi)>5000).any(): s.err.append('size'); ok=np.zeros(ne,bool)
+        else:
+            V=np.c_[A,B]; lam=(lam_hi<<31)+lam_lo; st=np.r_[0,np.cumsum(cn)]
+            Z=np.r_[np.zeros((1,13),np.int64),np.cumsum(V*lam[:,None],axis=0)]; T_=Z[st[1:]]-Z[st[:-1]]       # right modulo 2^64
+            big=np.bincount(ev,weights=np.abs(V).max(1).astype(float)*np.abs(lam).astype(float),minlength=ne)   # no sum of the event is larger than this, up to rounding
+            hard=(big>2.0**61)|(np.abs(T_)>(1<<56)).any(1); ok=8*np.minimum(T_[:,:12],0).sum(1)>T_[:,12]
+            for e in np.nonzero(need&hard)[0]:
+                z=[0]*13
+                for t in range(st[e],st[e+1]):
+                    for x in range(13): z[x]+=int(lam[t])*int(V[t,x])
+                ok[e]=8*sum(min(0,a) for a in z[:12])>z[12]
         if not ok[need].all(): s.err.append(('certificate',int((~ok[need]).sum())))
 FT=ct.CFUNCTYPE(ct.c_int,ct.c_int,ct.c_int)
 def job(z):

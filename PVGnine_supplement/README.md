@@ -24,6 +24,7 @@ Compile `twelve.c` and `pairsecond.c` first; the command is in the first lines. 
 | `python overlap.py matrices29_d6.json` | Not used in a proof. Integers only. Two conditions on the matrix of a law with exactly 29 classes, tested on the 5298 matrices. No matrix satisfies both. Output: `overlap.txt`. |
 | `python twelve.py control` | Damaged logs must be rejected by the check. If one exclusion is left out of a log, a second direct reading of the log must agree with the check. Ten minutes or less. Output: `twelve_control.txt`. |
 | `python twelve_exact.py` | A separate reading of a sample of the contradictions, written from the conditions and not from `Checker`. |
+| `Checker`, new version | On 2026-12-30 the integer arithmetic of `Checker` in `twelve.py` and `classes29/classes.py` was corrected. The old version could accept a false contradiction with multipliers above 10^13, because a sum left the range of 64-bit integers. `twelve.c` and `classes.c` never write such multipliers. The search and the list of `classes.py` and the tests of `twelve.py` were repeated with the new version, with the same results. |
 | `python twelve_planted.py 12` | A test that the search does not lose solutions: with weaker conditions some sets are allowed, and the search must find exactly those for which a separate program finds no contradiction. Two minutes. |
 
 **Second step: a second pair of sites, and the other patterns.** The probabilities are written in the unit 1/340.
@@ -52,6 +53,7 @@ A class consists of a pattern and its opposite. The programs are in the folder `
 | `python classes.py list 12` | **Used in a proof.** All 1098 matrices for the four special sites, counted in two ways. 867 of them are excluded by the conditions for six sites, with the check. It writes the other 231 to `classes_roots.npy`. Output: `classes_list.txt`. |
 | `python classes.py search 12` | **Used in a proof.** The complete search for 230 of the 231 matrices. The class `Checker` reads the log of every search, tests every contradiction with integers and makes sure that no case was left out. There is no solution. It writes `classes_done.jsonl`. Output: `classes_search.txt`. |
 | `python classes.py count` | The total numbers. Output: `classes_count.txt`. |
+| `python overflow.py` | A test of the arithmetic in `Checker`. A false contradiction with multipliers of 17 digits must be rejected, a true contradiction must be accepted, and 4000 random combinations must give the same result as Python integers. Output: `overflow.txt`. |
 
 **Second part: the last matrix.** Its rows are 0, 0, 0, 0, 7, 7, 11, 11, 13, 13, 14, 14. The article shows by hand which structure follows. `structure.py` tests this structure on the 356 sets of `sets12.json`.
 
@@ -127,7 +129,7 @@ The outputs are in the `.txt` files with the same names.
 | `python sevenorbits.py` | A second look at the case of 7 orbits and 8 fixed classes with five or six cycles: goes through all possible sums on the triples and tests the moments by linear programs in floating point. It finds no case. The proposition has a proof by hand; this is only a check. About one minute. |
 | `python large29.py matrices29_d6.json` | Integers only. For each of the 5298 matrices, the largest number of classes that can have the probability 4/85 at the same time. |
 | `python pinrange.py` | Numerical checks of the range of the entropy that two pins leave, of the bounds for extra pins, and of the stability statement. |
-| `python pins_more.py` | Exact checks of the last two parts of the proposition on pins: pins chosen after the missing edges are known, and any number of pins with dependent errors. |
+| `python pins_more.py` | Exact checks of parts (x) to (xv) of the proposition on pins: pins chosen after the missing edges are known, any number of pins with dependent errors, the worst dependence, pins on a cycle, the rule with one edge removed or contracted, and the error probabilities from three reports. |
 
 ## Symmetries of laws with 29 classes
 

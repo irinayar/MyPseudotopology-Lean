@@ -16,3 +16,10 @@ Definitions as in Section 3 of TwoPrimes VIII: J(D) is the first rank j at which
 
 The 240 MB array J(D), D <= 6e7, is not stored; rerun `scan 60000000` (about two minutes).
 The reduction rests on Theorems 3.15 and 3.16 of the article; only D <= 160 was checked against the definition.
+
+## Replay of the ChatGPT delivery Hourly301853 (R03-R10)
+
+| file | what it does |
+| --- | --- |
+| check301853.py, check301853_out.txt | reads the array J(D), D <= 6e7 (path inside; regenerate with `jd_scan2.py scan 60000000`) and checks: exact classification of nonpositive deviations (only D = n^2 + 1), count of D with J(D) <= sqrt D + 1, J(D+1) <= J(D) + 1, threshold counts on upper half intervals, and the exact count of D with J(D) = j in the last window of rank j (0 mismatches for 5 <= j <= 7744) |
+| r04_and_max.py, r04_and_max_out.txt | greedy minimum cover of 3..37 by r = 1 witnesses (14 intervals) and the window maxima of Z_D against (ln n / B)^(2/3) - a |

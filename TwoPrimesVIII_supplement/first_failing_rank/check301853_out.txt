@@ -1,0 +1,17 @@
+N = 60000000
+R07: nonpositive count 7744  of the form n^2+1: 7744  first [5, 10, 17, 26, 37]
+R07: all D<=N of form n^2+1, n>=3 are nonpositive: True  J=n there: True
+R07: nonpositive at square D: False
+R07: exact zero deviations (J == sqrt D): 0
+R07/R08: nonpositive up to 4000000 1998
+R07/R08: nonpositive up to 6000000 2448
+R10: max J(D+1)-J(D) = 1  min -121
+R06: X=1000000 count=43045  (4/3)X^(3/4)=42164 ratio=1.0209
+R06: X=4000000 count=121097  (4/3)X^(3/4)=119257 ratio=1.0154
+R06: X=10000000 count=240078  (4/3)X^(3/4)=237104 ratio=1.0125
+R06: X=30000000 count=545714  (4/3)X^(3/4)=540480 ratio=1.0097
+R06: X=60000000 count=916431  (4/3)X^(3/4)=908975 ratio=1.0082
+R08: E=250000  Z<=0.5: 52382  Z<=1: 91710  n=125000 mean=0.74085 max=4.21546 at 140334
+R08: E=1000000  Z<=0.5: 198368  Z<=1: 356048  n=500000 mean=0.77084 max=4.89201 at 872688
+R08: E=4000000  Z<=0.5: 755714  Z<=1: 1388285  n=2000000 mean=0.79729 max=5.14125 at 2394856
+R09: j in [5, 7745): mismatches between #{D in window: J=j} and the formula: 0; first []

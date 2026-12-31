@@ -1,0 +1,31 @@
+sqrt(L/2) = 0.5887, sqrt(L) = 0.8326
+exact regime x < sqrt(L/2): observed A_min fraction minus 2 c x^2 / L
+x      2cx^2/L  n=12 diff   n=13 diff   n=14 diff   n=15 diff   n=16 diff   n=17 diff   n=18 diff 
+0.10   0.00877  -0.00046   -0.00022   +0.00002   +0.00002   -0.00001   -0.00001   -0.00000   
+0.20   0.03508  +0.00011   +0.00009   -0.00004   -0.00004   -0.00002   -0.00003   +0.00002   
+0.30   0.07893  -0.00073   +0.00021   +0.00006   -0.00025   -0.00001   +0.00005   -0.00002   
+0.40   0.14033  -0.00005   -0.00012   -0.00004   -0.00011   +0.00009   +0.00004   -0.00004   
+0.50   0.21926  -0.00128   -0.00016   -0.00009   -0.00006   -0.00001   +0.00003   -0.00003   
+0.55   0.26531  -0.00089   -0.00004   +0.00014   -0.00014   -0.00016   -0.00006   -0.00000   
+0.58   0.29504  +0.00115   -0.00046   -0.00066   +0.00022   +0.00005   -0.00002   +0.00004   
+largest |diff| in this table:  n=12: 0.00128  n=13: 0.00046  n=14: 0.00066  n=15: 0.00025  n=16: 0.00016  n=17: 0.00006  n=18: 0.00004
+single maps, x < sqrt(L): observed T and U fraction minus c x^2 / L, largest n
+x=0.20  c x^2/L=0.01754  T -0.00060  U +0.00062
+x=0.50  c x^2/L=0.10963  T -0.00062  U +0.00059
+x=0.70  c x^2/L=0.21488  T -0.00073  U +0.00081
+x=0.80  c x^2/L=0.28066  T -0.00068  U +0.00070
+x=0.83  c x^2/L=0.30210  T -0.00090  U +0.00088
+bounds for sqrt(L/2) <= x < sqrt(L), largest n:  lower c(x^2/L+L/(4x^2)) <= observed <= upper 2 c x^2/L
+x=0.5900  lower 0.3040  observed 0.3052  upper 0.3053   inside: True
+x=0.6200  lower 0.3056  observed 0.3370  upper 0.3371   inside: True
+x=0.7000  lower 0.3224  observed 0.4254  upper 0.4298   inside: True
+x=0.8000  lower 0.3630  observed 0.5343  upper 0.5613   inside: True
+x=0.8300  lower 0.3786  observed 0.5653  upper 0.6042   inside: True
+parity bias of the single maps at x=0.5: (T-U)/(T+U) for every n (0 iff floor(2^theta) odd and even are equally frequent among the counted fractions)
+n=12  T 0.10508  U 0.11290  (T-U)/(T+U) = -0.03587   count T 215  U 231
+n=13  T 0.11334  U 0.10576  (T-U)/(T+U) = +0.03456   count T 464  U 433
+n=14  T 0.10891  U 0.11026  (T-U)/(T+U) = -0.00613   count T 892  U 903
+n=15  T 0.10701  U 0.11220  (T-U)/(T+U) = -0.02367   count T 1753  U 1838
+n=16  T 0.11219  U 0.10706  (T-U)/(T+U) = +0.02339   count T 3676  U 3508
+n=17  T 0.10967  U 0.10962  (T-U)/(T+U) = +0.00021   count T 7187  U 7184
+n=18  T 0.10901  U 0.11022  (T-U)/(T+U) = -0.00553   count T 14288  U 14447

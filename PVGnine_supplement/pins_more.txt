@@ -1,0 +1,5 @@
+(x) all n<=11, k<=5: differences from 1+k(k-1)/n: 0
+(xi) 1000 random laws, 1 to 5 pins: best guess equal exactly, largest difference of the entropies 5.6e-16
+three pins, each wrong with probability 1/3, exactly one wrong : 0
+three pins, each wrong with probability 1/3, all three wrong together : 1/3
+three pins, each wrong with probability 1/3, independent : 7/27

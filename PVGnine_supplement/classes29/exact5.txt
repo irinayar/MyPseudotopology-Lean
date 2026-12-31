@@ -1,0 +1,2 @@
+types 9161 classes excluded by stuff, kernel, witness; pairs excluded, kept; classes kept [46313600, 1746628, 2603998, 58166, 9698, 124358] 113 s
+kept pairs as before True

@@ -1,0 +1,3 @@
+pairs 9698 types 4721 with one certificate 4609 others 112
+ten items 4609 entries 4609 accepted 4609
+not accepted []

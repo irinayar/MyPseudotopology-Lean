@@ -1,0 +1,2 @@
+matrices 231 finished 230 without a solution 230 accepted 230 errors 0 left for later 0 nodes 1906177 exclusions 87185538
+open: [[16, 16, 16, 16, 23, 23, 27, 27, 29, 29, 30, 30]]

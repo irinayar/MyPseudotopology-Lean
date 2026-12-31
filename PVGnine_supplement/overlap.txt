@@ -1,0 +1,3 @@
+5298 matrices
+5285 column sums
+13 three common sites, sum 117

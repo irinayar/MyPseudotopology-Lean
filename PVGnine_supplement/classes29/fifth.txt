@@ -1,0 +1,2 @@
+types 9161 candidates 124358 eigenvalue histogram [30326 25898  1942     0     0     0  9698] 137 s
+types with a fifth pair 2100 fifth pairs 9698

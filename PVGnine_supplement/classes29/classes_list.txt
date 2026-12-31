@@ -1,0 +1,2 @@
+matrices up to permutations of the rows 17308  and of the columns 1098 (also by the lemma of Burnside)
+excluded by the six sites, every exclusion checked: 867  left 231

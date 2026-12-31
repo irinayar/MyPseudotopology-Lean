@@ -1,0 +1,24 @@
+200 Counter({('closed', True): 152, ('bound', None): 48}) 20 s
+400 Counter({('closed', True): 304, ('bound', None): 96}) 28 s
+600 Counter({('closed', True): 462, ('bound', None): 138}) 39 s
+800 Counter({('closed', True): 610, ('bound', None): 190}) 49 s
+1000 Counter({('closed', True): 768, ('bound', None): 232}) 60 s
+1200 Counter({('closed', True): 924, ('bound', None): 276}) 69 s
+1400 Counter({('closed', True): 1081, ('bound', None): 319}) 79 s
+1600 Counter({('closed', True): 1236, ('bound', None): 364}) 93 s
+1800 Counter({('closed', True): 1389, ('bound', None): 411}) 100 s
+2000 Counter({('closed', True): 1548, ('bound', None): 452}) 114 s
+2200 Counter({('closed', True): 1700, ('bound', None): 500}) 121 s
+2400 Counter({('closed', True): 1847, ('bound', None): 553}) 132 s
+2600 Counter({('closed', True): 2002, ('bound', None): 598}) 141 s
+2800 Counter({('closed', True): 2155, ('bound', None): 645}) 149 s
+3000 Counter({('closed', True): 2302, ('bound', None): 698}) 158 s
+3200 Counter({('closed', True): 2442, ('bound', None): 758}) 167 s
+3400 Counter({('closed', True): 2600, ('bound', None): 800}) 180 s
+3600 Counter({('closed', True): 2755, ('bound', None): 845}) 189 s
+3800 Counter({('closed', True): 2912, ('bound', None): 888}) 197 s
+4000 Counter({('closed', True): 3060, ('bound', None): 940}) 210 s
+4200 Counter({('closed', True): 3204, ('bound', None): 996}) 220 s
+4400 Counter({('closed', True): 3364, ('bound', None): 1036}) 230 s
+4600 Counter({('closed', True): 3514, ('bound', None): 1086}) 239 s
+types 4609 Counter({('closed', True): 3522, ('bound', None): 1087}) others 112 240 s

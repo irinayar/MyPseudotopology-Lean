@@ -6,6 +6,8 @@ Python 3 with `numpy` and `scipy`. Run everything inside this folder. `F` stands
 
 **The proof that no boundary law on 18 sites uses exactly 29 patterns, so that S(18) = 30, depends on Theorem 1.1 and on the programs of the next section.**
 
+**The proof that no boundary law on 18 sites uses exactly 29 classes depends on the programs in the folder `classes29`.**
+
 ## No law with exactly 29 patterns
 
 Compile `twelve.c` and `pairsecond.c` first; the command is in the first lines. Run the programs in the given order. The last argument 14 is the number of processes.
@@ -18,6 +20,8 @@ Compile `twelve.c` and `pairsecond.c` first; the command is in the first lines. 
 | `python twelve_all.py 14` | **Used in a proof.** The complete search for the other twelve sites, for all 5487 matrices, with the check of every step. Three matrices are divided into parts. Two matrices, 541 and 583, have solutions: 40016 and 4320. About one hour. It writes `twelve_all.pkl`. Output: `twelve_all.txt`. |
 | `python twelve_complete.py 14` | **Used in a proof.** The logs for the matrices 541 and 583 again: every log is complete, the only cases left are the solutions, and they are the same as before. |
 | `python classes12.py` | **Used in a proof.** The probabilities of the twelve patterns are determined in every solution: four times 5/170 and eight times 7.5/170. Up to symmetry there are 356 sets. It writes `sets12.json`. |
+| `python equality.py 4` | Not used in a proof. For the 356 sets it looks for all integer vectors that give equality in condition (d) and counts the balanced patterns that this leaves. No vector contradicts (d). |
+| `python overlap.py matrices29_d6.json` | Not used in a proof. Integers only. Two conditions on the matrix of a law with exactly 29 classes, tested on the 5298 matrices. No matrix satisfies both. Output: `overlap.txt`. |
 | `python twelve.py control` | Damaged logs must be rejected by the check. If one exclusion is left out of a log, a second direct reading of the log must agree with the check. Ten minutes or less. Output: `twelve_control.txt`. |
 | `python twelve_exact.py` | A separate reading of a sample of the contradictions, written from the conditions and not from `Checker`. |
 | `python twelve_planted.py 12` | A test that the search does not lose solutions: with weaker conditions some sets are allowed, and the search must find exactly those for which a separate program finds no contradiction. Two minutes. |
@@ -36,6 +40,34 @@ Compile `twelve.c` and `pairsecond.c` first; the command is in the first lines. 
 | `python reader29_test.py` | Tests of `reader29.py`. The known law with 30 patterns must satisfy all conditions, with the numbers for 29 patterns changed accordingly. Damaged contradictions must be rejected, except when they are still true. |
 
 The outputs are in the `.txt` files with the same names; for the two runs of `certify29.py` and `reader29.py` they end with `_2` and `_3`. The `.pkl` files are written by the programs.
+
+## No law with exactly 29 classes
+
+A class consists of a pattern and its opposite. The programs are in the folder `classes29`. Run them inside that folder, in the given order, with this folder's `sets12.json`, `twelve_roots.npy` and `twelve_lattice.h` in place. Compile `classes.c`, `eight.c` and `again8.c` first; the command is in the first lines. An argument 12 is the number of processes. Weights are counted in the unit 1/170 or in a fraction of it.
+
+**First part: the twelve classes with equal values at two sites with C = -5.**
+
+| Command | What it does |
+|---|---|
+| `python classes.py list 12` | **Used in a proof.** All 1098 matrices for the four special sites, counted in two ways. 867 of them are excluded by the conditions for six sites, with the check. It writes the other 231 to `classes_roots.npy`. Output: `classes_list.txt`. |
+| `python classes.py search 12` | **Used in a proof.** The complete search for 230 of the 231 matrices. The class `Checker` reads the log of every search, tests every contradiction with integers and makes sure that no case was left out. There is no solution. It writes `classes_done.jsonl`. Output: `classes_search.txt`. |
+| `python classes.py count` | The total numbers. Output: `classes_count.txt`. |
+
+**Second part: the last matrix.** Its rows are 0, 0, 0, 0, 7, 7, 11, 11, 13, 13, 14, 14. The article shows by hand which structure follows. `structure.py` tests this structure on the 356 sets of `sets12.json`.
+
+| Command | What it does |
+|---|---|
+| `python eight.py` | **Used in a proof.** All sets of eight classes in the first four splits that satisfy the conditions for pairs. |
+| `python psd8.py`, then `python orb8.py` | **Used in a proof.** The sets for which the remaining matrix can have no negative direction, and the same up to symmetry. `psd8.py` uses floating-point numbers; the next program confirms it. |
+| `python again8.py 12`, then `python cmp8.py` | **Used in a proof.** The same enumeration again, in another order and with integers only. `cmp8.py` compares the two lists and looks for the 356 known sets in them. |
+| `python filt8.py` | **Used in a proof.** Excludes sets of eight classes by the condition for one balanced pattern. `control.py` computes a witness for every excluded set again. |
+| `python fifth.py`, then `python exact5.py 12` | **Used in a proof.** All possible pairs of classes in a fifth split. `fifth.py` uses floating-point numbers. `exact5.py` confirms every exclusion with vectors with integer entries and finds the same pairs. |
+| `python lpfive.py`, `python five_orb.py`, `python cert10.py 12` | **Used in a proof.** Sets of ten classes up to symmetry, and one certificate in whole numbers for each set that one linear program excludes. |
+| `python finish.py 12` | **Used in a proof.** The other 112 sets: six cases for each, with a list of bounds and a contradiction, all in whole numbers. It writes the folder `last`. |
+| `python reader.py ten 12` and `python reader.py last 12` | **Checks these certificates with integers and fractions only.** It does not search and does not use linear programs. Outputs: `reader_ten.txt`, `reader_last.txt`. |
+| `python control.py` | Tests. Damaged certificates must be rejected, except when they are still true. |
+
+`tree.py` and `orb10.py` are used by the other programs. The outputs are in the `.txt` files with the names of the programs. The `.npy`, `.npz`, `.pkl` and `.jsonl` files are written by the programs.
 
 ## Theorem 1.1
 
@@ -95,6 +127,7 @@ The outputs are in the `.txt` files with the same names.
 | `python sevenorbits.py` | A second look at the case of 7 orbits and 8 fixed classes with five or six cycles: goes through all possible sums on the triples and tests the moments by linear programs in floating point. It finds no case. The proposition has a proof by hand; this is only a check. About one minute. |
 | `python large29.py matrices29_d6.json` | Integers only. For each of the 5298 matrices, the largest number of classes that can have the probability 4/85 at the same time. |
 | `python pinrange.py` | Numerical checks of the range of the entropy that two pins leave, of the bounds for extra pins, and of the stability statement. |
+| `python pins_more.py` | Exact checks of the last two parts of the proposition on pins: pins chosen after the missing edges are known, and any number of pins with dependent errors. |
 
 ## Symmetries of laws with 29 classes
 

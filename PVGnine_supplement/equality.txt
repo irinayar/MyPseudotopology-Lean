@@ -1,0 +1,1 @@
+sets 356 patterns 407408 after equality 248120 per set 178 1288 pairs +-a 19 49 odd vectors below 180: 0

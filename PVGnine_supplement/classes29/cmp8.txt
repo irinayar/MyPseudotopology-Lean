@@ -1,0 +1,2 @@
+types 32299 first enumeration 32299 equal True
+known sets found 356 of 356 types 88

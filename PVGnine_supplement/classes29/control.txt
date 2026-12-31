@@ -1,0 +1,9 @@
+balanced vectors 24310
+excluded types 23138 each has a balanced x with sum>80: True 47 s
+kept types 9161 none has one: True
+classes of ten 4721 invariants equal 4721 sets 9698 67 s
+balanced vectors 24310
+balanced vectors 24310
+balanced vectors 24310
+damaged lists [accepted, rejected]; a list from which a bound was dropped may still be a proof {('max', 'Q'): [0, 52], ('leaf', 'Q'): [0, 44], ('max', 'smaller'): [0, 24], ('leaf', 'drop'): [0, 44], ('max', 'drop'): [28, 15], ('light', 'drop'): [0, 5]} 131 s
+random weights: bound respected 200 of 200

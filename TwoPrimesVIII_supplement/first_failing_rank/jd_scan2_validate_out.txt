@@ -1,0 +1,1 @@
+validated D=5..160, mismatches 0

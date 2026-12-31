@@ -1,0 +1,6 @@
+window  a   ratio observed/predicted P(Z>c), a fixed from c=1, c=2,3,4
+16 0.278 [np.float64(0.785), np.float64(0.374), np.float64(0.0)]
+18 0.225 [np.float64(0.798), np.float64(0.526), np.float64(0.179)]
+20 0.182 [np.float64(0.855), np.float64(0.569), np.float64(0.312)]
+22 0.147 [np.float64(0.866), np.float64(0.658), np.float64(0.455)]
+24 0.118 [np.float64(0.905), np.float64(0.745), np.float64(0.555)]

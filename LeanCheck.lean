@@ -1350,6 +1350,12 @@ import LeanCheck.ThreePrimesRunsModesM198
 import LeanCheck.ThreePrimesRunsModesM198Axioms
 import LeanCheck.ThreePrimesSpectrumM199
 import LeanCheck.ThreePrimesSpectrumM199Axioms
+import LeanCheck.ThreePrimesSkipTwoM200
+import LeanCheck.ThreePrimesSkipTwoM200Axioms
+import LeanCheck.ThreePrimesBiasInferenceM201
+import LeanCheck.ThreePrimesBiasInferenceM201Axioms
+import LeanCheck.ThreePrimesMultilistM202
+import LeanCheck.ThreePrimesMultilistM202Axioms
 
 import LeanCheck.PVGEightSupport
 import LeanCheck.PVGEightSupportAxioms

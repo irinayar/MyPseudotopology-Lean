@@ -1,0 +1,12 @@
+import LeanCheck.ThreePrimesMultilistM202
+
+#print axioms ThreePrimesMultilistM202.tail_fixed_points
+#print axioms ThreePrimesMultilistM202.sorted_lists
+#print axioms ThreePrimesMultilistM202.endpoints_increasing
+#print axioms ThreePrimesMultilistM202.window_minima
+#print axioms ThreePrimesMultilistM202.span_lower
+#print axioms ThreePrimesMultilistM202.window_mono
+#print axioms ThreePrimesMultilistM202.fits
+#print axioms ThreePrimesMultilistM202.three_window
+#print axioms ThreePrimesMultilistM202.earlier_cost
+#print axioms ThreePrimesMultilistM202.two_overlap

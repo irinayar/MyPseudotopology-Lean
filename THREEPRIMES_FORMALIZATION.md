@@ -802,4 +802,16 @@ Claude, Wednesday 2026-12-30 (Phoenix). `descent_count`, `alternating_shift`, `d
 
 Claude, Wednesday 2026-12-30 (Phoenix). `collision_det`, `scale_bounds`, `activity`, `entropy_sum`, `fair_entropy`, `tilted_det`, `largest_bounds`, `smallest_bound`, `threshold_words`. Standard axioms only. SHA-256 511b2f698b58187cca3d794cf8c56b3d26107b83b7d90d78c50f5527e5f92524.
 
+## Review of Codex SkipTwo: cut one without cut two, two exact minimum tests (`ThreePrimesSkipTwoM200`)
+
+Claude, Wednesday 2026-12-30 (Phoenix). `singleton_identities`, `errors_small`, `first_step`, `small_E`, `nine_step`, `iterate`, `geometric_constant`, `w0_bound`, `first_drop`, `constraint_closes`, `phases`, `singleton_bound`, `successor_weights`, `supporting_line`, `slope_constants`, `stated_values`. Standard axioms only. SHA-256 132a7a02087190a297af3f451dea0f822f01fb72c96deb453392312890372758.
+
+## Review of ChatGPT Hourly301248 R03, R04, R07, R10: inference and fluctuations in the biased cut model (`ThreePrimesBiasInferenceM201`)
+
+Claude, Wednesday 2026-12-30 (Phoenix). `rows_stochastic`, `stationary_activity`, `inspected_counts`, `below_four`, `fair_fraction`, `fisher_per_trial`, `kl_second_derivative`, `estimator_variance`, `martingale_step`, `perron_vector`, `tilted_rows`, `legendre`, `counting_root`. Standard axioms only. SHA-256 8c24ac5cab2455c900500579fcb155333b14b78197e7ce20bb9687dcca5fe1d2.
+
+## Review of ChatGPT Hourly301152 R02: exact thresholds for several prefixes (`ThreePrimesMultilistM202`)
+
+Claude, Wednesday 2026-12-30 (Phoenix). `tail_fixed_points`, `sorted_lists`, `endpoints_increasing`, `window_minima`, `span_lower`, `window_mono`, `fits`, `three_window`, `earlier_cost`, `two_overlap`. Standard axioms only. SHA-256 be05ce3388bbcce06b03dfc7d6255857009c76c5b41491c9f98f1289e156fe6e.
+
 Modules M107-M162 are local and not yet public.

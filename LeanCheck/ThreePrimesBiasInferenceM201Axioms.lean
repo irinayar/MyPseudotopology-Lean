@@ -1,0 +1,15 @@
+import LeanCheck.ThreePrimesBiasInferenceM201
+
+#print axioms ThreePrimesBiasInferenceM201.rows_stochastic
+#print axioms ThreePrimesBiasInferenceM201.stationary_activity
+#print axioms ThreePrimesBiasInferenceM201.inspected_counts
+#print axioms ThreePrimesBiasInferenceM201.below_four
+#print axioms ThreePrimesBiasInferenceM201.fair_fraction
+#print axioms ThreePrimesBiasInferenceM201.fisher_per_trial
+#print axioms ThreePrimesBiasInferenceM201.kl_second_derivative
+#print axioms ThreePrimesBiasInferenceM201.estimator_variance
+#print axioms ThreePrimesBiasInferenceM201.martingale_step
+#print axioms ThreePrimesBiasInferenceM201.perron_vector
+#print axioms ThreePrimesBiasInferenceM201.tilted_rows
+#print axioms ThreePrimesBiasInferenceM201.legendre
+#print axioms ThreePrimesBiasInferenceM201.counting_root

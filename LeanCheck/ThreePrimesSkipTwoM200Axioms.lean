@@ -1,0 +1,18 @@
+import LeanCheck.ThreePrimesSkipTwoM200
+
+#print axioms ThreePrimesSkipTwoM200.singleton_identities
+#print axioms ThreePrimesSkipTwoM200.errors_small
+#print axioms ThreePrimesSkipTwoM200.first_step
+#print axioms ThreePrimesSkipTwoM200.small_E
+#print axioms ThreePrimesSkipTwoM200.nine_step
+#print axioms ThreePrimesSkipTwoM200.iterate
+#print axioms ThreePrimesSkipTwoM200.geometric_constant
+#print axioms ThreePrimesSkipTwoM200.w0_bound
+#print axioms ThreePrimesSkipTwoM200.first_drop
+#print axioms ThreePrimesSkipTwoM200.constraint_closes
+#print axioms ThreePrimesSkipTwoM200.phases
+#print axioms ThreePrimesSkipTwoM200.singleton_bound
+#print axioms ThreePrimesSkipTwoM200.successor_weights
+#print axioms ThreePrimesSkipTwoM200.supporting_line
+#print axioms ThreePrimesSkipTwoM200.slope_constants
+#print axioms ThreePrimesSkipTwoM200.stated_values

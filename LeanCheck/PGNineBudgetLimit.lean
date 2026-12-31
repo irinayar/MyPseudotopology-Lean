@@ -1,7 +1,7 @@
 import Mathlib
 
 /-!
-# PGnine, Remark `rem:weightcompare`(14): the large budget limit
+# PGnine, Remark `rem:weightcompare`(17): the large budget limit
 
 * `excess_le`: `p_v(F) ≤ c p_u(F) + Σ_F (v_i - c u_i)_+` (upper bound by an admissible slope).
 * `greedy_stop`: if the input weights are at most `B` and the partial sums exceed `t ≥ 0`,

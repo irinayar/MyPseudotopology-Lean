@@ -1,0 +1,4 @@
+signed types 116 constant on the cycles 12
+sets of six vectors with products <=0 0 with free weights 0 solutions up to names 0 0 s
+signed types 212 constant on the cycles 0
+sets of six vectors with products <=0 1776 with free weights 0 solutions up to names 0 5 s

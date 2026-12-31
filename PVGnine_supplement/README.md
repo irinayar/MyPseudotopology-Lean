@@ -161,5 +161,7 @@ The theorem that a law with 29 classes on 18 sites has no symmetry of odd prime 
 | `python designs.py`, then `python ninehand_check.py` | Exact checks of the identities in the hand proof that at most nine patterns have a probability above 3/68. One minute. |
 | `python laws30.py` | **Used in a proof.** The three counts for the laws with 30 classes on 18 sites (12 sets of classes, 47 and 27 laws with 30 patterns): it lists the 840 planes and 5040 grid graphs on nine points and counts orbits, directly and with the lemma of Burnside. It also checks the equations for a boundary law with integers. 45 seconds. |
 | `python check30.py` | A second check that no two of the 12 sets of classes are equal up to permutations of the sites and signs of the patterns. It uses only the 30 x 18 matrices of the patterns, which it takes from `laws30.py`. A few minutes. |
+| `python symmetry30.py 7` and `python symmetry30.py 5` | **Used in a proof.** Laws with exactly 30 classes on 18 sites have no symmetry of order 7 with two cycles or of order 5 with three cycles: it lists all sets of six vectors of sums over the orbits with products at most 0 and solves the linear equations for the weights with fractions. A few seconds. |
+| `python symmetry30_check.py 18 7 2` and `18 5 3` | The same two cases with a different calculation, for any number of sites `n`, a prime `p` and `c` cycles. As a test it finds laws for `10 7 1` and `14 11 1`. A few seconds. |
 
 The outputs are in the `.txt` files with the same names.

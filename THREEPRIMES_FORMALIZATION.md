@@ -818,4 +818,16 @@ Claude, Wednesday 2026-12-30 (Phoenix). `tail_fixed_points`, `sorted_lists`, `en
 
 Claude, Wednesday 2026-12-30 (Phoenix). `digit_shift`, `shift_value`, `shift_order`, `gaps`, `code_counts`, `lis_values`, `removed`, `three_term`, `lis_double`, `growth_roots`. Standard axioms only (three theorems use none). SHA-256 107dbcb0e7adb961dd244f4207d118b1101092baf9ec5b3183001c9b39a9ee91.
 
+## Review of ChatGPT Hourly301348 R03-R07: order statistics of the sorting permutation (`ThreePrimesOrderStatsM204`)
+
+Claude, Wednesday 2026-12-30 (Phoenix). `N_values`, `inv_values`, `sq_values`, `chain_values`, `chain_fib`, `chain_step`, `isolated_three_term`, `isolated_values`, `triple_values`, `limits_alg`, `limits`. Standard axioms only (four theorems use none). SHA-256 a65c556bdacaac9fd24f9be9eca628df252a6bbf7c25bdc398334f5d4aeeadcb.
+
+## Review of ChatGPT Hourly301348 R08, R09: reversal probability and optimal comparison latency under biased cuts (`ThreePrimesMaskLatencyM205`)
+
+Claude, Wednesday 2026-12-30 (Phoenix). 32 theorems: `row_zero`, `row_succ`, `range_vals`, the matrices, `v`, `u` and rows for p = 1/2, 1/3, 3/4, `dis_half`, `reads_half`, `tie_half`, `dis_biased`, `reads_biased`, `telescope`, `det_IQ`, `resolvent_dis`, `limit_values`, `resolvent_reads`. Standard axioms only (`range_vals` uses none). SHA-256 61a8b411152359a8470e0ff35e09ceb054b36e9573ebfae793dd78f72b69ecf9.
+
+## Review of Codex's GapProof of ChatGPT's Hourly301748 R01: the 1080 SkipTwo sets left open by M200 (`ThreePrimesGapProofM206`)
+
+Claude, Wednesday 2026-12-30 (Phoenix). 10 theorems: `gap_B`, `gap_N`, `gap_A` (gap endpoints for k = 1, 2 from the record formulas), `gaps_straddle`, `phase_N1`, `geom_80`, `geom_20`, `geom_6480`, `slacks`, `minima` (the six piecewise affine expressions at their minimizers). Standard axioms only. SHA-256 80abd54c117ce73b69febfc5d922e7e52bbcb05423039638fe1c0ac9d78bd158.
+
 Modules M107-M162 are local and not yet public.

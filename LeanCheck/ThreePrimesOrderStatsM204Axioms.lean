@@ -1,0 +1,13 @@
+import LeanCheck.ThreePrimesOrderStatsM204
+
+#print axioms ThreePrimesOrderStatsM204.N_values
+#print axioms ThreePrimesOrderStatsM204.inv_values
+#print axioms ThreePrimesOrderStatsM204.sq_values
+#print axioms ThreePrimesOrderStatsM204.chain_values
+#print axioms ThreePrimesOrderStatsM204.chain_fib
+#print axioms ThreePrimesOrderStatsM204.chain_step
+#print axioms ThreePrimesOrderStatsM204.isolated_three_term
+#print axioms ThreePrimesOrderStatsM204.isolated_values
+#print axioms ThreePrimesOrderStatsM204.triple_values
+#print axioms ThreePrimesOrderStatsM204.limits_alg
+#print axioms ThreePrimesOrderStatsM204.limits

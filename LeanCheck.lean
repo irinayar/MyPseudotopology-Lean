@@ -1360,6 +1360,12 @@ import LeanCheck.ThreePrimesMultilistM202
 import LeanCheck.ThreePrimesMultilistM202Axioms
 import LeanCheck.ThreePrimesSortingM203
 import LeanCheck.ThreePrimesSortingM203Axioms
+import LeanCheck.ThreePrimesOrderStatsM204
+import LeanCheck.ThreePrimesOrderStatsM204Axioms
+import LeanCheck.ThreePrimesMaskLatencyM205
+import LeanCheck.ThreePrimesMaskLatencyM205Axioms
+import LeanCheck.ThreePrimesGapProofM206
+import LeanCheck.ThreePrimesGapProofM206Axioms
 
 import LeanCheck.PVGEightSupport
 import LeanCheck.PVGEightSupportAxioms

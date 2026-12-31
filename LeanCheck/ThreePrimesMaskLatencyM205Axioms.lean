@@ -1,0 +1,34 @@
+import LeanCheck.ThreePrimesMaskLatencyM205
+
+#print axioms ThreePrimesMaskLatencyM205.row_zero
+#print axioms ThreePrimesMaskLatencyM205.row_succ
+#print axioms ThreePrimesMaskLatencyM205.range_vals
+#print axioms ThreePrimesMaskLatencyM205.Q_half
+#print axioms ThreePrimesMaskLatencyM205.v_half
+#print axioms ThreePrimesMaskLatencyM205.u_half
+#print axioms ThreePrimesMaskLatencyM205.row_half_1
+#print axioms ThreePrimesMaskLatencyM205.row_half_2
+#print axioms ThreePrimesMaskLatencyM205.row_half_3
+#print axioms ThreePrimesMaskLatencyM205.row_half_4
+#print axioms ThreePrimesMaskLatencyM205.Q_third
+#print axioms ThreePrimesMaskLatencyM205.v_third
+#print axioms ThreePrimesMaskLatencyM205.u_third
+#print axioms ThreePrimesMaskLatencyM205.row_third_1
+#print axioms ThreePrimesMaskLatencyM205.row_third_2
+#print axioms ThreePrimesMaskLatencyM205.row_third_3
+#print axioms ThreePrimesMaskLatencyM205.Q_tq
+#print axioms ThreePrimesMaskLatencyM205.v_tq
+#print axioms ThreePrimesMaskLatencyM205.u_tq
+#print axioms ThreePrimesMaskLatencyM205.row_tq_1
+#print axioms ThreePrimesMaskLatencyM205.row_tq_2
+#print axioms ThreePrimesMaskLatencyM205.row_tq_3
+#print axioms ThreePrimesMaskLatencyM205.dis_half
+#print axioms ThreePrimesMaskLatencyM205.reads_half
+#print axioms ThreePrimesMaskLatencyM205.tie_half
+#print axioms ThreePrimesMaskLatencyM205.dis_biased
+#print axioms ThreePrimesMaskLatencyM205.reads_biased
+#print axioms ThreePrimesMaskLatencyM205.telescope
+#print axioms ThreePrimesMaskLatencyM205.det_IQ
+#print axioms ThreePrimesMaskLatencyM205.resolvent_dis
+#print axioms ThreePrimesMaskLatencyM205.limit_values
+#print axioms ThreePrimesMaskLatencyM205.resolvent_reads

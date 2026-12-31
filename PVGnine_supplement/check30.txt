@@ -1,0 +1,13 @@
+laws 12 different invariants 12
+orbit 1 pairs of sites by color [9]
+orbit 8 pairs of sites by color [9]
+orbit 9 pairs of sites by color [1, 8]
+orbit 18 pairs of sites by color [1, 8]
+orbit 36 pairs of sites by color [1, 2, 2, 4]
+orbit 48 pairs of sites by color [3, 3, 3]
+orbit 72 pairs of sites by color [1, 1, 1, 2, 2, 2]
+orbit 72 pairs of sites by color [1, 1, 1, 2, 2, 2]
+orbit 144 pairs of sites by color [1, 1, 1, 1, 1, 1, 1, 1, 1]
+orbit 144 pairs of sites by color [1, 1, 1, 1, 1, 1, 1, 1, 1]
+orbit 144 pairs of sites by color [1, 1, 1, 1, 1, 1, 1, 1, 1]
+orbit 144 pairs of sites by color [1, 1, 1, 1, 1, 1, 1, 1, 1]

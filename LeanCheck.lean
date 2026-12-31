@@ -1172,6 +1172,8 @@ import LeanCheck.TwoPrimesA2Q
 import LeanCheck.TwoPrimesBoundQ
 import LeanCheck.TwoPrimesShiftQ
 import LeanCheck.TwoPrimesTypeCQ
+import LeanCheck.TwoPrimesVIIIRankCover
+import LeanCheck.TwoPrimesVIIIRankCoverAxioms
 import LeanCheck.TwoPrimesTwoCycleQ
 import LeanCheck.TwoPrimesTwoCycleQ2
 import LeanCheck.TwoPrimesWindowsQ

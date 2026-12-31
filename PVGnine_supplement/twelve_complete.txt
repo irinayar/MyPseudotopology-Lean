@@ -1,0 +1,22 @@
+parts 3898
+200 122 s
+400 278 s
+600 503 s
+800 626 s
+1000 807 s
+1200 983 s
+1400 1102 s
+1600 1196 s
+1800 1223 s
+2000 1257 s
+2200 1279 s
+2400 1295 s
+2600 1304 s
+2800 1309 s
+3000 1310 s
+3200 1311 s
+3400 1330 s
+3600 1401 s
+3800 1433 s
+parts 3898 complete logs 3898 no other error 3898 with solutions 229 solutions 44336 exclusions 126310072 1460 s
+the same solutions as before {583: True, 541: True}

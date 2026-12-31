@@ -1,0 +1,1 @@
+types 20 tests 3020 nodes 54743 completions 2752 types 1186 patterns Counter({18: 1186}) 16 s

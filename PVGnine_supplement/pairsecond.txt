@@ -1,0 +1,2 @@
+second pair: given sets 356 tests 54112 completions of the second program 47236 of the first 47236 tests with a difference 0 [] 153 s
+third pair: given sets 20 tests 3020 completions of the second program 2752 of the first 2752 tests with a difference 0 [] 154 s

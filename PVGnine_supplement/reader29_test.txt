@@ -1,0 +1,23 @@
+law with 30 patterns, weights Counter({30: 18, 40: 12})
+0 18 24
+10 19 22
+20 18 24
+30 16 644
+40 random known parts of 13 to 20 patterns: rows 33370 violated 0 with equality 28950
+accepted: one row left out | gap before 0.834 after 0.54 
+accepted: one multiplier doubled | gap before 1.0 after 1.0 
+accepted: one multiplier doubled | gap before 0.896 after 0.3 
+accepted: one row left out | gap before 0.894 after 0.478 
+accepted: one multiplier doubled | gap before 0.995 after 0.044 
+accepted: one multiplier doubled | gap before 1.0 after 0.506 
+accepted: one possible pattern left out | gap before 1.0 after 1.0 
+accepted: one row left out | gap before 0.95 after 0.796 
+accepted: one multiplier doubled | gap before 1.0 after 1.0 
+('one multiplier doubled', 'FALSE: tree') 75
+('one multiplier doubled', 'proof') 5
+('one possible pattern left out', 'FALSE: candidates') 79
+('one possible pattern left out', 'proof') 1
+('one row left out', 'FALSE: tree') 77
+('one row left out', 'proof') 3
+('one weight changed', 'budget') 80
+('sign of one multiplier changed', 'FALSE: tree') 80

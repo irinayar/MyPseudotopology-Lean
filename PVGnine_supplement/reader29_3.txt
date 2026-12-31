@@ -1,0 +1,2 @@
+types 1186 certificates 1186 they belong to these types True without a certificate []
+(patterns, result): number {(18, 'proof'): 1186} ends 1186 6 s

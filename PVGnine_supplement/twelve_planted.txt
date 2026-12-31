@@ -1,0 +1,3 @@
+pairs of finished runs 76  equal lists of solutions with and without the vectors y 76
+('contradiction', 'not found by the search') 13
+('no contradiction found', 'found by the search') 9

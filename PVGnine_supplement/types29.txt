@@ -1,0 +1,1 @@
+completions 47236 types 14928 patterns Counter({18: 9926, 16: 4912, 14: 90}) completions with this number Counter({18: 29888, 16: 17104, 14: 244}) 16 s

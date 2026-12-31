@@ -1,0 +1,4 @@
+Wed Dec 30 12:33:39 USMST 2026
+ordered pairs of groups 4639712  classes 107476  different 107476  by the second count 107476
+excluded by the six sites, every exclusion checked: 101989  left 5487
+Wed Dec 30 12:35:44 USMST 2026

@@ -4,6 +4,39 @@ Python 3 with `numpy` and `scipy`. Run everything inside this folder. `F` stands
 
 **The proof of Theorem 1.1 (no boundary law on 18 sites uses exactly 28 classes) depends on these programs.** The propositions in the sections on ordered sites and on reports do not.
 
+**The proof that no boundary law on 18 sites uses exactly 29 patterns, so that S(18) = 30, depends on Theorem 1.1 and on the programs of the next section.**
+
+## No law with exactly 29 patterns
+
+Compile `twelve.c` and `pairsecond.c` first; the command is in the first lines. Run the programs in the given order. The last argument 14 is the number of processes.
+
+**First step: the twelve patterns with equal values at two sites with C = -5.** `twelve.c` searches with floating-point numbers and writes a log of all its steps. The class `Checker` in `twelve.py` reads the log, builds every condition again from the patterns, tests every contradiction with integers, and makes sure that no case was left out.
+
+| Command | What it does |
+|---|---|
+| `python twelve.py list 14` | **Used in a proof.** All 107476 matrices for the four special sites, counted in two ways. 101989 of them are excluded by the conditions for six sites, with the check. It writes the other 5487 to `twelve_roots.npy`. Output: `twelve_list.txt`. |
+| `python twelve_all.py 14` | **Used in a proof.** The complete search for the other twelve sites, for all 5487 matrices, with the check of every step. Three matrices are divided into parts. Two matrices, 541 and 583, have solutions: 40016 and 4320. About one hour. It writes `twelve_all.pkl`. Output: `twelve_all.txt`. |
+| `python twelve_complete.py 14` | **Used in a proof.** The logs for the matrices 541 and 583 again: every log is complete, the only cases left are the solutions, and they are the same as before. |
+| `python classes12.py` | **Used in a proof.** The probabilities of the twelve patterns are determined in every solution: four times 5/170 and eight times 7.5/170. Up to symmetry there are 356 sets. It writes `sets12.json`. |
+| `python twelve.py control` | Damaged logs must be rejected by the check. If one exclusion is left out of a log, a second direct reading of the log must agree with the check. Ten minutes or less. Output: `twelve_control.txt`. |
+| `python twelve_exact.py` | A separate reading of a sample of the contradictions, written from the conditions and not from `Checker`. |
+| `python twelve_planted.py 12` | A test that the search does not lose solutions: with weaker conditions some sets are allowed, and the search must find exactly those for which a separate program finds no contradiction. Two minutes. |
+
+**Second step: a second pair of sites, and the other patterns.** The probabilities are written in the unit 1/340.
+
+| Command | What it does |
+|---|---|
+| `python pairsearch.py 14` | **Used in a proof.** For the 356 sets and the 152 other pairs of sites: all possible twelve patterns of the second pair. There are 47236 possibilities. A pattern is excluded only by a vector with integer entries. |
+| `python types29.py 14` | **Used in a proof.** The same up to symmetry: 14928 sets of 14, 16 or 18 known patterns. It writes `types2.pkl`. |
+| `python certify29.py 14 types2.pkl cert2.pkl` | **Used in a proof.** For 14908 of the 14928 sets it finds integer multipliers for a contradiction. It writes them, and the list of the 20 other sets, to `cert2.pkl` (about 55 MB). |
+| `python thirdpair.py 14` | **Used in a proof.** For the 20 sets and the 151 other pairs of sites: 2752 possibilities, 1186 up to symmetry. It writes `types3.pkl`. |
+| `python certify29.py 14 types3.pkl cert3.pkl` | **Used in a proof.** Contradictions for all 1186 sets. |
+| `python reader29.py 14 cert2.pkl types2.pkl`, then `python reader29.py 14 cert3.pkl types3.pkl` | **Checks these contradictions with integers and fractions only.** It imports none of the other programs, and computes the possible patterns, the bounds and all conditions again. |
+| `python pairsecond.py 14` | A second program for the second and the third pair of sites. It adds the patterns in another order and finds the same 47236 and 2752 possibilities. |
+| `python reader29_test.py` | Tests of `reader29.py`. The known law with 30 patterns must satisfy all conditions, with the numbers for 29 patterns changed accordingly. Damaged contradictions must be rejected, except when they are still true. |
+
+The outputs are in the `.txt` files with the same names; for the two runs of `certify29.py` and `reader29.py` they end with `_2` and `_3`. The `.pkl` files are written by the programs.
+
 ## Theorem 1.1
 
 | Step | Command | What it does | Time |

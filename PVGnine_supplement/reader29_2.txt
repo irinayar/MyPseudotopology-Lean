@@ -1,0 +1,9 @@
+2000 10 s
+4000 18 s
+6000 26 s
+8000 35 s
+10000 43 s
+12000 51 s
+14000 59 s
+types 14928 certificates 14908 they belong to these types True without a certificate [216, 217, 218, 219, 2322, 2323, 2324, 2325, 2326, 2327, 2328, 2329, 2330, 2331, 2332, 2333, 11714, 11717, 12755, 12759]
+(patterns, result): number {(16, 'proof'): 4912, (18, 'proof'): 9926, (14, 'proof'): 70} ends 14908 62 s

@@ -67,6 +67,7 @@ A class consists of a pattern and its opposite. The programs are in the folder `
 | `python lpfive.py`, `python five_orb.py`, `python cert10.py 12` | **Used in a proof.** Sets of ten classes up to symmetry, and one certificate in whole numbers for each set that one linear program excludes. |
 | `python finish.py 12` | **Used in a proof.** The other 112 sets: six cases for each, with a list of bounds and a contradiction, all in whole numbers. It writes the folder `last`. |
 | `python reader.py ten 12` and `python reader.py last 12` | **Checks these certificates with integers and fractions only.** It does not search and does not use linear programs. Outputs: `reader_ten.txt`, `reader_last.txt`. |
+| `python check126.py certificates126.npz 4` | A short separate check of the 4609 certificates for sets of ten classes, from the data file alone and without the other programs. Two minutes. `certificates126.npz` holds plain integer arrays: the 231 matrices from `classes.py list` (`matrices`), the 32299 sets of eight classes from `orb8.py` (`eight`), the 4721 sets of ten classes (`ten`, first the 4609 and then the 112 others), and the multipliers (`linear`, `Q`, `mu`). A class is an 18-bit number, with bit i set for the value -1 at site i. |
 | `python control.py` | Tests. Damaged certificates must be rejected, except when they are still true. |
 
 `tree.py` and `orb10.py` are used by the other programs. The outputs are in the `.txt` files with the names of the programs. The `.npy`, `.npz`, `.pkl` and `.jsonl` files are written by the programs.

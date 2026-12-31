@@ -1358,6 +1358,8 @@ import LeanCheck.ThreePrimesBiasInferenceM201
 import LeanCheck.ThreePrimesBiasInferenceM201Axioms
 import LeanCheck.ThreePrimesMultilistM202
 import LeanCheck.ThreePrimesMultilistM202Axioms
+import LeanCheck.ThreePrimesSortingM203
+import LeanCheck.ThreePrimesSortingM203Axioms
 
 import LeanCheck.PVGEightSupport
 import LeanCheck.PVGEightSupportAxioms

@@ -1,0 +1,6 @@
+grid of 119 x values in [0.05, 3.0]
+n=12 (  2046 odd q): sup|T-F(t)|=0.0152  sup|U-F(t)|=0.0140  sup|min-F(2t)|=0.0054   [wrong normalisation: sup|min-F(t)|=0.2856]  1/sqrt(N)=0.0221
+n=14 (  8190 odd q): sup|T-F(t)|=0.0089  sup|U-F(t)|=0.0058  sup|min-F(2t)|=0.0049   [wrong normalisation: sup|min-F(t)|=0.2836]  1/sqrt(N)=0.0110
+n=16 ( 32766 odd q): sup|T-F(t)|=0.0051  sup|U-F(t)|=0.0048  sup|min-F(2t)|=0.0022   [wrong normalisation: sup|min-F(t)|=0.2840]  1/sqrt(N)=0.0055
+n=17 ( 65534 odd q): sup|T-F(t)|=0.0043  sup|U-F(t)|=0.0017  sup|min-F(2t)|=0.0017   [wrong normalisation: sup|min-F(t)|=0.2843]  1/sqrt(N)=0.0039
+n=18 (131070 odd q): sup|T-F(t)|=0.0016  sup|U-F(t)|=0.0018  sup|min-F(2t)|=0.0014   [wrong normalisation: sup|min-F(t)|=0.2846]  1/sqrt(N)=0.0028

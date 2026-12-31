@@ -1,0 +1,25 @@
+set 1 symmetries 288 of order 2 and 3 by the number of cycles {(2, 6): 12, (2, 8): 9, (2, 9): 22, (3, 6): 8}
+set 2 symmetries 36 of order 2 and 3 by the number of cycles {(2, 6): 3, (2, 9): 4, (3, 6): 8}
+set 3 symmetries 32 of order 2 and 3 by the number of cycles {(2, 6): 4, (2, 8): 1, (2, 9): 6}
+set 4 symmetries 16 of order 2 and 3 by the number of cycles {(2, 8): 1, (2, 9): 2}
+set 5 symmetries 8 of order 2 and 3 by the number of cycles {(2, 6): 2, (2, 8): 1, (2, 9): 4}
+set 6 symmetries 6 of order 2 and 3 by the number of cycles {(2, 9): 1, (3, 6): 2}
+set 7 symmetries 4 of order 2 and 3 by the number of cycles {(2, 6): 1, (2, 9): 2}
+set 8 symmetries 4 of order 2 and 3 by the number of cycles {(2, 6): 1, (2, 9): 2}
+set 9 symmetries 2 of order 2 and 3 by the number of cycles {(2, 9): 1}
+set 10 symmetries 2 of order 2 and 3 by the number of cycles {(2, 9): 1}
+set 11 symmetries 2 of order 2 and 3 by the number of cycles {(2, 9): 1}
+set 12 symmetries 2 of order 2 and 3 by the number of cycles {(2, 9): 1}
+together {(2, 6): 23, (2, 8): 12, (2, 9): 47, (3, 6): 18}
+p 7 cycles 1 (k,f,r): [(3, 9, 8, 'excluded'), (4, 2, 7, 'excluded')]
+p 7 cycles 2 (k,f,r): [(4, 2, 1, 'excluded')]
+p 5 cycles 1 (k,f,r): [(4, 10, 9, 'excluded'), (5, 5, 8, 'excluded'), (6, 0, 7, 'excluded')]
+p 5 cycles 2 (k,f,r): [(4, 10, 5, 'excluded'), (5, 5, 4, 'excluded'), (6, 0, 3, 'excluded')]
+p 3 cycles 1 (k,f,r): [(6, 12, 9, 'excluded'), (7, 9, 8, 'excluded'), (8, 6, 7, 'excluded'), (9, 3, 6, 'excluded'), (10, 0, 5, 'excluded')]
+p 3 cycles 2 (k,f,r): [(6, 12, 7, 'excluded'), (7, 9, 6, 'excluded'), (8, 6, 5, 'excluded'), (9, 3, 4, 'excluded'), (10, 0, 3, 'excluded')]
+p 3 cycles 3 (k,f,r): [(6, 12, 5, 'excluded'), (7, 9, 4, 'excluded'), (8, 6, 3, 'excluded'), (9, 3, 2, 'excluded'), (10, 0, 1, 'excluded')]
+p 3 cycles 4 (k,f,r): [(6, 12, 3, 'excluded'), (7, 9, 2, 'possible'), (8, 6, 1, 'possible'), (9, 3, 0, 'possible'), (10, 0, -1, 'possible')]
+p 3 cycles 5 (k,f,r): [(6, 12, 1, 'possible'), (7, 9, 0, 'possible'), (8, 6, -1, 'possible'), (9, 3, -2, 'possible'), (10, 0, -3, 'possible')]
+p 3 cycles 6 (k,f,r): [(6, 12, -1, 'possible'), (7, 9, -2, 'possible'), (8, 6, -3, 'possible'), (9, 3, -4, 'possible'), (10, 0, -5, 'possible')]
+p 2 cycles 1 possible (k,f,r): [(10, 10, 6)]
+p 2 cycles 2 possible (k,f,r): [(9, 12, 6), (10, 10, 5), (11, 8, 4), (12, 6, 3), (15, 0, 0)]

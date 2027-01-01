@@ -1,9 +1,9 @@
 # Possible numbers of patterns of a boundary law: exact check of the numbers stated in the article.
 # A pattern is a 0/1 word with n/2 ones.  Weights w>=0 give a boundary law (after division by their sum) if and only if
-# sum_x w_x x_i x_j is the same for all pairs i<j.  Integer arithmetic only.  Input: numbers.json (found by numbers_search.py).
+# sum_x w_x x_i x_j is the same for all pairs i<j.  Integer arithmetic only.  Input: pattern_numbers.json (found by pattern_numbers_search.py).
 import json,itertools,time
 from math import comb
-t0=time.time(); D=json.load(open('numbers.json'))
+t0=time.time(); D=json.load(open('pattern_numbers.json'))
 def good(n,W):
     prs=[sum(w for x,w in W if x[i]=='1'==x[j]) for i,j in itertools.combinations(range(n),2)]
     return len({x for x,w in W})==len(W) and all(len(x)==n and x.count('1')==n//2 and w>0 for x,w in W) and len(set(prs))==1

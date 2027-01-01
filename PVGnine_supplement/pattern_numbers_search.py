@@ -1,5 +1,5 @@
 # Search (floating point) for boundary laws with given numbers of patterns; the result is written with integer weights
-# to numbers.json and is checked exactly by numbers.py.  Random linear programs; nothing here is used as a proof.
+# to pattern_numbers.json and is checked exactly by pattern_numbers.py.  Random linear programs; nothing here is used as a proof.
 import numpy as np,itertools,json,time
 from fractions import Fraction as Fr
 from math import lcm
@@ -73,4 +73,4 @@ for n in range(8,25,2):
         if s.status==0 and (s.x>1e-9).sum()==N:
             ind[str(n)]=[''.join('1' if i in Q[j] else '0' for i in range(n)) for j in np.flatnonzero(s.x>1e-9)]; break
     print(n,N,'independent set',str(n) in ind,flush=True)
-json.dump({'laws':out,'independent':ind},open('numbers.json','w'))
+json.dump({'laws':out,'independent':ind},open('pattern_numbers.json','w'))

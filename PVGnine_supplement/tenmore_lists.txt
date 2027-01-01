@@ -1,0 +1,13 @@
+n=18 d=9: 385 pairs of partitions, 8 block matrices; 9 solutions, 3975 nodes, 0 proposals not confirmed; 1 s
+n=18 d=7: 462 pairs of partitions, 27 block matrices; 76 solutions, 19325 nodes, 0 proposals not confirmed; 1 s
+n=18 d=5: 675 pairs of partitions, 101 block matrices; 422 solutions, 56084 nodes, 0 proposals not confirmed; 1 s
+n=18 d=3: 847 pairs of partitions, 287 block matrices; 1521 solutions, 145378 nodes, 0 proposals not confirmed; 11 s
+n=18 d=1: 924 pairs of partitions, 437 block matrices; 2941 solutions, 244569 nodes, 0 proposals not confirmed; 13 s
+block matrices: 860
+n=22 d=11: 1002 pairs of partitions, 1 block matrices; 1 solutions, 64120 nodes, 12 proposals not confirmed; 1 s
+n=22 d=9: 1254 pairs of partitions, 0 block matrices; 0 solutions, 514480 nodes, 0 proposals not confirmed; 1 s
+n=22 d=7: 1925 pairs of partitions, 1 block matrices; 1 solutions, 2092767 nodes, 10 proposals not confirmed; 4 s
+n=22 d=5: 2541 pairs of partitions, 65 block matrices; 284 solutions, 6135607 nodes, 0 proposals not confirmed; 13 s
+n=22 d=3: 2970 pairs of partitions, 13 block matrices; 38 solutions, 11354490 nodes, 0 proposals not confirmed; 28 s
+n=22 d=1: 3234 pairs of partitions, 8 block matrices; 31 solutions, 16160511 nodes, 1 proposals not confirmed; 50 s
+block matrices: 88

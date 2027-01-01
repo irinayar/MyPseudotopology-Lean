@@ -1,0 +1,6 @@
+the certificate itself: 34 of 34 accepted
+u0 smaller by 1 percent of |u0|+|u1| and by 100: 0 of 34 accepted
+u1 smaller by 1 percent of |u1|: 0 of 34 accepted
+Y and Y1 exchanged: 0 of 34 accepted
+the certificate of another block matrix of the same size: 1 of 33 accepted
+one join of the block matrix changed: 0 of 34 accepted

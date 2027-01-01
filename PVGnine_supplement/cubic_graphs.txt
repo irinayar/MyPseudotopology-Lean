@@ -1,0 +1,14 @@
+h=4: 1 graphs, 24 matrices counted in two ways; least sum of singular values: with a part K33 None, without 6.0 (1 graphs); largest sum of m^2 without K33: 48
+h=5: 2 graphs, 2040 matrices counted in two ways; least sum of singular values: with a part K33 None, without 7.0 (2 graphs); largest sum of m^2 without K33: 54
+h=6: 7 graphs, 297200 matrices counted in two ways; least sum of singular values: with a part K33 6.0, without 7.1231 (6 graphs); largest sum of m^2 without K33: 76
+h=7: 16 graphs, 68938800 matrices counted in two ways; least sum of singular values: with a part K33 9.0, without 9.2925 (15 graphs); largest sum of m^2 without K33: 82
+h=8: 51 graphs, 24046189440 matrices counted in two ways; least sum of singular values: with a part K33 10.0, without 10.6468 (49 graphs); largest sum of m^2 without K33: 96
+n=16: trace bound minus 14/195 for 48 connected graphs, least 0.00622
+n=20: 200 random connected graphs, trace bound minus 17/285: least 0.01847
+n=24: 200 random connected graphs, trace bound minus 20/391: least 0.02449
+n=28: 200 random connected graphs, trace bound minus 23/513: least 0.02609
+n=32: 200 random connected graphs, trace bound minus 26/651: least 0.02680
+law on 16 sites with 26 patterns: distance from the uniform law 14/195
+consecutive orders 2^a 12^b above 10^6: ratio at most 1.1852
+consecutive orders 2^a 12^b above 10^30: ratio at most 1.0393
+consecutive orders 2^a 12^b above 10^200: ratio at most 1.0094

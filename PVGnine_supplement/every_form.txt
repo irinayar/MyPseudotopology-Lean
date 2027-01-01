@@ -1,0 +1,9 @@
+14 sites: sum over the 22 patterns of (x.y)^2 is 392-16k; numbers of x by k: {1: 280, 3: 1680, 5: 1344, 7: 128} ; 196+21*4 = 280 gives k = 7
+12 sites: sum of d_y (x.y)^2 is 96-16k; numbers of x by k: {0: 20, 2: 360, 4: 480, 6: 64} ; 6-k <= 10/3 leaves k = [4, 6]
+inner products of balanced patterns, 12 sites: [-12, -8, -4, 0, 4, 8, 12] 14 sites: [-14, -10, -6, -2, 2, 6, 10, 14]
+12 sites: E (x.X)(x.X+4) = 144/11 = 192 M : True ; values of z(z+4): {8: 96, 4: 32, 0: 0, -4: 0, -8: 32, -12: 96}
+14 sites: 192 M + 4 = 196/13: True
+b, mu: [(2, 2)]
+balanced v on three pairs without (+,-): 7 ; needed: 8
+12 sites: 4 laws; (same pair, sum x_i x_j, sum q x_i x_j): {(True, 2, '10/3'): 6, (False, -2, '-2/3'): 60} sum q = 10/3 splits {6: 8, 0: 10}
+14 sites: 6 laws; (same pair, sum x_i x_j, sum q x_i x_j): {(True, 2, '10/3'): 7, (False, -2, '-2/3'): 84} sum q = 14/3 splits {7: 8, 1: 14}

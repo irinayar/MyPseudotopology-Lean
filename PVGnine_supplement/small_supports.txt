@@ -4,3 +4,8 @@ transpose type of the Paley cores: correct
 m = 1 modulo 4, m < 100, not a sum of two squares: [21, 33, 57, 69, 77, 93]
 2-part of 18*17*...*12: 256
 recursion for 3*2^k: correct
+cycles with [12] edges: F between -16 and 16 , bound for the distance 31/264 >= 10/99: True
+cycles with [8, 4] edges: F between -16 and 20 , bound for the distance 31/297 >= 10/99: True
+cycles with [4, 4, 4] edges: F between -16 and 20 , bound for the distance 31/297 >= 10/99: True
+cycles with [6, 6] edges: F between -24 and 24 , bound for the distance 31/396 >= 10/99: False
+two cycles with six edges: bound 7/66

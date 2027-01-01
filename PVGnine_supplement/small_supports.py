@@ -47,3 +47,25 @@ b=10
 for k in range(1,60):
     assert b==4*2**k+2; b+=4*2**k
 print('recursion for 3*2^k: correct')
+# twelve sites: the steps of the proof that the distance from the uniform law is at least 10/99
+from fractions import Fraction as F
+t0=F(10,99)
+assert [k for k in range(19) if abs(F(k,18)-F(1,2))<t0]==[8,9,10] and [a for a in range(19) if abs(F(a,18)-F(5,11))<t0]==[7,8,9]
+def signs(rs):
+    "the matrix E with two entries -1 in each row and column, from cycles with 2r edges"
+    E=[[1]*6 for _ in range(6)]; o=0
+    for r in rs:
+        for i in range(r): E[o+i][o+i]=E[o+i][o+(i+1)%r]=-1
+        o+=r
+    assert all(sum(a)==2 for a in E) and all(sum(a)==2 for a in zip(*E)); return E
+V=[[1 if a in c else -1 for a in range(12)] for c in combinations(range(12),6)]
+for rs in ((6,),(4,2),(2,2,2),(3,3)):
+    E=signs(rs); f=[sum(x[i]*E[i][k]*x[6+k] for i in range(6) for k in range(6)) for x in V]; mean=F(sum(e*(-2+2*e) for a in E for e in a),18); law=F(-sum(map(sum,E)),11)
+    print('cycles with',[2*r for r in rs],'edges: F between',min(f),'and',max(f),', bound for the distance',(mean-law)/(max(f)-min(f)),'>= 10/99:',(mean-law)/(max(f)-min(f))>=t0)
+# the case of two cycles with six edges: E is 2P-J in the two blocks
+E=signs((3,3)); z=[1,1,1,-1,-1,-1]*2; G=[[18 if a==b else -2+(2*E[min(a,b)][max(a,b)-6] if a<6<=b or b<6<=a else 0) for b in range(12)] for a in range(12)]
+assert all(sum(a)==0 for a in G) and sum(z[a]*G[a][b]*z[b] for a in range(12) for b in range(12))==144
+P=[(i,6+k) for i in range(3) for k in range(3) if E[i][k]==1]; assert len(P)==3 and all(G[a][b]==0 for a,b in P)
+assert {sum(x[a]*x[b] for a,b in P) for x in V if sum(a*b for a,b in zip(x,z))==0}=={-3,1}
+r=F(3+17,4); R=(F(3,11)+F(10,11)+F(3,11))/4; assert (r,R)==(5,F(4,11)) and R+F(1,11)-(r+1)/18==F(4,33)>t0 and 3*(F(1,11)-F(1,18))>t0
+print('two cycles with six edges: bound',min(F(4,33),3*(F(1,11)-F(1,18))))

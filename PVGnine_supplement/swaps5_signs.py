@@ -3,6 +3,7 @@
 #   python swaps5_signs.py 4 PROCESSES     test (also with 3): compares with swaps4_lists_4.json and writes swaps5_lists_4.json
 # Compile swaps5_signs.c first (see there).  The lists are written up to the names of the pairs and the exchange of the two sites of a pair.
 import sys,os,json,itertools,time,ctypes as ct,numpy as np
+if not __debug__: raise SystemExit('do not use python -O: the checks would be skipped')
 from multiprocessing import Pool
 HERE=os.path.dirname(os.path.abspath(__file__)); c=int(sys.argv[1]); CAP=100000
 pos=lambda s:max(s,tuple(-a for a in s))

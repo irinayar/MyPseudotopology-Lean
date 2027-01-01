@@ -3,6 +3,7 @@
 # The lists of types come from swaps4.py and laws30.py.  The supports program must keep every beginning of the numbers of orbits (for c=8 the beginnings that end with a support that occurs, and every 16th).
 # The signs program must find the signs.  Compile the second version of swaps5_supports.c first (see there).
 import sys,os,itertools,ctypes as ct,time
+if not __debug__: raise SystemExit('do not use python -O: the checks would be skipped')
 HERE=os.path.dirname(os.path.abspath(__file__)); EXT='.dll' if os.name=='nt' else '.so'
 c=int(sys.argv[1]); import swaps4 as W
 SUP=[t for z in range(c,0,-1) for t in itertools.combinations(range(c),z)]; n=len(SUP); ix={t:i for i,t in enumerate(SUP)}

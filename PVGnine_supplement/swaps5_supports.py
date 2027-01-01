@@ -3,6 +3,7 @@
 #   python swaps5_supports.py 4 PROCESSES     test for four pairs (also with 3): swaps5_signs.py must then find all lists of swaps4_lists_4.json
 # Compile swaps5_supports.c first (see there).  The supports are decided in the order of SUP, greatest sets first; the numbers of lists after some of the supports are printed.
 import sys,os,json,itertools,time,ctypes as ct
+if not __debug__: raise SystemExit('do not use python -O: the checks would be skipped')
 from multiprocessing import Pool
 HERE=os.path.dirname(os.path.abspath(__file__)); c=int(sys.argv[1]); CAP=200000
 SUP=[t for z in range(c,0,-1) for t in itertools.combinations(range(c),z)]; n=len(SUP); ix={t:i for i,t in enumerate(SUP)}

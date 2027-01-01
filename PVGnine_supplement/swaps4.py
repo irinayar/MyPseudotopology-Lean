@@ -5,6 +5,7 @@
 # Step 1: for every list all tables of the c rows of the pairs, up to the names of the pairs and the exchange of the two sites of a pair.
 # Step 2: every table is continued by the 18-2c other sites.  Compile swaps4.c first (see there).  Every exclusion is proved with integers in swaps4.c.
 import sys,json,itertools,time,os,ctypes as ct
+if not __debug__: raise SystemExit('do not use python -O: the checks would be skipped')
 from multiprocessing import Pool
 HERE=os.path.dirname(os.path.abspath(__file__)); LIM=10**13
 def lib():
@@ -27,13 +28,15 @@ def normal(c,O,t):
     return tuple(best)
 def first(a):
     c,i,O,reduce=a; k,f,ty,kd=parameters(c,O); K=k+f; R=18-c; C=200000; o=(ct.c_int*(R*K*C))(); st=(ct.c_longlong*60)()
-    r=lib().tables(c,k,f,ty,kd,ct.c_longlong(LIM),o,ct.c_longlong(R*K*C),st); assert r<=C and not st[2*R+1]
+    r=lib().tables(c,k,f,ty,kd,ct.c_longlong(LIM),o,ct.c_longlong(R*K*C),st)
+    if r>C or st[2*R+1]: raise RuntimeError('a list is full or the limit is reached')
     A=[tuple(tuple(o[(q*R+j)*K:(q*R+j+1)*K]) for j in range(c)) for q in range(r)]
     return i,[(t,normal(c,O,t) if reduce else None) for t in A]
 def second(a):
     c,q,i,O,t,lim=a; k,f,ty,kd=parameters(c,O); K=k+f; R=18-c; C=2000; o=(ct.c_int*(R*K*C))(); st=(ct.c_longlong*60)(); z=time.time()
     r=lib().extend(c,k,f,ty,kd,ints([x for y in t for x in y]),ct.c_longlong(lim),o,ct.c_longlong(R*K*C),st)
-    return q,r,list(st[:2*R+3]),time.time()-z,[[list(o[(u*R+j)*K:(u*R+j+1)*K]) for j in range(R)] for u in range(min(r,C))]
+    if r>C: raise RuntimeError('more complete tables than the list can hold')
+    return q,r,list(st[:2*R+3]),time.time()-z,[[list(o[(u*R+j)*K:(u*R+j+1)*K]) for j in range(R)] for u in range(r)]
 def is_law(c,O,s):
     "exact: solves the equations of a boundary law for the 30 classes of the table, with fractions"
     from fractions import Fraction as F

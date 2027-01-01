@@ -1,6 +1,7 @@
 """Which groups of order n (16 or 8) preserve a law from the construction, and how many such laws does each of them preserve?
 For a law with the group A and a subgroup G of order n: the number of laws of this kind that a fixed copy of G preserves is |N(G)| * #{subgroups of A conjugate to G in S_18} / |A|."""
 import os,sys,io,contextlib
+if not __debug__: raise SystemExit('do not use python -O: the checks would be skipped')
 sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)))
 from groups import *
 from groups_test import invariant

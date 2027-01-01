@@ -1,6 +1,7 @@
 """Laws with exactly 30 classes on 18 sites whose set of classes is preserved by a given 2-group.  Uses group30.c (compile first) and groups.py.
 usage: python group30.py ORDER first last step [x]     (the groups first, first+step, ... before last in the list; with x the normalizer of the group is not used)"""
 import os,sys,ctypes,json,time
+if not __debug__: raise SystemExit('do not use python -O: the checks would be skipped')
 os.environ['OPENBLAS_NUM_THREADS']='1'
 sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)))
 from groups import *

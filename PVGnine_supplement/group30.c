@@ -21,7 +21,7 @@ static inline u32 red(u64 x){ x=(x&P)+(x>>31); x=(x&P)+(x>>31); return x>=P?(u32
 static u32 inv(u32 a){ u64 r=1,b=a; u32 e=P-2; while(e){ if(e&1) r=red(r*b); b=red(b*b); e>>=1;} return (u32)r; }
 static int n,E,EP,small; static const int *sz,*sep; static int *out; static long long mx,found,nodes,pairs,cands,zeros,bad; static const int*AA,*BB; static const unsigned char*WW,*allow;
 static u32 cu[MAXE],cw[MAXE]; static int ch[40]; static int head[HS]; static int nxt[MAXN]; static u32 key[MAXN],uu[MAXN],ww[MAXN],pre[MAXN];
-static float cap[MAXN],rest[MAXN],fs[MAXN][MAXE],fn[MAXN][MAXE]; static int list[34][MAXN];
+static double rest[MAXN]; static float cap[MAXN],fs[MAXN][MAXE],fn[MAXN][MAXE]; static int list[34][MAXN];
 /* fs[o][e], fn[o][e]: numbers of classes of the orbit o that separate / do not separate the two sites of the pair e */
 /* The vector of the orbit j is 0 modulo p and modulo the span of b and the vectors of ch[0..k-1].  Such orbits are left out.  So we must know that b and these k+1 vectors are
    dependent over the rational numbers too.  We test this modulo three other primes.  By the inequality of Hadamard all minors are smaller than the product of the four primes (see group30.py),
@@ -79,7 +79,7 @@ static void rec(u32*R,int lev,const int*L,int nl,int rem,double r0){
       for(int d=0;d<nf;d++){ int j=from[d]; if(sz[j]>m-sz[i]) break; float cj=cap[j];
         const unsigned char*wj=WW+(long long)j*n; float s=80; for(int a=0;a<k;a++) s-=(float)(wj[ch[a]]*lb[a]); if(s<wj[j]*cj) cj=s/wj[j];
         for(int a=0;a<k;a++){ float w=WW[(long long)ch[a]*n+j]; /* row of a class in ch[a] */ if(w*cj>room[a]) cj=room[a]/w; }
-        cj+=EPS; if(cj<=2*EPS) continue; float left=(float)(m-sz[j]); if(T+sz[j]*cj+rr*left<170-EPS) continue;
+        cj+=EPS; if(cj<=0) continue; if(cj<EPS) cj=EPS; /* now cj is larger than every possible v of j; an orbit is left out only if its v would be negative */ float left=(float)(m-sz[j]); if(T+sz[j]*cj+rr*left<170-EPS) continue;
         int bad=0; const float*fj=fs[j],*gj=fn[j];
         for(int e=0;e<EP;e++){ float x=(90-EPS-S[e]-cj*fj[e])*ir,y=(80-EPS-N[e]-cj*gj[e])*ir; x=x>0?x+(1-EPS):0; y=y>0?y+(1-EPS):0; bad|=(float)(int)x+(float)(int)y>left; }
         if(bad) continue; M[q++]=j; if(cj>top) top=cj; }
@@ -93,7 +93,7 @@ static void rec(u32*R,int lev,const int*L,int nl,int rem,double r0){
 long long search(int n_,int E_,const int*sz_,const int*A,const int*sep_,const int*b,const unsigned char*WW_,const unsigned char*allow_,int small_,unsigned*work,int*out_,long long mx_,long long*info){
   n=n_;E=E_;EP=E-1;sz=sz_;sep=sep_;out=out_;mx=mx_;WW=WW_;allow=allow_;small=small_;found=nodes=pairs=cands=zeros=bad=0; AA=A; BB=b; if(n>MAXN||E>MAXE) return -1;
   for(int i=1;i<n;i++) if(sz[i]<sz[i-1]) return -2;
-  for(int i=n-1;i>=0;i--){ cap[i]=80.0f/WW[(long long)i*n+i]; rest[i]=cap[i]; if(i<n-1&&rest[i+1]>rest[i]) rest[i]=rest[i+1]; for(int e=0;e<EP;e++){ fs[i][e]=(float)sep[(long long)i*E+e]; fn[i][e]=(float)(sz[i]-sep[(long long)i*E+e]); } }
+  for(int i=n-1;i>=0;i--){ double c80=80.0/WW[(long long)i*n+i]; cap[i]=(float)c80; rest[i]=c80; if(i<n-1&&rest[i+1]>rest[i]) rest[i]=rest[i+1]; for(int e=0;e<EP;e++){ fs[i][e]=(float)sep[(long long)i*E+e]; fn[i][e]=(float)(sz[i]-sep[(long long)i*E+e]); } }
   u64 g=88172645463325252ull; for(int e=0;e<E;e++){ g^=g<<13;g^=g>>7;g^=g<<17; cu[e]=(u32)(g%P); g^=g<<13;g^=g>>7;g^=g<<17; cw[e]=(u32)(g%P); }
   int p=0; while(p<E&&!b[p]) p++; if(p==E) return -3; u32 B[MAXE]; for(int e=0;e<E;e++) B[e]=b[e]<0?P-(u32)(-b[e]):(u32)b[e];
   u32 iv=inv(B[p]),m[MAXE]; for(int e=0;e<E;e++) m[e]=red((u64)iv*(B[e]?P-B[e]:0));

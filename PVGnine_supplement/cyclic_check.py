@@ -24,7 +24,10 @@ def solve(M,b):
         for j in range(k):
             if j!=i:
                 R=A[j]; c=R[i]; A[j]=[0]*(i+1)+[(a*u-c*v)//last for u,v in zip(R[i+1:],Ri[i+1:])]
-        last=a                                        # Gauss-Jordan without fractions: the diagonal is constant at the end
+        last=a                                        # Gauss-Jordan without fractions (Bareiss). After step i every row j != i
+                                                      # is 0 in columns 0..i, so the earlier diagonal entries are overwritten by 0.
+                                                      # The common pivot of all rows is implicit: at the end it is last, and
+                                                      # w_i = A[i][k]/last. (Comment corrected after audit Hourly011641.)
     return [A[i][k] for i in range(k)],last
 def invertible(M,L):
     M=M.copy()%L; k=len(M)

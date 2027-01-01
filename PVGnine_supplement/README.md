@@ -218,4 +218,15 @@ The outputs are in the `.txt` files with the same names.
 | `python tensecond.py 30 4 1e11 -` and `python tenmore_sample30.py` | Not used in a proof. The number of matrices for 30 sites, 51331, with `tensecond.c` compiled with `-DFLOAT`, and test functions for a random sample of 60 of them, in floating-point numbers. All 60 are excluded. This version does not test the proposals, so it prints 0 proposals not confirmed. The list has 26 megabytes and is not stored here. Outputs: `tensecond30.txt`, `tenmore_sample30.txt`. |
 | `python tenmore_control.py` | Controls of the check: changed certificates and changed matrices. Wrong certificates are rejected. One certificate also excludes another matrix of the same size; this is possible, because all conditions are checked for that matrix. Output: `tenmore_control.txt`. |
 
+## Laws with n(n-1)/2 patterns and linearly independent vectors
+
+**The proof that for every even n from 8 to 200, and for n = q+1 with an odd prime power q from 7 to 4999, every number of patterns from n(n-1)/2 on occurs depends on these programs.** All need numpy.
+
+| Command | What it does |
+|---|---|
+| `python independent_fields.py 5000 direct` | **Used in the proof.** For each of the 697 odd prime powers q from 7 to 4999 it finds a set D in the field with q elements that satisfies the conditions of the theorem. Integers only. For q < 50 it also writes down all patterns, checks the law pair by pair, and computes the rank of all vectors. A few minutes. Output: `independent_fields.txt`. |
+| `python independent_primes.py 5000` | A shorter program for primes q only, written with another method for the sums. It finds the same sets. Output: `independent_primes.txt`. |
+| `python cyclic_search.py 8 200 cyclic_data.txt` | The search for the laws with 8 to 200 sites, with floating-point numbers. The program appends to the file, so delete it first. Other versions of numpy can find other laws. One minute. Output: `cyclic_data.txt`, `cyclic_search.txt`. |
+| `python cyclic_check.py cyclic_data.txt direct` | **Used in the proof.** Checks these laws with integers. It does not use the search program. For n up to 40 it also checks the law pair by pair and computes the rank of all vectors in the plain way. One minute. Output: `cyclic_check.txt`. |
+
 Until commit 84dc90c the program `pattern_numbers.py` was called `numbers.py`. This name hides a module of Python that numpy needs, so programs with numpy could stop with an error in this folder.

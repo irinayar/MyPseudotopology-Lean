@@ -1,0 +1,14 @@
+6 sites: the equations for the 10 classes are independent: True
+  systems 50688 ; corners with all d=+-1: 12 ; other corners: 0
+  possible numbers of patterns on 6 sites: [10, 14, 16, 17, 18, 19, 20] ; supports: {10: 12, 14: 30, 16: 30, 17: 120, 18: 90, 19: 20, 20: 1}
+8 sites: laws with [14, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27] patterns checked
+10 sites: laws with [18, 22, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44] patterns checked
+8 sites: 28 independent patterns with positive weights: True ; so all numbers from 28 to 70
+10 sites: 45 independent patterns with positive weights: True ; so all numbers from 45 to 252
+12 sites: 66 independent patterns with positive weights: True ; so all numbers from 66 to 924
+14 sites: 91 independent patterns with positive weights: True ; so all numbers from 91 to 3432
+16 sites: 120 independent patterns with positive weights: True ; so all numbers from 120 to 12870
+18 sites: 153 independent patterns with positive weights: True ; so all numbers from 153 to 48620
+20 sites: 190 independent patterns with positive weights: True ; so all numbers from 190 to 184756
+22 sites: 231 independent patterns with positive weights: True ; so all numbers from 231 to 705432
+24 sites: 276 independent patterns with positive weights: True ; so all numbers from 276 to 2704156

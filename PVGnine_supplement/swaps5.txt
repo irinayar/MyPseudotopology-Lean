@@ -1,0 +1,23 @@
+$ python swaps5_supports.py 5 13
+supports 6 lists 277 tests 2900 seconds 1
+supports 10 lists 3433 tests 18983 seconds 2
+supports 14 lists 18032 tests 115795 seconds 6
+supports 16 lists 71579 tests 268975 seconds 19
+supports 18 lists 141486 tests 524333 seconds 60
+supports 20 lists 219511 tests 957405 seconds 187
+supports 22 lists 382647 tests 1732138 seconds 414
+supports 24 lists 493676 tests 2768700 seconds 806
+supports 26 lists 422431 tests 3740319 seconds 1355
+supports 28 lists 378167 tests 2009311 seconds 1721
+supports 31 lists 240323 tests 2908827 seconds 2221
+numbers of orbits {6: 1, 7: 5, 8: 32, 9: 198, 10: 1330, 11: 3790, 12: 37432, 13: 103891, 14: 77026, 15: 16618}
+
+$ python swaps5_signs.py 5 13
+lists of supports 240323 with signs 8284 tables of signs 87431 tests 197489941 lists of types up to names 30192 seconds 1942
+numbers of orbits {8: 2, 9: 44, 10: 1533, 11: 7264, 12: 4408, 13: 10603, 14: 6098, 15: 240}
+
+$ python swaps4.py 5 13
+lists 30192 with tables 18 tables of the pairs 134 up to names 52 seconds 270
+done 50 seconds 275
+tested and kept tables for each number of other sites: 760888 209, 24812 1606
+RESULT: pairs 5 complete tables 0 of them laws 0 stopped at the limit 0 longest 7 seconds 278

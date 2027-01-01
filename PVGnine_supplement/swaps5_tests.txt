@@ -1,0 +1,52 @@
+$ python swaps5_supports.py 3 2
+supports 7 lists 72 tests 1436 seconds 1
+numbers of orbits {8: 1, 9: 6, 10: 22, 11: 27, 12: 9, 13: 7}
+
+$ python swaps5_signs.py 3 2
+lists of supports 72 with signs 29 tables of signs 42 tests 1340 lists of types up to names 37 seconds 1
+numbers of orbits {8: 1, 9: 3, 10: 13, 11: 15, 12: 4, 13: 1}
+lists of swaps4_lists_3.json 26 of them found 26
+
+$ python swaps5_compare.py 3
+pairs 3 lists of types 37 left 26 lists of swaps4_lists.py 26 the same lists True
+
+$ python swaps5_supports.py 4 2
+supports 5 lists 238 tests 1826 seconds 1
+supports 10 lists 2405 tests 22158 seconds 5
+supports 15 lists 1522 tests 39311 seconds 12
+numbers of orbits {8: 2, 9: 11, 10: 71, 11: 244, 12: 636, 13: 411, 14: 145, 15: 2}
+
+$ python swaps5_signs.py 4 2
+lists of supports 1522 with signs 387 tables of signs 3911 tests 275601 lists of types up to names 1675 seconds 20
+numbers of orbits {8: 3, 9: 15, 10: 153, 11: 486, 12: 752, 13: 174, 14: 91, 15: 1}
+lists of swaps4_lists_4.json 406 of them found 406
+
+$ python swaps5_compare.py 4
+pairs 4 lists of types 1675 left 406 lists of swaps4_lists.py 406 the same lists True
+
+$ python swaps5_test.py 6
+pairs 6 known lists of types 7
+list with 10 orbits: tested beginnings 63 lost 0 seconds 1
+  signs: tables 4 stopped 0 the known one is found True
+  signs: tables 4 stopped 0 the known one is found True
+  signs: tables 4 stopped 0 the known one is found True
+  signs: tables 4 stopped 0 the known one is found True
+  signs: tables 4 stopped 0 the known one is found True
+  signs: tables 4 stopped 0 the known one is found True
+  signs: tables 4 stopped 0 the known one is found True
+
+$ python swaps5_test.py 8
+pairs 8 known lists of types 9
+list with 12 orbits: tested beginnings 28 lost 0 seconds 1
+  signs: tables 8 stopped 0 the known one is found True
+list with 12 orbits: tested beginnings 28 lost 0 seconds 1
+  signs: tables 8 stopped 0 the known one is found True
+list with 12 orbits: tested beginnings 28 lost 0 seconds 1
+  signs: tables 8 stopped 0 the known one is found True
+  signs: tables 8 stopped 0 the known one is found True
+  signs: tables 8 stopped 0 the known one is found True
+  signs: tables 8 stopped 0 the known one is found True
+  signs: tables 8 stopped 0 the known one is found True
+  signs: tables 8 stopped 0 the known one is found True
+  signs: tables 8 stopped 0 the known one is found True
+

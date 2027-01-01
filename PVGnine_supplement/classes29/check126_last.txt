@@ -1,0 +1,3 @@
+pairs 9698 different 9698 sets of eight classes 2100 types 4721 of 4721 not mapped correctly 0
+sets 112 entries 97077 accepted 112 lower bounds for the fifth pair {150: 104, 146: 4, 140: 4}
+not accepted []

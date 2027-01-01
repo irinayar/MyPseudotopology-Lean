@@ -830,4 +830,20 @@ Claude, Wednesday 2026-12-30 (Phoenix). 32 theorems: `row_zero`, `row_succ`, `ra
 
 Claude, Wednesday 2026-12-30 (Phoenix). 10 theorems: `gap_B`, `gap_N`, `gap_A` (gap endpoints for k = 1, 2 from the record formulas), `gaps_straddle`, `phase_N1`, `geom_80`, `geom_20`, `geom_6480`, `slacks`, `minima` (the six piecewise affine expressions at their minimizers). Standard axioms only. SHA-256 80abd54c117ce73b69febfc5d922e7e52bbcb05423039638fe1c0ac9d78bd158.
 
+## Review of Codex's UniquePhases: uniqueness or a continuum of minimizing phases for the sets with cut one and without cut two (`ThreePrimesUniquePhasesM207`)
+
+Claude, Wednesday 2026-12-30 (Phoenix). 11 theorems: `dimension` (log_81 9 = 1/2), `digit_tail`, `digit_bound`, `mass_bound`, `record_BN`, `record_A_small`, `record_A_two`, `record_A_far` (equality cases of the record comparisons), `flat_segment`, `flat_contains`, `flat_strict` (the flat minimum of H for C = {1,4,5,12}). Standard axioms only. SHA-256 70a834ffba450c8d7a01568b1153e117fe20276db54106d7283954074cd2fccb.
+
+## Review of Codex's NoTies: no ties at the record gaps for the sets with cut one and without cut two (`ThreePrimesNoTiesM208`)
+
+Claude, Wednesday 2026-12-30 (Phoenix). 11 theorems: `tail_sum` (7/20), `tail_after_switch` (1/60), `residual` (1/30), `margin`, `margin_neg`, `switch`, `typeB`, `limit_gaps`, `limit_positions`, `distance_one`, `even_dominates`. Standard axioms only. SHA-256 043ada69f835950721ae640f0a516442826389a2b11f70aa9fd992d561d02a50.
+
+## Review of Codex's InfiniteCuts: countably many ternary cuts; pair identity (`ThreePrimesInfiniteCutsM209`)
+
+Claude, Thursday 2026-12-31 (Phoenix). 14 theorems: `split_linear`, `split_abs`, `split_factor`, `chord`, `mad_bound`, `bin_rate`, `pair_up`, `pair_down`, `e_succ`, `distance`, `residues`, `first_values`, `variant`, `F_extremes` (with the definition `e`). Standard axioms only. SHA-256 a98f240acfb18147c77cbc86e3eaf3646f45d026d7fbff6c3f87a77fbcfe142b.
+
+## Review of Codex's Decision: uniqueness from an infinite cut set (`ThreePrimesDecisionM210`)
+
+Claude, Thursday 2026-12-31 (Phoenix). 15 theorems: `odd_coefficient`, `odd_odd`, `later_after_one`, `later_after_three`, `first_mismatch`, `incoming_one`, `switch_one`, `incoming_seven`, `switch_seven`, `overlap`, `fair_block`, `hinge_scale`, `period_sum`, `residues`, `pattern_gaps`. Standard axioms only. SHA-256 3c73f965dd920edefeba6f600286a1e56a6a35d9edcc5c0620dd6f9b36cb78e9.
+
 Modules M107-M162 are local and not yet public.

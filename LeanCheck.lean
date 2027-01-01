@@ -1368,6 +1368,14 @@ import LeanCheck.ThreePrimesMaskLatencyM205
 import LeanCheck.ThreePrimesMaskLatencyM205Axioms
 import LeanCheck.ThreePrimesGapProofM206
 import LeanCheck.ThreePrimesGapProofM206Axioms
+import LeanCheck.ThreePrimesUniquePhasesM207
+import LeanCheck.ThreePrimesUniquePhasesM207Axioms
+import LeanCheck.ThreePrimesNoTiesM208
+import LeanCheck.ThreePrimesNoTiesM208Axioms
+import LeanCheck.ThreePrimesInfiniteCutsM209
+import LeanCheck.ThreePrimesInfiniteCutsM209Axioms
+import LeanCheck.ThreePrimesDecisionM210
+import LeanCheck.ThreePrimesDecisionM210Axioms
 
 import LeanCheck.PVGEightSupport
 import LeanCheck.PVGEightSupportAxioms

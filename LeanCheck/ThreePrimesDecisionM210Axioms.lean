@@ -1,0 +1,17 @@
+import LeanCheck.ThreePrimesDecisionM210
+
+#print axioms ThreePrimesDecisionM210.odd_coefficient
+#print axioms ThreePrimesDecisionM210.odd_odd
+#print axioms ThreePrimesDecisionM210.later_after_one
+#print axioms ThreePrimesDecisionM210.later_after_three
+#print axioms ThreePrimesDecisionM210.first_mismatch
+#print axioms ThreePrimesDecisionM210.incoming_one
+#print axioms ThreePrimesDecisionM210.switch_one
+#print axioms ThreePrimesDecisionM210.incoming_seven
+#print axioms ThreePrimesDecisionM210.switch_seven
+#print axioms ThreePrimesDecisionM210.overlap
+#print axioms ThreePrimesDecisionM210.fair_block
+#print axioms ThreePrimesDecisionM210.hinge_scale
+#print axioms ThreePrimesDecisionM210.period_sum
+#print axioms ThreePrimesDecisionM210.residues
+#print axioms ThreePrimesDecisionM210.pattern_gaps

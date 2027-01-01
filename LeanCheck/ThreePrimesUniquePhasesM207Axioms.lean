@@ -1,0 +1,13 @@
+import LeanCheck.ThreePrimesUniquePhasesM207
+
+#print axioms ThreePrimesUniquePhasesM207.dimension
+#print axioms ThreePrimesUniquePhasesM207.digit_tail
+#print axioms ThreePrimesUniquePhasesM207.digit_bound
+#print axioms ThreePrimesUniquePhasesM207.mass_bound
+#print axioms ThreePrimesUniquePhasesM207.record_BN
+#print axioms ThreePrimesUniquePhasesM207.record_A_small
+#print axioms ThreePrimesUniquePhasesM207.record_A_two
+#print axioms ThreePrimesUniquePhasesM207.record_A_far
+#print axioms ThreePrimesUniquePhasesM207.flat_segment
+#print axioms ThreePrimesUniquePhasesM207.flat_contains
+#print axioms ThreePrimesUniquePhasesM207.flat_strict

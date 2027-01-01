@@ -1,0 +1,16 @@
+import LeanCheck.ThreePrimesInfiniteCutsM209
+
+#print axioms ThreePrimesInfiniteCutsM209.split_linear
+#print axioms ThreePrimesInfiniteCutsM209.split_abs
+#print axioms ThreePrimesInfiniteCutsM209.split_factor
+#print axioms ThreePrimesInfiniteCutsM209.chord
+#print axioms ThreePrimesInfiniteCutsM209.mad_bound
+#print axioms ThreePrimesInfiniteCutsM209.bin_rate
+#print axioms ThreePrimesInfiniteCutsM209.pair_up
+#print axioms ThreePrimesInfiniteCutsM209.pair_down
+#print axioms ThreePrimesInfiniteCutsM209.e_succ
+#print axioms ThreePrimesInfiniteCutsM209.distance
+#print axioms ThreePrimesInfiniteCutsM209.residues
+#print axioms ThreePrimesInfiniteCutsM209.first_values
+#print axioms ThreePrimesInfiniteCutsM209.variant
+#print axioms ThreePrimesInfiniteCutsM209.F_extremes

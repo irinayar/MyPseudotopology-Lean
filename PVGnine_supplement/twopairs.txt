@@ -1,0 +1,5 @@
+W(x,sx): {'A': ['6'], 'B': ['6'], 'same': ['3'], 'opp': ['3']}
+least W(x,y)+W(x,sy): {'A-A': '0', 'A-B': '0', 'A-same': '0', 'A-opp': '0', 'B-A': '0', 'B-B': '0', 'B-same': '0', 'B-opp': '0', 'same-A': '0', 'same-B': '0', 'same-same': '1', 'same-opp': '0', 'opp-A': '0', 'opp-B': '0', 'opp-same': '0', 'opp-opp': '1'}
+possible numbers of orbits, fixed classes, interval for d: [((0, 0, 5, 5), 10, '90', '90'), ((1, 1, 4, 4), 10, '80', '80')]
+values of d on the grid with least k <= largest k: ['80', '90']
+all checks passed

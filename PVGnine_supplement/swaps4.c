@@ -81,6 +81,7 @@ static void expand(int r,int i,unsigned t,unsigned u){ /* all rows with the grea
  if(i>=K){if(nL[r]<LC)LI[r][nL[r]++]=u;else overflow=1;return;}
  int j=i+1,p=t>>(K-1-i)&1;for(;j<K&&blk[r][j];j++)p+=t>>(K-1-j)&1;int z=j-i;
  for(unsigned q=0;q<1u<<z;q++)if((r==c&&fr[i])||__builtin_popcount(q)==p)expand(r,j,t,u|q<<(K-j));}
+static int longest; /* the greatest number of rows in a list RP; the lists have room for LC/4 rows */
 static void deeper(int r,double*x);
 /* LI[r]: all rows that are possible as row r or later; RP[r]: the greatest ones */
 static void choose(int r){double x[N];for(int a=0;a<nR[r]&&!stopped;a++){unsigned t=RP[r][a];setrow(r,t);if(!balance(r))continue;
@@ -90,13 +91,13 @@ static void choose(int r){double x[N];for(int a=0;a<nR[r]&&!stopped;a++){unsigne
   memcpy(w[r+1],x,sizeof x);deeper(r+1,x);}}
 static void deeper(int r,double*x0){blocks(r);prep(r+1,0,ncy[r+1]);nR[r]=0;
  for(int b=0;b<nL[r]&&!stopped;b++){unsigned t=LI[r][b];if(rep(r,t)!=t)continue;cnt[r]++;if(++nodes>limit)stopped=1;setrow(r,t);int z=0;for(int i=0;i<K&&!z;i++)z=CUT(r+1,i);if(z)continue;
-  double x[N];memcpy(x,w[r],sizeof x);if(dead(x,r+1))continue;ok[r]++;RP[r][nR[r]++]=t;}
+  double x[N];memcpy(x,w[r],sizeof x);if(dead(x,r+1))continue;ok[r]++;if(nR[r]<LC/4){RP[r][nR[r]++]=t;if(nR[r]>longest)longest=nR[r];}else overflow=1;}
  int q=0;for(int b=0;b<nL[r];b++)if(find(RP[r],nR[r],rep(r,LI[r][b])))LI[r][q++]=LI[r][b];nL[r]=q;if(q>=R-r)choose(r);}
 static void cell(int r,int i){if(stopped)return;
  if(i==K){cnt[r]++;if(++nodes>limit){stopped=1;return;}
   double x[N];memcpy(x,w[r],sizeof x);if(dead(x,r+1))return;ok[r]++;
   if(r+1==maxr){if((sols+1)*R*K<=outcap)for(int a=0;a<R;a++)for(int j=0;j<K;j++)OUT[sols*R*K+a*K+j]=s[a][j];sols++;return;}
-  if(r==c&&maxr==R){unsigned t=0;for(int a=0;a<K;a++)t=2*t+(s[r][a]>0);if(nR[r]<LC/4)RP[r][nR[r]++]=t;else overflow=1;return;}
+  if(r==c&&maxr==R){unsigned t=0;for(int a=0;a<K;a++)t=2*t+(s[r][a]>0);if(nR[r]<LC/4){RP[r][nR[r]++]=t;if(nR[r]>longest)longest=nR[r];}else overflow=1;return;}
   memcpy(w[r+1],x,sizeof x);prep(r+2,0,ncy[r+2]);
   cell(r+1,0);return;}
  int spl=r<c&&sp[i][r];
@@ -109,11 +110,11 @@ static void cell(int r,int i){if(stopped)return;
   s[r][i]=v;if(!cut(r+1,i,v))cell(r,i+1);
   if(spl)break;}}
 static void start(int cc,int kk,int ff,const int*types,const int*kd,int mr,ll lim,int*o,ll cap){
- c=cc;k=kk;f=ff;K=k+f;R=18-c;maxr=mr;limit=lim;OUT=o;outcap=cap;certs=sols=nodes=0;stopped=overflow=0;
+ c=cc;k=kk;f=ff;K=k+f;R=18-c;maxr=mr;limit=lim;OUT=o;outcap=cap;certs=sols=nodes=0;stopped=overflow=longest=0;
  for(int i=0;i<K;i++){int z=0;for(int a=0;a<c;a++){sp[i][a]=i<k?types[i*c+a]:0;z+=abs(sp[i][a]);}kind[i]=kd[i];ubc[i]=i>=k?8:z==1?10:z==2?13:z==3?15:16;} /* 16v, 13v, 11v, 10v <= 80 */
  for(int i=0;i<K;i++)for(int j=0;j<K;j++){qq[i][j]=0;for(int a=0;a<c;a++)qq[i][j]+=sp[i][a]*sp[j][a];}
  for(int r=0;r<=RM;r++){cnt[r]=ok[r]=0;ncy[r]=0;}for(int i=0;i<N;i++)w[0][i]=i<k?11:i<K?5:10;}
-static ll report(ll*stat){for(int i=0;i<R;i++){stat[2*i]=cnt[i];stat[2*i+1]=ok[i];}stat[2*R]=certs;stat[2*R+1]=stopped|overflow;return sols;}
+static ll report(ll*stat){for(int i=0;i<R;i++){stat[2*i]=cnt[i];stat[2*i+1]=ok[i];}stat[2*R]=certs;stat[2*R+1]=stopped|overflow;stat[2*R+2]=longest;return sols;}
 /* all tables of the c rows of the cycles, up to permutations and signs of the columns */
 EX ll tables(int cc,int kk,int ff,const int*types,const int*kd,ll lim,int*o,ll cap,ll*stat){start(cc,kk,ff,types,kd,cc,lim,o,cap);
  double x[N];memcpy(x,w[0],sizeof x);if(!dead(x,0)){memcpy(w[0],x,sizeof x);prep(1,0,0);cell(0,0);}return report(stat);}

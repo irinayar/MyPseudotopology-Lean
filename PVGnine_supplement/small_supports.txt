@@ -1,0 +1,6 @@
+ten sites: patterns, rank with the pairs, rank with pairs and single sites (18, 18, 18)
+pairs (q,k) with the formula equal to the sum of the orders: 1415
+transpose type of the Paley cores: correct
+m = 1 modulo 4, m < 100, not a sum of two squares: [21, 33, 57, 69, 77, 93]
+2-part of 18*17*...*12: 256
+recursion for 3*2^k: correct

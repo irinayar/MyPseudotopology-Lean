@@ -33,7 +33,7 @@ def first(a):
 def second(a):
     c,q,i,O,t,lim=a; k,f,ty,kd=parameters(c,O); K=k+f; R=18-c; C=2000; o=(ct.c_int*(R*K*C))(); st=(ct.c_longlong*60)(); z=time.time()
     r=lib().extend(c,k,f,ty,kd,ints([x for y in t for x in y]),ct.c_longlong(lim),o,ct.c_longlong(R*K*C),st)
-    return q,r,list(st[:2*R+2]),time.time()-z,[[list(o[(u*R+j)*K:(u*R+j+1)*K]) for j in range(R)] for u in range(min(r,C))]
+    return q,r,list(st[:2*R+3]),time.time()-z,[[list(o[(u*R+j)*K:(u*R+j+1)*K]) for j in range(R)] for u in range(min(r,C))]
 def is_law(c,O,s):
     "exact: solves the equations of a boundary law for the 30 classes of the table, with fractions"
     from fractions import Fraction as F
@@ -75,9 +75,9 @@ if __name__=='__main__':
             for t,z in o:
                 if kn or z not in seen: seen.add(z); A.append((i,L[i],t))
         print('lists',len(L),'with tables',len({a[0] for a in A}),'tables of the pairs',tot,'up to names',len(A),'seconds',round(time.time()-t0),flush=True)
-        found=stop=laws=0; rows=[0]*(2*(18-c)); mx=0; J=[(c,q,i,O,t,lim) for q,(i,O,t) in enumerate(A)]
+        found=stop=laws=0; rows=[0]*(2*(18-c)); mx=lg=0; J=[(c,q,i,O,t,lim) for q,(i,O,t) in enumerate(A)]
         for n,(q,r,st,t,o) in enumerate(P.imap_unordered(second,J)):
-            found+=r; stop+=st[-1]; rows=[a+b for a,b in zip(rows,st)]; mx=max(mx,t); laws+=sum(is_law(c,A[q][1],s) for s in o)
+            found+=r; stop+=st[-2]; lg=max(lg,st[-1]); rows=[a+b for a,b in zip(rows,st)]; mx=max(mx,t); laws+=sum(is_law(c,A[q][1],s) for s in o)
             if n%50==49: print('done',n+1,'seconds',round(time.time()-t0),flush=True)
     print('tested and kept tables for each number of other sites:',', '.join(f'{rows[2*a]} {rows[2*a+1]}' for a in range(c,18-c) if rows[2*a]))
-    print('RESULT: pairs',c,'complete tables',found,'of them laws',laws,'stopped at the limit',stop,'longest',round(mx),'seconds',round(time.time()-t0))
+    print('RESULT: pairs',c,'complete tables',found,'of them laws',laws,'stopped at a limit',stop,'greatest list of rows',lg,'longest',round(mx),'seconds',round(time.time()-t0))

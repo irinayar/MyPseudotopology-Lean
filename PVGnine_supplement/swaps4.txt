@@ -67,3 +67,31 @@ table 21 list 17 orbits 11 found 0 stopped 0 seconds 4
 table 22 list 22 orbits 11 found 0 stopped 0 seconds 0
 table 23 list 24 orbits 12 found 0 stopped 0 seconds 1
 table 24 list 25 orbits 13 found 0 stopped 0 seconds 0
+
+Repeat after a correction.  One place in swaps4.c wrote a row into a list (RP) without a test of its size; the list has room for 750000 rows.  Now a full list stops the table with a message, and the greatest number of rows is printed.  All counts are the same as above.
+
+$ python swaps4.py 4 13
+lists 406 with tables 62 tables of the pairs 1407 up to names 452 seconds 7
+done 50 seconds 196
+done 100 seconds 231
+done 150 seconds 317
+done 200 seconds 374
+done 250 seconds 387
+done 300 seconds 394
+done 350 seconds 398
+done 400 seconds 401
+done 450 seconds 418
+tested and kept tables for each number of other sites: 922253 9196, 44846652 1324012, 1385325 30301, 189391 26200, 9124 0
+RESULT: pairs 4 complete tables 0 of them laws 0 stopped at a limit 0 greatest list of rows 964 longest 353 seconds 454
+
+$ python swaps4.py 8 2 known
+lists 9 with tables 9 tables of the pairs 18 up to names 18 seconds 12
+tested and kept tables for each number of other sites: 1849 144, 1152 72
+RESULT: pairs 8 complete tables 72 of them laws 72 stopped at a limit 0 greatest list of rows 8 longest 0 seconds 35
+
+$ python swaps4.py 6 2 known
+lists 7 with tables 7 tables of the pairs 126 up to names 126 seconds 13
+done 50 seconds 55
+done 100 seconds 82
+tested and kept tables for each number of other sites: 3093911 560, 19075 1344, 8120 2352, 5992 2016, 2016 672, 504 168
+RESULT: pairs 6 complete tables 168 of them laws 168 stopped at a limit 0 greatest list of rows 32 longest 3 seconds 101

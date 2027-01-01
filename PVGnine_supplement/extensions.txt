@@ -1,0 +1,14 @@
+g = 4  log2 B_11 = 187.0522  constant 2.4527  B_(k+1) <= B_k^2 for k = 11..16: True
+g = 2  log2 B_11 = 318.2745  constant 1.6859  B_(k+1) <= B_k^2 for k = 11..16: True
+small n: {6: 2.63, 8: 4.415, 10: 6.268, 12: 4.158, 14: 6.071}  log2 log2 10^57 = 7.5649
+subspaces, 10 sites: 599 spans tested, equality with rho < n-1 in 0
+subspaces, 12 sites: 600 spans tested, equality with rho < n-1 in 16
+subspaces, 14 sites: 600 spans tested, equality with rho < n-1 in 0
+twelve sites, patterns (v,v): dimension 5 probability 5/11
+perturbed closest law: 12828 laws on other faces, all worse
+nesting: smallest quotient of the two sides 1.000000
+several paths: chi-square distance agrees for 2, 3 and 4 paths, in fractions
+three readers: factor for 0.01 between 0.9851 and 1.0151
+missing reports: 2000 random cases
+pins on a path: recurrence and best sets agree;  seven vertices: 11/4
+errors in the reports: formula with two cosets agrees

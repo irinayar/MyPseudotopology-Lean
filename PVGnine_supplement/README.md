@@ -226,6 +226,8 @@ The outputs are in the `.txt` files with the same names.
 |---|---|
 | `python independent_fields.py 5000 direct` | **Used in the proof.** For each of the 697 odd prime powers q from 7 to 4999 it finds a set D in the field with q elements that satisfies the conditions of the theorem. Integers only. For q < 50 it also writes down all patterns, checks the law pair by pair, and computes the rank of all vectors. A few minutes. Output: `independent_fields.txt`. |
 | `python independent_primes.py 5000` | A shorter program for primes q only, written with another method for the sums. It finds the same sets. Output: `independent_primes.txt`. |
+| `python independent_formula.py 7 50000` | Primes p only. Uses the closed formulas of Theorem 4.18(3) and no sums over pairs. Same sets and trials as above for p < 5000; finds a set for all 5130 primes 7 <= p < 50000. Output: `independent_formula.txt`. |
+| `python formula_check.py` | Checks the formulas of Theorem 4.18(3) against direct sums over pairs for all primes 7 <= p < 114 and all allowed t (30278 cases, 0 mismatches). Output: `formula_check.txt`. |
 | `python cyclic_search.py 8 200 cyclic_data.txt` | The search for the laws with 8 to 200 sites, with floating-point numbers. The program appends to the file, so delete it first. Other versions of numpy can find other laws. One minute. Output: `cyclic_data.txt`, `cyclic_search.txt`. |
 | `python cyclic_check.py cyclic_data.txt direct` | **Used in the proof.** Checks these laws with integers. It does not use the search program. For n up to 40 it also checks the law pair by pair and computes the rank of all vectors in the plain way. One minute. Output: `cyclic_check.txt`. |
 

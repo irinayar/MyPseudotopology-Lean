@@ -1,0 +1,5131 @@
+7 v = 0 trials 1
+11 v = 0 trials 1
+13 v = 0 trials 1 g = 3
+17 v = 0 trials 1 g = 4
+19 v = 0 trials 1
+23 v = 0 trials 1
+29 v = 0 trials 1 g = 7
+31 v = 3 trials 2
+37 v = 0 trials 1 g = 9
+41 v = 0 trials 1 g = 10
+43 v = 0 trials 1
+47 v = 10 trials 3
+53 v = 0 trials 1 g = 13
+59 v = 0 trials 1
+61 v = 6 trials 3 g = -15
+67 v = 0 trials 1
+71 v = 0 trials 1
+73 v = 0 trials 1 g = 18
+79 v = 3 trials 2
+83 v = 0 trials 1
+89 v = 0 trials 1 g = 22
+97 v = 0 trials 1 g = 24
+101 v = 0 trials 1 g = 25
+103 v = 0 trials 1
+107 v = 0 trials 1
+109 v = 0 trials 1 g = 27
+113 v = 0 trials 1 g = 28
+127 v = 0 trials 1
+131 v = 0 trials 1
+137 v = 6 trials 4 g = -32
+139 v = 0 trials 1
+149 v = 0 trials 1 g = 37
+151 v = 3 trials 2
+157 v = 0 trials 1 g = 39
+163 v = 0 trials 1
+167 v = 0 trials 1
+173 v = 0 trials 1 g = 43
+179 v = 6 trials 3
+181 v = 0 trials 1 g = 45
+191 v = 0 trials 1
+193 v = 5 trials 2 g = -48
+197 v = 3 trials 3 g = -47
+199 v = 0 trials 1
+211 v = 0 trials 1
+223 v = 0 trials 1
+227 v = 0 trials 1
+229 v = 0 trials 1 g = 57
+233 v = 0 trials 1 g = 58
+239 v = 0 trials 1
+241 v = 0 trials 1 g = 60
+251 v = 0 trials 1
+257 v = 0 trials 1 g = 64
+263 v = 0 trials 1
+269 v = 0 trials 1 g = 67
+271 v = 0 trials 1
+277 v = 0 trials 1 g = 69
+281 v = 0 trials 1 g = 70
+283 v = 0 trials 1
+293 v = 0 trials 1 g = 73
+307 v = 0 trials 1
+311 v = 0 trials 1
+313 v = 0 trials 1 g = 78
+317 v = 0 trials 1 g = 79
+331 v = 3 trials 3
+337 v = 0 trials 1 g = 84
+347 v = 0 trials 1
+349 v = 0 trials 1 g = 87
+353 v = 0 trials 1 g = 88
+359 v = 0 trials 1
+367 v = 11 trials 6
+373 v = 0 trials 1 g = 93
+379 v = 0 trials 1
+383 v = 10 trials 3
+389 v = 0 trials 1 g = 97
+397 v = 0 trials 1 g = 99
+401 v = 0 trials 1 g = 100
+409 v = 0 trials 1 g = 102
+419 v = 0 trials 1
+421 v = 0 trials 1 g = 105
+431 v = 0 trials 1
+433 v = 0 trials 1 g = 108
+439 v = 0 trials 1
+443 v = 0 trials 1
+449 v = 0 trials 1 g = 112
+457 v = 0 trials 1 g = 114
+461 v = 0 trials 1 g = 115
+463 v = 0 trials 1
+467 v = 0 trials 1
+479 v = 0 trials 1
+487 v = 0 trials 1
+491 v = 0 trials 1
+499 v = 0 trials 1
+503 v = 0 trials 1
+509 v = 0 trials 1 g = 127
+521 v = 0 trials 1 g = 130
+523 v = 0 trials 1
+541 v = 6 trials 3 g = -135
+547 v = 0 trials 1
+557 v = 0 trials 1 g = 139
+563 v = 0 trials 1
+569 v = 0 trials 1 g = 142
+571 v = 0 trials 1
+577 v = 7 trials 3 g = -144
+587 v = 0 trials 1
+593 v = 0 trials 1 g = 148
+599 v = 0 trials 1
+601 v = 14 trials 4 g = -150
+607 v = 0 trials 1
+613 v = 0 trials 1 g = 153
+617 v = 0 trials 1 g = 154
+619 v = 0 trials 1
+631 v = 0 trials 1
+641 v = 0 trials 1 g = 160
+643 v = 3 trials 3
+647 v = 0 trials 1
+653 v = 3 trials 3 g = -161
+659 v = 0 trials 1
+661 v = 0 trials 1 g = 165
+673 v = 0 trials 1 g = 168
+677 v = 0 trials 1 g = 169
+683 v = 0 trials 1
+691 v = 0 trials 1
+701 v = 0 trials 1 g = 175
+709 v = 0 trials 1 g = 177
+719 v = 0 trials 1
+727 v = 0 trials 1
+733 v = 6 trials 4 g = -181
+739 v = 0 trials 1
+743 v = 0 trials 1
+751 v = 0 trials 1
+757 v = 0 trials 1 g = 189
+761 v = 0 trials 1 g = 190
+769 v = 0 trials 1 g = 192
+773 v = 0 trials 1 g = 193
+787 v = 0 trials 1
+797 v = 0 trials 1 g = 199
+809 v = 0 trials 1 g = 202
+811 v = 3 trials 3
+821 v = 0 trials 1 g = 205
+823 v = 0 trials 1
+827 v = 6 trials 4
+829 v = 0 trials 1 g = 207
+839 v = 0 trials 1
+853 v = 5 trials 3 g = -213
+857 v = 0 trials 1 g = 214
+859 v = 3 trials 3
+863 v = 0 trials 1
+877 v = 0 trials 1 g = 219
+881 v = 0 trials 1 g = 220
+883 v = 0 trials 1
+887 v = 10 trials 3
+907 v = 0 trials 1
+911 v = 0 trials 1
+919 v = 0 trials 1
+929 v = 0 trials 1 g = 232
+937 v = 0 trials 1 g = 234
+941 v = 0 trials 1 g = 235
+947 v = 0 trials 1
+953 v = 0 trials 1 g = 238
+967 v = 6 trials 4
+971 v = 0 trials 1
+977 v = 0 trials 1 g = 244
+983 v = 0 trials 1
+991 v = 0 trials 1
+997 v = 0 trials 1 g = 249
+1009 v = 0 trials 1 g = 252
+1013 v = 0 trials 1 g = 253
+1019 v = 0 trials 1
+1021 v = 0 trials 1 g = 255
+1031 v = 7 trials 2
+1033 v = 0 trials 1 g = 258
+1039 v = 0 trials 1
+1049 v = 0 trials 1 g = 262
+1051 v = 0 trials 1
+1061 v = 0 trials 1 g = 265
+1063 v = 3 trials 2
+1069 v = 0 trials 1 g = 267
+1087 v = 6 trials 4
+1091 v = 0 trials 1
+1093 v = 0 trials 1 g = 273
+1097 v = 0 trials 1 g = 274
+1103 v = 0 trials 1
+1109 v = 0 trials 1 g = 277
+1117 v = 0 trials 1 g = 279
+1123 v = 12 trials 7
+1129 v = 0 trials 1 g = 282
+1151 v = 0 trials 1
+1153 v = 0 trials 1 g = 288
+1163 v = 0 trials 1
+1171 v = 0 trials 1
+1181 v = 7 trials 4 g = -295
+1187 v = 0 trials 1
+1193 v = 0 trials 1 g = 298
+1201 v = 0 trials 1 g = 300
+1213 v = 0 trials 1 g = 303
+1217 v = 0 trials 1 g = 304
+1223 v = 0 trials 1
+1229 v = 0 trials 1 g = 307
+1231 v = 3 trials 2
+1237 v = 0 trials 1 g = 309
+1249 v = 0 trials 1 g = 312
+1259 v = 0 trials 1
+1277 v = 0 trials 1 g = 319
+1279 v = 0 trials 1
+1283 v = 0 trials 1
+1289 v = 0 trials 1 g = 322
+1291 v = 0 trials 1
+1297 v = 0 trials 1 g = 324
+1301 v = 0 trials 1 g = 325
+1303 v = 0 trials 1
+1307 v = 6 trials 4
+1319 v = 0 trials 1
+1321 v = 7 trials 2 g = -330
+1327 v = 3 trials 2
+1361 v = 0 trials 1 g = 340
+1367 v = 0 trials 1
+1373 v = 0 trials 1 g = 343
+1381 v = 0 trials 1 g = 345
+1399 v = 0 trials 1
+1409 v = 0 trials 1 g = 352
+1423 v = 0 trials 1
+1427 v = 0 trials 1
+1429 v = 0 trials 1 g = 357
+1433 v = 0 trials 1 g = 358
+1439 v = 7 trials 2
+1447 v = 0 trials 1
+1451 v = 0 trials 1
+1453 v = 0 trials 1 g = 363
+1459 v = 0 trials 1
+1471 v = 0 trials 1
+1481 v = 0 trials 1 g = 370
+1483 v = 0 trials 1
+1487 v = 0 trials 1
+1489 v = 0 trials 1 g = 372
+1493 v = 3 trials 3 g = -371
+1499 v = 7 trials 4
+1511 v = 29 trials 5
+1523 v = 0 trials 1
+1531 v = 0 trials 1
+1543 v = 0 trials 1
+1549 v = 6 trials 3 g = -387
+1553 v = 0 trials 1 g = 388
+1559 v = 0 trials 1
+1567 v = 0 trials 1
+1571 v = 0 trials 1
+1579 v = 0 trials 1
+1583 v = 0 trials 1
+1597 v = 0 trials 1 g = 399
+1601 v = 0 trials 1 g = 400
+1607 v = 0 trials 1
+1609 v = 0 trials 1 g = 402
+1613 v = 0 trials 1 g = 403
+1619 v = 0 trials 1
+1621 v = 0 trials 1 g = 405
+1627 v = 0 trials 1
+1637 v = 3 trials 3 g = -407
+1657 v = 0 trials 1 g = 414
+1663 v = 6 trials 4
+1667 v = 0 trials 1
+1669 v = 0 trials 1 g = 417
+1693 v = 5 trials 3 g = -423
+1697 v = 0 trials 1 g = 424
+1699 v = 0 trials 1
+1709 v = 0 trials 1 g = 427
+1721 v = 0 trials 1 g = 430
+1723 v = 3 trials 3
+1733 v = 0 trials 1 g = 433
+1741 v = 0 trials 1 g = 435
+1747 v = 0 trials 1
+1753 v = 0 trials 1 g = 438
+1759 v = 0 trials 1
+1777 v = 0 trials 1 g = 444
+1783 v = 0 trials 1
+1787 v = 0 trials 1
+1789 v = 0 trials 1 g = 447
+1801 v = 11 trials 2 g = -450
+1811 v = 6 trials 3
+1823 v = 10 trials 3
+1831 v = 6 trials 3
+1847 v = 0 trials 1
+1861 v = 0 trials 1 g = 465
+1867 v = 3 trials 3
+1871 v = 0 trials 1
+1873 v = 0 trials 1 g = 468
+1877 v = 0 trials 1 g = 469
+1879 v = 3 trials 2
+1889 v = 0 trials 1 g = 472
+1901 v = 0 trials 1 g = 475
+1907 v = 0 trials 1
+1913 v = 0 trials 1 g = 478
+1931 v = 0 trials 1
+1933 v = 0 trials 1 g = 483
+1949 v = 8 trials 5 g = -485
+1951 v = 0 trials 1
+1973 v = 0 trials 1 g = 493
+1979 v = 0 trials 1
+1987 v = 0 trials 1
+1993 v = 0 trials 1 g = 498
+1997 v = 5 trials 4 g = -499
+1999 v = 0 trials 1
+2003 v = 0 trials 1
+2011 v = 0 trials 1
+2017 v = 0 trials 1 g = 504
+2027 v = 0 trials 1
+2029 v = 0 trials 1 g = 507
+2039 v = 0 trials 1
+2053 v = 0 trials 1 g = 513
+2063 v = 10 trials 3
+2069 v = 0 trials 1 g = 517
+2081 v = 0 trials 1 g = 520
+2083 v = 0 trials 1
+2087 v = 0 trials 1
+2089 v = 0 trials 1 g = 522
+2099 v = 0 trials 1
+2111 v = 0 trials 1
+2113 v = 0 trials 1 g = 528
+2129 v = 0 trials 1 g = 532
+2131 v = 0 trials 1
+2137 v = 0 trials 1 g = 534
+2141 v = 0 trials 1 g = 535
+2143 v = 0 trials 1
+2153 v = 0 trials 1 g = 538
+2161 v = 0 trials 1 g = 540
+2179 v = 0 trials 1
+2203 v = 0 trials 1
+2207 v = 0 trials 1
+2213 v = 0 trials 1 g = 553
+2221 v = 0 trials 1 g = 555
+2237 v = 0 trials 1 g = 559
+2239 v = 0 trials 1
+2243 v = 0 trials 1
+2251 v = 0 trials 1
+2267 v = 0 trials 1
+2269 v = 0 trials 1 g = 567
+2273 v = 3 trials 2 g = -568
+2281 v = 0 trials 1 g = 570
+2287 v = 21 trials 9
+2293 v = 0 trials 1 g = 573
+2297 v = 0 trials 1 g = 574
+2309 v = 3 trials 3 g = -575
+2311 v = 0 trials 1
+2333 v = 0 trials 1 g = 583
+2339 v = 0 trials 1
+2341 v = 0 trials 1 g = 585
+2347 v = 0 trials 1
+2351 v = 13 trials 2
+2357 v = 0 trials 1 g = 589
+2371 v = 0 trials 1
+2377 v = 0 trials 1 g = 594
+2381 v = 0 trials 1 g = 595
+2383 v = 0 trials 1
+2389 v = 0 trials 1 g = 597
+2393 v = 0 trials 1 g = 598
+2399 v = 11 trials 2
+2411 v = 0 trials 1
+2417 v = 0 trials 1 g = 604
+2423 v = 0 trials 1
+2437 v = 0 trials 1 g = 609
+2441 v = 0 trials 1 g = 610
+2447 v = 0 trials 1
+2459 v = 0 trials 1
+2467 v = 0 trials 1
+2473 v = 0 trials 1 g = 618
+2477 v = 0 trials 1 g = 619
+2503 v = 0 trials 1
+2521 v = 11 trials 2 g = -630
+2531 v = 6 trials 3
+2539 v = 0 trials 1
+2543 v = 0 trials 1
+2549 v = 0 trials 1 g = 637
+2551 v = 0 trials 1
+2557 v = 0 trials 1 g = 639
+2579 v = 0 trials 1
+2591 v = 0 trials 1
+2593 v = 0 trials 1 g = 648
+2609 v = 0 trials 1 g = 652
+2617 v = 5 trials 2 g = -654
+2621 v = 0 trials 1 g = 655
+2633 v = 0 trials 1 g = 658
+2647 v = 0 trials 1
+2657 v = 0 trials 1 g = 664
+2659 v = 0 trials 1
+2663 v = 0 trials 1
+2671 v = 0 trials 1
+2677 v = 0 trials 1 g = 669
+2683 v = 7 trials 5
+2687 v = 10 trials 3
+2689 v = 0 trials 1 g = 672
+2693 v = 0 trials 1 g = 673
+2699 v = 0 trials 1
+2707 v = 14 trials 8
+2711 v = 7 trials 2
+2713 v = 0 trials 1 g = 678
+2719 v = 6 trials 3
+2729 v = 0 trials 1 g = 682
+2731 v = 0 trials 1
+2741 v = 0 trials 1 g = 685
+2749 v = 0 trials 1 g = 687
+2753 v = 0 trials 1 g = 688
+2767 v = 0 trials 1
+2777 v = 0 trials 1 g = 694
+2789 v = 0 trials 1 g = 697
+2791 v = 0 trials 1
+2797 v = 0 trials 1 g = 699
+2801 v = 0 trials 1 g = 700
+2803 v = 0 trials 1
+2819 v = 0 trials 1
+2833 v = 0 trials 1 g = 708
+2837 v = 0 trials 1 g = 709
+2843 v = 0 trials 1
+2851 v = 0 trials 1
+2857 v = 0 trials 1 g = 714
+2861 v = 0 trials 1 g = 715
+2879 v = 0 trials 1
+2887 v = 3 trials 2
+2897 v = 0 trials 1 g = 724
+2903 v = 0 trials 1
+2909 v = 0 trials 1 g = 727
+2917 v = 0 trials 1 g = 729
+2927 v = 0 trials 1
+2939 v = 0 trials 1
+2953 v = 0 trials 1 g = 738
+2957 v = 0 trials 1 g = 739
+2963 v = 0 trials 1
+2969 v = 3 trials 2 g = -742
+2971 v = 0 trials 1
+2999 v = 0 trials 1
+3001 v = 0 trials 1 g = 750
+3011 v = 0 trials 1
+3019 v = 0 trials 1
+3023 v = 0 trials 1
+3037 v = 0 trials 1 g = 759
+3041 v = 0 trials 1 g = 760
+3049 v = 13 trials 3 g = -762
+3061 v = 0 trials 1 g = 765
+3067 v = 0 trials 1
+3079 v = 0 trials 1
+3083 v = 0 trials 1
+3089 v = 0 trials 1 g = 772
+3109 v = 0 trials 1 g = 777
+3119 v = 0 trials 1
+3121 v = 0 trials 1 g = 780
+3137 v = 0 trials 1 g = 784
+3163 v = 0 trials 1
+3167 v = 0 trials 1
+3169 v = 7 trials 2 g = -792
+3181 v = 0 trials 1 g = 795
+3187 v = 3 trials 3
+3191 v = 0 trials 1
+3203 v = 6 trials 4
+3209 v = 0 trials 1 g = 802
+3217 v = 20 trials 6 g = -804
+3221 v = 0 trials 1 g = 805
+3229 v = 0 trials 1 g = 807
+3251 v = 0 trials 1
+3253 v = 0 trials 1 g = 813
+3257 v = 0 trials 1 g = 814
+3259 v = 0 trials 1
+3271 v = 6 trials 3
+3299 v = 0 trials 1
+3301 v = 0 trials 1 g = 825
+3307 v = 0 trials 1
+3313 v = 0 trials 1 g = 828
+3319 v = 0 trials 1
+3323 v = 0 trials 1
+3329 v = 0 trials 1 g = 832
+3331 v = 3 trials 3
+3343 v = 7 trials 5
+3347 v = 0 trials 1
+3359 v = 0 trials 1
+3361 v = 0 trials 1 g = 840
+3371 v = 0 trials 1
+3373 v = 0 trials 1 g = 843
+3389 v = 0 trials 1 g = 847
+3391 v = 0 trials 1
+3407 v = 0 trials 1
+3413 v = 0 trials 1 g = 853
+3433 v = 0 trials 1 g = 858
+3449 v = 0 trials 1 g = 862
+3457 v = 0 trials 1 g = 864
+3461 v = 0 trials 1 g = 865
+3463 v = 0 trials 1
+3467 v = 0 trials 1
+3469 v = 0 trials 1 g = 867
+3491 v = 6 trials 3
+3499 v = 0 trials 1
+3511 v = 0 trials 1
+3517 v = 0 trials 1 g = 879
+3527 v = 0 trials 1
+3529 v = 0 trials 1 g = 882
+3533 v = 0 trials 1 g = 883
+3539 v = 0 trials 1
+3541 v = 0 trials 1 g = 885
+3547 v = 0 trials 1
+3557 v = 3 trials 3 g = -887
+3559 v = 0 trials 1
+3571 v = 0 trials 1
+3581 v = 0 trials 1 g = 895
+3583 v = 0 trials 1
+3593 v = 0 trials 1 g = 898
+3607 v = 0 trials 1
+3613 v = 0 trials 1 g = 903
+3617 v = 0 trials 1 g = 904
+3623 v = 0 trials 1
+3631 v = 6 trials 3
+3637 v = 0 trials 1 g = 909
+3643 v = 0 trials 1
+3659 v = 0 trials 1
+3671 v = 0 trials 1
+3673 v = 0 trials 1 g = 918
+3677 v = 0 trials 1 g = 919
+3691 v = 0 trials 1
+3697 v = 0 trials 1 g = 924
+3701 v = 0 trials 1 g = 925
+3709 v = 6 trials 3 g = -927
+3719 v = 0 trials 1
+3727 v = 0 trials 1
+3733 v = 5 trials 3 g = -933
+3739 v = 0 trials 1
+3761 v = 0 trials 1 g = 940
+3767 v = 0 trials 1
+3769 v = 0 trials 1 g = 942
+3779 v = 6 trials 3
+3793 v = 5 trials 2 g = -948
+3797 v = 0 trials 1 g = 949
+3803 v = 0 trials 1
+3821 v = 0 trials 1 g = 955
+3823 v = 0 trials 1
+3833 v = 0 trials 1 g = 958
+3847 v = 3 trials 2
+3851 v = 0 trials 1
+3853 v = 0 trials 1 g = 963
+3863 v = 0 trials 1
+3877 v = 0 trials 1 g = 969
+3881 v = 0 trials 1 g = 970
+3889 v = 0 trials 1 g = 972
+3907 v = 0 trials 1
+3911 v = 13 trials 2
+3917 v = 0 trials 1 g = 979
+3919 v = 0 trials 1
+3923 v = 0 trials 1
+3929 v = 0 trials 1 g = 982
+3931 v = 0 trials 1
+3943 v = 0 trials 1
+3947 v = 6 trials 4
+3967 v = 3 trials 2
+3989 v = 0 trials 1 g = 997
+4001 v = 0 trials 1 g = 1000
+4003 v = 0 trials 1
+4007 v = 0 trials 1
+4013 v = 0 trials 1 g = 1003
+4019 v = 0 trials 1
+4021 v = 0 trials 1 g = 1005
+4027 v = 11 trials 7
+4049 v = 0 trials 1 g = 1012
+4051 v = 3 trials 3
+4057 v = 0 trials 1 g = 1014
+4073 v = 0 trials 1 g = 1018
+4079 v = 0 trials 1
+4091 v = 6 trials 3
+4093 v = 0 trials 1 g = 1023
+4099 v = 0 trials 1
+4111 v = 3 trials 2
+4127 v = 7 trials 3
+4129 v = 0 trials 1 g = 1032
+4133 v = 0 trials 1 g = 1033
+4139 v = 0 trials 1
+4153 v = 0 trials 1 g = 1038
+4157 v = 0 trials 1 g = 1039
+4159 v = 0 trials 1
+4177 v = 0 trials 1 g = 1044
+4201 v = 0 trials 1 g = 1050
+4211 v = 0 trials 1
+4217 v = 0 trials 1 g = 1054
+4219 v = 3 trials 3
+4229 v = 0 trials 1 g = 1057
+4231 v = 0 trials 1
+4241 v = 0 trials 1 g = 1060
+4243 v = 0 trials 1
+4253 v = 0 trials 1 g = 1063
+4259 v = 0 trials 1
+4261 v = 0 trials 1 g = 1065
+4271 v = 0 trials 1
+4273 v = 7 trials 3 g = -1068
+4283 v = 0 trials 1
+4289 v = 0 trials 1 g = 1072
+4297 v = 0 trials 1 g = 1074
+4327 v = 0 trials 1
+4337 v = 0 trials 1 g = 1084
+4339 v = 0 trials 1
+4349 v = 0 trials 1 g = 1087
+4357 v = 0 trials 1 g = 1089
+4363 v = 0 trials 1
+4373 v = 3 trials 3 g = -1091
+4391 v = 0 trials 1
+4397 v = 0 trials 1 g = 1099
+4409 v = 6 trials 3 g = -1102
+4421 v = 0 trials 1 g = 1105
+4423 v = 6 trials 4
+4441 v = 0 trials 1 g = 1110
+4447 v = 0 trials 1
+4451 v = 6 trials 3
+4457 v = 0 trials 1 g = 1114
+4463 v = 7 trials 3
+4481 v = 0 trials 1 g = 1120
+4483 v = 0 trials 1
+4493 v = 0 trials 1 g = 1123
+4507 v = 0 trials 1
+4513 v = 0 trials 1 g = 1128
+4517 v = 0 trials 1 g = 1129
+4519 v = 3 trials 2
+4523 v = 0 trials 1
+4547 v = 7 trials 5
+4549 v = 0 trials 1 g = 1137
+4561 v = 0 trials 1 g = 1140
+4567 v = 3 trials 2
+4583 v = 10 trials 3
+4591 v = 0 trials 1
+4597 v = 0 trials 1 g = 1149
+4603 v = 0 trials 1
+4621 v = 0 trials 1 g = 1155
+4637 v = 0 trials 1 g = 1159
+4639 v = 3 trials 2
+4643 v = 6 trials 4
+4649 v = 0 trials 1 g = 1162
+4651 v = 0 trials 1
+4657 v = 0 trials 1 g = 1164
+4663 v = 0 trials 1
+4673 v = 0 trials 1 g = 1168
+4679 v = 0 trials 1
+4691 v = 0 trials 1
+4703 v = 0 trials 1
+4721 v = 0 trials 1 g = 1180
+4723 v = 0 trials 1
+4729 v = 0 trials 1 g = 1182
+4733 v = 0 trials 1 g = 1183
+4751 v = 0 trials 1
+4759 v = 0 trials 1
+4783 v = 0 trials 1
+4787 v = 0 trials 1
+4789 v = 6 trials 3 g = -1197
+4793 v = 0 trials 1 g = 1198
+4799 v = 7 trials 2
+4801 v = 0 trials 1 g = 1200
+4813 v = 0 trials 1 g = 1203
+4817 v = 0 trials 1 g = 1204
+4831 v = 0 trials 1
+4861 v = 0 trials 1 g = 1215
+4871 v = 0 trials 1
+4877 v = 5 trials 4 g = -1219
+4889 v = 0 trials 1 g = 1222
+4903 v = 0 trials 1
+4909 v = 8 trials 4 g = -1227
+4919 v = 17 trials 3
+4931 v = 0 trials 1
+4933 v = 0 trials 1 g = 1233
+4937 v = 0 trials 1 g = 1234
+4943 v = 0 trials 1
+4951 v = 11 trials 5
+4957 v = 0 trials 1 g = 1239
+4967 v = 0 trials 1
+4969 v = 0 trials 1 g = 1242
+4973 v = 3 trials 3 g = -1241
+4987 v = 0 trials 1
+4993 v = 0 trials 1 g = 1248
+4999 v = 0 trials 1
+5003 v = 0 trials 1
+5009 v = 0 trials 1 g = 1252
+5011 v = 0 trials 1
+5021 v = 12 trials 6 g = -1255
+5023 v = 0 trials 1
+5039 v = 11 trials 2
+5051 v = 0 trials 1
+5059 v = 0 trials 1
+5077 v = 0 trials 1 g = 1269
+5081 v = 0 trials 1 g = 1270
+5087 v = 0 trials 1
+5099 v = 0 trials 1
+5101 v = 0 trials 1 g = 1275
+5107 v = 3 trials 3
+5113 v = 0 trials 1 g = 1278
+5119 v = 0 trials 1
+5147 v = 0 trials 1
+5153 v = 0 trials 1 g = 1288
+5167 v = 0 trials 1
+5171 v = 0 trials 1
+5179 v = 0 trials 1
+5189 v = 3 trials 3 g = -1295
+5197 v = 0 trials 1 g = 1299
+5209 v = 0 trials 1 g = 1302
+5227 v = 0 trials 1
+5231 v = 0 trials 1
+5233 v = 0 trials 1 g = 1308
+5237 v = 0 trials 1 g = 1309
+5261 v = 0 trials 1 g = 1315
+5273 v = 0 trials 1 g = 1318
+5279 v = 14 trials 3
+5281 v = 0 trials 1 g = 1320
+5297 v = 0 trials 1 g = 1324
+5303 v = 0 trials 1
+5309 v = 0 trials 1 g = 1327
+5323 v = 3 trials 3
+5333 v = 0 trials 1 g = 1333
+5347 v = 0 trials 1
+5351 v = 0 trials 1
+5381 v = 0 trials 1 g = 1345
+5387 v = 0 trials 1
+5393 v = 0 trials 1 g = 1348
+5399 v = 0 trials 1
+5407 v = 0 trials 1
+5413 v = 0 trials 1 g = 1353
+5417 v = 0 trials 1 g = 1354
+5419 v = 3 trials 3
+5431 v = 0 trials 1
+5437 v = 0 trials 1 g = 1359
+5441 v = 0 trials 1 g = 1360
+5443 v = 0 trials 1
+5449 v = 0 trials 1 g = 1362
+5471 v = 11 trials 3
+5477 v = 0 trials 1 g = 1369
+5479 v = 0 trials 1
+5483 v = 0 trials 1
+5501 v = 0 trials 1 g = 1375
+5503 v = 7 trials 5
+5507 v = 0 trials 1
+5519 v = 0 trials 1
+5521 v = 0 trials 1 g = 1380
+5527 v = 0 trials 1
+5531 v = 0 trials 1
+5557 v = 0 trials 1 g = 1389
+5563 v = 0 trials 1
+5569 v = 0 trials 1 g = 1392
+5573 v = 0 trials 1 g = 1393
+5581 v = 0 trials 1 g = 1395
+5591 v = 0 trials 1
+5623 v = 0 trials 1
+5639 v = 0 trials 1
+5641 v = 0 trials 1 g = 1410
+5647 v = 0 trials 1
+5651 v = 0 trials 1
+5653 v = 0 trials 1 g = 1413
+5657 v = 0 trials 1 g = 1414
+5659 v = 0 trials 1
+5669 v = 0 trials 1 g = 1417
+5683 v = 0 trials 1
+5689 v = 0 trials 1 g = 1422
+5693 v = 0 trials 1 g = 1423
+5701 v = 0 trials 1 g = 1425
+5711 v = 0 trials 1
+5717 v = 8 trials 6 g = -1427
+5737 v = 0 trials 1 g = 1434
+5741 v = 0 trials 1 g = 1435
+5743 v = 0 trials 1
+5749 v = 0 trials 1 g = 1437
+5779 v = 0 trials 1
+5783 v = 0 trials 1
+5791 v = 0 trials 1
+5801 v = 0 trials 1 g = 1450
+5807 v = 0 trials 1
+5813 v = 3 trials 3 g = -1451
+5821 v = 0 trials 1 g = 1455
+5827 v = 0 trials 1
+5839 v = 0 trials 1
+5843 v = 6 trials 4
+5849 v = 0 trials 1 g = 1462
+5851 v = 0 trials 1
+5857 v = 0 trials 1 g = 1464
+5861 v = 0 trials 1 g = 1465
+5867 v = 0 trials 1
+5869 v = 0 trials 1 g = 1467
+5879 v = 0 trials 1
+5881 v = 0 trials 1 g = 1470
+5897 v = 0 trials 1 g = 1474
+5903 v = 7 trials 3
+5923 v = 0 trials 1
+5927 v = 0 trials 1
+5939 v = 8 trials 4
+5953 v = 0 trials 1 g = 1488
+5981 v = 0 trials 1 g = 1495
+5987 v = 11 trials 7
+6007 v = 0 trials 1
+6011 v = 13 trials 7
+6029 v = 0 trials 1 g = 1507
+6037 v = 0 trials 1 g = 1509
+6043 v = 0 trials 1
+6047 v = 0 trials 1
+6053 v = 0 trials 1 g = 1513
+6067 v = 0 trials 1
+6073 v = 0 trials 1 g = 1518
+6079 v = 6 trials 3
+6089 v = 0 trials 1 g = 1522
+6091 v = 0 trials 1
+6101 v = 0 trials 1 g = 1525
+6113 v = 0 trials 1 g = 1528
+6121 v = 0 trials 1 g = 1530
+6131 v = 0 trials 1
+6133 v = 0 trials 1 g = 1533
+6143 v = 0 trials 1
+6151 v = 0 trials 1
+6163 v = 0 trials 1
+6173 v = 0 trials 1 g = 1543
+6197 v = 0 trials 1 g = 1549
+6199 v = 0 trials 1
+6203 v = 0 trials 1
+6211 v = 0 trials 1
+6217 v = 0 trials 1 g = 1554
+6221 v = 0 trials 1 g = 1555
+6229 v = 0 trials 1 g = 1557
+6247 v = 0 trials 1
+6257 v = 0 trials 1 g = 1564
+6263 v = 11 trials 4
+6269 v = 0 trials 1 g = 1567
+6271 v = 0 trials 1
+6277 v = 0 trials 1 g = 1569
+6287 v = 0 trials 1
+6299 v = 0 trials 1
+6301 v = 6 trials 3 g = -1575
+6311 v = 0 trials 1
+6317 v = 3 trials 3 g = -1577
+6323 v = 6 trials 4
+6329 v = 0 trials 1 g = 1582
+6337 v = 0 trials 1 g = 1584
+6343 v = 0 trials 1
+6353 v = 0 trials 1 g = 1588
+6359 v = 0 trials 1
+6361 v = 7 trials 2 g = -1590
+6367 v = 0 trials 1
+6373 v = 5 trials 3 g = -1593
+6379 v = 0 trials 1
+6389 v = 0 trials 1 g = 1597
+6397 v = 6 trials 4 g = -1597
+6421 v = 0 trials 1 g = 1605
+6427 v = 8 trials 6
+6449 v = 0 trials 1 g = 1612
+6451 v = 15 trials 9
+6469 v = 0 trials 1 g = 1617
+6473 v = 0 trials 1 g = 1618
+6481 v = 0 trials 1 g = 1620
+6491 v = 0 trials 1
+6521 v = 0 trials 1 g = 1630
+6529 v = 0 trials 1 g = 1632
+6547 v = 0 trials 1
+6551 v = 29 trials 3
+6553 v = 5 trials 2 g = -1638
+6563 v = 0 trials 1
+6569 v = 0 trials 1 g = 1642
+6571 v = 0 trials 1
+6577 v = 0 trials 1 g = 1644
+6581 v = 0 trials 1 g = 1645
+6599 v = 0 trials 1
+6607 v = 0 trials 1
+6619 v = 0 trials 1
+6637 v = 0 trials 1 g = 1659
+6653 v = 0 trials 1 g = 1663
+6659 v = 0 trials 1
+6661 v = 0 trials 1 g = 1665
+6673 v = 0 trials 1 g = 1668
+6679 v = 6 trials 3
+6689 v = 0 trials 1 g = 1672
+6691 v = 0 trials 1
+6701 v = 0 trials 1 g = 1675
+6703 v = 0 trials 1
+6709 v = 0 trials 1 g = 1677
+6719 v = 0 trials 1
+6733 v = 0 trials 1 g = 1683
+6737 v = 0 trials 1 g = 1684
+6761 v = 0 trials 1 g = 1690
+6763 v = 0 trials 1
+6779 v = 0 trials 1
+6781 v = 0 trials 1 g = 1695
+6791 v = 11 trials 3
+6793 v = 0 trials 1 g = 1698
+6803 v = 8 trials 5
+6823 v = 0 trials 1
+6827 v = 0 trials 1
+6829 v = 0 trials 1 g = 1707
+6833 v = 0 trials 1 g = 1708
+6841 v = 0 trials 1 g = 1710
+6857 v = 0 trials 1 g = 1714
+6863 v = 0 trials 1
+6869 v = 0 trials 1 g = 1717
+6871 v = 0 trials 1
+6883 v = 0 trials 1
+6899 v = 0 trials 1
+6907 v = 0 trials 1
+6911 v = 0 trials 1
+6917 v = 0 trials 1 g = 1729
+6947 v = 0 trials 1
+6949 v = 0 trials 1 g = 1737
+6959 v = 0 trials 1
+6961 v = 7 trials 2 g = -1740
+6967 v = 0 trials 1
+6971 v = 0 trials 1
+6977 v = 0 trials 1 g = 1744
+6983 v = 0 trials 1
+6991 v = 0 trials 1
+6997 v = 0 trials 1 g = 1749
+7001 v = 0 trials 1 g = 1750
+7013 v = 0 trials 1 g = 1753
+7019 v = 0 trials 1
+7027 v = 0 trials 1
+7039 v = 0 trials 1
+7043 v = 0 trials 1
+7057 v = 5 trials 2 g = -1764
+7069 v = 0 trials 1 g = 1767
+7079 v = 0 trials 1
+7103 v = 0 trials 1
+7109 v = 0 trials 1 g = 1777
+7121 v = 0 trials 1 g = 1780
+7127 v = 7 trials 3
+7129 v = 0 trials 1 g = 1782
+7151 v = 0 trials 1
+7159 v = 0 trials 1
+7177 v = 0 trials 1 g = 1794
+7187 v = 0 trials 1
+7193 v = 0 trials 1 g = 1798
+7207 v = 10 trials 6
+7211 v = 0 trials 1
+7213 v = 5 trials 3 g = -1803
+7219 v = 0 trials 1
+7229 v = 0 trials 1 g = 1807
+7237 v = 0 trials 1 g = 1809
+7243 v = 0 trials 1
+7247 v = 0 trials 1
+7253 v = 0 trials 1 g = 1813
+7283 v = 0 trials 1
+7297 v = 0 trials 1 g = 1824
+7307 v = 0 trials 1
+7309 v = 0 trials 1 g = 1827
+7321 v = 0 trials 1 g = 1830
+7331 v = 0 trials 1
+7333 v = 0 trials 1 g = 1833
+7349 v = 0 trials 1 g = 1837
+7351 v = 0 trials 1
+7369 v = 0 trials 1 g = 1842
+7393 v = 0 trials 1 g = 1848
+7411 v = 0 trials 1
+7417 v = 0 trials 1 g = 1854
+7433 v = 0 trials 1 g = 1858
+7451 v = 0 trials 1
+7457 v = 10 trials 5 g = -1864
+7459 v = 0 trials 1
+7477 v = 5 trials 3 g = -1869
+7481 v = 0 trials 1 g = 1870
+7487 v = 0 trials 1
+7489 v = 0 trials 1 g = 1872
+7499 v = 6 trials 3
+7507 v = 3 trials 3
+7517 v = 0 trials 1 g = 1879
+7523 v = 6 trials 4
+7529 v = 3 trials 2 g = -1882
+7537 v = 0 trials 1 g = 1884
+7541 v = 10 trials 5 g = -1885
+7547 v = 0 trials 1
+7549 v = 0 trials 1 g = 1887
+7559 v = 13 trials 2
+7561 v = 19 trials 3 g = -1890
+7573 v = 0 trials 1 g = 1893
+7577 v = 3 trials 2 g = -1894
+7583 v = 10 trials 4
+7589 v = 0 trials 1 g = 1897
+7591 v = 0 trials 1
+7603 v = 8 trials 6
+7607 v = 0 trials 1
+7621 v = 0 trials 1 g = 1905
+7639 v = 6 trials 3
+7643 v = 0 trials 1
+7649 v = 0 trials 1 g = 1912
+7669 v = 0 trials 1 g = 1917
+7673 v = 0 trials 1 g = 1918
+7681 v = 31 trials 6 g = -1920
+7687 v = 0 trials 1
+7691 v = 0 trials 1
+7699 v = 0 trials 1
+7703 v = 0 trials 1
+7717 v = 5 trials 3 g = -1929
+7723 v = 0 trials 1
+7727 v = 0 trials 1
+7741 v = 0 trials 1 g = 1935
+7753 v = 0 trials 1 g = 1938
+7757 v = 0 trials 1 g = 1939
+7759 v = 0 trials 1
+7789 v = 0 trials 1 g = 1947
+7793 v = 0 trials 1 g = 1948
+7817 v = 3 trials 2 g = -1954
+7823 v = 0 trials 1
+7829 v = 0 trials 1 g = 1957
+7841 v = 0 trials 1 g = 1960
+7853 v = 0 trials 1 g = 1963
+7867 v = 0 trials 1
+7873 v = 0 trials 1 g = 1968
+7877 v = 0 trials 1 g = 1969
+7879 v = 0 trials 1
+7883 v = 0 trials 1
+7901 v = 0 trials 1 g = 1975
+7907 v = 0 trials 1
+7919 v = 0 trials 1
+7927 v = 0 trials 1
+7933 v = 0 trials 1 g = 1983
+7937 v = 0 trials 1 g = 1984
+7949 v = 0 trials 1 g = 1987
+7951 v = 0 trials 1
+7963 v = 0 trials 1
+7993 v = 0 trials 1 g = 1998
+8009 v = 0 trials 1 g = 2002
+8011 v = 0 trials 1
+8017 v = 0 trials 1 g = 2004
+8039 v = 0 trials 1
+8053 v = 0 trials 1 g = 2013
+8059 v = 0 trials 1
+8069 v = 3 trials 3 g = -2015
+8081 v = 0 trials 1 g = 2020
+8087 v = 7 trials 3
+8089 v = 0 trials 1 g = 2022
+8093 v = 0 trials 1 g = 2023
+8101 v = 0 trials 1 g = 2025
+8111 v = 0 trials 1
+8117 v = 0 trials 1 g = 2029
+8123 v = 0 trials 1
+8147 v = 0 trials 1
+8161 v = 0 trials 1 g = 2040
+8167 v = 10 trials 5
+8171 v = 0 trials 1
+8179 v = 0 trials 1
+8191 v = 0 trials 1
+8209 v = 0 trials 1 g = 2052
+8219 v = 6 trials 3
+8221 v = 0 trials 1 g = 2055
+8231 v = 0 trials 1
+8233 v = 0 trials 1 g = 2058
+8237 v = 5 trials 4 g = -2059
+8243 v = 0 trials 1
+8263 v = 0 trials 1
+8269 v = 0 trials 1 g = 2067
+8273 v = 0 trials 1 g = 2068
+8287 v = 0 trials 1
+8291 v = 6 trials 3
+8293 v = 0 trials 1 g = 2073
+8297 v = 0 trials 1 g = 2074
+8311 v = 0 trials 1
+8317 v = 0 trials 1 g = 2079
+8329 v = 0 trials 1 g = 2082
+8353 v = 5 trials 2 g = -2088
+8363 v = 0 trials 1
+8369 v = 0 trials 1 g = 2092
+8377 v = 0 trials 1 g = 2094
+8387 v = 0 trials 1
+8389 v = 0 trials 1 g = 2097
+8419 v = 3 trials 3
+8423 v = 0 trials 1
+8429 v = 0 trials 1 g = 2107
+8431 v = 6 trials 3
+8443 v = 0 trials 1
+8447 v = 15 trials 4
+8461 v = 0 trials 1 g = 2115
+8467 v = 0 trials 1
+8501 v = 0 trials 1 g = 2125
+8513 v = 0 trials 1 g = 2128
+8521 v = 0 trials 1 g = 2130
+8527 v = 0 trials 1
+8537 v = 0 trials 1 g = 2134
+8539 v = 0 trials 1
+8543 v = 10 trials 3
+8563 v = 0 trials 1
+8573 v = 0 trials 1 g = 2143
+8581 v = 0 trials 1 g = 2145
+8597 v = 3 trials 3 g = -2147
+8599 v = 3 trials 2
+8609 v = 0 trials 1 g = 2152
+8623 v = 0 trials 1
+8627 v = 6 trials 4
+8629 v = 0 trials 1 g = 2157
+8641 v = 0 trials 1 g = 2160
+8647 v = 11 trials 7
+8663 v = 0 trials 1
+8669 v = 0 trials 1 g = 2167
+8677 v = 5 trials 3 g = -2169
+8681 v = 0 trials 1 g = 2170
+8689 v = 0 trials 1 g = 2172
+8693 v = 0 trials 1 g = 2173
+8699 v = 6 trials 3
+8707 v = 0 trials 1
+8713 v = 0 trials 1 g = 2178
+8719 v = 3 trials 2
+8731 v = 0 trials 1
+8737 v = 0 trials 1 g = 2184
+8741 v = 0 trials 1 g = 2185
+8747 v = 0 trials 1
+8753 v = 6 trials 4 g = -2186
+8761 v = 0 trials 1 g = 2190
+8779 v = 0 trials 1
+8783 v = 13 trials 5
+8803 v = 12 trials 8
+8807 v = 0 trials 1
+8819 v = 6 trials 3
+8821 v = 0 trials 1 g = 2205
+8831 v = 0 trials 1
+8837 v = 5 trials 4 g = -2209
+8839 v = 3 trials 2
+8849 v = 0 trials 1 g = 2212
+8861 v = 0 trials 1 g = 2215
+8863 v = 7 trials 5
+8867 v = 0 trials 1
+8887 v = 0 trials 1
+8893 v = 0 trials 1 g = 2223
+8923 v = 0 trials 1
+8929 v = 0 trials 1 g = 2232
+8933 v = 0 trials 1 g = 2233
+8941 v = 0 trials 1 g = 2235
+8951 v = 0 trials 1
+8963 v = 0 trials 1
+8969 v = 0 trials 1 g = 2242
+8971 v = 0 trials 1
+8999 v = 0 trials 1
+9001 v = 0 trials 1 g = 2250
+9007 v = 0 trials 1
+9011 v = 0 trials 1
+9013 v = 0 trials 1 g = 2253
+9029 v = 0 trials 1 g = 2257
+9041 v = 0 trials 1 g = 2260
+9043 v = 8 trials 5
+9049 v = 0 trials 1 g = 2262
+9059 v = 0 trials 1
+9067 v = 0 trials 1
+9091 v = 0 trials 1
+9103 v = 0 trials 1
+9109 v = 10 trials 5 g = -2277
+9127 v = 0 trials 1
+9133 v = 0 trials 1 g = 2283
+9137 v = 0 trials 1 g = 2284
+9151 v = 0 trials 1
+9157 v = 0 trials 1 g = 2289
+9161 v = 0 trials 1 g = 2290
+9173 v = 0 trials 1 g = 2293
+9181 v = 0 trials 1 g = 2295
+9187 v = 0 trials 1
+9199 v = 0 trials 1
+9203 v = 0 trials 1
+9209 v = 3 trials 2 g = -2302
+9221 v = 3 trials 3 g = -2303
+9227 v = 0 trials 1
+9239 v = 0 trials 1
+9241 v = 0 trials 1 g = 2310
+9257 v = 0 trials 1 g = 2314
+9277 v = 0 trials 1 g = 2319
+9281 v = 0 trials 1 g = 2320
+9283 v = 0 trials 1
+9293 v = 0 trials 1 g = 2323
+9311 v = 0 trials 1
+9319 v = 0 trials 1
+9323 v = 0 trials 1
+9337 v = 0 trials 1 g = 2334
+9341 v = 0 trials 1 g = 2335
+9343 v = 0 trials 1
+9349 v = 0 trials 1 g = 2337
+9371 v = 6 trials 3
+9377 v = 0 trials 1 g = 2344
+9391 v = 0 trials 1
+9397 v = 0 trials 1 g = 2349
+9403 v = 0 trials 1
+9413 v = 0 trials 1 g = 2353
+9419 v = 10 trials 6
+9421 v = 0 trials 1 g = 2355
+9431 v = 0 trials 1
+9433 v = 0 trials 1 g = 2358
+9437 v = 0 trials 1 g = 2359
+9439 v = 6 trials 3
+9461 v = 0 trials 1 g = 2365
+9463 v = 0 trials 1
+9467 v = 0 trials 1
+9473 v = 0 trials 1 g = 2368
+9479 v = 7 trials 2
+9491 v = 0 trials 1
+9497 v = 0 trials 1 g = 2374
+9511 v = 0 trials 1
+9521 v = 0 trials 1 g = 2380
+9533 v = 0 trials 1 g = 2383
+9539 v = 0 trials 1
+9547 v = 0 trials 1
+9551 v = 0 trials 1
+9587 v = 0 trials 1
+9601 v = 0 trials 1 g = 2400
+9613 v = 0 trials 1 g = 2403
+9619 v = 10 trials 6
+9623 v = 0 trials 1
+9629 v = 0 trials 1 g = 2407
+9631 v = 0 trials 1
+9643 v = 0 trials 1
+9649 v = 0 trials 1 g = 2412
+9661 v = 0 trials 1 g = 2415
+9677 v = 0 trials 1 g = 2419
+9679 v = 3 trials 2
+9689 v = 0 trials 1 g = 2422
+9697 v = 0 trials 1 g = 2424
+9719 v = 13 trials 2
+9721 v = 0 trials 1 g = 2430
+9733 v = 0 trials 1 g = 2433
+9739 v = 0 trials 1
+9743 v = 0 trials 1
+9749 v = 0 trials 1 g = 2437
+9767 v = 0 trials 1
+9769 v = 0 trials 1 g = 2442
+9781 v = 0 trials 1 g = 2445
+9787 v = 7 trials 5
+9791 v = 0 trials 1
+9803 v = 0 trials 1
+9811 v = 3 trials 3
+9817 v = 0 trials 1 g = 2454
+9829 v = 0 trials 1 g = 2457
+9833 v = 0 trials 1 g = 2458
+9839 v = 0 trials 1
+9851 v = 0 trials 1
+9857 v = 0 trials 1 g = 2464
+9859 v = 8 trials 4
+9871 v = 0 trials 1
+9883 v = 0 trials 1
+9887 v = 0 trials 1
+9901 v = 0 trials 1 g = 2475
+9907 v = 3 trials 3
+9923 v = 6 trials 4
+9929 v = 0 trials 1 g = 2482
+9931 v = 0 trials 1
+9941 v = 0 trials 1 g = 2485
+9949 v = 0 trials 1 g = 2487
+9967 v = 0 trials 1
+9973 v = 0 trials 1 g = 2493
+10007 v = 0 trials 1
+10009 v = 0 trials 1 g = 2502
+10037 v = 0 trials 1 g = 2509
+10039 v = 0 trials 1
+10061 v = 0 trials 1 g = 2515
+10067 v = 0 trials 1
+10069 v = 0 trials 1 g = 2517
+10079 v = 33 trials 6
+10091 v = 6 trials 3
+10093 v = 0 trials 1 g = 2523
+10099 v = 0 trials 1
+10103 v = 0 trials 1
+10111 v = 0 trials 1
+10133 v = 0 trials 1 g = 2533
+10139 v = 0 trials 1
+10141 v = 0 trials 1 g = 2535
+10151 v = 0 trials 1
+10159 v = 0 trials 1
+10163 v = 0 trials 1
+10169 v = 0 trials 1 g = 2542
+10177 v = 0 trials 1 g = 2544
+10181 v = 0 trials 1 g = 2545
+10193 v = 5 trials 3 g = -2548
+10211 v = 0 trials 1
+10223 v = 0 trials 1
+10243 v = 0 trials 1
+10247 v = 10 trials 3
+10253 v = 3 trials 3 g = -2561
+10259 v = 8 trials 5
+10267 v = 3 trials 3
+10271 v = 0 trials 1
+10273 v = 0 trials 1 g = 2568
+10289 v = 0 trials 1 g = 2572
+10301 v = 0 trials 1 g = 2575
+10303 v = 0 trials 1
+10313 v = 0 trials 1 g = 2578
+10321 v = 0 trials 1 g = 2580
+10331 v = 6 trials 3
+10333 v = 0 trials 1 g = 2583
+10337 v = 0 trials 1 g = 2584
+10343 v = 0 trials 1
+10357 v = 0 trials 1 g = 2589
+10369 v = 0 trials 1 g = 2592
+10391 v = 0 trials 1
+10399 v = 3 trials 2
+10427 v = 0 trials 1
+10429 v = 0 trials 1 g = 2607
+10433 v = 0 trials 1 g = 2608
+10453 v = 5 trials 3 g = -2613
+10457 v = 0 trials 1 g = 2614
+10459 v = 3 trials 3
+10463 v = 0 trials 1
+10477 v = 0 trials 1 g = 2619
+10487 v = 0 trials 1
+10499 v = 8 trials 4
+10501 v = 0 trials 1 g = 2625
+10513 v = 7 trials 3 g = -2628
+10529 v = 0 trials 1 g = 2632
+10531 v = 0 trials 1
+10559 v = 0 trials 1
+10567 v = 0 trials 1
+10589 v = 0 trials 1 g = 2647
+10597 v = 0 trials 1 g = 2649
+10601 v = 0 trials 1 g = 2650
+10607 v = 0 trials 1
+10613 v = 0 trials 1 g = 2653
+10627 v = 0 trials 1
+10631 v = 0 trials 1
+10639 v = 0 trials 1
+10651 v = 0 trials 1
+10657 v = 0 trials 1 g = 2664
+10663 v = 6 trials 4
+10667 v = 0 trials 1
+10687 v = 6 trials 4
+10691 v = 0 trials 1
+10709 v = 0 trials 1 g = 2677
+10711 v = 6 trials 3
+10723 v = 0 trials 1
+10729 v = 0 trials 1 g = 2682
+10733 v = 3 trials 3 g = -2681
+10739 v = 0 trials 1
+10753 v = 0 trials 1 g = 2688
+10771 v = 0 trials 1
+10781 v = 0 trials 1 g = 2695
+10789 v = 0 trials 1 g = 2697
+10799 v = 0 trials 1
+10831 v = 0 trials 1
+10837 v = 0 trials 1 g = 2709
+10847 v = 7 trials 3
+10853 v = 0 trials 1 g = 2713
+10859 v = 0 trials 1
+10861 v = 0 trials 1 g = 2715
+10867 v = 0 trials 1
+10883 v = 0 trials 1
+10889 v = 0 trials 1 g = 2722
+10891 v = 0 trials 1
+10903 v = 0 trials 1
+10909 v = 0 trials 1 g = 2727
+10937 v = 0 trials 1 g = 2734
+10939 v = 0 trials 1
+10949 v = 0 trials 1 g = 2737
+10957 v = 0 trials 1 g = 2739
+10973 v = 0 trials 1 g = 2743
+10979 v = 0 trials 1
+10987 v = 0 trials 1
+10993 v = 0 trials 1 g = 2748
+11003 v = 0 trials 1
+11027 v = 0 trials 1
+11047 v = 0 trials 1
+11057 v = 0 trials 1 g = 2764
+11059 v = 0 trials 1
+11069 v = 0 trials 1 g = 2767
+11071 v = 0 trials 1
+11083 v = 0 trials 1
+11087 v = 0 trials 1
+11093 v = 0 trials 1 g = 2773
+11113 v = 0 trials 1 g = 2778
+11117 v = 0 trials 1 g = 2779
+11119 v = 0 trials 1
+11131 v = 3 trials 3
+11149 v = 0 trials 1 g = 2787
+11159 v = 0 trials 1
+11161 v = 0 trials 1 g = 2790
+11171 v = 8 trials 4
+11173 v = 0 trials 1 g = 2793
+11177 v = 0 trials 1 g = 2794
+11197 v = 0 trials 1 g = 2799
+11213 v = 0 trials 1 g = 2803
+11239 v = 0 trials 1
+11243 v = 0 trials 1
+11251 v = 0 trials 1
+11257 v = 0 trials 1 g = 2814
+11261 v = 0 trials 1 g = 2815
+11273 v = 0 trials 1 g = 2818
+11279 v = 0 trials 1
+11287 v = 0 trials 1
+11299 v = 0 trials 1
+11311 v = 0 trials 1
+11317 v = 6 trials 4 g = -2827
+11321 v = 0 trials 1 g = 2830
+11329 v = 0 trials 1 g = 2832
+11351 v = 0 trials 1
+11353 v = 5 trials 2 g = -2838
+11369 v = 0 trials 1 g = 2842
+11383 v = 0 trials 1
+11393 v = 0 trials 1 g = 2848
+11399 v = 0 trials 1
+11411 v = 0 trials 1
+11423 v = 0 trials 1
+11437 v = 0 trials 1 g = 2859
+11443 v = 0 trials 1
+11447 v = 0 trials 1
+11467 v = 3 trials 3
+11471 v = 0 trials 1
+11483 v = 0 trials 1
+11489 v = 0 trials 1 g = 2872
+11491 v = 0 trials 1
+11497 v = 0 trials 1 g = 2874
+11503 v = 0 trials 1
+11519 v = 7 trials 2
+11527 v = 0 trials 1
+11549 v = 0 trials 1 g = 2887
+11551 v = 6 trials 3
+11579 v = 7 trials 4
+11587 v = 0 trials 1
+11593 v = 0 trials 1 g = 2898
+11597 v = 0 trials 1 g = 2899
+11617 v = 0 trials 1 g = 2904
+11621 v = 0 trials 1 g = 2905
+11633 v = 0 trials 1 g = 2908
+11657 v = 0 trials 1 g = 2914
+11677 v = 0 trials 1 g = 2919
+11681 v = 3 trials 2 g = -2920
+11689 v = 0 trials 1 g = 2922
+11699 v = 0 trials 1
+11701 v = 0 trials 1 g = 2925
+11717 v = 0 trials 1 g = 2929
+11719 v = 0 trials 1
+11731 v = 8 trials 4
+11743 v = 0 trials 1
+11777 v = 0 trials 1 g = 2944
+11779 v = 0 trials 1
+11783 v = 0 trials 1
+11789 v = 0 trials 1 g = 2947
+11801 v = 0 trials 1 g = 2950
+11807 v = 0 trials 1
+11813 v = 0 trials 1 g = 2953
+11821 v = 6 trials 3 g = -2955
+11827 v = 0 trials 1
+11831 v = 14 trials 3
+11833 v = 0 trials 1 g = 2958
+11839 v = 0 trials 1
+11863 v = 3 trials 2
+11867 v = 11 trials 7
+11887 v = 0 trials 1
+11897 v = 0 trials 1 g = 2974
+11903 v = 0 trials 1
+11909 v = 0 trials 1 g = 2977
+11923 v = 0 trials 1
+11927 v = 0 trials 1
+11933 v = 0 trials 1 g = 2983
+11939 v = 0 trials 1
+11941 v = 0 trials 1 g = 2985
+11953 v = 0 trials 1 g = 2988
+11959 v = 0 trials 1
+11969 v = 0 trials 1 g = 2992
+11971 v = 0 trials 1
+11981 v = 0 trials 1 g = 2995
+11987 v = 0 trials 1
+12007 v = 0 trials 1
+12011 v = 0 trials 1
+12037 v = 0 trials 1 g = 3009
+12041 v = 0 trials 1 g = 3010
+12043 v = 0 trials 1
+12049 v = 0 trials 1 g = 3012
+12071 v = 13 trials 3
+12073 v = 0 trials 1 g = 3018
+12097 v = 0 trials 1 g = 3024
+12101 v = 0 trials 1 g = 3025
+12107 v = 0 trials 1
+12109 v = 0 trials 1 g = 3027
+12113 v = 0 trials 1 g = 3028
+12119 v = 0 trials 1
+12143 v = 0 trials 1
+12149 v = 3 trials 3 g = -3035
+12157 v = 6 trials 4 g = -3037
+12161 v = 0 trials 1 g = 3040
+12163 v = 0 trials 1
+12197 v = 0 trials 1 g = 3049
+12203 v = 0 trials 1
+12211 v = 8 trials 4
+12227 v = 0 trials 1
+12239 v = 0 trials 1
+12241 v = 0 trials 1 g = 3060
+12251 v = 0 trials 1
+12253 v = 0 trials 1 g = 3063
+12263 v = 0 trials 1
+12269 v = 0 trials 1 g = 3067
+12277 v = 5 trials 3 g = -3069
+12281 v = 0 trials 1 g = 3070
+12289 v = 0 trials 1 g = 3072
+12301 v = 0 trials 1 g = 3075
+12323 v = 0 trials 1
+12329 v = 6 trials 3 g = -3082
+12343 v = 7 trials 5
+12347 v = 0 trials 1
+12373 v = 0 trials 1 g = 3093
+12377 v = 0 trials 1 g = 3094
+12379 v = 0 trials 1
+12391 v = 0 trials 1
+12401 v = 0 trials 1 g = 3100
+12409 v = 7 trials 2 g = -3102
+12413 v = 0 trials 1 g = 3103
+12421 v = 0 trials 1 g = 3105
+12433 v = 0 trials 1 g = 3108
+12437 v = 0 trials 1 g = 3109
+12451 v = 0 trials 1
+12457 v = 0 trials 1 g = 3114
+12473 v = 0 trials 1 g = 3118
+12479 v = 0 trials 1
+12487 v = 0 trials 1
+12491 v = 0 trials 1
+12497 v = 0 trials 1 g = 3124
+12503 v = 10 trials 4
+12511 v = 0 trials 1
+12517 v = 0 trials 1 g = 3129
+12527 v = 7 trials 3
+12539 v = 0 trials 1
+12541 v = 6 trials 3 g = -3135
+12547 v = 0 trials 1
+12553 v = 0 trials 1 g = 3138
+12569 v = 0 trials 1 g = 3142
+12577 v = 0 trials 1 g = 3144
+12583 v = 0 trials 1
+12589 v = 0 trials 1 g = 3147
+12601 v = 0 trials 1 g = 3150
+12611 v = 0 trials 1
+12613 v = 0 trials 1 g = 3153
+12619 v = 3 trials 3
+12637 v = 0 trials 1 g = 3159
+12641 v = 0 trials 1 g = 3160
+12647 v = 0 trials 1
+12653 v = 0 trials 1 g = 3163
+12659 v = 0 trials 1
+12671 v = 0 trials 1
+12689 v = 0 trials 1 g = 3172
+12697 v = 0 trials 1 g = 3174
+12703 v = 0 trials 1
+12713 v = 0 trials 1 g = 3178
+12721 v = 13 trials 2 g = -3180
+12739 v = 0 trials 1
+12743 v = 10 trials 3
+12757 v = 0 trials 1 g = 3189
+12763 v = 0 trials 1
+12781 v = 0 trials 1 g = 3195
+12791 v = 0 trials 1
+12799 v = 0 trials 1
+12809 v = 0 trials 1 g = 3202
+12821 v = 0 trials 1 g = 3205
+12823 v = 3 trials 2
+12829 v = 0 trials 1 g = 3207
+12841 v = 0 trials 1 g = 3210
+12853 v = 5 trials 3 g = -3213
+12889 v = 0 trials 1 g = 3222
+12893 v = 0 trials 1 g = 3223
+12899 v = 0 trials 1
+12907 v = 0 trials 1
+12911 v = 13 trials 2
+12917 v = 0 trials 1 g = 3229
+12919 v = 0 trials 1
+12923 v = 0 trials 1
+12941 v = 0 trials 1 g = 3235
+12953 v = 0 trials 1 g = 3238
+12959 v = 0 trials 1
+12967 v = 0 trials 1
+12973 v = 0 trials 1 g = 3243
+12979 v = 0 trials 1
+12983 v = 11 trials 4
+13001 v = 0 trials 1 g = 3250
+13003 v = 0 trials 1
+13007 v = 0 trials 1
+13009 v = 0 trials 1 g = 3252
+13033 v = 0 trials 1 g = 3258
+13037 v = 0 trials 1 g = 3259
+13043 v = 0 trials 1
+13049 v = 0 trials 1 g = 3262
+13063 v = 0 trials 1
+13093 v = 0 trials 1 g = 3273
+13099 v = 0 trials 1
+13103 v = 0 trials 1
+13109 v = 0 trials 1 g = 3277
+13121 v = 0 trials 1 g = 3280
+13127 v = 0 trials 1
+13147 v = 0 trials 1
+13151 v = 0 trials 1
+13159 v = 0 trials 1
+13163 v = 0 trials 1
+13171 v = 0 trials 1
+13177 v = 0 trials 1 g = 3294
+13183 v = 0 trials 1
+13187 v = 6 trials 4
+13217 v = 0 trials 1 g = 3304
+13219 v = 3 trials 3
+13229 v = 0 trials 1 g = 3307
+13241 v = 0 trials 1 g = 3310
+13249 v = 0 trials 1 g = 3312
+13259 v = 10 trials 6
+13267 v = 3 trials 3
+13291 v = 0 trials 1
+13297 v = 0 trials 1 g = 3324
+13309 v = 0 trials 1 g = 3327
+13313 v = 0 trials 1 g = 3328
+13327 v = 0 trials 1
+13331 v = 0 trials 1
+13337 v = 0 trials 1 g = 3334
+13339 v = 0 trials 1
+13367 v = 0 trials 1
+13381 v = 0 trials 1 g = 3345
+13397 v = 0 trials 1 g = 3349
+13399 v = 0 trials 1
+13411 v = 0 trials 1
+13417 v = 0 trials 1 g = 3354
+13421 v = 0 trials 1 g = 3355
+13441 v = 0 trials 1 g = 3360
+13451 v = 0 trials 1
+13457 v = 5 trials 3 g = -3364
+13463 v = 0 trials 1
+13469 v = 0 trials 1 g = 3367
+13477 v = 0 trials 1 g = 3369
+13487 v = 0 trials 1
+13499 v = 0 trials 1
+13513 v = 5 trials 2 g = -3378
+13523 v = 0 trials 1
+13537 v = 0 trials 1 g = 3384
+13553 v = 0 trials 1 g = 3388
+13567 v = 0 trials 1
+13577 v = 0 trials 1 g = 3394
+13591 v = 0 trials 1
+13597 v = 0 trials 1 g = 3399
+13613 v = 0 trials 1 g = 3403
+13619 v = 6 trials 3
+13627 v = 12 trials 7
+13633 v = 5 trials 2 g = -3408
+13649 v = 0 trials 1 g = 3412
+13669 v = 0 trials 1 g = 3417
+13679 v = 0 trials 1
+13681 v = 0 trials 1 g = 3420
+13687 v = 0 trials 1
+13691 v = 0 trials 1
+13693 v = 0 trials 1 g = 3423
+13697 v = 0 trials 1 g = 3424
+13709 v = 0 trials 1 g = 3427
+13711 v = 0 trials 1
+13721 v = 0 trials 1 g = 3430
+13723 v = 8 trials 5
+13729 v = 0 trials 1 g = 3432
+13751 v = 11 trials 2
+13757 v = 0 trials 1 g = 3439
+13759 v = 0 trials 1
+13763 v = 0 trials 1
+13781 v = 0 trials 1 g = 3445
+13789 v = 7 trials 4 g = -3445
+13799 v = 0 trials 1
+13807 v = 0 trials 1
+13829 v = 0 trials 1 g = 3457
+13831 v = 11 trials 4
+13841 v = 3 trials 2 g = -3460
+13859 v = 0 trials 1
+13873 v = 0 trials 1 g = 3468
+13877 v = 0 trials 1 g = 3469
+13879 v = 0 trials 1
+13883 v = 0 trials 1
+13901 v = 0 trials 1 g = 3475
+13903 v = 3 trials 2
+13907 v = 0 trials 1
+13913 v = 6 trials 4 g = -3476
+13921 v = 0 trials 1 g = 3480
+13931 v = 0 trials 1
+13933 v = 6 trials 4 g = -3481
+13963 v = 3 trials 3
+13967 v = 10 trials 4
+13997 v = 0 trials 1 g = 3499
+13999 v = 3 trials 2
+14009 v = 0 trials 1 g = 3502
+14011 v = 0 trials 1
+14029 v = 0 trials 1 g = 3507
+14033 v = 0 trials 1 g = 3508
+14051 v = 0 trials 1
+14057 v = 0 trials 1 g = 3514
+14071 v = 7 trials 4
+14081 v = 0 trials 1 g = 3520
+14083 v = 0 trials 1
+14087 v = 17 trials 6
+14107 v = 0 trials 1
+14143 v = 0 trials 1
+14149 v = 6 trials 3 g = -3537
+14153 v = 0 trials 1 g = 3538
+14159 v = 0 trials 1
+14173 v = 0 trials 1 g = 3543
+14177 v = 0 trials 1 g = 3544
+14197 v = 0 trials 1 g = 3549
+14207 v = 0 trials 1
+14221 v = 0 trials 1 g = 3555
+14243 v = 0 trials 1
+14249 v = 3 trials 2 g = -3562
+14251 v = 0 trials 1
+14281 v = 0 trials 1 g = 3570
+14293 v = 0 trials 1 g = 3573
+14303 v = 0 trials 1
+14321 v = 0 trials 1 g = 3580
+14323 v = 0 trials 1
+14327 v = 0 trials 1
+14341 v = 0 trials 1 g = 3585
+14347 v = 0 trials 1
+14369 v = 0 trials 1 g = 3592
+14387 v = 0 trials 1
+14389 v = 0 trials 1 g = 3597
+14401 v = 0 trials 1 g = 3600
+14407 v = 0 trials 1
+14411 v = 8 trials 4
+14419 v = 0 trials 1
+14423 v = 0 trials 1
+14431 v = 6 trials 3
+14437 v = 0 trials 1 g = 3609
+14447 v = 0 trials 1
+14449 v = 0 trials 1 g = 3612
+14461 v = 0 trials 1 g = 3615
+14479 v = 0 trials 1
+14489 v = 0 trials 1 g = 3622
+14503 v = 3 trials 2
+14519 v = 7 trials 2
+14533 v = 0 trials 1 g = 3633
+14537 v = 0 trials 1 g = 3634
+14543 v = 0 trials 1
+14549 v = 0 trials 1 g = 3637
+14551 v = 0 trials 1
+14557 v = 0 trials 1 g = 3639
+14561 v = 0 trials 1 g = 3640
+14563 v = 3 trials 3
+14591 v = 0 trials 1
+14593 v = 0 trials 1 g = 3648
+14621 v = 0 trials 1 g = 3655
+14627 v = 0 trials 1
+14629 v = 0 trials 1 g = 3657
+14633 v = 0 trials 1 g = 3658
+14639 v = 7 trials 2
+14653 v = 0 trials 1 g = 3663
+14657 v = 0 trials 1 g = 3664
+14669 v = 0 trials 1 g = 3667
+14683 v = 0 trials 1
+14699 v = 0 trials 1
+14713 v = 0 trials 1 g = 3678
+14717 v = 0 trials 1 g = 3679
+14723 v = 6 trials 4
+14731 v = 0 trials 1
+14737 v = 5 trials 2 g = -3684
+14741 v = 0 trials 1 g = 3685
+14747 v = 0 trials 1
+14753 v = 0 trials 1 g = 3688
+14759 v = 0 trials 1
+14767 v = 0 trials 1
+14771 v = 0 trials 1
+14779 v = 7 trials 4
+14783 v = 10 trials 3
+14797 v = 6 trials 4 g = -3697
+14813 v = 0 trials 1 g = 3703
+14821 v = 0 trials 1 g = 3705
+14827 v = 0 trials 1
+14831 v = 0 trials 1
+14843 v = 0 trials 1
+14851 v = 0 trials 1
+14867 v = 0 trials 1
+14869 v = 0 trials 1 g = 3717
+14879 v = 13 trials 3
+14887 v = 0 trials 1
+14891 v = 0 trials 1
+14897 v = 0 trials 1 g = 3724
+14923 v = 0 trials 1
+14929 v = 0 trials 1 g = 3732
+14939 v = 0 trials 1
+14947 v = 0 trials 1
+14951 v = 0 trials 1
+14957 v = 3 trials 3 g = -3737
+14969 v = 0 trials 1 g = 3742
+14983 v = 0 trials 1
+15013 v = 0 trials 1 g = 3753
+15017 v = 0 trials 1 g = 3754
+15031 v = 3 trials 2
+15053 v = 0 trials 1 g = 3763
+15061 v = 0 trials 1 g = 3765
+15073 v = 0 trials 1 g = 3768
+15077 v = 0 trials 1 g = 3769
+15083 v = 0 trials 1
+15091 v = 3 trials 3
+15101 v = 0 trials 1 g = 3775
+15107 v = 0 trials 1
+15121 v = 0 trials 1 g = 3780
+15131 v = 0 trials 1
+15137 v = 0 trials 1 g = 3784
+15139 v = 0 trials 1
+15149 v = 0 trials 1 g = 3787
+15161 v = 0 trials 1 g = 3790
+15173 v = 0 trials 1 g = 3793
+15187 v = 3 trials 3
+15193 v = 0 trials 1 g = 3798
+15199 v = 7 trials 4
+15217 v = 0 trials 1 g = 3804
+15227 v = 0 trials 1
+15233 v = 0 trials 1 g = 3808
+15241 v = 0 trials 1 g = 3810
+15259 v = 0 trials 1
+15263 v = 0 trials 1
+15269 v = 0 trials 1 g = 3817
+15271 v = 0 trials 1
+15277 v = 0 trials 1 g = 3819
+15287 v = 0 trials 1
+15289 v = 0 trials 1 g = 3822
+15299 v = 0 trials 1
+15307 v = 0 trials 1
+15313 v = 0 trials 1 g = 3828
+15319 v = 12 trials 4
+15329 v = 0 trials 1 g = 3832
+15331 v = 7 trials 4
+15349 v = 0 trials 1 g = 3837
+15359 v = 0 trials 1
+15361 v = 7 trials 2 g = -3840
+15373 v = 0 trials 1 g = 3843
+15377 v = 0 trials 1 g = 3844
+15383 v = 0 trials 1
+15391 v = 0 trials 1
+15401 v = 3 trials 2 g = -3850
+15413 v = 0 trials 1 g = 3853
+15427 v = 8 trials 5
+15439 v = 6 trials 3
+15443 v = 0 trials 1
+15451 v = 0 trials 1
+15461 v = 0 trials 1 g = 3865
+15467 v = 0 trials 1
+15473 v = 0 trials 1 g = 3868
+15493 v = 0 trials 1 g = 3873
+15497 v = 0 trials 1 g = 3874
+15511 v = 0 trials 1
+15527 v = 0 trials 1
+15541 v = 0 trials 1 g = 3885
+15551 v = 0 trials 1
+15559 v = 0 trials 1
+15569 v = 0 trials 1 g = 3892
+15581 v = 0 trials 1 g = 3895
+15583 v = 0 trials 1
+15601 v = 0 trials 1 g = 3900
+15607 v = 0 trials 1
+15619 v = 0 trials 1
+15629 v = 0 trials 1 g = 3907
+15641 v = 0 trials 1 g = 3910
+15643 v = 0 trials 1
+15647 v = 0 trials 1
+15649 v = 11 trials 2 g = -3912
+15661 v = 0 trials 1 g = 3915
+15667 v = 3 trials 3
+15671 v = 0 trials 1
+15679 v = 0 trials 1
+15683 v = 0 trials 1
+15727 v = 0 trials 1
+15731 v = 6 trials 3
+15733 v = 0 trials 1 g = 3933
+15737 v = 0 trials 1 g = 3934
+15739 v = 0 trials 1
+15749 v = 3 trials 3 g = -3935
+15761 v = 0 trials 1 g = 3940
+15767 v = 0 trials 1
+15773 v = 0 trials 1 g = 3943
+15787 v = 3 trials 3
+15791 v = 23 trials 2
+15797 v = 0 trials 1 g = 3949
+15803 v = 6 trials 4
+15809 v = 0 trials 1 g = 3952
+15817 v = 0 trials 1 g = 3954
+15823 v = 0 trials 1
+15859 v = 7 trials 4
+15877 v = 0 trials 1 g = 3969
+15881 v = 0 trials 1 g = 3970
+15887 v = 0 trials 1
+15889 v = 0 trials 1 g = 3972
+15901 v = 0 trials 1 g = 3975
+15907 v = 0 trials 1
+15913 v = 0 trials 1 g = 3978
+15919 v = 0 trials 1
+15923 v = 0 trials 1
+15937 v = 0 trials 1 g = 3984
+15959 v = 0 trials 1
+15971 v = 0 trials 1
+15973 v = 0 trials 1 g = 3993
+15991 v = 3 trials 2
+16001 v = 0 trials 1 g = 4000
+16007 v = 0 trials 1
+16033 v = 0 trials 1 g = 4008
+16057 v = 0 trials 1 g = 4014
+16061 v = 0 trials 1 g = 4015
+16063 v = 0 trials 1
+16067 v = 0 trials 1
+16069 v = 0 trials 1 g = 4017
+16073 v = 0 trials 1 g = 4018
+16087 v = 3 trials 2
+16091 v = 0 trials 1
+16097 v = 3 trials 2 g = -4024
+16103 v = 0 trials 1
+16111 v = 12 trials 5
+16127 v = 0 trials 1
+16139 v = 0 trials 1
+16141 v = 0 trials 1 g = 4035
+16183 v = 3 trials 2
+16187 v = 0 trials 1
+16189 v = 0 trials 1 g = 4047
+16193 v = 0 trials 1 g = 4048
+16217 v = 0 trials 1 g = 4054
+16223 v = 0 trials 1
+16229 v = 0 trials 1 g = 4057
+16231 v = 0 trials 1
+16249 v = 0 trials 1 g = 4062
+16253 v = 0 trials 1 g = 4063
+16267 v = 0 trials 1
+16273 v = 0 trials 1 g = 4068
+16301 v = 0 trials 1 g = 4075
+16319 v = 0 trials 1
+16333 v = 0 trials 1 g = 4083
+16339 v = 0 trials 1
+16349 v = 0 trials 1 g = 4087
+16361 v = 0 trials 1 g = 4090
+16363 v = 3 trials 3
+16369 v = 0 trials 1 g = 4092
+16381 v = 0 trials 1 g = 4095
+16411 v = 0 trials 1
+16417 v = 0 trials 1 g = 4104
+16421 v = 0 trials 1 g = 4105
+16427 v = 0 trials 1
+16433 v = 0 trials 1 g = 4108
+16447 v = 0 trials 1
+16451 v = 0 trials 1
+16453 v = 0 trials 1 g = 4113
+16477 v = 0 trials 1 g = 4119
+16481 v = 0 trials 1 g = 4120
+16487 v = 0 trials 1
+16493 v = 0 trials 1 g = 4123
+16519 v = 0 trials 1
+16529 v = 0 trials 1 g = 4132
+16547 v = 0 trials 1
+16553 v = 0 trials 1 g = 4138
+16561 v = 7 trials 2 g = -4140
+16567 v = 0 trials 1
+16573 v = 0 trials 1 g = 4143
+16603 v = 0 trials 1
+16607 v = 0 trials 1
+16619 v = 0 trials 1
+16631 v = 0 trials 1
+16633 v = 0 trials 1 g = 4158
+16649 v = 11 trials 5 g = -4162
+16651 v = 0 trials 1
+16657 v = 5 trials 2 g = -4164
+16661 v = 3 trials 3 g = -4163
+16673 v = 0 trials 1 g = 4168
+16691 v = 0 trials 1
+16693 v = 5 trials 3 g = -4173
+16699 v = 0 trials 1
+16703 v = 0 trials 1
+16729 v = 13 trials 3 g = -4182
+16741 v = 0 trials 1 g = 4185
+16747 v = 0 trials 1
+16759 v = 0 trials 1
+16763 v = 0 trials 1
+16787 v = 0 trials 1
+16811 v = 0 trials 1
+16823 v = 0 trials 1
+16829 v = 3 trials 3 g = -4205
+16831 v = 0 trials 1
+16843 v = 0 trials 1
+16871 v = 0 trials 1
+16879 v = 6 trials 3
+16883 v = 0 trials 1
+16889 v = 0 trials 1 g = 4222
+16901 v = 0 trials 1 g = 4225
+16903 v = 0 trials 1
+16921 v = 0 trials 1 g = 4230
+16927 v = 0 trials 1
+16931 v = 0 trials 1
+16937 v = 0 trials 1 g = 4234
+16943 v = 0 trials 1
+16963 v = 7 trials 5
+16979 v = 0 trials 1
+16981 v = 0 trials 1 g = 4245
+16987 v = 0 trials 1
+16993 v = 0 trials 1 g = 4248
+17011 v = 0 trials 1
+17021 v = 0 trials 1 g = 4255
+17027 v = 0 trials 1
+17029 v = 6 trials 3 g = -4257
+17033 v = 0 trials 1 g = 4258
+17041 v = 13 trials 4 g = -4260
+17047 v = 3 trials 2
+17053 v = 0 trials 1 g = 4263
+17077 v = 0 trials 1 g = 4269
+17093 v = 0 trials 1 g = 4273
+17099 v = 0 trials 1
+17107 v = 0 trials 1
+17117 v = 0 trials 1 g = 4279
+17123 v = 7 trials 5
+17137 v = 0 trials 1 g = 4284
+17159 v = 0 trials 1
+17167 v = 0 trials 1
+17183 v = 0 trials 1
+17189 v = 3 trials 3 g = -4295
+17191 v = 0 trials 1
+17203 v = 0 trials 1
+17207 v = 0 trials 1
+17209 v = 0 trials 1 g = 4302
+17231 v = 0 trials 1
+17239 v = 0 trials 1
+17257 v = 10 trials 3 g = -4314
+17291 v = 6 trials 3
+17293 v = 0 trials 1 g = 4323
+17299 v = 7 trials 4
+17317 v = 0 trials 1 g = 4329
+17321 v = 0 trials 1 g = 4330
+17327 v = 0 trials 1
+17333 v = 0 trials 1 g = 4333
+17341 v = 6 trials 3 g = -4335
+17351 v = 0 trials 1
+17359 v = 0 trials 1
+17377 v = 0 trials 1 g = 4344
+17383 v = 0 trials 1
+17387 v = 0 trials 1
+17389 v = 0 trials 1 g = 4347
+17393 v = 0 trials 1 g = 4348
+17401 v = 0 trials 1 g = 4350
+17417 v = 0 trials 1 g = 4354
+17419 v = 0 trials 1
+17431 v = 0 trials 1
+17443 v = 0 trials 1
+17449 v = 0 trials 1 g = 4362
+17467 v = 0 trials 1
+17471 v = 0 trials 1
+17477 v = 0 trials 1 g = 4369
+17483 v = 0 trials 1
+17489 v = 3 trials 2 g = -4372
+17491 v = 8 trials 4
+17497 v = 0 trials 1 g = 4374
+17509 v = 8 trials 4 g = -4377
+17519 v = 0 trials 1
+17539 v = 0 trials 1
+17551 v = 0 trials 1
+17569 v = 0 trials 1 g = 4392
+17573 v = 0 trials 1 g = 4393
+17579 v = 8 trials 5
+17581 v = 14 trials 7 g = -4393
+17597 v = 0 trials 1 g = 4399
+17599 v = 0 trials 1
+17609 v = 0 trials 1 g = 4402
+17623 v = 6 trials 4
+17627 v = 0 trials 1
+17657 v = 0 trials 1 g = 4414
+17659 v = 0 trials 1
+17669 v = 0 trials 1 g = 4417
+17681 v = 3 trials 2 g = -4420
+17683 v = 0 trials 1
+17707 v = 0 trials 1
+17713 v = 0 trials 1 g = 4428
+17729 v = 0 trials 1 g = 4432
+17737 v = 0 trials 1 g = 4434
+17747 v = 6 trials 4
+17749 v = 0 trials 1 g = 4437
+17761 v = 0 trials 1 g = 4440
+17783 v = 10 trials 3
+17789 v = 0 trials 1 g = 4447
+17791 v = 3 trials 2
+17807 v = 0 trials 1
+17827 v = 0 trials 1
+17837 v = 0 trials 1 g = 4459
+17839 v = 0 trials 1
+17851 v = 3 trials 3
+17863 v = 0 trials 1
+17881 v = 0 trials 1 g = 4470
+17891 v = 0 trials 1
+17903 v = 7 trials 3
+17909 v = 0 trials 1 g = 4477
+17911 v = 0 trials 1
+17921 v = 0 trials 1 g = 4480
+17923 v = 0 trials 1
+17929 v = 0 trials 1 g = 4482
+17939 v = 0 trials 1
+17957 v = 3 trials 3 g = -4487
+17959 v = 0 trials 1
+17971 v = 0 trials 1
+17977 v = 0 trials 1 g = 4494
+17981 v = 0 trials 1 g = 4495
+17987 v = 0 trials 1
+17989 v = 0 trials 1 g = 4497
+18013 v = 0 trials 1 g = 4503
+18041 v = 0 trials 1 g = 4510
+18043 v = 0 trials 1
+18047 v = 17 trials 7
+18049 v = 0 trials 1 g = 4512
+18059 v = 0 trials 1
+18061 v = 0 trials 1 g = 4515
+18077 v = 0 trials 1 g = 4519
+18089 v = 0 trials 1 g = 4522
+18097 v = 0 trials 1 g = 4524
+18119 v = 0 trials 1
+18121 v = 0 trials 1 g = 4530
+18127 v = 6 trials 4
+18131 v = 6 trials 3
+18133 v = 0 trials 1 g = 4533
+18143 v = 0 trials 1
+18149 v = 0 trials 1 g = 4537
+18169 v = 0 trials 1 g = 4542
+18181 v = 6 trials 3 g = -4545
+18191 v = 0 trials 1
+18199 v = 0 trials 1
+18211 v = 0 trials 1
+18217 v = 0 trials 1 g = 4554
+18223 v = 0 trials 1
+18229 v = 0 trials 1 g = 4557
+18233 v = 0 trials 1 g = 4558
+18251 v = 0 trials 1
+18253 v = 5 trials 3 g = -4563
+18257 v = 0 trials 1 g = 4564
+18269 v = 0 trials 1 g = 4567
+18287 v = 0 trials 1
+18289 v = 0 trials 1 g = 4572
+18301 v = 0 trials 1 g = 4575
+18307 v = 0 trials 1
+18311 v = 0 trials 1
+18313 v = 0 trials 1 g = 4578
+18329 v = 3 trials 2 g = -4582
+18341 v = 0 trials 1 g = 4585
+18353 v = 0 trials 1 g = 4588
+18367 v = 0 trials 1
+18371 v = 0 trials 1
+18379 v = 0 trials 1
+18397 v = 0 trials 1 g = 4599
+18401 v = 0 trials 1 g = 4600
+18413 v = 0 trials 1 g = 4603
+18427 v = 3 trials 3
+18433 v = 0 trials 1 g = 4608
+18439 v = 0 trials 1
+18443 v = 0 trials 1
+18451 v = 0 trials 1
+18457 v = 0 trials 1 g = 4614
+18461 v = 0 trials 1 g = 4615
+18481 v = 0 trials 1 g = 4620
+18493 v = 0 trials 1 g = 4623
+18503 v = 7 trials 3
+18517 v = 0 trials 1 g = 4629
+18521 v = 0 trials 1 g = 4630
+18523 v = 0 trials 1
+18539 v = 0 trials 1
+18541 v = 0 trials 1 g = 4635
+18553 v = 0 trials 1 g = 4638
+18583 v = 0 trials 1
+18587 v = 0 trials 1
+18593 v = 0 trials 1 g = 4648
+18617 v = 0 trials 1 g = 4654
+18637 v = 0 trials 1 g = 4659
+18661 v = 0 trials 1 g = 4665
+18671 v = 0 trials 1
+18679 v = 0 trials 1
+18691 v = 0 trials 1
+18701 v = 0 trials 1 g = 4675
+18713 v = 0 trials 1 g = 4678
+18719 v = 0 trials 1
+18731 v = 6 trials 3
+18743 v = 7 trials 3
+18749 v = 0 trials 1 g = 4687
+18757 v = 6 trials 4 g = -4687
+18773 v = 0 trials 1 g = 4693
+18787 v = 0 trials 1
+18793 v = 7 trials 3 g = -4698
+18797 v = 0 trials 1 g = 4699
+18803 v = 0 trials 1
+18839 v = 0 trials 1
+18859 v = 0 trials 1
+18869 v = 0 trials 1 g = 4717
+18899 v = 0 trials 1
+18911 v = 14 trials 3
+18913 v = 0 trials 1 g = 4728
+18917 v = 0 trials 1 g = 4729
+18919 v = 0 trials 1
+18947 v = 0 trials 1
+18959 v = 0 trials 1
+18973 v = 0 trials 1 g = 4743
+18979 v = 0 trials 1
+19001 v = 0 trials 1 g = 4750
+19009 v = 0 trials 1 g = 4752
+19013 v = 0 trials 1 g = 4753
+19031 v = 11 trials 2
+19037 v = 0 trials 1 g = 4759
+19051 v = 0 trials 1
+19069 v = 0 trials 1 g = 4767
+19073 v = 0 trials 1 g = 4768
+19079 v = 7 trials 2
+19081 v = 0 trials 1 g = 4770
+19087 v = 10 trials 5
+19121 v = 0 trials 1 g = 4780
+19139 v = 0 trials 1
+19141 v = 0 trials 1 g = 4785
+19157 v = 0 trials 1 g = 4789
+19163 v = 6 trials 4
+19181 v = 8 trials 4 g = -4795
+19183 v = 0 trials 1
+19207 v = 0 trials 1
+19211 v = 0 trials 1
+19213 v = 0 trials 1 g = 4803
+19219 v = 0 trials 1
+19231 v = 0 trials 1
+19237 v = 0 trials 1 g = 4809
+19249 v = 0 trials 1 g = 4812
+19259 v = 0 trials 1
+19267 v = 0 trials 1
+19273 v = 0 trials 1 g = 4818
+19289 v = 0 trials 1 g = 4822
+19301 v = 0 trials 1 g = 4825
+19309 v = 6 trials 3 g = -4827
+19319 v = 0 trials 1
+19333 v = 0 trials 1 g = 4833
+19373 v = 0 trials 1 g = 4843
+19379 v = 0 trials 1
+19381 v = 0 trials 1 g = 4845
+19387 v = 0 trials 1
+19391 v = 0 trials 1
+19403 v = 0 trials 1
+19417 v = 5 trials 2 g = -4854
+19421 v = 0 trials 1 g = 4855
+19423 v = 0 trials 1
+19427 v = 0 trials 1
+19429 v = 0 trials 1 g = 4857
+19433 v = 0 trials 1 g = 4858
+19441 v = 0 trials 1 g = 4860
+19447 v = 0 trials 1
+19457 v = 0 trials 1 g = 4864
+19463 v = 0 trials 1
+19469 v = 0 trials 1 g = 4867
+19471 v = 0 trials 1
+19477 v = 0 trials 1 g = 4869
+19483 v = 0 trials 1
+19489 v = 0 trials 1 g = 4872
+19501 v = 0 trials 1 g = 4875
+19507 v = 0 trials 1
+19531 v = 0 trials 1
+19541 v = 0 trials 1 g = 4885
+19543 v = 6 trials 4
+19553 v = 5 trials 3 g = -4888
+19559 v = 0 trials 1
+19571 v = 0 trials 1
+19577 v = 3 trials 2 g = -4894
+19583 v = 0 trials 1
+19597 v = 0 trials 1 g = 4899
+19603 v = 0 trials 1
+19609 v = 0 trials 1 g = 4902
+19661 v = 0 trials 1 g = 4915
+19681 v = 0 trials 1 g = 4920
+19687 v = 12 trials 6
+19697 v = 0 trials 1 g = 4924
+19699 v = 3 trials 3
+19709 v = 0 trials 1 g = 4927
+19717 v = 0 trials 1 g = 4929
+19727 v = 0 trials 1
+19739 v = 11 trials 6
+19751 v = 0 trials 1
+19753 v = 0 trials 1 g = 4938
+19759 v = 6 trials 3
+19763 v = 0 trials 1
+19777 v = 0 trials 1 g = 4944
+19793 v = 0 trials 1 g = 4948
+19801 v = 0 trials 1 g = 4950
+19813 v = 0 trials 1 g = 4953
+19819 v = 0 trials 1
+19841 v = 0 trials 1 g = 4960
+19843 v = 3 trials 3
+19853 v = 0 trials 1 g = 4963
+19861 v = 0 trials 1 g = 4965
+19867 v = 0 trials 1
+19889 v = 0 trials 1 g = 4972
+19891 v = 0 trials 1
+19913 v = 0 trials 1 g = 4978
+19919 v = 0 trials 1
+19927 v = 0 trials 1
+19937 v = 0 trials 1 g = 4984
+19949 v = 3 trials 3 g = -4985
+19961 v = 0 trials 1 g = 4990
+19963 v = 0 trials 1
+19973 v = 0 trials 1 g = 4993
+19979 v = 0 trials 1
+19991 v = 11 trials 2
+19993 v = 5 trials 2 g = -4998
+19997 v = 0 trials 1 g = 4999
+20011 v = 0 trials 1
+20021 v = 0 trials 1 g = 5005
+20023 v = 0 trials 1
+20029 v = 0 trials 1 g = 5007
+20047 v = 0 trials 1
+20051 v = 8 trials 4
+20063 v = 7 trials 3
+20071 v = 3 trials 2
+20089 v = 0 trials 1 g = 5022
+20101 v = 0 trials 1 g = 5025
+20107 v = 8 trials 5
+20113 v = 0 trials 1 g = 5028
+20117 v = 0 trials 1 g = 5029
+20123 v = 0 trials 1
+20129 v = 0 trials 1 g = 5032
+20143 v = 0 trials 1
+20147 v = 6 trials 4
+20149 v = 0 trials 1 g = 5037
+20161 v = 0 trials 1 g = 5040
+20173 v = 0 trials 1 g = 5043
+20177 v = 0 trials 1 g = 5044
+20183 v = 7 trials 3
+20201 v = 0 trials 1 g = 5050
+20219 v = 0 trials 1
+20231 v = 7 trials 2
+20233 v = 0 trials 1 g = 5058
+20249 v = 0 trials 1 g = 5062
+20261 v = 0 trials 1 g = 5065
+20269 v = 6 trials 3 g = -5067
+20287 v = 3 trials 2
+20297 v = 0 trials 1 g = 5074
+20323 v = 0 trials 1
+20327 v = 0 trials 1
+20333 v = 0 trials 1 g = 5083
+20341 v = 0 trials 1 g = 5085
+20347 v = 0 trials 1
+20353 v = 0 trials 1 g = 5088
+20357 v = 0 trials 1 g = 5089
+20359 v = 0 trials 1
+20369 v = 0 trials 1 g = 5092
+20389 v = 0 trials 1 g = 5097
+20393 v = 0 trials 1 g = 5098
+20399 v = 0 trials 1
+20407 v = 0 trials 1
+20411 v = 0 trials 1
+20431 v = 0 trials 1
+20441 v = 0 trials 1 g = 5110
+20443 v = 0 trials 1
+20477 v = 0 trials 1 g = 5119
+20479 v = 6 trials 3
+20483 v = 0 trials 1
+20507 v = 0 trials 1
+20509 v = 7 trials 4 g = -5125
+20521 v = 0 trials 1 g = 5130
+20533 v = 0 trials 1 g = 5133
+20543 v = 0 trials 1
+20549 v = 0 trials 1 g = 5137
+20551 v = 0 trials 1
+20563 v = 0 trials 1
+20593 v = 0 trials 1 g = 5148
+20599 v = 0 trials 1
+20611 v = 0 trials 1
+20627 v = 15 trials 7
+20639 v = 0 trials 1
+20641 v = 0 trials 1 g = 5160
+20663 v = 0 trials 1
+20681 v = 6 trials 3 g = -5170
+20693 v = 3 trials 3 g = -5171
+20707 v = 0 trials 1
+20717 v = 0 trials 1 g = 5179
+20719 v = 0 trials 1
+20731 v = 3 trials 3
+20743 v = 0 trials 1
+20747 v = 15 trials 8
+20749 v = 0 trials 1 g = 5187
+20753 v = 0 trials 1 g = 5188
+20759 v = 7 trials 2
+20771 v = 0 trials 1
+20773 v = 0 trials 1 g = 5193
+20789 v = 0 trials 1 g = 5197
+20807 v = 0 trials 1
+20809 v = 11 trials 3 g = -5202
+20849 v = 6 trials 3 g = -5212
+20857 v = 0 trials 1 g = 5214
+20873 v = 0 trials 1 g = 5218
+20879 v = 0 trials 1
+20887 v = 0 trials 1
+20897 v = 0 trials 1 g = 5224
+20899 v = 0 trials 1
+20903 v = 0 trials 1
+20921 v = 0 trials 1 g = 5230
+20929 v = 0 trials 1 g = 5232
+20939 v = 8 trials 5
+20947 v = 0 trials 1
+20959 v = 6 trials 3
+20963 v = 6 trials 4
+20981 v = 0 trials 1 g = 5245
+20983 v = 0 trials 1
+21001 v = 0 trials 1 g = 5250
+21011 v = 0 trials 1
+21013 v = 0 trials 1 g = 5253
+21017 v = 7 trials 5 g = -5252
+21019 v = 3 trials 3
+21023 v = 0 trials 1
+21031 v = 0 trials 1
+21059 v = 0 trials 1
+21061 v = 0 trials 1 g = 5265
+21067 v = 0 trials 1
+21089 v = 0 trials 1 g = 5272
+21101 v = 0 trials 1 g = 5275
+21107 v = 7 trials 5
+21121 v = 0 trials 1 g = 5280
+21139 v = 0 trials 1
+21143 v = 13 trials 5
+21149 v = 0 trials 1 g = 5287
+21157 v = 0 trials 1 g = 5289
+21163 v = 0 trials 1
+21169 v = 0 trials 1 g = 5292
+21179 v = 7 trials 4
+21187 v = 0 trials 1
+21191 v = 0 trials 1
+21193 v = 0 trials 1 g = 5298
+21211 v = 0 trials 1
+21221 v = 3 trials 3 g = -5303
+21227 v = 0 trials 1
+21247 v = 0 trials 1
+21269 v = 0 trials 1 g = 5317
+21277 v = 0 trials 1 g = 5319
+21283 v = 0 trials 1
+21313 v = 0 trials 1 g = 5328
+21317 v = 0 trials 1 g = 5329
+21319 v = 0 trials 1
+21323 v = 0 trials 1
+21341 v = 0 trials 1 g = 5335
+21347 v = 0 trials 1
+21377 v = 3 trials 2 g = -5344
+21379 v = 7 trials 4
+21383 v = 0 trials 1
+21391 v = 0 trials 1
+21397 v = 0 trials 1 g = 5349
+21401 v = 0 trials 1 g = 5350
+21407 v = 7 trials 3
+21419 v = 0 trials 1
+21433 v = 0 trials 1 g = 5358
+21467 v = 0 trials 1
+21481 v = 0 trials 1 g = 5370
+21487 v = 0 trials 1
+21491 v = 0 trials 1
+21493 v = 0 trials 1 g = 5373
+21499 v = 0 trials 1
+21503 v = 11 trials 4
+21517 v = 0 trials 1 g = 5379
+21521 v = 0 trials 1 g = 5380
+21523 v = 0 trials 1
+21529 v = 0 trials 1 g = 5382
+21557 v = 0 trials 1 g = 5389
+21559 v = 0 trials 1
+21563 v = 0 trials 1
+21569 v = 3 trials 2 g = -5392
+21577 v = 0 trials 1 g = 5394
+21587 v = 0 trials 1
+21589 v = 0 trials 1 g = 5397
+21599 v = 7 trials 2
+21601 v = 14 trials 5 g = -5398
+21611 v = 0 trials 1
+21613 v = 6 trials 4 g = -5401
+21617 v = 3 trials 2 g = -5404
+21647 v = 0 trials 1
+21649 v = 0 trials 1 g = 5412
+21661 v = 0 trials 1 g = 5415
+21673 v = 0 trials 1 g = 5418
+21683 v = 0 trials 1
+21701 v = 0 trials 1 g = 5425
+21713 v = 0 trials 1 g = 5428
+21727 v = 0 trials 1
+21737 v = 0 trials 1 g = 5434
+21739 v = 0 trials 1
+21751 v = 0 trials 1
+21757 v = 0 trials 1 g = 5439
+21767 v = 7 trials 3
+21773 v = 0 trials 1 g = 5443
+21787 v = 8 trials 5
+21799 v = 0 trials 1
+21803 v = 0 trials 1
+21817 v = 0 trials 1 g = 5454
+21821 v = 0 trials 1 g = 5455
+21839 v = 0 trials 1
+21841 v = 0 trials 1 g = 5460
+21851 v = 6 trials 3
+21859 v = 0 trials 1
+21863 v = 7 trials 3
+21871 v = 0 trials 1
+21881 v = 0 trials 1 g = 5470
+21893 v = 0 trials 1 g = 5473
+21911 v = 0 trials 1
+21929 v = 0 trials 1 g = 5482
+21937 v = 0 trials 1 g = 5484
+21943 v = 3 trials 2
+21961 v = 0 trials 1 g = 5490
+21977 v = 5 trials 3 g = -5494
+21991 v = 3 trials 2
+21997 v = 0 trials 1 g = 5499
+22003 v = 0 trials 1
+22013 v = 0 trials 1 g = 5503
+22027 v = 0 trials 1
+22031 v = 0 trials 1
+22037 v = 0 trials 1 g = 5509
+22039 v = 0 trials 1
+22051 v = 0 trials 1
+22063 v = 0 trials 1
+22067 v = 0 trials 1
+22073 v = 0 trials 1 g = 5518
+22079 v = 0 trials 1
+22091 v = 6 trials 3
+22093 v = 0 trials 1 g = 5523
+22109 v = 0 trials 1 g = 5527
+22111 v = 0 trials 1
+22123 v = 0 trials 1
+22129 v = 0 trials 1 g = 5532
+22133 v = 0 trials 1 g = 5533
+22147 v = 3 trials 3
+22153 v = 0 trials 1 g = 5538
+22157 v = 0 trials 1 g = 5539
+22159 v = 0 trials 1
+22171 v = 0 trials 1
+22189 v = 0 trials 1 g = 5547
+22193 v = 3 trials 2 g = -5548
+22229 v = 0 trials 1 g = 5557
+22247 v = 0 trials 1
+22259 v = 10 trials 5
+22271 v = 0 trials 1
+22273 v = 0 trials 1 g = 5568
+22277 v = 0 trials 1 g = 5569
+22279 v = 0 trials 1
+22283 v = 0 trials 1
+22291 v = 0 trials 1
+22303 v = 0 trials 1
+22307 v = 0 trials 1
+22343 v = 0 trials 1
+22349 v = 0 trials 1 g = 5587
+22367 v = 7 trials 3
+22369 v = 0 trials 1 g = 5592
+22381 v = 0 trials 1 g = 5595
+22391 v = 13 trials 2
+22397 v = 0 trials 1 g = 5599
+22409 v = 0 trials 1 g = 5602
+22433 v = 0 trials 1 g = 5608
+22441 v = 0 trials 1 g = 5610
+22447 v = 0 trials 1
+22453 v = 0 trials 1 g = 5613
+22469 v = 0 trials 1 g = 5617
+22481 v = 0 trials 1 g = 5620
+22483 v = 0 trials 1
+22501 v = 0 trials 1 g = 5625
+22511 v = 0 trials 1
+22531 v = 0 trials 1
+22541 v = 3 trials 3 g = -5633
+22543 v = 3 trials 2
+22549 v = 0 trials 1 g = 5637
+22567 v = 12 trials 6
+22571 v = 0 trials 1
+22573 v = 5 trials 3 g = -5643
+22613 v = 3 trials 3 g = -5651
+22619 v = 0 trials 1
+22621 v = 0 trials 1 g = 5655
+22637 v = 0 trials 1 g = 5659
+22639 v = 0 trials 1
+22643 v = 0 trials 1
+22651 v = 0 trials 1
+22669 v = 0 trials 1 g = 5667
+22679 v = 0 trials 1
+22691 v = 0 trials 1
+22697 v = 0 trials 1 g = 5674
+22699 v = 0 trials 1
+22709 v = 0 trials 1 g = 5677
+22717 v = 5 trials 3 g = -5679
+22721 v = 0 trials 1 g = 5680
+22727 v = 0 trials 1
+22739 v = 0 trials 1
+22741 v = 0 trials 1 g = 5685
+22751 v = 0 trials 1
+22769 v = 0 trials 1 g = 5692
+22777 v = 0 trials 1 g = 5694
+22783 v = 0 trials 1
+22787 v = 0 trials 1
+22807 v = 0 trials 1
+22811 v = 0 trials 1
+22817 v = 0 trials 1 g = 5704
+22853 v = 11 trials 7 g = -5713
+22859 v = 0 trials 1
+22861 v = 0 trials 1 g = 5715
+22871 v = 7 trials 2
+22877 v = 0 trials 1 g = 5719
+22901 v = 0 trials 1 g = 5725
+22907 v = 0 trials 1
+22921 v = 0 trials 1 g = 5730
+22937 v = 0 trials 1 g = 5734
+22943 v = 0 trials 1
+22961 v = 3 trials 2 g = -5740
+22963 v = 8 trials 5
+22973 v = 0 trials 1 g = 5743
+22993 v = 0 trials 1 g = 5748
+23003 v = 0 trials 1
+23011 v = 3 trials 3
+23017 v = 0 trials 1 g = 5754
+23021 v = 0 trials 1 g = 5755
+23027 v = 0 trials 1
+23029 v = 0 trials 1 g = 5757
+23039 v = 0 trials 1
+23041 v = 0 trials 1 g = 5760
+23053 v = 0 trials 1 g = 5763
+23057 v = 0 trials 1 g = 5764
+23059 v = 7 trials 4
+23063 v = 15 trials 4
+23071 v = 0 trials 1
+23081 v = 0 trials 1 g = 5770
+23087 v = 0 trials 1
+23099 v = 0 trials 1
+23117 v = 0 trials 1 g = 5779
+23131 v = 3 trials 3
+23143 v = 0 trials 1
+23159 v = 0 trials 1
+23167 v = 0 trials 1
+23173 v = 0 trials 1 g = 5793
+23189 v = 0 trials 1 g = 5797
+23197 v = 0 trials 1 g = 5799
+23201 v = 3 trials 2 g = -5800
+23203 v = 0 trials 1
+23209 v = 0 trials 1 g = 5802
+23227 v = 0 trials 1
+23251 v = 0 trials 1
+23269 v = 0 trials 1 g = 5817
+23279 v = 11 trials 3
+23291 v = 0 trials 1
+23293 v = 0 trials 1 g = 5823
+23297 v = 0 trials 1 g = 5824
+23311 v = 0 trials 1
+23321 v = 0 trials 1 g = 5830
+23327 v = 0 trials 1
+23333 v = 0 trials 1 g = 5833
+23339 v = 0 trials 1
+23357 v = 0 trials 1 g = 5839
+23369 v = 0 trials 1 g = 5842
+23371 v = 0 trials 1
+23399 v = 0 trials 1
+23417 v = 0 trials 1 g = 5854
+23431 v = 3 trials 2
+23447 v = 0 trials 1
+23459 v = 0 trials 1
+23473 v = 0 trials 1 g = 5868
+23497 v = 0 trials 1 g = 5874
+23509 v = 0 trials 1 g = 5877
+23531 v = 7 trials 4
+23537 v = 0 trials 1 g = 5884
+23539 v = 0 trials 1
+23549 v = 8 trials 4 g = -5887
+23557 v = 0 trials 1 g = 5889
+23561 v = 0 trials 1 g = 5890
+23563 v = 0 trials 1
+23567 v = 0 trials 1
+23581 v = 6 trials 3 g = -5895
+23593 v = 0 trials 1 g = 5898
+23599 v = 3 trials 2
+23603 v = 6 trials 4
+23609 v = 3 trials 2 g = -5902
+23623 v = 0 trials 1
+23627 v = 0 trials 1
+23629 v = 0 trials 1 g = 5907
+23633 v = 0 trials 1 g = 5908
+23663 v = 0 trials 1
+23669 v = 0 trials 1 g = 5917
+23671 v = 0 trials 1
+23677 v = 0 trials 1 g = 5919
+23687 v = 0 trials 1
+23689 v = 0 trials 1 g = 5922
+23719 v = 0 trials 1
+23741 v = 0 trials 1 g = 5935
+23743 v = 0 trials 1
+23747 v = 6 trials 4
+23753 v = 0 trials 1 g = 5938
+23761 v = 0 trials 1 g = 5940
+23767 v = 3 trials 2
+23773 v = 0 trials 1 g = 5943
+23789 v = 0 trials 1 g = 5947
+23801 v = 0 trials 1 g = 5950
+23813 v = 0 trials 1 g = 5953
+23819 v = 0 trials 1
+23827 v = 3 trials 3
+23831 v = 0 trials 1
+23833 v = 0 trials 1 g = 5958
+23857 v = 0 trials 1 g = 5964
+23869 v = 7 trials 4 g = -5965
+23873 v = 0 trials 1 g = 5968
+23879 v = 0 trials 1
+23887 v = 3 trials 2
+23893 v = 0 trials 1 g = 5973
+23899 v = 0 trials 1
+23909 v = 0 trials 1 g = 5977
+23911 v = 0 trials 1
+23917 v = 5 trials 3 g = -5979
+23929 v = 0 trials 1 g = 5982
+23957 v = 5 trials 4 g = -5989
+23971 v = 3 trials 3
+23977 v = 0 trials 1 g = 5994
+23981 v = 0 trials 1 g = 5995
+23993 v = 0 trials 1 g = 5998
+24001 v = 0 trials 1 g = 6000
+24007 v = 7 trials 5
+24019 v = 3 trials 3
+24023 v = 0 trials 1
+24029 v = 0 trials 1 g = 6007
+24043 v = 0 trials 1
+24049 v = 0 trials 1 g = 6012
+24061 v = 0 trials 1 g = 6015
+24071 v = 11 trials 2
+24077 v = 0 trials 1 g = 6019
+24083 v = 0 trials 1
+24091 v = 0 trials 1
+24097 v = 0 trials 1 g = 6024
+24103 v = 3 trials 2
+24107 v = 0 trials 1
+24109 v = 0 trials 1 g = 6027
+24113 v = 0 trials 1 g = 6028
+24121 v = 0 trials 1 g = 6030
+24133 v = 0 trials 1 g = 6033
+24137 v = 0 trials 1 g = 6034
+24151 v = 3 trials 2
+24169 v = 0 trials 1 g = 6042
+24179 v = 0 trials 1
+24181 v = 0 trials 1 g = 6045
+24197 v = 0 trials 1 g = 6049
+24203 v = 0 trials 1
+24223 v = 0 trials 1
+24229 v = 0 trials 1 g = 6057
+24239 v = 0 trials 1
+24247 v = 6 trials 4
+24251 v = 0 trials 1
+24281 v = 0 trials 1 g = 6070
+24317 v = 0 trials 1 g = 6079
+24329 v = 0 trials 1 g = 6082
+24337 v = 0 trials 1 g = 6084
+24359 v = 0 trials 1
+24371 v = 8 trials 5
+24373 v = 0 trials 1 g = 6093
+24379 v = 11 trials 6
+24391 v = 0 trials 1
+24407 v = 0 trials 1
+24413 v = 0 trials 1 g = 6103
+24419 v = 8 trials 4
+24421 v = 0 trials 1 g = 6105
+24439 v = 12 trials 5
+24443 v = 0 trials 1
+24469 v = 0 trials 1 g = 6117
+24473 v = 0 trials 1 g = 6118
+24481 v = 0 trials 1 g = 6120
+24499 v = 0 trials 1
+24509 v = 0 trials 1 g = 6127
+24517 v = 0 trials 1 g = 6129
+24527 v = 0 trials 1
+24533 v = 0 trials 1 g = 6133
+24547 v = 0 trials 1
+24551 v = 0 trials 1
+24571 v = 0 trials 1
+24593 v = 3 trials 2 g = -6148
+24611 v = 0 trials 1
+24623 v = 0 trials 1
+24631 v = 0 trials 1
+24659 v = 0 trials 1
+24671 v = 22 trials 4
+24677 v = 0 trials 1 g = 6169
+24683 v = 0 trials 1
+24691 v = 0 trials 1
+24697 v = 0 trials 1 g = 6174
+24709 v = 0 trials 1 g = 6177
+24733 v = 0 trials 1 g = 6183
+24749 v = 0 trials 1 g = 6187
+24763 v = 0 trials 1
+24767 v = 0 trials 1
+24781 v = 6 trials 3 g = -6195
+24793 v = 0 trials 1 g = 6198
+24799 v = 3 trials 2
+24809 v = 0 trials 1 g = 6202
+24821 v = 0 trials 1 g = 6205
+24841 v = 7 trials 2 g = -6210
+24847 v = 6 trials 4
+24851 v = 0 trials 1
+24859 v = 0 trials 1
+24877 v = 0 trials 1 g = 6219
+24889 v = 0 trials 1 g = 6222
+24907 v = 0 trials 1
+24917 v = 0 trials 1 g = 6229
+24919 v = 0 trials 1
+24923 v = 0 trials 1
+24943 v = 0 trials 1
+24953 v = 5 trials 3 g = -6238
+24967 v = 0 trials 1
+24971 v = 6 trials 3
+24977 v = 0 trials 1 g = 6244
+24979 v = 8 trials 4
+24989 v = 0 trials 1 g = 6247
+25013 v = 0 trials 1 g = 6253
+25031 v = 0 trials 1
+25033 v = 0 trials 1 g = 6258
+25037 v = 0 trials 1 g = 6259
+25057 v = 0 trials 1 g = 6264
+25073 v = 0 trials 1 g = 6268
+25087 v = 0 trials 1
+25097 v = 0 trials 1 g = 6274
+25111 v = 3 trials 2
+25117 v = 0 trials 1 g = 6279
+25121 v = 0 trials 1 g = 6280
+25127 v = 0 trials 1
+25147 v = 0 trials 1
+25153 v = 0 trials 1 g = 6288
+25163 v = 0 trials 1
+25169 v = 0 trials 1 g = 6292
+25171 v = 0 trials 1
+25183 v = 0 trials 1
+25189 v = 0 trials 1 g = 6297
+25219 v = 0 trials 1
+25229 v = 0 trials 1 g = 6307
+25237 v = 0 trials 1 g = 6309
+25243 v = 7 trials 5
+25247 v = 10 trials 3
+25253 v = 0 trials 1 g = 6313
+25261 v = 0 trials 1 g = 6315
+25301 v = 0 trials 1 g = 6325
+25303 v = 3 trials 2
+25307 v = 0 trials 1
+25309 v = 0 trials 1 g = 6327
+25321 v = 11 trials 2 g = -6330
+25339 v = 0 trials 1
+25343 v = 0 trials 1
+25349 v = 0 trials 1 g = 6337
+25357 v = 0 trials 1 g = 6339
+25367 v = 0 trials 1
+25373 v = 0 trials 1 g = 6343
+25391 v = 0 trials 1
+25409 v = 3 trials 2 g = -6352
+25411 v = 0 trials 1
+25423 v = 0 trials 1
+25439 v = 0 trials 1
+25447 v = 0 trials 1
+25453 v = 0 trials 1 g = 6363
+25457 v = 0 trials 1 g = 6364
+25463 v = 7 trials 3
+25469 v = 0 trials 1 g = 6367
+25471 v = 0 trials 1
+25523 v = 0 trials 1
+25537 v = 0 trials 1 g = 6384
+25541 v = 3 trials 3 g = -6383
+25561 v = 0 trials 1 g = 6390
+25577 v = 0 trials 1 g = 6394
+25579 v = 0 trials 1
+25583 v = 0 trials 1
+25589 v = 0 trials 1 g = 6397
+25601 v = 15 trials 5 g = -6400
+25603 v = 0 trials 1
+25609 v = 0 trials 1 g = 6402
+25621 v = 0 trials 1 g = 6405
+25633 v = 0 trials 1 g = 6408
+25639 v = 0 trials 1
+25643 v = 0 trials 1
+25657 v = 0 trials 1 g = 6414
+25667 v = 0 trials 1
+25673 v = 0 trials 1 g = 6418
+25679 v = 0 trials 1
+25693 v = 0 trials 1 g = 6423
+25703 v = 0 trials 1
+25717 v = 5 trials 3 g = -6429
+25733 v = 0 trials 1 g = 6433
+25741 v = 0 trials 1 g = 6435
+25747 v = 3 trials 3
+25759 v = 6 trials 3
+25763 v = 0 trials 1
+25771 v = 0 trials 1
+25793 v = 0 trials 1 g = 6448
+25799 v = 0 trials 1
+25801 v = 0 trials 1 g = 6450
+25819 v = 3 trials 3
+25841 v = 0 trials 1 g = 6460
+25847 v = 0 trials 1
+25849 v = 0 trials 1 g = 6462
+25867 v = 0 trials 1
+25873 v = 0 trials 1 g = 6468
+25889 v = 6 trials 3 g = -6472
+25903 v = 0 trials 1
+25913 v = 0 trials 1 g = 6478
+25919 v = 0 trials 1
+25931 v = 0 trials 1
+25933 v = 0 trials 1 g = 6483
+25939 v = 0 trials 1
+25943 v = 0 trials 1
+25951 v = 3 trials 2
+25969 v = 0 trials 1 g = 6492
+25981 v = 0 trials 1 g = 6495
+25997 v = 0 trials 1 g = 6499
+25999 v = 0 trials 1
+26003 v = 0 trials 1
+26017 v = 5 trials 2 g = -6504
+26021 v = 0 trials 1 g = 6505
+26029 v = 7 trials 4 g = -6505
+26041 v = 0 trials 1 g = 6510
+26053 v = 0 trials 1 g = 6513
+26083 v = 0 trials 1
+26099 v = 6 trials 3
+26107 v = 0 trials 1
+26111 v = 0 trials 1
+26113 v = 0 trials 1 g = 6528
+26119 v = 6 trials 3
+26141 v = 0 trials 1 g = 6535
+26153 v = 0 trials 1 g = 6538
+26161 v = 0 trials 1 g = 6540
+26171 v = 0 trials 1
+26177 v = 0 trials 1 g = 6544
+26183 v = 10 trials 3
+26189 v = 0 trials 1 g = 6547
+26203 v = 0 trials 1
+26209 v = 0 trials 1 g = 6552
+26227 v = 0 trials 1
+26237 v = 0 trials 1 g = 6559
+26249 v = 0 trials 1 g = 6562
+26251 v = 0 trials 1
+26261 v = 0 trials 1 g = 6565
+26263 v = 0 trials 1
+26267 v = 0 trials 1
+26293 v = 0 trials 1 g = 6573
+26297 v = 0 trials 1 g = 6574
+26309 v = 7 trials 4 g = -6577
+26317 v = 0 trials 1 g = 6579
+26321 v = 3 trials 2 g = -6580
+26339 v = 0 trials 1
+26347 v = 0 trials 1
+26357 v = 0 trials 1 g = 6589
+26371 v = 0 trials 1
+26387 v = 0 trials 1
+26393 v = 0 trials 1 g = 6598
+26399 v = 0 trials 1
+26407 v = 0 trials 1
+26417 v = 0 trials 1 g = 6604
+26423 v = 0 trials 1
+26431 v = 3 trials 2
+26437 v = 0 trials 1 g = 6609
+26449 v = 0 trials 1 g = 6612
+26459 v = 0 trials 1
+26479 v = 0 trials 1
+26489 v = 0 trials 1 g = 6622
+26497 v = 0 trials 1 g = 6624
+26501 v = 0 trials 1 g = 6625
+26513 v = 0 trials 1 g = 6628
+26539 v = 0 trials 1
+26557 v = 0 trials 1 g = 6639
+26561 v = 0 trials 1 g = 6640
+26573 v = 3 trials 3 g = -6641
+26591 v = 0 trials 1
+26597 v = 0 trials 1 g = 6649
+26627 v = 14 trials 6
+26633 v = 5 trials 3 g = -6658
+26641 v = 0 trials 1 g = 6660
+26647 v = 3 trials 2
+26669 v = 0 trials 1 g = 6667
+26681 v = 0 trials 1 g = 6670
+26683 v = 0 trials 1
+26687 v = 10 trials 3
+26693 v = 0 trials 1 g = 6673
+26699 v = 0 trials 1
+26701 v = 0 trials 1 g = 6675
+26711 v = 0 trials 1
+26713 v = 0 trials 1 g = 6678
+26717 v = 0 trials 1 g = 6679
+26723 v = 0 trials 1
+26729 v = 0 trials 1 g = 6682
+26731 v = 0 trials 1
+26737 v = 0 trials 1 g = 6684
+26759 v = 0 trials 1
+26777 v = 0 trials 1 g = 6694
+26783 v = 10 trials 4
+26801 v = 0 trials 1 g = 6700
+26813 v = 0 trials 1 g = 6703
+26821 v = 6 trials 3 g = -6705
+26833 v = 0 trials 1 g = 6708
+26839 v = 3 trials 2
+26849 v = 0 trials 1 g = 6712
+26861 v = 0 trials 1 g = 6715
+26863 v = 0 trials 1
+26879 v = 0 trials 1
+26881 v = 0 trials 1 g = 6720
+26891 v = 17 trials 8
+26893 v = 5 trials 3 g = -6723
+26903 v = 0 trials 1
+26921 v = 13 trials 6 g = -6728
+26927 v = 0 trials 1
+26947 v = 0 trials 1
+26951 v = 0 trials 1
+26953 v = 0 trials 1 g = 6738
+26959 v = 0 trials 1
+26981 v = 0 trials 1 g = 6745
+26987 v = 0 trials 1
+26993 v = 0 trials 1 g = 6748
+27011 v = 0 trials 1
+27017 v = 0 trials 1 g = 6754
+27031 v = 0 trials 1
+27043 v = 7 trials 5
+27059 v = 0 trials 1
+27061 v = 0 trials 1 g = 6765
+27067 v = 0 trials 1
+27073 v = 0 trials 1 g = 6768
+27077 v = 0 trials 1 g = 6769
+27091 v = 0 trials 1
+27103 v = 12 trials 6
+27107 v = 0 trials 1
+27109 v = 0 trials 1 g = 6777
+27127 v = 7 trials 5
+27143 v = 0 trials 1
+27179 v = 0 trials 1
+27191 v = 0 trials 1
+27197 v = 0 trials 1 g = 6799
+27211 v = 0 trials 1
+27239 v = 0 trials 1
+27241 v = 0 trials 1 g = 6810
+27253 v = 0 trials 1 g = 6813
+27259 v = 0 trials 1
+27271 v = 0 trials 1
+27277 v = 0 trials 1 g = 6819
+27281 v = 0 trials 1 g = 6820
+27283 v = 0 trials 1
+27299 v = 0 trials 1
+27329 v = 0 trials 1 g = 6832
+27337 v = 0 trials 1 g = 6834
+27361 v = 7 trials 2 g = -6840
+27367 v = 0 trials 1
+27397 v = 0 trials 1 g = 6849
+27407 v = 0 trials 1
+27409 v = 0 trials 1 g = 6852
+27427 v = 0 trials 1
+27431 v = 17 trials 2
+27437 v = 0 trials 1 g = 6859
+27449 v = 0 trials 1 g = 6862
+27457 v = 0 trials 1 g = 6864
+27479 v = 7 trials 2
+27481 v = 7 trials 2 g = -6870
+27487 v = 6 trials 4
+27509 v = 0 trials 1 g = 6877
+27527 v = 0 trials 1
+27529 v = 7 trials 2 g = -6882
+27539 v = 0 trials 1
+27541 v = 8 trials 5 g = -6883
+27551 v = 0 trials 1
+27581 v = 0 trials 1 g = 6895
+27583 v = 10 trials 5
+27611 v = 0 trials 1
+27617 v = 0 trials 1 g = 6904
+27631 v = 0 trials 1
+27647 v = 7 trials 3
+27653 v = 0 trials 1 g = 6913
+27673 v = 0 trials 1 g = 6918
+27689 v = 6 trials 3 g = -6922
+27691 v = 0 trials 1
+27697 v = 0 trials 1 g = 6924
+27701 v = 0 trials 1 g = 6925
+27733 v = 0 trials 1 g = 6933
+27737 v = 7 trials 5 g = -6932
+27739 v = 8 trials 4
+27743 v = 10 trials 4
+27749 v = 0 trials 1 g = 6937
+27751 v = 0 trials 1
+27763 v = 0 trials 1
+27767 v = 10 trials 3
+27773 v = 0 trials 1 g = 6943
+27779 v = 0 trials 1
+27791 v = 0 trials 1
+27793 v = 0 trials 1 g = 6948
+27799 v = 0 trials 1
+27803 v = 0 trials 1
+27809 v = 0 trials 1 g = 6952
+27817 v = 0 trials 1 g = 6954
+27823 v = 0 trials 1
+27827 v = 0 trials 1
+27847 v = 0 trials 1
+27851 v = 0 trials 1
+27883 v = 0 trials 1
+27893 v = 0 trials 1 g = 6973
+27901 v = 0 trials 1 g = 6975
+27917 v = 0 trials 1 g = 6979
+27919 v = 0 trials 1
+27941 v = 0 trials 1 g = 6985
+27943 v = 0 trials 1
+27947 v = 0 trials 1
+27953 v = 6 trials 4 g = -6986
+27961 v = 0 trials 1 g = 6990
+27967 v = 3 trials 2
+27983 v = 0 trials 1
+27997 v = 5 trials 3 g = -6999
+28001 v = 0 trials 1 g = 7000
+28019 v = 0 trials 1
+28027 v = 0 trials 1
+28031 v = 0 trials 1
+28051 v = 0 trials 1
+28057 v = 0 trials 1 g = 7014
+28069 v = 6 trials 3 g = -7017
+28081 v = 0 trials 1 g = 7020
+28087 v = 0 trials 1
+28097 v = 0 trials 1 g = 7024
+28099 v = 0 trials 1
+28109 v = 0 trials 1 g = 7027
+28111 v = 0 trials 1
+28123 v = 0 trials 1
+28151 v = 0 trials 1
+28163 v = 0 trials 1
+28181 v = 3 trials 3 g = -7043
+28183 v = 0 trials 1
+28201 v = 7 trials 2 g = -7050
+28211 v = 0 trials 1
+28219 v = 0 trials 1
+28229 v = 0 trials 1 g = 7057
+28277 v = 0 trials 1 g = 7069
+28279 v = 0 trials 1
+28283 v = 0 trials 1
+28289 v = 0 trials 1 g = 7072
+28297 v = 5 trials 2 g = -7074
+28307 v = 0 trials 1
+28309 v = 0 trials 1 g = 7077
+28319 v = 0 trials 1
+28349 v = 0 trials 1 g = 7087
+28351 v = 0 trials 1
+28387 v = 0 trials 1
+28393 v = 0 trials 1 g = 7098
+28403 v = 6 trials 4
+28409 v = 0 trials 1 g = 7102
+28411 v = 0 trials 1
+28429 v = 0 trials 1 g = 7107
+28433 v = 0 trials 1 g = 7108
+28439 v = 0 trials 1
+28447 v = 0 trials 1
+28463 v = 0 trials 1
+28477 v = 0 trials 1 g = 7119
+28493 v = 0 trials 1 g = 7123
+28499 v = 0 trials 1
+28513 v = 0 trials 1 g = 7128
+28517 v = 0 trials 1 g = 7129
+28537 v = 0 trials 1 g = 7134
+28541 v = 0 trials 1 g = 7135
+28547 v = 0 trials 1
+28549 v = 0 trials 1 g = 7137
+28559 v = 13 trials 3
+28571 v = 0 trials 1
+28573 v = 5 trials 3 g = -7143
+28579 v = 0 trials 1
+28591 v = 3 trials 2
+28597 v = 0 trials 1 g = 7149
+28603 v = 0 trials 1
+28607 v = 0 trials 1
+28619 v = 0 trials 1
+28621 v = 6 trials 3 g = -7155
+28627 v = 0 trials 1
+28631 v = 0 trials 1
+28643 v = 0 trials 1
+28649 v = 0 trials 1 g = 7162
+28657 v = 0 trials 1 g = 7164
+28661 v = 3 trials 3 g = -7163
+28663 v = 0 trials 1
+28669 v = 0 trials 1 g = 7167
+28687 v = 0 trials 1
+28697 v = 0 trials 1 g = 7174
+28703 v = 0 trials 1
+28711 v = 0 trials 1
+28723 v = 0 trials 1
+28729 v = 0 trials 1 g = 7182
+28751 v = 0 trials 1
+28753 v = 10 trials 3 g = -7188
+28759 v = 0 trials 1
+28771 v = 0 trials 1
+28789 v = 0 trials 1 g = 7197
+28793 v = 0 trials 1 g = 7198
+28807 v = 0 trials 1
+28813 v = 0 trials 1 g = 7203
+28817 v = 0 trials 1 g = 7204
+28837 v = 0 trials 1 g = 7209
+28843 v = 0 trials 1
+28859 v = 0 trials 1
+28867 v = 0 trials 1
+28871 v = 0 trials 1
+28879 v = 3 trials 2
+28901 v = 0 trials 1 g = 7225
+28909 v = 6 trials 3 g = -7227
+28921 v = 0 trials 1 g = 7230
+28927 v = 0 trials 1
+28933 v = 5 trials 3 g = -7233
+28949 v = 0 trials 1 g = 7237
+28961 v = 3 trials 2 g = -7240
+28979 v = 0 trials 1
+29009 v = 0 trials 1 g = 7252
+29017 v = 0 trials 1 g = 7254
+29021 v = 0 trials 1 g = 7255
+29023 v = 0 trials 1
+29027 v = 0 trials 1
+29033 v = 5 trials 3 g = -7258
+29059 v = 12 trials 7
+29063 v = 0 trials 1
+29077 v = 0 trials 1 g = 7269
+29101 v = 0 trials 1 g = 7275
+29123 v = 6 trials 4
+29129 v = 0 trials 1 g = 7282
+29131 v = 0 trials 1
+29137 v = 0 trials 1 g = 7284
+29147 v = 0 trials 1
+29153 v = 0 trials 1 g = 7288
+29167 v = 0 trials 1
+29173 v = 0 trials 1 g = 7293
+29179 v = 3 trials 3
+29191 v = 0 trials 1
+29201 v = 0 trials 1 g = 7300
+29207 v = 0 trials 1
+29209 v = 0 trials 1 g = 7302
+29221 v = 0 trials 1 g = 7305
+29231 v = 0 trials 1
+29243 v = 0 trials 1
+29251 v = 0 trials 1
+29269 v = 0 trials 1 g = 7317
+29287 v = 0 trials 1
+29297 v = 0 trials 1 g = 7324
+29303 v = 0 trials 1
+29311 v = 0 trials 1
+29327 v = 7 trials 3
+29333 v = 0 trials 1 g = 7333
+29339 v = 0 trials 1
+29347 v = 0 trials 1
+29363 v = 0 trials 1
+29383 v = 0 trials 1
+29387 v = 0 trials 1
+29389 v = 0 trials 1 g = 7347
+29399 v = 0 trials 1
+29401 v = 0 trials 1 g = 7350
+29411 v = 0 trials 1
+29423 v = 0 trials 1
+29429 v = 0 trials 1 g = 7357
+29437 v = 0 trials 1 g = 7359
+29443 v = 0 trials 1
+29453 v = 0 trials 1 g = 7363
+29473 v = 5 trials 2 g = -7368
+29483 v = 0 trials 1
+29501 v = 0 trials 1 g = 7375
+29527 v = 0 trials 1
+29531 v = 0 trials 1
+29537 v = 0 trials 1 g = 7384
+29567 v = 0 trials 1
+29569 v = 0 trials 1 g = 7392
+29573 v = 0 trials 1 g = 7393
+29581 v = 0 trials 1 g = 7395
+29587 v = 3 trials 3
+29599 v = 11 trials 4
+29611 v = 0 trials 1
+29629 v = 0 trials 1 g = 7407
+29633 v = 0 trials 1 g = 7408
+29641 v = 0 trials 1 g = 7410
+29663 v = 14 trials 5
+29669 v = 0 trials 1 g = 7417
+29671 v = 0 trials 1
+29683 v = 0 trials 1
+29717 v = 0 trials 1 g = 7429
+29723 v = 0 trials 1
+29741 v = 0 trials 1 g = 7435
+29753 v = 0 trials 1 g = 7438
+29759 v = 0 trials 1
+29761 v = 0 trials 1 g = 7440
+29789 v = 0 trials 1 g = 7447
+29803 v = 0 trials 1
+29819 v = 0 trials 1
+29833 v = 0 trials 1 g = 7458
+29837 v = 0 trials 1 g = 7459
+29851 v = 0 trials 1
+29863 v = 0 trials 1
+29867 v = 6 trials 4
+29873 v = 3 trials 2 g = -7468
+29879 v = 0 trials 1
+29881 v = 0 trials 1 g = 7470
+29917 v = 0 trials 1 g = 7479
+29921 v = 0 trials 1 g = 7480
+29927 v = 0 trials 1
+29947 v = 0 trials 1
+29959 v = 0 trials 1
+29983 v = 0 trials 1
+29989 v = 0 trials 1 g = 7497
+30011 v = 0 trials 1
+30013 v = 5 trials 3 g = -7503
+30029 v = 0 trials 1 g = 7507
+30047 v = 15 trials 4
+30059 v = 0 trials 1
+30071 v = 0 trials 1
+30089 v = 0 trials 1 g = 7522
+30091 v = 0 trials 1
+30097 v = 0 trials 1 g = 7524
+30103 v = 3 trials 2
+30109 v = 6 trials 3 g = -7527
+30113 v = 0 trials 1 g = 7528
+30119 v = 11 trials 2
+30133 v = 0 trials 1 g = 7533
+30137 v = 0 trials 1 g = 7534
+30139 v = 0 trials 1
+30161 v = 0 trials 1 g = 7540
+30169 v = 0 trials 1 g = 7542
+30181 v = 0 trials 1 g = 7545
+30187 v = 3 trials 3
+30197 v = 0 trials 1 g = 7549
+30203 v = 0 trials 1
+30211 v = 0 trials 1
+30223 v = 0 trials 1
+30241 v = 0 trials 1 g = 7560
+30253 v = 0 trials 1 g = 7563
+30259 v = 0 trials 1
+30269 v = 0 trials 1 g = 7567
+30271 v = 0 trials 1
+30293 v = 3 trials 3 g = -7571
+30307 v = 0 trials 1
+30313 v = 0 trials 1 g = 7578
+30319 v = 0 trials 1
+30323 v = 6 trials 4
+30341 v = 0 trials 1 g = 7585
+30347 v = 0 trials 1
+30367 v = 0 trials 1
+30389 v = 0 trials 1 g = 7597
+30391 v = 0 trials 1
+30403 v = 0 trials 1
+30427 v = 0 trials 1
+30431 v = 7 trials 2
+30449 v = 0 trials 1 g = 7612
+30467 v = 0 trials 1
+30469 v = 0 trials 1 g = 7617
+30491 v = 8 trials 4
+30493 v = 0 trials 1 g = 7623
+30497 v = 0 trials 1 g = 7624
+30509 v = 8 trials 5 g = -7625
+30517 v = 0 trials 1 g = 7629
+30529 v = 0 trials 1 g = 7632
+30539 v = 0 trials 1
+30553 v = 0 trials 1 g = 7638
+30557 v = 0 trials 1 g = 7639
+30559 v = 0 trials 1
+30577 v = 5 trials 2 g = -7644
+30593 v = 0 trials 1 g = 7648
+30631 v = 0 trials 1
+30637 v = 0 trials 1 g = 7659
+30643 v = 0 trials 1
+30649 v = 0 trials 1 g = 7662
+30661 v = 8 trials 4 g = -7665
+30671 v = 7 trials 2
+30677 v = 0 trials 1 g = 7669
+30689 v = 0 trials 1 g = 7672
+30697 v = 0 trials 1 g = 7674
+30703 v = 0 trials 1
+30707 v = 0 trials 1
+30713 v = 3 trials 2 g = -7678
+30727 v = 0 trials 1
+30757 v = 7 trials 5 g = -7687
+30763 v = 12 trials 6
+30773 v = 3 trials 3 g = -7691
+30781 v = 0 trials 1 g = 7695
+30803 v = 0 trials 1
+30809 v = 0 trials 1 g = 7702
+30817 v = 0 trials 1 g = 7704
+30829 v = 0 trials 1 g = 7707
+30839 v = 0 trials 1
+30841 v = 0 trials 1 g = 7710
+30851 v = 0 trials 1
+30853 v = 0 trials 1 g = 7713
+30859 v = 8 trials 4
+30869 v = 0 trials 1 g = 7717
+30871 v = 0 trials 1
+30881 v = 0 trials 1 g = 7720
+30893 v = 0 trials 1 g = 7723
+30911 v = 0 trials 1
+30931 v = 0 trials 1
+30937 v = 0 trials 1 g = 7734
+30941 v = 0 trials 1 g = 7735
+30949 v = 6 trials 3 g = -7737
+30971 v = 0 trials 1
+30977 v = 0 trials 1 g = 7744
+30983 v = 0 trials 1
+31013 v = 0 trials 1 g = 7753
+31019 v = 0 trials 1
+31033 v = 0 trials 1 g = 7758
+31039 v = 7 trials 4
+31051 v = 8 trials 4
+31063 v = 0 trials 1
+31069 v = 0 trials 1 g = 7767
+31079 v = 11 trials 2
+31081 v = 0 trials 1 g = 7770
+31091 v = 6 trials 3
+31121 v = 0 trials 1 g = 7780
+31123 v = 0 trials 1
+31139 v = 0 trials 1
+31147 v = 0 trials 1
+31151 v = 7 trials 2
+31153 v = 0 trials 1 g = 7788
+31159 v = 0 trials 1
+31177 v = 0 trials 1 g = 7794
+31181 v = 0 trials 1 g = 7795
+31183 v = 0 trials 1
+31189 v = 0 trials 1 g = 7797
+31193 v = 0 trials 1 g = 7798
+31219 v = 3 trials 3
+31223 v = 0 trials 1
+31231 v = 6 trials 3
+31237 v = 0 trials 1 g = 7809
+31247 v = 0 trials 1
+31249 v = 0 trials 1 g = 7812
+31253 v = 3 trials 3 g = -7811
+31259 v = 0 trials 1
+31267 v = 0 trials 1
+31271 v = 0 trials 1
+31277 v = 0 trials 1 g = 7819
+31307 v = 0 trials 1
+31319 v = 7 trials 2
+31321 v = 0 trials 1 g = 7830
+31327 v = 0 trials 1
+31333 v = 6 trials 4 g = -7831
+31337 v = 0 trials 1 g = 7834
+31357 v = 0 trials 1 g = 7839
+31379 v = 0 trials 1
+31387 v = 0 trials 1
+31391 v = 0 trials 1
+31393 v = 0 trials 1 g = 7848
+31397 v = 0 trials 1 g = 7849
+31469 v = 0 trials 1 g = 7867
+31477 v = 0 trials 1 g = 7869
+31481 v = 0 trials 1 g = 7870
+31489 v = 0 trials 1 g = 7872
+31511 v = 0 trials 1
+31513 v = 0 trials 1 g = 7878
+31517 v = 0 trials 1 g = 7879
+31531 v = 0 trials 1
+31541 v = 0 trials 1 g = 7885
+31543 v = 0 trials 1
+31547 v = 0 trials 1
+31567 v = 0 trials 1
+31573 v = 0 trials 1 g = 7893
+31583 v = 0 trials 1
+31601 v = 3 trials 2 g = -7900
+31607 v = 7 trials 3
+31627 v = 0 trials 1
+31643 v = 6 trials 4
+31649 v = 0 trials 1 g = 7912
+31657 v = 0 trials 1 g = 7914
+31663 v = 0 trials 1
+31667 v = 0 trials 1
+31687 v = 0 trials 1
+31699 v = 10 trials 5
+31721 v = 0 trials 1 g = 7930
+31723 v = 8 trials 5
+31727 v = 0 trials 1
+31729 v = 0 trials 1 g = 7932
+31741 v = 0 trials 1 g = 7935
+31751 v = 11 trials 2
+31769 v = 0 trials 1 g = 7942
+31771 v = 3 trials 3
+31793 v = 0 trials 1 g = 7948
+31799 v = 0 trials 1
+31817 v = 0 trials 1 g = 7954
+31847 v = 7 trials 3
+31849 v = 0 trials 1 g = 7962
+31859 v = 0 trials 1
+31873 v = 0 trials 1 g = 7968
+31883 v = 0 trials 1
+31891 v = 3 trials 3
+31907 v = 0 trials 1
+31957 v = 0 trials 1 g = 7989
+31963 v = 7 trials 5
+31973 v = 0 trials 1 g = 7993
+31981 v = 0 trials 1 g = 7995
+31991 v = 0 trials 1
+32003 v = 0 trials 1
+32009 v = 0 trials 1 g = 8002
+32027 v = 0 trials 1
+32029 v = 0 trials 1 g = 8007
+32051 v = 0 trials 1
+32057 v = 3 trials 2 g = -8014
+32059 v = 0 trials 1
+32063 v = 0 trials 1
+32069 v = 3 trials 3 g = -8015
+32077 v = 0 trials 1 g = 8019
+32083 v = 8 trials 6
+32089 v = 0 trials 1 g = 8022
+32099 v = 0 trials 1
+32117 v = 0 trials 1 g = 8029
+32119 v = 3 trials 2
+32141 v = 0 trials 1 g = 8035
+32143 v = 0 trials 1
+32159 v = 0 trials 1
+32173 v = 0 trials 1 g = 8043
+32183 v = 0 trials 1
+32189 v = 0 trials 1 g = 8047
+32191 v = 3 trials 2
+32203 v = 0 trials 1
+32213 v = 0 trials 1 g = 8053
+32233 v = 0 trials 1 g = 8058
+32237 v = 0 trials 1 g = 8059
+32251 v = 0 trials 1
+32257 v = 0 trials 1 g = 8064
+32261 v = 0 trials 1 g = 8065
+32297 v = 0 trials 1 g = 8074
+32299 v = 0 trials 1
+32303 v = 0 trials 1
+32309 v = 0 trials 1 g = 8077
+32321 v = 0 trials 1 g = 8080
+32323 v = 7 trials 5
+32327 v = 0 trials 1
+32341 v = 0 trials 1 g = 8085
+32353 v = 0 trials 1 g = 8088
+32359 v = 0 trials 1
+32363 v = 0 trials 1
+32369 v = 0 trials 1 g = 8092
+32371 v = 3 trials 3
+32377 v = 0 trials 1 g = 8094
+32381 v = 0 trials 1 g = 8095
+32401 v = 0 trials 1 g = 8100
+32411 v = 0 trials 1
+32413 v = 0 trials 1 g = 8103
+32423 v = 10 trials 3
+32429 v = 0 trials 1 g = 8107
+32441 v = 3 trials 2 g = -8110
+32443 v = 0 trials 1
+32467 v = 0 trials 1
+32479 v = 3 trials 2
+32491 v = 0 trials 1
+32497 v = 0 trials 1 g = 8124
+32503 v = 11 trials 7
+32507 v = 6 trials 4
+32531 v = 8 trials 5
+32533 v = 0 trials 1 g = 8133
+32537 v = 3 trials 2 g = -8134
+32561 v = 0 trials 1 g = 8140
+32563 v = 0 trials 1
+32569 v = 0 trials 1 g = 8142
+32573 v = 0 trials 1 g = 8143
+32579 v = 0 trials 1
+32587 v = 0 trials 1
+32603 v = 0 trials 1
+32609 v = 0 trials 1 g = 8152
+32611 v = 8 trials 4
+32621 v = 0 trials 1 g = 8155
+32633 v = 0 trials 1 g = 8158
+32647 v = 0 trials 1
+32653 v = 0 trials 1 g = 8163
+32687 v = 14 trials 6
+32693 v = 0 trials 1 g = 8173
+32707 v = 8 trials 5
+32713 v = 0 trials 1 g = 8178
+32717 v = 0 trials 1 g = 8179
+32719 v = 0 trials 1
+32749 v = 0 trials 1 g = 8187
+32771 v = 0 trials 1
+32779 v = 0 trials 1
+32783 v = 7 trials 3
+32789 v = 0 trials 1 g = 8197
+32797 v = 6 trials 4 g = -8197
+32801 v = 0 trials 1 g = 8200
+32803 v = 0 trials 1
+32831 v = 0 trials 1
+32833 v = 0 trials 1 g = 8208
+32839 v = 0 trials 1
+32843 v = 0 trials 1
+32869 v = 0 trials 1 g = 8217
+32887 v = 0 trials 1
+32909 v = 3 trials 3 g = -8225
+32911 v = 0 trials 1
+32917 v = 0 trials 1 g = 8229
+32933 v = 0 trials 1 g = 8233
+32939 v = 0 trials 1
+32941 v = 0 trials 1 g = 8235
+32957 v = 0 trials 1 g = 8239
+32969 v = 0 trials 1 g = 8242
+32971 v = 8 trials 5
+32983 v = 3 trials 2
+32987 v = 0 trials 1
+32993 v = 0 trials 1 g = 8248
+32999 v = 0 trials 1
+33013 v = 0 trials 1 g = 8253
+33023 v = 0 trials 1
+33029 v = 0 trials 1 g = 8257
+33037 v = 0 trials 1 g = 8259
+33049 v = 0 trials 1 g = 8262
+33053 v = 0 trials 1 g = 8263
+33071 v = 17 trials 3
+33073 v = 0 trials 1 g = 8268
+33083 v = 0 trials 1
+33091 v = 0 trials 1
+33107 v = 0 trials 1
+33113 v = 0 trials 1 g = 8278
+33119 v = 7 trials 2
+33149 v = 0 trials 1 g = 8287
+33151 v = 0 trials 1
+33161 v = 0 trials 1 g = 8290
+33179 v = 0 trials 1
+33181 v = 0 trials 1 g = 8295
+33191 v = 0 trials 1
+33199 v = 3 trials 2
+33203 v = 0 trials 1
+33211 v = 0 trials 1
+33223 v = 0 trials 1
+33247 v = 0 trials 1
+33287 v = 0 trials 1
+33289 v = 0 trials 1 g = 8322
+33301 v = 6 trials 3 g = -8325
+33311 v = 0 trials 1
+33317 v = 0 trials 1 g = 8329
+33329 v = 0 trials 1 g = 8332
+33331 v = 0 trials 1
+33343 v = 0 trials 1
+33347 v = 0 trials 1
+33349 v = 0 trials 1 g = 8337
+33353 v = 0 trials 1 g = 8338
+33359 v = 0 trials 1
+33377 v = 0 trials 1 g = 8344
+33391 v = 0 trials 1
+33403 v = 0 trials 1
+33409 v = 0 trials 1 g = 8352
+33413 v = 0 trials 1 g = 8353
+33427 v = 0 trials 1
+33457 v = 11 trials 4 g = -8362
+33461 v = 0 trials 1 g = 8365
+33469 v = 0 trials 1 g = 8367
+33479 v = 17 trials 2
+33487 v = 0 trials 1
+33493 v = 0 trials 1 g = 8373
+33503 v = 0 trials 1
+33521 v = 0 trials 1 g = 8380
+33529 v = 0 trials 1 g = 8382
+33533 v = 0 trials 1 g = 8383
+33547 v = 0 trials 1
+33563 v = 0 trials 1
+33569 v = 0 trials 1 g = 8392
+33577 v = 0 trials 1 g = 8394
+33581 v = 0 trials 1 g = 8395
+33587 v = 0 trials 1
+33589 v = 0 trials 1 g = 8397
+33599 v = 11 trials 2
+33601 v = 23 trials 4 g = -8398
+33613 v = 5 trials 3 g = -8403
+33617 v = 0 trials 1 g = 8404
+33619 v = 0 trials 1
+33623 v = 0 trials 1
+33629 v = 0 trials 1 g = 8407
+33637 v = 0 trials 1 g = 8409
+33641 v = 3 trials 2 g = -8410
+33647 v = 0 trials 1
+33679 v = 0 trials 1
+33703 v = 3 trials 2
+33713 v = 0 trials 1 g = 8428
+33721 v = 0 trials 1 g = 8430
+33739 v = 0 trials 1
+33749 v = 0 trials 1 g = 8437
+33751 v = 0 trials 1
+33757 v = 0 trials 1 g = 8439
+33767 v = 0 trials 1
+33769 v = 0 trials 1 g = 8442
+33773 v = 3 trials 3 g = -8441
+33791 v = 17 trials 4
+33797 v = 0 trials 1 g = 8449
+33809 v = 0 trials 1 g = 8452
+33811 v = 0 trials 1
+33827 v = 0 trials 1
+33829 v = 0 trials 1 g = 8457
+33851 v = 0 trials 1
+33857 v = 0 trials 1 g = 8464
+33863 v = 7 trials 3
+33871 v = 12 trials 4
+33889 v = 0 trials 1 g = 8472
+33893 v = 0 trials 1 g = 8473
+33911 v = 0 trials 1
+33923 v = 0 trials 1
+33931 v = 0 trials 1
+33937 v = 0 trials 1 g = 8484
+33941 v = 0 trials 1 g = 8485
+33961 v = 0 trials 1 g = 8490
+33967 v = 6 trials 4
+33997 v = 0 trials 1 g = 8499
+34019 v = 0 trials 1
+34031 v = 14 trials 3
+34033 v = 0 trials 1 g = 8508
+34039 v = 0 trials 1
+34057 v = 5 trials 2 g = -8514
+34061 v = 0 trials 1 g = 8515
+34123 v = 0 trials 1
+34127 v = 7 trials 3
+34129 v = 17 trials 3 g = -8532
+34141 v = 0 trials 1 g = 8535
+34147 v = 0 trials 1
+34157 v = 0 trials 1 g = 8539
+34159 v = 0 trials 1
+34171 v = 0 trials 1
+34183 v = 6 trials 4
+34211 v = 7 trials 4
+34213 v = 0 trials 1 g = 8553
+34217 v = 0 trials 1 g = 8554
+34231 v = 0 trials 1
+34253 v = 0 trials 1 g = 8563
+34259 v = 6 trials 3
+34261 v = 0 trials 1 g = 8565
+34267 v = 0 trials 1
+34273 v = 0 trials 1 g = 8568
+34283 v = 6 trials 4
+34297 v = 0 trials 1 g = 8574
+34301 v = 0 trials 1 g = 8575
+34303 v = 0 trials 1
+34313 v = 0 trials 1 g = 8578
+34319 v = 0 trials 1
+34327 v = 0 trials 1
+34337 v = 0 trials 1 g = 8584
+34351 v = 3 trials 2
+34361 v = 0 trials 1 g = 8590
+34367 v = 0 trials 1
+34369 v = 0 trials 1 g = 8592
+34381 v = 0 trials 1 g = 8595
+34403 v = 0 trials 1
+34421 v = 0 trials 1 g = 8605
+34429 v = 0 trials 1 g = 8607
+34439 v = 0 trials 1
+34457 v = 0 trials 1 g = 8614
+34469 v = 0 trials 1 g = 8617
+34471 v = 3 trials 2
+34483 v = 0 trials 1
+34487 v = 0 trials 1
+34499 v = 0 trials 1
+34501 v = 0 trials 1 g = 8625
+34511 v = 0 trials 1
+34513 v = 0 trials 1 g = 8628
+34519 v = 11 trials 5
+34537 v = 0 trials 1 g = 8634
+34543 v = 0 trials 1
+34549 v = 0 trials 1 g = 8637
+34583 v = 0 trials 1
+34589 v = 14 trials 7 g = -8647
+34591 v = 0 trials 1
+34603 v = 0 trials 1
+34607 v = 0 trials 1
+34613 v = 0 trials 1 g = 8653
+34631 v = 0 trials 1
+34649 v = 0 trials 1 g = 8662
+34651 v = 7 trials 4
+34667 v = 0 trials 1
+34673 v = 0 trials 1 g = 8668
+34679 v = 0 trials 1
+34687 v = 0 trials 1
+34693 v = 0 trials 1 g = 8673
+34703 v = 0 trials 1
+34721 v = 0 trials 1 g = 8680
+34729 v = 0 trials 1 g = 8682
+34739 v = 0 trials 1
+34747 v = 0 trials 1
+34757 v = 3 trials 3 g = -8687
+34759 v = 0 trials 1
+34763 v = 6 trials 4
+34781 v = 0 trials 1 g = 8695
+34807 v = 0 trials 1
+34819 v = 0 trials 1
+34841 v = 0 trials 1 g = 8710
+34843 v = 0 trials 1
+34847 v = 10 trials 4
+34849 v = 0 trials 1 g = 8712
+34871 v = 0 trials 1
+34877 v = 0 trials 1 g = 8719
+34883 v = 0 trials 1
+34897 v = 0 trials 1 g = 8724
+34913 v = 3 trials 2 g = -8728
+34919 v = 0 trials 1
+34939 v = 0 trials 1
+34949 v = 0 trials 1 g = 8737
+34961 v = 0 trials 1 g = 8740
+34963 v = 0 trials 1
+34981 v = 0 trials 1 g = 8745
+35023 v = 0 trials 1
+35027 v = 0 trials 1
+35051 v = 7 trials 4
+35053 v = 0 trials 1 g = 8763
+35059 v = 0 trials 1
+35069 v = 3 trials 3 g = -8765
+35081 v = 0 trials 1 g = 8770
+35083 v = 0 trials 1
+35089 v = 0 trials 1 g = 8772
+35099 v = 6 trials 3
+35107 v = 3 trials 3
+35111 v = 0 trials 1
+35117 v = 0 trials 1 g = 8779
+35129 v = 0 trials 1 g = 8782
+35141 v = 0 trials 1 g = 8785
+35149 v = 0 trials 1 g = 8787
+35153 v = 0 trials 1 g = 8788
+35159 v = 0 trials 1
+35171 v = 0 trials 1
+35201 v = 0 trials 1 g = 8800
+35221 v = 0 trials 1 g = 8805
+35227 v = 0 trials 1
+35251 v = 0 trials 1
+35257 v = 5 trials 2 g = -8814
+35267 v = 0 trials 1
+35279 v = 31 trials 3
+35281 v = 29 trials 4 g = -8820
+35291 v = 6 trials 3
+35311 v = 0 trials 1
+35317 v = 0 trials 1 g = 8829
+35323 v = 0 trials 1
+35327 v = 13 trials 4
+35339 v = 0 trials 1
+35353 v = 0 trials 1 g = 8838
+35363 v = 0 trials 1
+35381 v = 3 trials 3 g = -8843
+35393 v = 0 trials 1 g = 8848
+35401 v = 0 trials 1 g = 8850
+35407 v = 0 trials 1
+35419 v = 0 trials 1
+35423 v = 0 trials 1
+35437 v = 0 trials 1 g = 8859
+35447 v = 10 trials 3
+35449 v = 22 trials 5 g = -8862
+35461 v = 0 trials 1 g = 8865
+35491 v = 0 trials 1
+35507 v = 6 trials 4
+35509 v = 0 trials 1 g = 8877
+35521 v = 11 trials 3 g = -8880
+35527 v = 0 trials 1
+35531 v = 0 trials 1
+35533 v = 0 trials 1 g = 8883
+35537 v = 0 trials 1 g = 8884
+35543 v = 0 trials 1
+35569 v = 0 trials 1 g = 8892
+35573 v = 0 trials 1 g = 8893
+35591 v = 0 trials 1
+35593 v = 5 trials 2 g = -8898
+35597 v = 0 trials 1 g = 8899
+35603 v = 0 trials 1
+35617 v = 11 trials 4 g = -8902
+35671 v = 0 trials 1
+35677 v = 0 trials 1 g = 8919
+35729 v = 0 trials 1 g = 8932
+35731 v = 0 trials 1
+35747 v = 0 trials 1
+35753 v = 0 trials 1 g = 8938
+35759 v = 0 trials 1
+35771 v = 0 trials 1
+35797 v = 0 trials 1 g = 8949
+35801 v = 0 trials 1 g = 8950
+35803 v = 0 trials 1
+35809 v = 13 trials 2 g = -8952
+35831 v = 11 trials 2
+35837 v = 8 trials 5 g = -8959
+35839 v = 3 trials 2
+35851 v = 3 trials 3
+35863 v = 0 trials 1
+35869 v = 0 trials 1 g = 8967
+35879 v = 0 trials 1
+35897 v = 0 trials 1 g = 8974
+35899 v = 0 trials 1
+35911 v = 0 trials 1
+35923 v = 0 trials 1
+35933 v = 0 trials 1 g = 8983
+35951 v = 0 trials 1
+35963 v = 0 trials 1
+35969 v = 0 trials 1 g = 8992
+35977 v = 0 trials 1 g = 8994
+35983 v = 0 trials 1
+35993 v = 0 trials 1 g = 8998
+35999 v = 0 trials 1
+36007 v = 0 trials 1
+36011 v = 0 trials 1
+36013 v = 0 trials 1 g = 9003
+36017 v = 0 trials 1 g = 9004
+36037 v = 0 trials 1 g = 9009
+36061 v = 0 trials 1 g = 9015
+36067 v = 0 trials 1
+36073 v = 0 trials 1 g = 9018
+36083 v = 0 trials 1
+36097 v = 0 trials 1 g = 9024
+36107 v = 0 trials 1
+36109 v = 0 trials 1 g = 9027
+36131 v = 0 trials 1
+36137 v = 0 trials 1 g = 9034
+36151 v = 3 trials 2
+36161 v = 0 trials 1 g = 9040
+36187 v = 0 trials 1
+36191 v = 0 trials 1
+36209 v = 0 trials 1 g = 9052
+36217 v = 14 trials 5 g = -9054
+36229 v = 0 trials 1 g = 9057
+36241 v = 0 trials 1 g = 9060
+36251 v = 0 trials 1
+36263 v = 0 trials 1
+36269 v = 0 trials 1 g = 9067
+36277 v = 0 trials 1 g = 9069
+36293 v = 0 trials 1 g = 9073
+36299 v = 10 trials 6
+36307 v = 0 trials 1
+36313 v = 0 trials 1 g = 9078
+36319 v = 3 trials 2
+36341 v = 0 trials 1 g = 9085
+36343 v = 0 trials 1
+36353 v = 0 trials 1 g = 9088
+36373 v = 0 trials 1 g = 9093
+36383 v = 7 trials 3
+36389 v = 7 trials 4 g = -9097
+36433 v = 0 trials 1 g = 9108
+36451 v = 0 trials 1
+36457 v = 0 trials 1 g = 9114
+36467 v = 0 trials 1
+36469 v = 8 trials 5 g = -9115
+36473 v = 0 trials 1 g = 9118
+36479 v = 0 trials 1
+36493 v = 0 trials 1 g = 9123
+36497 v = 0 trials 1 g = 9124
+36523 v = 0 trials 1
+36527 v = 0 trials 1
+36529 v = 0 trials 1 g = 9132
+36541 v = 0 trials 1 g = 9135
+36551 v = 0 trials 1
+36559 v = 0 trials 1
+36563 v = 0 trials 1
+36571 v = 3 trials 3
+36583 v = 0 trials 1
+36587 v = 0 trials 1
+36599 v = 0 trials 1
+36607 v = 0 trials 1
+36629 v = 0 trials 1 g = 9157
+36637 v = 0 trials 1 g = 9159
+36643 v = 0 trials 1
+36653 v = 0 trials 1 g = 9163
+36671 v = 0 trials 1
+36677 v = 0 trials 1 g = 9169
+36683 v = 0 trials 1
+36691 v = 0 trials 1
+36697 v = 0 trials 1 g = 9174
+36709 v = 0 trials 1 g = 9177
+36713 v = 0 trials 1 g = 9178
+36721 v = 0 trials 1 g = 9180
+36739 v = 0 trials 1
+36749 v = 7 trials 4 g = -9187
+36761 v = 0 trials 1 g = 9190
+36767 v = 0 trials 1
+36779 v = 8 trials 5
+36781 v = 0 trials 1 g = 9195
+36787 v = 0 trials 1
+36791 v = 0 trials 1
+36793 v = 0 trials 1 g = 9198
+36809 v = 3 trials 2 g = -9202
+36821 v = 0 trials 1 g = 9205
+36833 v = 0 trials 1 g = 9208
+36847 v = 0 trials 1
+36857 v = 0 trials 1 g = 9214
+36871 v = 0 trials 1
+36877 v = 0 trials 1 g = 9219
+36887 v = 0 trials 1
+36899 v = 6 trials 3
+36901 v = 6 trials 3 g = -9225
+36913 v = 0 trials 1 g = 9228
+36919 v = 3 trials 2
+36923 v = 0 trials 1
+36929 v = 3 trials 2 g = -9232
+36931 v = 3 trials 3
+36943 v = 0 trials 1
+36947 v = 0 trials 1
+36973 v = 0 trials 1 g = 9243
+36979 v = 0 trials 1
+36997 v = 0 trials 1 g = 9249
+37003 v = 3 trials 3
+37013 v = 0 trials 1 g = 9253
+37019 v = 0 trials 1
+37021 v = 0 trials 1 g = 9255
+37039 v = 0 trials 1
+37049 v = 0 trials 1 g = 9262
+37057 v = 0 trials 1 g = 9264
+37061 v = 0 trials 1 g = 9265
+37087 v = 0 trials 1
+37097 v = 5 trials 3 g = -9274
+37117 v = 0 trials 1 g = 9279
+37123 v = 0 trials 1
+37139 v = 0 trials 1
+37159 v = 0 trials 1
+37171 v = 7 trials 4
+37181 v = 0 trials 1 g = 9295
+37189 v = 0 trials 1 g = 9297
+37199 v = 0 trials 1
+37201 v = 0 trials 1 g = 9300
+37217 v = 0 trials 1 g = 9304
+37223 v = 0 trials 1
+37243 v = 0 trials 1
+37253 v = 0 trials 1 g = 9313
+37273 v = 0 trials 1 g = 9318
+37277 v = 0 trials 1 g = 9319
+37307 v = 8 trials 6
+37309 v = 0 trials 1 g = 9327
+37313 v = 0 trials 1 g = 9328
+37321 v = 0 trials 1 g = 9330
+37337 v = 0 trials 1 g = 9334
+37339 v = 0 trials 1
+37357 v = 0 trials 1 g = 9339
+37361 v = 0 trials 1 g = 9340
+37363 v = 0 trials 1
+37369 v = 0 trials 1 g = 9342
+37379 v = 0 trials 1
+37397 v = 0 trials 1 g = 9349
+37409 v = 0 trials 1 g = 9352
+37423 v = 6 trials 4
+37441 v = 0 trials 1 g = 9360
+37447 v = 0 trials 1
+37463 v = 0 trials 1
+37483 v = 0 trials 1
+37489 v = 0 trials 1 g = 9372
+37493 v = 0 trials 1 g = 9373
+37501 v = 0 trials 1 g = 9375
+37507 v = 0 trials 1
+37511 v = 11 trials 2
+37517 v = 0 trials 1 g = 9379
+37529 v = 0 trials 1 g = 9382
+37537 v = 10 trials 4 g = -9384
+37547 v = 8 trials 5
+37549 v = 0 trials 1 g = 9387
+37561 v = 11 trials 3 g = -9390
+37567 v = 0 trials 1
+37571 v = 0 trials 1
+37573 v = 0 trials 1 g = 9393
+37579 v = 0 trials 1
+37589 v = 0 trials 1 g = 9397
+37591 v = 0 trials 1
+37607 v = 0 trials 1
+37619 v = 0 trials 1
+37633 v = 0 trials 1 g = 9408
+37643 v = 7 trials 5
+37649 v = 6 trials 3 g = -9412
+37657 v = 0 trials 1 g = 9414
+37663 v = 0 trials 1
+37691 v = 0 trials 1
+37693 v = 0 trials 1 g = 9423
+37699 v = 0 trials 1
+37717 v = 0 trials 1 g = 9429
+37747 v = 0 trials 1
+37781 v = 3 trials 3 g = -9443
+37783 v = 0 trials 1
+37799 v = 0 trials 1
+37811 v = 0 trials 1
+37813 v = 0 trials 1 g = 9453
+37831 v = 3 trials 2
+37847 v = 0 trials 1
+37853 v = 0 trials 1 g = 9463
+37861 v = 0 trials 1 g = 9465
+37871 v = 13 trials 4
+37879 v = 0 trials 1
+37889 v = 0 trials 1 g = 9472
+37897 v = 0 trials 1 g = 9474
+37907 v = 0 trials 1
+37951 v = 3 trials 2
+37957 v = 0 trials 1 g = 9489
+37963 v = 7 trials 5
+37967 v = 0 trials 1
+37987 v = 0 trials 1
+37991 v = 0 trials 1
+37993 v = 0 trials 1 g = 9498
+37997 v = 0 trials 1 g = 9499
+38011 v = 0 trials 1
+38039 v = 0 trials 1
+38047 v = 3 trials 2
+38053 v = 0 trials 1 g = 9513
+38069 v = 0 trials 1 g = 9517
+38083 v = 0 trials 1
+38113 v = 0 trials 1 g = 9528
+38119 v = 0 trials 1
+38149 v = 0 trials 1 g = 9537
+38153 v = 0 trials 1 g = 9538
+38167 v = 0 trials 1
+38177 v = 0 trials 1 g = 9544
+38183 v = 0 trials 1
+38189 v = 0 trials 1 g = 9547
+38197 v = 0 trials 1 g = 9549
+38201 v = 0 trials 1 g = 9550
+38219 v = 0 trials 1
+38231 v = 0 trials 1
+38237 v = 3 trials 3 g = -9557
+38239 v = 0 trials 1
+38261 v = 0 trials 1 g = 9565
+38273 v = 0 trials 1 g = 9568
+38281 v = 0 trials 1 g = 9570
+38287 v = 0 trials 1
+38299 v = 0 trials 1
+38303 v = 0 trials 1
+38317 v = 0 trials 1 g = 9579
+38321 v = 0 trials 1 g = 9580
+38327 v = 7 trials 3
+38329 v = 0 trials 1 g = 9582
+38333 v = 0 trials 1 g = 9583
+38351 v = 11 trials 2
+38371 v = 0 trials 1
+38377 v = 0 trials 1 g = 9594
+38393 v = 5 trials 3 g = -9598
+38431 v = 0 trials 1
+38447 v = 0 trials 1
+38449 v = 0 trials 1 g = 9612
+38453 v = 0 trials 1 g = 9613
+38459 v = 0 trials 1
+38461 v = 0 trials 1 g = 9615
+38501 v = 0 trials 1 g = 9625
+38543 v = 0 trials 1
+38557 v = 0 trials 1 g = 9639
+38561 v = 0 trials 1 g = 9640
+38567 v = 0 trials 1
+38569 v = 0 trials 1 g = 9642
+38593 v = 0 trials 1 g = 9648
+38603 v = 0 trials 1
+38609 v = 0 trials 1 g = 9652
+38611 v = 0 trials 1
+38629 v = 0 trials 1 g = 9657
+38639 v = 0 trials 1
+38651 v = 0 trials 1
+38653 v = 0 trials 1 g = 9663
+38669 v = 0 trials 1 g = 9667
+38671 v = 6 trials 3
+38677 v = 0 trials 1 g = 9669
+38693 v = 0 trials 1 g = 9673
+38699 v = 0 trials 1
+38707 v = 7 trials 5
+38711 v = 0 trials 1
+38713 v = 0 trials 1 g = 9678
+38723 v = 0 trials 1
+38729 v = 6 trials 3 g = -9682
+38737 v = 0 trials 1 g = 9684
+38747 v = 0 trials 1
+38749 v = 8 trials 4 g = -9687
+38767 v = 0 trials 1
+38783 v = 0 trials 1
+38791 v = 3 trials 2
+38803 v = 0 trials 1
+38821 v = 0 trials 1 g = 9705
+38833 v = 0 trials 1 g = 9708
+38839 v = 3 trials 2
+38851 v = 0 trials 1
+38861 v = 0 trials 1 g = 9715
+38867 v = 8 trials 5
+38873 v = 0 trials 1 g = 9718
+38891 v = 0 trials 1
+38903 v = 0 trials 1
+38917 v = 0 trials 1 g = 9729
+38921 v = 0 trials 1 g = 9730
+38923 v = 0 trials 1
+38933 v = 0 trials 1 g = 9733
+38953 v = 0 trials 1 g = 9738
+38959 v = 0 trials 1
+38971 v = 0 trials 1
+38977 v = 0 trials 1 g = 9744
+38993 v = 0 trials 1 g = 9748
+39019 v = 3 trials 3
+39023 v = 0 trials 1
+39041 v = 0 trials 1 g = 9760
+39043 v = 3 trials 3
+39047 v = 0 trials 1
+39079 v = 6 trials 3
+39089 v = 0 trials 1 g = 9772
+39097 v = 0 trials 1 g = 9774
+39103 v = 0 trials 1
+39107 v = 0 trials 1
+39113 v = 0 trials 1 g = 9778
+39119 v = 0 trials 1
+39133 v = 0 trials 1 g = 9783
+39139 v = 3 trials 3
+39157 v = 0 trials 1 g = 9789
+39161 v = 0 trials 1 g = 9790
+39163 v = 0 trials 1
+39181 v = 0 trials 1 g = 9795
+39191 v = 11 trials 2
+39199 v = 15 trials 5
+39209 v = 0 trials 1 g = 9802
+39217 v = 0 trials 1 g = 9804
+39227 v = 0 trials 1
+39229 v = 0 trials 1 g = 9807
+39233 v = 0 trials 1 g = 9808
+39239 v = 7 trials 2
+39241 v = 0 trials 1 g = 9810
+39251 v = 0 trials 1
+39293 v = 0 trials 1 g = 9823
+39301 v = 0 trials 1 g = 9825
+39313 v = 0 trials 1 g = 9828
+39317 v = 0 trials 1 g = 9829
+39323 v = 6 trials 4
+39341 v = 0 trials 1 g = 9835
+39343 v = 0 trials 1
+39359 v = 0 trials 1
+39367 v = 0 trials 1
+39371 v = 0 trials 1
+39373 v = 0 trials 1 g = 9843
+39383 v = 0 trials 1
+39397 v = 0 trials 1 g = 9849
+39409 v = 0 trials 1 g = 9852
+39419 v = 0 trials 1
+39439 v = 0 trials 1
+39443 v = 6 trials 4
+39451 v = 0 trials 1
+39461 v = 0 trials 1 g = 9865
+39499 v = 0 trials 1
+39503 v = 0 trials 1
+39509 v = 0 trials 1 g = 9877
+39511 v = 0 trials 1
+39521 v = 0 trials 1 g = 9880
+39541 v = 7 trials 4 g = -9883
+39551 v = 7 trials 2
+39563 v = 6 trials 4
+39569 v = 0 trials 1 g = 9892
+39581 v = 0 trials 1 g = 9895
+39607 v = 0 trials 1
+39619 v = 3 trials 3
+39623 v = 0 trials 1
+39631 v = 0 trials 1
+39659 v = 0 trials 1
+39667 v = 3 trials 3
+39671 v = 0 trials 1
+39679 v = 6 trials 3
+39703 v = 3 trials 2
+39709 v = 0 trials 1 g = 9927
+39719 v = 0 trials 1
+39727 v = 0 trials 1
+39733 v = 0 trials 1 g = 9933
+39749 v = 3 trials 3 g = -9935
+39761 v = 0 trials 1 g = 9940
+39769 v = 0 trials 1 g = 9942
+39779 v = 0 trials 1
+39791 v = 13 trials 3
+39799 v = 0 trials 1
+39821 v = 0 trials 1 g = 9955
+39827 v = 7 trials 5
+39829 v = 0 trials 1 g = 9957
+39839 v = 0 trials 1
+39841 v = 0 trials 1 g = 9960
+39847 v = 6 trials 4
+39857 v = 0 trials 1 g = 9964
+39863 v = 0 trials 1
+39869 v = 0 trials 1 g = 9967
+39877 v = 0 trials 1 g = 9969
+39883 v = 0 trials 1
+39887 v = 0 trials 1
+39901 v = 0 trials 1 g = 9975
+39929 v = 0 trials 1 g = 9982
+39937 v = 0 trials 1 g = 9984
+39953 v = 0 trials 1 g = 9988
+39971 v = 6 trials 3
+39979 v = 0 trials 1
+39983 v = 0 trials 1
+39989 v = 0 trials 1 g = 9997
+40009 v = 0 trials 1 g = 10002
+40013 v = 0 trials 1 g = 10003
+40031 v = 0 trials 1
+40037 v = 0 trials 1 g = 10009
+40039 v = 0 trials 1
+40063 v = 0 trials 1
+40087 v = 0 trials 1
+40093 v = 0 trials 1 g = 10023
+40099 v = 0 trials 1
+40111 v = 0 trials 1
+40123 v = 0 trials 1
+40127 v = 0 trials 1
+40129 v = 0 trials 1 g = 10032
+40151 v = 11 trials 2
+40153 v = 0 trials 1 g = 10038
+40163 v = 0 trials 1
+40169 v = 0 trials 1 g = 10042
+40177 v = 0 trials 1 g = 10044
+40189 v = 0 trials 1 g = 10047
+40193 v = 0 trials 1 g = 10048
+40213 v = 6 trials 4 g = -10051
+40231 v = 6 trials 3
+40237 v = 0 trials 1 g = 10059
+40241 v = 6 trials 3 g = -10060
+40253 v = 0 trials 1 g = 10063
+40277 v = 0 trials 1 g = 10069
+40283 v = 0 trials 1
+40289 v = 0 trials 1 g = 10072
+40343 v = 0 trials 1
+40351 v = 0 trials 1
+40357 v = 0 trials 1 g = 10089
+40361 v = 0 trials 1 g = 10090
+40387 v = 7 trials 5
+40423 v = 0 trials 1
+40427 v = 0 trials 1
+40429 v = 0 trials 1 g = 10107
+40433 v = 0 trials 1 g = 10108
+40459 v = 3 trials 3
+40471 v = 0 trials 1
+40483 v = 3 trials 3
+40487 v = 0 trials 1
+40493 v = 0 trials 1 g = 10123
+40499 v = 0 trials 1
+40507 v = 0 trials 1
+40519 v = 0 trials 1
+40529 v = 0 trials 1 g = 10132
+40531 v = 0 trials 1
+40543 v = 0 trials 1
+40559 v = 0 trials 1
+40577 v = 0 trials 1 g = 10144
+40583 v = 0 trials 1
+40591 v = 0 trials 1
+40597 v = 0 trials 1 g = 10149
+40609 v = 0 trials 1 g = 10152
+40627 v = 0 trials 1
+40637 v = 0 trials 1 g = 10159
+40639 v = 0 trials 1
+40693 v = 0 trials 1 g = 10173
+40697 v = 0 trials 1 g = 10174
+40699 v = 0 trials 1
+40709 v = 0 trials 1 g = 10177
+40739 v = 0 trials 1
+40751 v = 0 trials 1
+40759 v = 0 trials 1
+40763 v = 0 trials 1
+40771 v = 0 trials 1
+40787 v = 0 trials 1
+40801 v = 0 trials 1 g = 10200
+40813 v = 0 trials 1 g = 10203
+40819 v = 3 trials 3
+40823 v = 0 trials 1
+40829 v = 0 trials 1 g = 10207
+40841 v = 0 trials 1 g = 10210
+40847 v = 0 trials 1
+40849 v = 11 trials 2 g = -10212
+40853 v = 0 trials 1 g = 10213
+40867 v = 0 trials 1
+40879 v = 0 trials 1
+40883 v = 0 trials 1
+40897 v = 0 trials 1 g = 10224
+40903 v = 0 trials 1
+40927 v = 0 trials 1
+40933 v = 0 trials 1 g = 10233
+40939 v = 0 trials 1
+40949 v = 3 trials 3 g = -10235
+40961 v = 0 trials 1 g = 10240
+40973 v = 0 trials 1 g = 10243
+40993 v = 0 trials 1 g = 10248
+41011 v = 0 trials 1
+41017 v = 0 trials 1 g = 10254
+41023 v = 0 trials 1
+41039 v = 0 trials 1
+41047 v = 6 trials 4
+41051 v = 0 trials 1
+41057 v = 0 trials 1 g = 10264
+41077 v = 0 trials 1 g = 10269
+41081 v = 0 trials 1 g = 10270
+41113 v = 0 trials 1 g = 10278
+41117 v = 7 trials 5 g = -10279
+41131 v = 0 trials 1
+41141 v = 0 trials 1 g = 10285
+41143 v = 3 trials 2
+41149 v = 0 trials 1 g = 10287
+41161 v = 0 trials 1 g = 10290
+41177 v = 0 trials 1 g = 10294
+41179 v = 0 trials 1
+41183 v = 0 trials 1
+41189 v = 10 trials 5 g = -10297
+41201 v = 0 trials 1 g = 10300
+41203 v = 8 trials 6
+41213 v = 0 trials 1 g = 10303
+41221 v = 6 trials 3 g = -10305
+41227 v = 0 trials 1
+41231 v = 0 trials 1
+41233 v = 0 trials 1 g = 10308
+41243 v = 0 trials 1
+41257 v = 0 trials 1 g = 10314
+41263 v = 0 trials 1
+41269 v = 0 trials 1 g = 10317
+41281 v = 0 trials 1 g = 10320
+41299 v = 0 trials 1
+41333 v = 0 trials 1 g = 10333
+41341 v = 0 trials 1 g = 10335
+41351 v = 0 trials 1
+41357 v = 0 trials 1 g = 10339
+41381 v = 0 trials 1 g = 10345
+41387 v = 8 trials 5
+41389 v = 0 trials 1 g = 10347
+41399 v = 0 trials 1
+41411 v = 0 trials 1
+41413 v = 5 trials 3 g = -10353
+41443 v = 0 trials 1
+41453 v = 0 trials 1 g = 10363
+41467 v = 0 trials 1
+41479 v = 0 trials 1
+41491 v = 0 trials 1
+41507 v = 0 trials 1
+41513 v = 0 trials 1 g = 10378
+41519 v = 7 trials 2
+41521 v = 0 trials 1 g = 10380
+41539 v = 0 trials 1
+41543 v = 10 trials 3
+41549 v = 0 trials 1 g = 10387
+41579 v = 0 trials 1
+41593 v = 0 trials 1 g = 10398
+41597 v = 0 trials 1 g = 10399
+41603 v = 0 trials 1
+41609 v = 0 trials 1 g = 10402
+41611 v = 0 trials 1
+41617 v = 10 trials 3 g = -10404
+41621 v = 0 trials 1 g = 10405
+41627 v = 0 trials 1
+41641 v = 0 trials 1 g = 10410
+41647 v = 0 trials 1
+41651 v = 0 trials 1
+41659 v = 0 trials 1
+41669 v = 0 trials 1 g = 10417
+41681 v = 0 trials 1 g = 10420
+41687 v = 0 trials 1
+41719 v = 3 trials 2
+41729 v = 0 trials 1 g = 10432
+41737 v = 0 trials 1 g = 10434
+41759 v = 0 trials 1
+41761 v = 0 trials 1 g = 10440
+41771 v = 0 trials 1
+41777 v = 0 trials 1 g = 10444
+41801 v = 6 trials 3 g = -10450
+41809 v = 0 trials 1 g = 10452
+41813 v = 0 trials 1 g = 10453
+41843 v = 0 trials 1
+41849 v = 0 trials 1 g = 10462
+41851 v = 0 trials 1
+41863 v = 0 trials 1
+41879 v = 0 trials 1
+41887 v = 0 trials 1
+41893 v = 0 trials 1 g = 10473
+41897 v = 0 trials 1 g = 10474
+41903 v = 7 trials 3
+41911 v = 3 trials 2
+41927 v = 10 trials 4
+41941 v = 0 trials 1 g = 10485
+41947 v = 0 trials 1
+41953 v = 0 trials 1 g = 10488
+41957 v = 0 trials 1 g = 10489
+41959 v = 0 trials 1
+41969 v = 0 trials 1 g = 10492
+41981 v = 0 trials 1 g = 10495
+41983 v = 6 trials 4
+41999 v = 0 trials 1
+42013 v = 15 trials 7 g = -10503
+42017 v = 0 trials 1 g = 10504
+42019 v = 0 trials 1
+42023 v = 0 trials 1
+42043 v = 0 trials 1
+42061 v = 0 trials 1 g = 10515
+42071 v = 0 trials 1
+42073 v = 0 trials 1 g = 10518
+42083 v = 0 trials 1
+42089 v = 0 trials 1 g = 10522
+42101 v = 0 trials 1 g = 10525
+42131 v = 6 trials 3
+42139 v = 3 trials 3
+42157 v = 0 trials 1 g = 10539
+42169 v = 0 trials 1 g = 10542
+42179 v = 0 trials 1
+42181 v = 0 trials 1 g = 10545
+42187 v = 0 trials 1
+42193 v = 0 trials 1 g = 10548
+42197 v = 0 trials 1 g = 10549
+42209 v = 3 trials 2 g = -10552
+42221 v = 3 trials 3 g = -10553
+42223 v = 0 trials 1
+42227 v = 0 trials 1
+42239 v = 0 trials 1
+42257 v = 0 trials 1 g = 10564
+42281 v = 0 trials 1 g = 10570
+42283 v = 0 trials 1
+42293 v = 5 trials 4 g = -10573
+42299 v = 0 trials 1
+42307 v = 0 trials 1
+42323 v = 0 trials 1
+42331 v = 0 trials 1
+42337 v = 0 trials 1 g = 10584
+42349 v = 0 trials 1 g = 10587
+42359 v = 13 trials 4
+42373 v = 0 trials 1 g = 10593
+42379 v = 0 trials 1
+42391 v = 0 trials 1
+42397 v = 0 trials 1 g = 10599
+42403 v = 0 trials 1
+42407 v = 0 trials 1
+42409 v = 0 trials 1 g = 10602
+42433 v = 10 trials 4 g = -10608
+42437 v = 0 trials 1 g = 10609
+42443 v = 0 trials 1
+42451 v = 10 trials 5
+42457 v = 0 trials 1 g = 10614
+42461 v = 8 trials 5 g = -10613
+42463 v = 6 trials 4
+42467 v = 6 trials 4
+42473 v = 0 trials 1 g = 10618
+42487 v = 3 trials 2
+42491 v = 0 trials 1
+42499 v = 0 trials 1
+42509 v = 0 trials 1 g = 10627
+42533 v = 0 trials 1 g = 10633
+42557 v = 3 trials 3 g = -10637
+42569 v = 0 trials 1 g = 10642
+42571 v = 0 trials 1
+42577 v = 5 trials 2 g = -10644
+42589 v = 0 trials 1 g = 10647
+42611 v = 0 trials 1
+42641 v = 0 trials 1 g = 10660
+42643 v = 0 trials 1
+42649 v = 7 trials 2 g = -10662
+42667 v = 3 trials 3
+42677 v = 0 trials 1 g = 10669
+42683 v = 0 trials 1
+42689 v = 3 trials 2 g = -10672
+42697 v = 0 trials 1 g = 10674
+42701 v = 0 trials 1 g = 10675
+42703 v = 3 trials 2
+42709 v = 0 trials 1 g = 10677
+42719 v = 0 trials 1
+42727 v = 0 trials 1
+42737 v = 0 trials 1 g = 10684
+42743 v = 0 trials 1
+42751 v = 0 trials 1
+42767 v = 0 trials 1
+42773 v = 0 trials 1 g = 10693
+42787 v = 0 trials 1
+42793 v = 0 trials 1 g = 10698
+42797 v = 0 trials 1 g = 10699
+42821 v = 0 trials 1 g = 10705
+42829 v = 0 trials 1 g = 10707
+42839 v = 0 trials 1
+42841 v = 0 trials 1 g = 10710
+42853 v = 0 trials 1 g = 10713
+42859 v = 3 trials 3
+42863 v = 0 trials 1
+42899 v = 10 trials 5
+42901 v = 0 trials 1 g = 10725
+42923 v = 0 trials 1
+42929 v = 0 trials 1 g = 10732
+42937 v = 5 trials 2 g = -10734
+42943 v = 6 trials 4
+42953 v = 0 trials 1 g = 10738
+42961 v = 0 trials 1 g = 10740
+42967 v = 0 trials 1
+42979 v = 0 trials 1
+42989 v = 0 trials 1 g = 10747
+43003 v = 0 trials 1
+43013 v = 0 trials 1 g = 10753
+43019 v = 0 trials 1
+43037 v = 5 trials 4 g = -10759
+43049 v = 0 trials 1 g = 10762
+43051 v = 0 trials 1
+43063 v = 0 trials 1
+43067 v = 0 trials 1
+43093 v = 0 trials 1 g = 10773
+43103 v = 0 trials 1
+43117 v = 0 trials 1 g = 10779
+43133 v = 0 trials 1 g = 10783
+43151 v = 0 trials 1
+43159 v = 0 trials 1
+43177 v = 0 trials 1 g = 10794
+43189 v = 6 trials 3 g = -10797
+43201 v = 0 trials 1 g = 10800
+43207 v = 3 trials 2
+43223 v = 0 trials 1
+43237 v = 0 trials 1 g = 10809
+43261 v = 0 trials 1 g = 10815
+43271 v = 0 trials 1
+43283 v = 0 trials 1
+43291 v = 0 trials 1
+43313 v = 0 trials 1 g = 10828
+43319 v = 0 trials 1
+43321 v = 13 trials 3 g = -10830
+43331 v = 0 trials 1
+43391 v = 17 trials 2
+43397 v = 0 trials 1 g = 10849
+43399 v = 0 trials 1
+43403 v = 0 trials 1
+43411 v = 0 trials 1
+43427 v = 8 trials 5
+43441 v = 11 trials 3 g = -10860
+43451 v = 0 trials 1
+43457 v = 0 trials 1 g = 10864
+43481 v = 3 trials 2 g = -10870
+43487 v = 10 trials 3
+43499 v = 0 trials 1
+43517 v = 0 trials 1 g = 10879
+43541 v = 0 trials 1 g = 10885
+43543 v = 0 trials 1
+43573 v = 0 trials 1 g = 10893
+43577 v = 0 trials 1 g = 10894
+43579 v = 3 trials 3
+43591 v = 0 trials 1
+43597 v = 0 trials 1 g = 10899
+43607 v = 0 trials 1
+43609 v = 0 trials 1 g = 10902
+43613 v = 0 trials 1 g = 10903
+43627 v = 3 trials 3
+43633 v = 0 trials 1 g = 10908
+43649 v = 0 trials 1 g = 10912
+43651 v = 0 trials 1
+43661 v = 0 trials 1 g = 10915
+43669 v = 0 trials 1 g = 10917
+43691 v = 0 trials 1
+43711 v = 6 trials 3
+43717 v = 0 trials 1 g = 10929
+43721 v = 3 trials 2 g = -10930
+43753 v = 7 trials 3 g = -10938
+43759 v = 0 trials 1
+43777 v = 0 trials 1 g = 10944
+43781 v = 0 trials 1 g = 10945
+43783 v = 0 trials 1
+43787 v = 0 trials 1
+43789 v = 0 trials 1 g = 10947
+43793 v = 3 trials 2 g = -10948
+43801 v = 0 trials 1 g = 10950
+43853 v = 0 trials 1 g = 10963
+43867 v = 3 trials 3
+43889 v = 0 trials 1 g = 10972
+43891 v = 0 trials 1
+43913 v = 0 trials 1 g = 10978
+43933 v = 0 trials 1 g = 10983
+43943 v = 7 trials 3
+43951 v = 12 trials 4
+43961 v = 0 trials 1 g = 10990
+43963 v = 0 trials 1
+43969 v = 11 trials 2 g = -10992
+43973 v = 0 trials 1 g = 10993
+43987 v = 0 trials 1
+43991 v = 0 trials 1
+43997 v = 0 trials 1 g = 10999
+44017 v = 0 trials 1 g = 11004
+44021 v = 0 trials 1 g = 11005
+44027 v = 0 trials 1
+44029 v = 0 trials 1 g = 11007
+44041 v = 0 trials 1 g = 11010
+44053 v = 15 trials 7 g = -11011
+44059 v = 3 trials 3
+44071 v = 6 trials 3
+44087 v = 0 trials 1
+44089 v = 0 trials 1 g = 11022
+44101 v = 0 trials 1 g = 11025
+44111 v = 0 trials 1
+44119 v = 11 trials 4
+44123 v = 0 trials 1
+44129 v = 0 trials 1 g = 11032
+44131 v = 0 trials 1
+44159 v = 0 trials 1
+44171 v = 0 trials 1
+44179 v = 3 trials 3
+44189 v = 0 trials 1 g = 11047
+44201 v = 0 trials 1 g = 11050
+44203 v = 0 trials 1
+44207 v = 0 trials 1
+44221 v = 10 trials 5 g = -11055
+44249 v = 0 trials 1 g = 11062
+44257 v = 0 trials 1 g = 11064
+44263 v = 0 trials 1
+44267 v = 0 trials 1
+44269 v = 6 trials 3 g = -11067
+44273 v = 0 trials 1 g = 11068
+44279 v = 0 trials 1
+44281 v = 0 trials 1 g = 11070
+44293 v = 0 trials 1 g = 11073
+44351 v = 0 trials 1
+44357 v = 0 trials 1 g = 11089
+44371 v = 0 trials 1
+44381 v = 8 trials 4 g = -11095
+44383 v = 0 trials 1
+44389 v = 0 trials 1 g = 11097
+44417 v = 0 trials 1 g = 11104
+44449 v = 0 trials 1 g = 11112
+44453 v = 0 trials 1 g = 11113
+44483 v = 0 trials 1
+44491 v = 10 trials 5
+44497 v = 0 trials 1 g = 11124
+44501 v = 0 trials 1 g = 11125
+44507 v = 6 trials 4
+44519 v = 0 trials 1
+44531 v = 6 trials 3
+44533 v = 0 trials 1 g = 11133
+44537 v = 0 trials 1 g = 11134
+44543 v = 0 trials 1
+44549 v = 3 trials 3 g = -11135
+44563 v = 0 trials 1
+44579 v = 0 trials 1
+44587 v = 0 trials 1
+44617 v = 0 trials 1 g = 11154
+44621 v = 0 trials 1 g = 11155
+44623 v = 0 trials 1
+44633 v = 0 trials 1 g = 11158
+44641 v = 0 trials 1 g = 11160
+44647 v = 0 trials 1
+44651 v = 8 trials 4
+44657 v = 0 trials 1 g = 11164
+44683 v = 0 trials 1
+44687 v = 0 trials 1
+44699 v = 0 trials 1
+44701 v = 0 trials 1 g = 11175
+44711 v = 14 trials 3
+44729 v = 0 trials 1 g = 11182
+44741 v = 0 trials 1 g = 11185
+44753 v = 0 trials 1 g = 11188
+44771 v = 0 trials 1
+44773 v = 0 trials 1 g = 11193
+44777 v = 0 trials 1 g = 11194
+44789 v = 0 trials 1 g = 11197
+44797 v = 0 trials 1 g = 11199
+44809 v = 0 trials 1 g = 11202
+44819 v = 0 trials 1
+44839 v = 0 trials 1
+44843 v = 6 trials 4
+44851 v = 0 trials 1
+44867 v = 0 trials 1
+44879 v = 0 trials 1
+44887 v = 0 trials 1
+44893 v = 6 trials 4 g = -11221
+44909 v = 0 trials 1 g = 11227
+44917 v = 0 trials 1 g = 11229
+44927 v = 0 trials 1
+44939 v = 0 trials 1
+44953 v = 0 trials 1 g = 11238
+44959 v = 0 trials 1
+44963 v = 0 trials 1
+44971 v = 0 trials 1
+44983 v = 3 trials 2
+44987 v = 6 trials 4
+45007 v = 0 trials 1
+45013 v = 0 trials 1 g = 11253
+45053 v = 0 trials 1 g = 11263
+45061 v = 0 trials 1 g = 11265
+45077 v = 0 trials 1 g = 11269
+45083 v = 0 trials 1
+45119 v = 0 trials 1
+45121 v = 11 trials 3 g = -11280
+45127 v = 3 trials 2
+45131 v = 6 trials 3
+45137 v = 3 trials 2 g = -11284
+45139 v = 0 trials 1
+45161 v = 0 trials 1 g = 11290
+45179 v = 0 trials 1
+45181 v = 0 trials 1 g = 11295
+45191 v = 0 trials 1
+45197 v = 3 trials 3 g = -11297
+45233 v = 0 trials 1 g = 11308
+45247 v = 0 trials 1
+45259 v = 0 trials 1
+45263 v = 7 trials 3
+45281 v = 0 trials 1 g = 11320
+45289 v = 0 trials 1 g = 11322
+45293 v = 0 trials 1 g = 11323
+45307 v = 8 trials 5
+45317 v = 0 trials 1 g = 11329
+45319 v = 6 trials 3
+45329 v = 0 trials 1 g = 11332
+45337 v = 0 trials 1 g = 11334
+45341 v = 0 trials 1 g = 11335
+45343 v = 0 trials 1
+45361 v = 34 trials 8 g = -11338
+45377 v = 0 trials 1 g = 11344
+45389 v = 0 trials 1 g = 11347
+45403 v = 0 trials 1
+45413 v = 0 trials 1 g = 11353
+45427 v = 0 trials 1
+45433 v = 0 trials 1 g = 11358
+45439 v = 0 trials 1
+45481 v = 0 trials 1 g = 11370
+45491 v = 0 trials 1
+45497 v = 0 trials 1 g = 11374
+45503 v = 0 trials 1
+45523 v = 7 trials 5
+45533 v = 0 trials 1 g = 11383
+45541 v = 0 trials 1 g = 11385
+45553 v = 0 trials 1 g = 11388
+45557 v = 0 trials 1 g = 11389
+45569 v = 0 trials 1 g = 11392
+45587 v = 0 trials 1
+45589 v = 0 trials 1 g = 11397
+45599 v = 0 trials 1
+45613 v = 0 trials 1 g = 11403
+45631 v = 0 trials 1
+45641 v = 0 trials 1 g = 11410
+45659 v = 6 trials 3
+45667 v = 3 trials 3
+45673 v = 0 trials 1 g = 11418
+45677 v = 0 trials 1 g = 11419
+45691 v = 3 trials 3
+45697 v = 0 trials 1 g = 11424
+45707 v = 0 trials 1
+45737 v = 0 trials 1 g = 11434
+45751 v = 0 trials 1
+45757 v = 0 trials 1 g = 11439
+45763 v = 0 trials 1
+45767 v = 7 trials 3
+45779 v = 0 trials 1
+45817 v = 5 trials 2 g = -11454
+45821 v = 0 trials 1 g = 11455
+45823 v = 6 trials 4
+45827 v = 6 trials 4
+45833 v = 5 trials 3 g = -11458
+45841 v = 0 trials 1 g = 11460
+45853 v = 0 trials 1 g = 11463
+45863 v = 0 trials 1
+45869 v = 0 trials 1 g = 11467
+45887 v = 0 trials 1
+45893 v = 0 trials 1 g = 11473
+45943 v = 0 trials 1
+45949 v = 0 trials 1 g = 11487
+45953 v = 0 trials 1 g = 11488
+45959 v = 11 trials 3
+45971 v = 0 trials 1
+45979 v = 0 trials 1
+45989 v = 0 trials 1 g = 11497
+46021 v = 0 trials 1 g = 11505
+46027 v = 0 trials 1
+46049 v = 0 trials 1 g = 11512
+46051 v = 8 trials 4
+46061 v = 0 trials 1 g = 11515
+46073 v = 0 trials 1 g = 11518
+46091 v = 0 trials 1
+46093 v = 0 trials 1 g = 11523
+46099 v = 3 trials 3
+46103 v = 0 trials 1
+46133 v = 0 trials 1 g = 11533
+46141 v = 0 trials 1 g = 11535
+46147 v = 0 trials 1
+46153 v = 0 trials 1 g = 11538
+46171 v = 3 trials 3
+46181 v = 8 trials 4 g = -11545
+46183 v = 0 trials 1
+46187 v = 6 trials 4
+46199 v = 0 trials 1
+46219 v = 0 trials 1
+46229 v = 0 trials 1 g = 11557
+46237 v = 0 trials 1 g = 11559
+46261 v = 0 trials 1 g = 11565
+46271 v = 0 trials 1
+46273 v = 0 trials 1 g = 11568
+46279 v = 3 trials 2
+46301 v = 0 trials 1 g = 11575
+46307 v = 0 trials 1
+46309 v = 0 trials 1 g = 11577
+46327 v = 3 trials 2
+46337 v = 0 trials 1 g = 11584
+46349 v = 0 trials 1 g = 11587
+46351 v = 0 trials 1
+46381 v = 0 trials 1 g = 11595
+46399 v = 0 trials 1
+46411 v = 3 trials 3
+46439 v = 0 trials 1
+46441 v = 0 trials 1 g = 11610
+46447 v = 0 trials 1
+46451 v = 0 trials 1
+46457 v = 0 trials 1 g = 11614
+46471 v = 0 trials 1
+46477 v = 0 trials 1 g = 11619
+46489 v = 0 trials 1 g = 11622
+46499 v = 0 trials 1
+46507 v = 0 trials 1
+46511 v = 0 trials 1
+46523 v = 7 trials 5
+46549 v = 0 trials 1 g = 11637
+46559 v = 0 trials 1
+46567 v = 0 trials 1
+46573 v = 0 trials 1 g = 11643
+46589 v = 0 trials 1 g = 11647
+46591 v = 3 trials 2
+46601 v = 0 trials 1 g = 11650
+46619 v = 0 trials 1
+46633 v = 0 trials 1 g = 11658
+46639 v = 3 trials 2
+46643 v = 7 trials 5
+46649 v = 0 trials 1 g = 11662
+46663 v = 3 trials 2
+46679 v = 0 trials 1
+46681 v = 0 trials 1 g = 11670
+46687 v = 0 trials 1
+46691 v = 0 trials 1
+46703 v = 0 trials 1
+46723 v = 0 trials 1
+46727 v = 0 trials 1
+46747 v = 0 trials 1
+46751 v = 0 trials 1
+46757 v = 0 trials 1 g = 11689
+46769 v = 0 trials 1 g = 11692
+46771 v = 0 trials 1
+46807 v = 0 trials 1
+46811 v = 0 trials 1
+46817 v = 0 trials 1 g = 11704
+46819 v = 0 trials 1
+46829 v = 0 trials 1 g = 11707
+46831 v = 0 trials 1
+46853 v = 0 trials 1 g = 11713
+46861 v = 0 trials 1 g = 11715
+46867 v = 0 trials 1
+46877 v = 0 trials 1 g = 11719
+46889 v = 0 trials 1 g = 11722
+46901 v = 0 trials 1 g = 11725
+46919 v = 11 trials 2
+46933 v = 0 trials 1 g = 11733
+46957 v = 0 trials 1 g = 11739
+46993 v = 0 trials 1 g = 11748
+46997 v = 7 trials 5 g = -11749
+47017 v = 0 trials 1 g = 11754
+47041 v = 0 trials 1 g = 11760
+47051 v = 0 trials 1
+47057 v = 0 trials 1 g = 11764
+47059 v = 0 trials 1
+47087 v = 0 trials 1
+47093 v = 0 trials 1 g = 11773
+47111 v = 7 trials 2
+47119 v = 0 trials 1
+47123 v = 0 trials 1
+47129 v = 0 trials 1 g = 11782
+47137 v = 5 trials 2 g = -11784
+47143 v = 3 trials 2
+47147 v = 0 trials 1
+47149 v = 0 trials 1 g = 11787
+47161 v = 0 trials 1 g = 11790
+47189 v = 0 trials 1 g = 11797
+47207 v = 0 trials 1
+47221 v = 0 trials 1 g = 11805
+47237 v = 0 trials 1 g = 11809
+47251 v = 0 trials 1
+47269 v = 0 trials 1 g = 11817
+47279 v = 0 trials 1
+47287 v = 0 trials 1
+47293 v = 0 trials 1 g = 11823
+47297 v = 0 trials 1 g = 11824
+47303 v = 0 trials 1
+47309 v = 0 trials 1 g = 11827
+47317 v = 0 trials 1 g = 11829
+47339 v = 0 trials 1
+47351 v = 13 trials 2
+47353 v = 0 trials 1 g = 11838
+47363 v = 0 trials 1
+47381 v = 0 trials 1 g = 11845
+47387 v = 6 trials 4
+47389 v = 0 trials 1 g = 11847
+47407 v = 0 trials 1
+47417 v = 0 trials 1 g = 11854
+47419 v = 0 trials 1
+47431 v = 3 trials 2
+47441 v = 0 trials 1 g = 11860
+47459 v = 6 trials 3
+47491 v = 0 trials 1
+47497 v = 0 trials 1 g = 11874
+47501 v = 0 trials 1 g = 11875
+47507 v = 6 trials 4
+47513 v = 0 trials 1 g = 11878
+47521 v = 0 trials 1 g = 11880
+47527 v = 0 trials 1
+47533 v = 0 trials 1 g = 11883
+47543 v = 0 trials 1
+47563 v = 14 trials 7
+47569 v = 0 trials 1 g = 11892
+47581 v = 0 trials 1 g = 11895
+47591 v = 0 trials 1
+47599 v = 0 trials 1
+47609 v = 3 trials 2 g = -11902
+47623 v = 0 trials 1
+47629 v = 0 trials 1 g = 11907
+47639 v = 11 trials 3
+47653 v = 6 trials 4 g = -11911
+47657 v = 0 trials 1 g = 11914
+47659 v = 0 trials 1
+47681 v = 0 trials 1 g = 11920
+47699 v = 0 trials 1
+47701 v = 0 trials 1 g = 11925
+47711 v = 0 trials 1
+47713 v = 0 trials 1 g = 11928
+47717 v = 0 trials 1 g = 11929
+47737 v = 0 trials 1 g = 11934
+47741 v = 0 trials 1 g = 11935
+47743 v = 0 trials 1
+47777 v = 0 trials 1 g = 11944
+47779 v = 0 trials 1
+47791 v = 0 trials 1
+47797 v = 0 trials 1 g = 11949
+47807 v = 0 trials 1
+47809 v = 0 trials 1 g = 11952
+47819 v = 0 trials 1
+47837 v = 0 trials 1 g = 11959
+47843 v = 0 trials 1
+47857 v = 0 trials 1 g = 11964
+47869 v = 0 trials 1 g = 11967
+47881 v = 0 trials 1 g = 11970
+47903 v = 0 trials 1
+47911 v = 0 trials 1
+47917 v = 0 trials 1 g = 11979
+47933 v = 0 trials 1 g = 11983
+47939 v = 14 trials 8
+47947 v = 0 trials 1
+47951 v = 14 trials 4
+47963 v = 6 trials 4
+47969 v = 0 trials 1 g = 11992
+47977 v = 0 trials 1 g = 11994
+47981 v = 0 trials 1 g = 11995
+48017 v = 0 trials 1 g = 12004
+48023 v = 0 trials 1
+48029 v = 0 trials 1 g = 12007
+48049 v = 0 trials 1 g = 12012
+48073 v = 0 trials 1 g = 12018
+48079 v = 3 trials 2
+48091 v = 0 trials 1
+48109 v = 0 trials 1 g = 12027
+48119 v = 0 trials 1
+48121 v = 0 trials 1 g = 12030
+48131 v = 8 trials 4
+48157 v = 0 trials 1 g = 12039
+48163 v = 3 trials 3
+48179 v = 0 trials 1
+48187 v = 3 trials 3
+48193 v = 0 trials 1 g = 12048
+48197 v = 0 trials 1 g = 12049
+48221 v = 0 trials 1 g = 12055
+48239 v = 0 trials 1
+48247 v = 6 trials 4
+48259 v = 0 trials 1
+48271 v = 0 trials 1
+48281 v = 0 trials 1 g = 12070
+48299 v = 6 trials 3
+48311 v = 0 trials 1
+48313 v = 13 trials 5 g = -12078
+48337 v = 0 trials 1 g = 12084
+48341 v = 0 trials 1 g = 12085
+48353 v = 0 trials 1 g = 12088
+48371 v = 0 trials 1
+48383 v = 0 trials 1
+48397 v = 0 trials 1 g = 12099
+48407 v = 7 trials 3
+48409 v = 0 trials 1 g = 12102
+48413 v = 0 trials 1 g = 12103
+48437 v = 0 trials 1 g = 12109
+48449 v = 0 trials 1 g = 12112
+48463 v = 7 trials 5
+48473 v = 0 trials 1 g = 12118
+48479 v = 0 trials 1
+48481 v = 7 trials 2 g = -12120
+48487 v = 0 trials 1
+48491 v = 6 trials 3
+48497 v = 0 trials 1 g = 12124
+48523 v = 0 trials 1
+48527 v = 15 trials 5
+48533 v = 0 trials 1 g = 12133
+48539 v = 0 trials 1
+48541 v = 0 trials 1 g = 12135
+48563 v = 0 trials 1
+48571 v = 0 trials 1
+48589 v = 0 trials 1 g = 12147
+48593 v = 3 trials 2 g = -12148
+48611 v = 0 trials 1
+48619 v = 0 trials 1
+48623 v = 0 trials 1
+48647 v = 0 trials 1
+48649 v = 0 trials 1 g = 12162
+48661 v = 0 trials 1 g = 12165
+48673 v = 0 trials 1 g = 12168
+48677 v = 0 trials 1 g = 12169
+48679 v = 3 trials 2
+48731 v = 0 trials 1
+48733 v = 0 trials 1 g = 12183
+48751 v = 0 trials 1
+48757 v = 0 trials 1 g = 12189
+48761 v = 0 trials 1 g = 12190
+48767 v = 0 trials 1
+48779 v = 0 trials 1
+48781 v = 0 trials 1 g = 12195
+48787 v = 3 trials 3
+48799 v = 0 trials 1
+48809 v = 0 trials 1 g = 12202
+48817 v = 10 trials 4 g = -12204
+48821 v = 0 trials 1 g = 12205
+48823 v = 0 trials 1
+48847 v = 0 trials 1
+48857 v = 0 trials 1 g = 12214
+48859 v = 0 trials 1
+48869 v = 0 trials 1 g = 12217
+48871 v = 0 trials 1
+48883 v = 0 trials 1
+48889 v = 0 trials 1 g = 12222
+48907 v = 0 trials 1
+48947 v = 0 trials 1
+48953 v = 6 trials 4 g = -12236
+48973 v = 0 trials 1 g = 12243
+48989 v = 0 trials 1 g = 12247
+48991 v = 0 trials 1
+49003 v = 0 trials 1
+49009 v = 0 trials 1 g = 12252
+49019 v = 6 trials 3
+49031 v = 13 trials 3
+49033 v = 0 trials 1 g = 12258
+49037 v = 0 trials 1 g = 12259
+49043 v = 0 trials 1
+49057 v = 0 trials 1 g = 12264
+49069 v = 0 trials 1 g = 12267
+49081 v = 0 trials 1 g = 12270
+49103 v = 0 trials 1
+49109 v = 0 trials 1 g = 12277
+49117 v = 0 trials 1 g = 12279
+49121 v = 0 trials 1 g = 12280
+49123 v = 3 trials 3
+49139 v = 0 trials 1
+49157 v = 0 trials 1 g = 12289
+49169 v = 0 trials 1 g = 12292
+49171 v = 3 trials 3
+49177 v = 0 trials 1 g = 12294
+49193 v = 3 trials 2 g = -12298
+49199 v = 0 trials 1
+49201 v = 0 trials 1 g = 12300
+49207 v = 0 trials 1
+49211 v = 6 trials 3
+49223 v = 0 trials 1
+49253 v = 0 trials 1 g = 12313
+49261 v = 0 trials 1 g = 12315
+49277 v = 0 trials 1 g = 12319
+49279 v = 0 trials 1
+49297 v = 0 trials 1 g = 12324
+49307 v = 0 trials 1
+49331 v = 0 trials 1
+49333 v = 0 trials 1 g = 12333
+49339 v = 3 trials 3
+49363 v = 0 trials 1
+49367 v = 0 trials 1
+49369 v = 0 trials 1 g = 12342
+49391 v = 0 trials 1
+49393 v = 0 trials 1 g = 12348
+49409 v = 0 trials 1 g = 12352
+49411 v = 3 trials 3
+49417 v = 0 trials 1 g = 12354
+49429 v = 0 trials 1 g = 12357
+49433 v = 0 trials 1 g = 12358
+49451 v = 0 trials 1
+49459 v = 0 trials 1
+49463 v = 0 trials 1
+49477 v = 0 trials 1 g = 12369
+49481 v = 0 trials 1 g = 12370
+49499 v = 0 trials 1
+49523 v = 6 trials 4
+49529 v = 0 trials 1 g = 12382
+49531 v = 0 trials 1
+49537 v = 0 trials 1 g = 12384
+49547 v = 0 trials 1
+49549 v = 0 trials 1 g = 12387
+49559 v = 0 trials 1
+49597 v = 0 trials 1 g = 12399
+49603 v = 0 trials 1
+49613 v = 0 trials 1 g = 12403
+49627 v = 7 trials 5
+49633 v = 7 trials 3 g = -12408
+49639 v = 0 trials 1
+49663 v = 0 trials 1
+49667 v = 0 trials 1
+49669 v = 0 trials 1 g = 12417
+49681 v = 0 trials 1 g = 12420
+49697 v = 0 trials 1 g = 12424
+49711 v = 0 trials 1
+49727 v = 0 trials 1
+49739 v = 0 trials 1
+49741 v = 0 trials 1 g = 12435
+49747 v = 8 trials 5
+49757 v = 0 trials 1 g = 12439
+49783 v = 0 trials 1
+49787 v = 0 trials 1
+49789 v = 0 trials 1 g = 12447
+49801 v = 0 trials 1 g = 12450
+49807 v = 3 trials 2
+49811 v = 6 trials 3
+49823 v = 0 trials 1
+49831 v = 0 trials 1
+49843 v = 0 trials 1
+49853 v = 0 trials 1 g = 12463
+49871 v = 0 trials 1
+49877 v = 0 trials 1 g = 12469
+49891 v = 0 trials 1
+49919 v = 0 trials 1
+49921 v = 0 trials 1 g = 12480
+49927 v = 3 trials 2
+49937 v = 0 trials 1 g = 12484
+49939 v = 0 trials 1
+49943 v = 0 trials 1
+49957 v = 0 trials 1 g = 12489
+49991 v = 0 trials 1
+49993 v = 0 trials 1 g = 12498
+49999 v = 0 trials 1
+5130 primes; v = 0 works for 4225 of them; at most 9 trials

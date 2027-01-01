@@ -1,0 +1,69 @@
+== python six30_supports.py
+9 orbit 10 stabilizer 72 neighbours [0, 0, 1, 1, 0, 1] orbit of the first cycle [0, 1, 2, 3, 4, 5] ['+--+-+', '+--++-', '+-+--+', '+-+-+-', '+-++--', '++---+', '++--+-', '++-+--', '+++---']
+6 orbit 15 stabilizer 48 neighbours [0, 0, 1, 0, 1, 0] orbit of the first cycle [0, 1, 2, 3, 4, 5] ['+---++', '+--+-+', '+--++-', '+-+--+', '++---+', '+++---']
+6 orbit 180 stabilizer 4 neighbours [0, 0, 1, 0, 0, 0] orbit of the first cycle [0, 5] ['+---++', '+--+-+', '+-+--+', '+-+-+-', '++---+', '++--+-']
+6 orbit 15 stabilizer 48 neighbours [0, 0, 1, 1, 1, 0] orbit of the first cycle [0, 5] ['+--++-', '+-+-+-', '+-++--', '++--+-', '++-+--', '+++---']
+3 orbit 60 stabilizer 12 neighbours [0, 0, 0, 0, 0, 0] orbit of the first cycle [0, 1, 2, 3, 4, 5] ['+---++', '+--+-+', '+-+-+-']
+3 orbit 60 stabilizer 12 neighbours [0, 0, 1, 0, 1, 0] orbit of the first cycle [0, 3, 4] ['+---++', '+--+-+', '+++---']
+0 orbit 1 stabilizer 720 neighbours [0, 0, 1, 1, 1, 1] orbit of the first cycle [0, 1, 2, 3, 4, 5] []
+
+== python six30.py 11 7
+set of fixed classes 0 [(1, -1, -1, 1, -1, 1), (1, -1, -1, 1, 1, -1), (1, -1, 1, -1, -1, 1), (1, -1, 1, -1, 1, -1), (1, -1, 1, 1, -1, -1), (1, 1, -1, -1, -1, 1), (1, 1, -1, -1, 1, -1), (1, 1, -1, 1, -1, -1), (1, 1, 1, -1, -1, -1)]
+set 0 orbits with sum 3 on the first cycle 0 rows [(8, 8), (79, 78), (516, 375), (2176, 1984), (65, 0)] certificates 170919 left 0 0 s
+set 0 orbits with sum 3 on the first cycle 1 rows [(50, 47), (1484, 1385), (11866, 6748), (40825, 30199), (544, 0)] certificates 2338189 left 0 6 s
+left in all 0
+
+== python six30.py 11 8
+set of fixed classes 0 [(1, -1, -1, -1, 1, 1), (1, -1, -1, 1, -1, 1), (1, -1, -1, 1, 1, -1), (1, -1, 1, -1, -1, 1), (1, 1, -1, -1, -1, 1), (1, 1, 1, -1, -1, -1)]
+set of fixed classes 1 [(1, -1, -1, -1, 1, 1), (1, -1, -1, 1, -1, 1), (1, -1, 1, -1, -1, 1), (1, -1, 1, -1, 1, -1), (1, 1, -1, -1, -1, 1), (1, 1, -1, -1, 1, -1)]
+set of fixed classes 2 [(1, -1, -1, 1, 1, -1), (1, -1, 1, -1, 1, -1), (1, -1, 1, 1, -1, -1), (1, 1, -1, -1, 1, -1), (1, 1, -1, 1, -1, -1), (1, 1, 1, -1, -1, -1)]
+set 0 orbits with sum 3 on the first cycle 1 rows [(47, 42), (1893, 1562), (120130, 26021), (127241, 24058), (1494, 163)] certificates 30314867 left 163 14 s
+set 0 orbits with sum 3 on the first cycle 2 rows [(121, 111), (11971, 8349), (642616, 109952), (545906, 172049), (1347, 0)] certificates 56444542 left 0 67 s
+set 1 orbits with sum 3 on the first cycle 1 rows [(108, 96), (11020, 6944), (397300, 66714), (1008524, 356634), (2290, 80)] certificates 52774857 left 80 79 s
+set 1 orbits with sum 3 on the first cycle 2 rows [(123, 111), (9921, 6186), (286965, 57538), (602175, 271436), (1592, 0)] certificates 31298188 left 0 59 s
+set 2 orbits with sum 3 on the first cycle 1 rows [(98, 91), (12966, 9917), (504334, 148212), (450811, 81517), (1652, 82)] certificates 115756865 left 82 75 s
+set 2 orbits with sum 3 on the first cycle 2 rows [(118, 108), (12743, 10009), (398679, 112339), (249426, 57951), (1150, 0)] certificates 58068217 left 0 60 s
+left in all 325
+
+== python six30.py 11 9
+set of fixed classes 0 [(1, -1, -1, -1, 1, 1), (1, -1, -1, 1, -1, 1), (1, -1, 1, -1, 1, -1)]
+set of fixed classes 1 [(1, -1, -1, -1, 1, 1), (1, -1, -1, 1, -1, 1), (1, 1, 1, -1, -1, -1)]
+set 0 orbits with sum 3 on the first cycle 1 rows [(26, 18), (615, 491), (18970, 8376), (46268, 26599), (1394, 378)] certificates 53052952 left 378 10 s
+set 0 orbits with sum 3 on the first cycle 2 rows [(126, 113), (34585, 21036), (4840471, 527476), (6485679, 1936912), (4093, 377)] certificates 827725965 left 377 395 s
+set 0 orbits with sum 3 on the first cycle 3 rows [(168, 159), (46093, 20463), (3606566, 571385), (3842080, 1929516), (2185, 0)] certificates 400097543 left 0 311 s
+set 1 orbits with sum 3 on the first cycle 1 rows [(120, 109), (8694, 6764), (210263, 81437), (288092, 118313), (2106, 122)] certificates 608767043 left 122 100 s
+set 1 orbits with sum 3 on the first cycle 2 rows [(227, 209), (54452, 28754), (5034298, 533774), (4745127, 1372430), (3079, 37)] certificates 1177434791 left 37 398 s
+set 1 orbits with sum 3 on the first cycle 3 rows [(200, 183), (28692, 16304), (2956979, 367893), (2131006, 864379), (1722, 0)] certificates 363115144 left 0 195 s
+left in all 914
+
+== python six30.py 11 10
+set of fixed classes 0 []
+set 0 orbits with sum 3 on the first cycle 2 rows [(54, 42), (4608, 1686), (224586, 3406), (70812, 198), (45, 13)] certificates 246888408 left 13 43 s
+set 0 orbits with sum 3 on the first cycle 3 rows [(197, 178), (122827, 32443), (11873088, 90010), (1488301, 1066), (213, 38)] certificates 1905900878 left 38 498 s
+set 0 orbits with sum 3 on the first cycle 4 rows [(187, 177), (57642, 10639), (1782796, 93364), (380037, 0), (0, 0)] certificates 435661996 left 0 133 s
+left in all 51
+
+== python six30_places.py six30_8.json 8
+moving orbits 8 {'tables': 325, 'no masses': 322, ('cycle', 1): 3} arrangements left 0 free masses [] 9 s
+
+== python six30_places.py six30_9.json 9
+moving orbits 9 {'tables': 914, 'no masses': 824, ('cycle', 1): 90, ('cycle', 2): 4011, ('cycle', 3): 2120, ('cycle', 4): 150, ('cycle', 5): 18, ('cycle', 6): 18} arrangements left 18 free masses [0] 171 s
+
+== python six30_places.py six30_10.json 10
+moving orbits 10 {'tables': 51, 'no masses': 0, ('cycle', 1): 51, ('cycle', 2): 152, ('cycle', 3): 292, ('cycle', 4): 216, ('cycle', 5): 72, ('cycle', 6): 72} arrangements left 72 free masses [0] 6 s
+
+== python six30_laws.py places_8.pkl places_9.pkl places_10.pkl
+control: the twelve sets in a random order
+places_8.pkl laws 0 number of the set of classes: how often {}
+places_9.pkl laws 18 number of the set of classes: how often {11: 6, 9: 12}
+places_10.pkl laws 72 number of the set of classes: how often {9: 24, 7: 48}
+size of the orbit of planes for each set [144, 144, 144, 72, 72, 36, 144, 48, 9, 8, 18, 1]
+
+== python six30_planted.py CLANG 6 0 120
+orbits 7 tests 30 found 30 certificates used 182702
+orbits 8 tests 30 found 30 certificates used 530942
+orbits 9 tests 30 found 30 certificates used 1203244
+orbits 10 tests 30 found 30 certificates used 2561236
+
+== python six30_shuffle.py 5 12
+arrangements after the change {8: 0, 9: 18, 10: 72} 65 s

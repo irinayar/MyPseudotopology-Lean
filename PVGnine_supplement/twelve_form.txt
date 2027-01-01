@@ -1,0 +1,6 @@
+sets of ten patterns: 12 orbits [12]
+symmetries of the ten patterns: 60 with exchange: 120 planes: 30 orbits: [5, 5, 10, 10] with exchange: [10, 20]
+orbit 5 symmetries 96 agreements Counter({(8, False): 60, (10, True): 6}) third {'-32': 16, '-8': 48, '0': 60, '8': 80, '16': 16}
+orbit 10 symmetries 48 agreements Counter({(8, False): 60, (10, True): 6}) third {'-32': 12, '-16': 4, '-8': 56, '0': 60, '8': 72, '16': 12, '32': 4}
+orbit 10 symmetries 48 agreements Counter({(8, False): 60, (10, True): 6}) third {'-32': 4, '-16': 12, '-8': 72, '0': 60, '8': 56, '16': 4, '32': 12}
+orbit 5 symmetries 96 agreements Counter({(8, False): 60, (10, True): 6}) third {'-16': 16, '-8': 80, '0': 60, '8': 48, '32': 16}

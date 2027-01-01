@@ -1,0 +1,21 @@
+n=18 d=9: 385 pairs of partitions, 0 left open; on the others 8 block matrices, in the list 8, equal; in the list on the open pairs 0; 8 solutions, 734195 nodes, 0 proposals not confirmed; 2 s
+n=18 d=7: 462 pairs of partitions, 0 left open; on the others 27 block matrices, in the list 27, equal; in the list on the open pairs 0; 33 solutions, 694000 nodes, 0 proposals not confirmed; 3 s
+n=18 d=5: 675 pairs of partitions, 0 left open; on the others 101 block matrices, in the list 101, equal; in the list on the open pairs 0; 137 solutions, 679413 nodes, 0 proposals not confirmed; 4 s
+n=18 d=3: 847 pairs of partitions, 0 left open; on the others 287 block matrices, in the list 287, equal; in the list on the open pairs 0; 451 solutions, 721605 nodes, 0 proposals not confirmed; 8 s
+n=18 d=1: 924 pairs of partitions, 0 left open; on the others 437 block matrices, in the list 437, equal; in the list on the open pairs 0; 753 solutions, 823969 nodes, 0 proposals not confirmed; 12 s
+equal on all pairs that were finished: True
+n=22 d=11: 1002 pairs of partitions, 0 left open; on the others 1 block matrices, in the list 1, equal; in the list on the open pairs 0; 1 solutions, 4686392 nodes, 8 proposals not confirmed; 7 s
+n=22 d=9: 1254 pairs of partitions, 0 left open; on the others 0 block matrices, in the list 0, equal; in the list on the open pairs 0; 0 solutions, 7115510 nodes, 3 proposals not confirmed; 17 s
+n=22 d=7: 1925 pairs of partitions, 0 left open; on the others 1 block matrices, in the list 1, equal; in the list on the open pairs 0; 1 solutions, 9486390 nodes, 63 proposals not confirmed; 30 s
+n=22 d=5: 2541 pairs of partitions, 0 left open; on the others 65 block matrices, in the list 65, equal; in the list on the open pairs 0; 91 solutions, 10864754 nodes, 66 proposals not confirmed; 45 s
+n=22 d=3: 2970 pairs of partitions, 0 left open; on the others 13 block matrices, in the list 13, equal; in the list on the open pairs 0; 18 solutions, 11780409 nodes, 29 proposals not confirmed; 59 s
+n=22 d=1: 3234 pairs of partitions, 0 left open; on the others 8 block matrices, in the list 8, equal; in the list on the open pairs 0; 8 solutions, 13215428 nodes, 14 proposals not confirmed; 76 s
+equal on all pairs that were finished: True
+n=26 d=13: 2436 pairs of partitions, 0 left open; on the others 1 block matrices, in the list 1, equal; in the list on the open pairs 0; 1 solutions, 22094415 nodes, 2939 proposals not confirmed; 23 s
+n=26 d=11: 3150 pairs of partitions, 0 left open; on the others 0 block matrices, in the list 0, equal; in the list on the open pairs 0; 0 solutions, 41153952 nodes, 25213 proposals not confirmed; 66 s
+n=26 d=9: 5010 pairs of partitions, 0 left open; on the others 2 block matrices, in the list 2, equal; in the list on the open pairs 0; 2 solutions, 64166392 nodes, 115957 proposals not confirmed; 133 s
+n=26 d=7: 6897 pairs of partitions, 0 left open; on the others 195 block matrices, in the list 195, equal; in the list on the open pairs 0; 281 solutions, 89270615 nodes, 48795 proposals not confirmed; 228 s
+n=26 d=5: 8470 pairs of partitions, 0 left open; on the others 151 block matrices, in the list 151, equal; in the list on the open pairs 0; 196 solutions, 105723014 nodes, 10244 proposals not confirmed; 336 s
+n=26 d=3: 9702 pairs of partitions, 0 left open; on the others 10 block matrices, in the list 10, equal; in the list on the open pairs 0; 11 solutions, 117942753 nodes, 4862 proposals not confirmed; 450 s
+n=26 d=1: 10395 pairs of partitions, 0 left open; on the others 8 block matrices, in the list 8, equal; in the list on the open pairs 0; 9 solutions, 127717201 nodes, 2601798 proposals not confirmed; 587 s
+equal on all pairs that were finished: True

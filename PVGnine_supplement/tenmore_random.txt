@@ -1,0 +1,6 @@
+n 18 starts 123 solutions 36 different 16 of 860 not in the list 0
+different solutions by d [(1, 3), (3, 6), (5, 2), (7, 3), (9, 2)]
+n 22 starts 274 solutions 11 different 3 of 88 not in the list 0
+different solutions by d [(1, 1), (5, 1), (11, 1)]
+n 26 starts 276 solutions 15 different 4 of 367 not in the list 0
+different solutions by d [(7, 4)]

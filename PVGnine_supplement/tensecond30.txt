@@ -1,0 +1,9 @@
+n=30 d=15: 5604 pairs of partitions, 0 left open; 21 block matrices; 21 solutions, 80446081 nodes, 0 proposals not confirmed; 14 s
+n=30 d=13: 7436 pairs of partitions, 0 left open; 125 block matrices; 140 solutions, 160063156 nodes, 0 proposals not confirmed; 41 s
+n=30 d=11: 12180 pairs of partitions, 0 left open; 600 block matrices; 723 solutions, 279226246 nodes, 0 proposals not confirmed; 89 s
+n=30 d=9: 17325 pairs of partitions, 0 left open; 2560 block matrices; 3346 solutions, 410658337 nodes, 0 proposals not confirmed; 166 s
+n=30 d=7: 22044 pairs of partitions, 0 left open; 5082 block matrices; 6580 solutions, 541190300 nodes, 0 proposals not confirmed; 272 s
+n=30 d=5: 26334 pairs of partitions, 0 left open; 9653 block matrices; 12655 solutions, 628568874 nodes, 0 proposals not confirmed; 414 s
+n=30 d=3: 29645 pairs of partitions, 0 left open; 14907 block matrices; 19277 solutions, 694437008 nodes, 0 proposals not confirmed; 648 s
+n=30 d=1: 31185 pairs of partitions, 0 left open; 18383 block matrices; 23111 solutions, 725117757 nodes, 0 proposals not confirmed; 806 s
+block matrices: 51331

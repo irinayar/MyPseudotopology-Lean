@@ -204,15 +204,18 @@ The theorem that a law with 29 classes on 18 sites has no symmetry of odd prime 
 
 The outputs are in the `.txt` files with the same names.
 
-## No law with exactly 32 classes on 22 sites
+## No law with exactly 32 classes on 22 sites or 36 classes on 26 sites
 
-**The proof that every boundary law on 22 sites uses at least 33 classes, so that S(22) is 33 or 34, depends on these programs.** Compile `tenmore.c` first; the command is in the header of `tenmore.py`.
+**The proof that every boundary law on 22 sites uses at least 33 classes, and every boundary law on 26 sites at least 37 classes, depends on these programs.** So S(22) is 33 or 34, and S(26) is at least 37. Compile `tenmore.c` and `tensecond.c` first; the command is in the header of `tenmore.py`.
 
 | Command | What it does |
 |---|---|
-| `python tenmore.py 22 4` | **Used in the proof.** Lists all block matrices that a law with n+10 classes can have, here 88. The last number is the number of processes. A branch is dropped because of the matrix Q only if an integer vector y with y^T Q y < 0 is found. One minute. Writes `tenmore22.json`. With 18 in place of 22 it finds the 860 matrices of `blocks.py` again. Output of both runs: `tenmore_lists.txt`. |
-| `python tenmore_tests.py 22 tenmore22.json tenmore_cert22.json` | The search for the certificates: for each matrix two test functions that exclude it. Linear programs with floating-point numbers; needs scipy. One and a half minutes. Output: `tenmore_tests22.txt`. |
-| `python tenmore_check.py 22 tenmore22.json tenmore_cert22.json` | **Used in the proof.** Checks all certificates with integers and fractions. It does not use the program that found them. Half a minute. Output: `tenmore_check22.txt`. |
+| `python tenmore.py 22 4` | **Used in the proof.** Lists all block matrices that a law with n+10 classes can have, here 88. The last number is the number of processes. A branch is dropped because of the matrix Q only if an integer vector y with y^T Q y < 0 is found. One minute. Writes `tenmore22.json`. With 26 in place of 22 it finds 367 matrices (`tenmore26.json`, about three quarters of an hour with six processes), and with 18 it finds the 860 matrices of `blocks.py` again. Output of the three runs: `tenmore_lists.txt`. |
+| `python tensecond.py 22 3 1e11 tenmore22.json` | A second program for the same list, written with another method: a fixed order of the blocks, and another rule for equal blocks. Here too a branch is dropped because of Q only if an integer vector y with y^T Q y < 0 is found. Each matrix is then checked with fractions. It finds the same matrices for 18, 22 and 26 sites. One minute for 22 and about ten minutes for 26. Output: `tensecond.txt`. |
+| `python tenmore_tests.py 22 tenmore22.json tenmore_cert22.json` | The search for the certificates: for each matrix two test functions that exclude it. Linear programs with floating-point numbers; needs scipy. One and a half minutes. Output: `tenmore_tests22.txt`. For 26 sites: seven minutes, `tenmore_cert26.json` and `tenmore_tests26.txt`. |
+| `python tenmore_check.py 22 tenmore22.json tenmore_cert22.json` | **Used in the proof.** Checks all certificates with integers and fractions. It does not use the program that found them. Half a minute. Output: `tenmore_check22.txt`. For 26 sites: two minutes, `tenmore_check26.txt`. |
+| `python tenmore_random.py 26 tenmore26.json 3 150` | Not used in the proof. A random search for block matrices; everything it finds must be in the list. It finds only few matrices. Output for 18, 22 and 26 sites: `tenmore_random.txt`. |
+| `python tensecond.py 30 4 1e11 -` and `python tenmore_sample30.py` | Not used in a proof. The number of matrices for 30 sites, 51331, with `tensecond.c` compiled with `-DFLOAT`, and test functions for a random sample of 60 of them, in floating-point numbers. All 60 are excluded. This version does not test the proposals, so it prints 0 proposals not confirmed. The list has 26 megabytes and is not stored here. Outputs: `tensecond30.txt`, `tenmore_sample30.txt`. |
 | `python tenmore_control.py` | Controls of the check: changed certificates and changed matrices. Wrong certificates are rejected. One certificate also excludes another matrix of the same size; this is possible, because all conditions are checked for that matrix. Output: `tenmore_control.txt`. |
 
 Until commit 84dc90c the program `pattern_numbers.py` was called `numbers.py`. This name hides a module of Python that numpy needs, so programs with numpy could stop with an error in this folder.

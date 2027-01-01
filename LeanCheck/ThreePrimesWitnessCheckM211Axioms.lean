@@ -1,0 +1,14 @@
+import LeanCheck.ThreePrimesWitnessCheckM211
+
+#print axioms ThreePrimesWitnessCheckM211.inter_identity
+#print axioms ThreePrimesWitnessCheckM211.scale_overlap
+#print axioms ThreePrimesWitnessCheckM211.ratios
+#print axioms ThreePrimesWitnessCheckM211.row_one
+#print axioms ThreePrimesWitnessCheckM211.row_two
+#print axioms ThreePrimesWitnessCheckM211.harmonic_mono
+#print axioms ThreePrimesWitnessCheckM211.row_three
+#print axioms ThreePrimesWitnessCheckM211.prop_fourteen
+#print axioms ThreePrimesWitnessCheckM211.examples
+#print axioms ThreePrimesWitnessCheckM211.multiplier
+#print axioms ThreePrimesWitnessCheckM211.ceil_strict
+#print axioms ThreePrimesWitnessCheckM211.count_prop

@@ -1,0 +1,5 @@
+import LeanCheck.ThreePrimesWitnessRevisionM212
+
+#print axioms ThreePrimesWitnessRevisionM212.uniform_error
+#print axioms ThreePrimesWitnessRevisionM212.run_length
+#print axioms ThreePrimesWitnessRevisionM212.narrow_exact

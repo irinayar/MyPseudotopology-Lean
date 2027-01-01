@@ -1376,6 +1376,10 @@ import LeanCheck.ThreePrimesInfiniteCutsM209
 import LeanCheck.ThreePrimesInfiniteCutsM209Axioms
 import LeanCheck.ThreePrimesDecisionM210
 import LeanCheck.ThreePrimesDecisionM210Axioms
+import LeanCheck.ThreePrimesWitnessCheckM211
+import LeanCheck.ThreePrimesWitnessCheckM211Axioms
+import LeanCheck.ThreePrimesWitnessRevisionM212
+import LeanCheck.ThreePrimesWitnessRevisionM212Axioms
 
 import LeanCheck.PVGEightSupport
 import LeanCheck.PVGEightSupportAxioms

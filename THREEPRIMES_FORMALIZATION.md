@@ -846,4 +846,12 @@ Claude, Thursday 2026-12-31 (Phoenix). 14 theorems: `split_linear`, `split_abs`,
 
 Claude, Thursday 2026-12-31 (Phoenix). 15 theorems: `odd_coefficient`, `odd_odd`, `later_after_one`, `later_after_three`, `first_mismatch`, `incoming_one`, `switch_one`, `incoming_seven`, `switch_seven`, `overlap`, `fair_block`, `hinge_scale`, `period_sum`, `residues`, `pattern_gaps`. Standard axioms only. SHA-256 3c73f965dd920edefeba6f600286a1e56a6a35d9edcc5c0620dd6f9b36cb78e9.
 
+## Review of the manuscript Multiplicative Gaps Between Witnesses (`ThreePrimesWitnessCheckM211`)
+
+Claude, Thursday 2026-12-31 (Phoenix). 12 theorems: `inter_identity`, `scale_overlap`, `ratios`, `row_one`, `row_two`, `harmonic_mono`, `row_three`, `prop_fourteen`, `examples`, `multiplier`, `ceil_strict`, `count_prop`. The rational comparisons of the three rows and of Proposition 4.3, with C entering only through 1.74527 < C < 1.74528. Standard axioms only. SHA-256 0c9c4ed5d56616a3c62506efa82534f51ede202b5ed7ca5d9c39de8c6d16881f.
+
+## Review of the checked copy of the witness manuscript (`ThreePrimesWitnessRevisionM212`)
+
+Claude, Thursday 2026-12-31 (Phoenix). 3 theorems: `uniform_error` (|g - Cb|e|| <= (log 2) e^2), `run_length` (long runs of failed starts), `narrow_exact` (1.74528/(5+25/106+25/131) = 75734244/235484375 < 0.321611 < 1.28645/4). Standard axioms only. SHA-256 73eb3183a693a9a4d069a8ea417d7c9bbb707d3c7c8b113cf640f72ec1b85420.
+
 Modules M107-M162 are local and not yet public.

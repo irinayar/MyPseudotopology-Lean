@@ -1,0 +1,9 @@
+vertices 480 degrees Counter({8: 480}) edges 1920
+opposite inside component: True
+sphere sizes from each root: {(1, 8, 25, 52, 100, 90, 90, 60, 36, 15, 3)}  distance to the opposite: {10}  farthest count: {3}
+numerical eigenvalues (rounded 6) with multiplicity: [(np.float64(-4.0), 30), (np.float64(-3.645751), 40), (np.float64(-3.236068), 20), (np.float64(-2.732051), 40), (np.float64(-2.0), 30), (np.float64(-1.0), 49), (np.float64(-0.531129), 5), (np.float64(-0.0), 40), (np.float64(0.627719), 10), (np.float64(0.732051), 40), (np.float64(1.236068), 20), (np.float64(1.438447), 5), (np.float64(1.645751), 40), (np.float64(2.0), 30), (np.float64(3.0), 49), (np.float64(4.0), 1), (np.float64(5.561553), 5), (np.float64(6.372281), 10), (np.float64(7.0), 10), (np.float64(7.531129), 5), (np.float64(8.0), 1)]
+degree of the product 21
+p(A) mod 1000003 is zero: True
+p(A) mod 998251 is zero: True
+p(A) mod 999983 is zero: True
+every factor needed (mod 1000003 ): True

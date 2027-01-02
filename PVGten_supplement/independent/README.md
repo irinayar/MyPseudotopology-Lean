@@ -11,6 +11,7 @@ These programs were written separately from `../verify.py`. Each one takes only 
 | `part3.py` | Computes the group K for the part {20, 21}, with the number and size of the labelled components and a direct BFS. It also counts all labelled laws with 18 patterns. | `part3.txt` |
 | `triples.py` | For the 21 laws in `all21.json` (blocks as bitmasks), counts the triples of sites by the number of blocks containing them, checks a0+a3 = sum over block pairs of binom(|B∩C|,3) - 60, and counts the distinct symmetric differences (Remark 2.4 of PVG IX). | `triples.txt` |
 | `erase3.py` | For the 21 laws, with each pattern equally likely, groups the patterns that agree outside each triple of sites, checks that every triple is mixed with probability 5/6, that no group has more than two patterns and that the mean conditional entropy is p/135 (p = pairs of blocks meeting in 4 sites); prints the group sizes, largest and mean loss by class (Remark 2.5 of PVG IX). | `erase3.txt` |
+| `comp480.py` | Builds the component of T20 (480 vertices, degree 8) with the exchange search of `xch.py`, runs breadth-first search from every vertex (sphere sizes, distance to the opposite sign law), checks modulo three primes that the stated degree-21 polynomial annihilates the adjacency matrix and that every factor is needed, and prints the numerical eigenvalues with multiplicities (Remark 2.6 of PVG IX). | `comp480.txt` |
 
 `classify.py` provides an invariant and an isomorphism test. It is the same file as in `PVGnine_supplement/ten_sites_23/edgewalk2`.
 

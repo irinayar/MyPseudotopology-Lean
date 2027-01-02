@@ -1,0 +1,21 @@
+class 20 pairs of blocks meeting in 4 sites 1 triples by sizes of groups >1: {(): 112, (2,): 8} max H 0.1111 mean H 0.0074 bound 1.3208
+class 21 pairs of blocks meeting in 4 sites 1 triples by sizes of groups >1: {(): 112, (2,): 8} max H 0.1111 mean H 0.0074 bound 1.3208
+class 2 pairs of blocks meeting in 4 sites 5 triples by sizes of groups >1: {(): 80, (2,): 40} max H 0.1111 mean H 0.0370 bound 1.3208
+class 3 pairs of blocks meeting in 4 sites 5 triples by sizes of groups >1: {(): 80, (2,): 40} max H 0.1111 mean H 0.0370 bound 1.3208
+class 1 pairs of blocks meeting in 4 sites 5 triples by sizes of groups >1: {(): 80, (2,): 40} max H 0.1111 mean H 0.0370 bound 1.3208
+class 9 pairs of blocks meeting in 4 sites 2 triples by sizes of groups >1: {(): 105, (2,): 14, (2, 2): 1} max H 0.2222 mean H 0.0148 bound 1.3208
+class 13 pairs of blocks meeting in 4 sites 2 triples by sizes of groups >1: {(): 105, (2,): 14, (2, 2): 1} max H 0.2222 mean H 0.0148 bound 1.3208
+class 10 pairs of blocks meeting in 4 sites 0 triples by sizes of groups >1: {(): 120} max H 0.0000 mean H 0.0000 bound 1.3208
+class 19 pairs of blocks meeting in 4 sites 0 triples by sizes of groups >1: {(): 120} max H 0.0000 mean H 0.0000 bound 1.3208
+class 8 pairs of blocks meeting in 4 sites 1 triples by sizes of groups >1: {(): 112, (2,): 8} max H 0.1111 mean H 0.0074 bound 1.3208
+class 6 pairs of blocks meeting in 4 sites 3 triples by sizes of groups >1: {(): 99, (2,): 18, (2, 2): 3} max H 0.2222 mean H 0.0222 bound 1.3208
+class 4 pairs of blocks meeting in 4 sites 1 triples by sizes of groups >1: {(): 112, (2,): 8} max H 0.1111 mean H 0.0074 bound 1.3208
+class 5 pairs of blocks meeting in 4 sites 3 triples by sizes of groups >1: {(): 99, (2,): 18, (2, 2): 3} max H 0.2222 mean H 0.0222 bound 1.3208
+class 16 pairs of blocks meeting in 4 sites 3 triples by sizes of groups >1: {(): 99, (2,): 18, (2, 2): 3} max H 0.2222 mean H 0.0222 bound 1.3208
+class 18 pairs of blocks meeting in 4 sites 3 triples by sizes of groups >1: {(): 99, (2,): 18, (2, 2): 3} max H 0.2222 mean H 0.0222 bound 1.3208
+class 11 pairs of blocks meeting in 4 sites 1 triples by sizes of groups >1: {(): 112, (2,): 8} max H 0.1111 mean H 0.0074 bound 1.3208
+class 12 pairs of blocks meeting in 4 sites 1 triples by sizes of groups >1: {(): 112, (2,): 8} max H 0.1111 mean H 0.0074 bound 1.3208
+class 15 pairs of blocks meeting in 4 sites 5 triples by sizes of groups >1: {(): 90, (2,): 20, (2, 2): 10} max H 0.2222 mean H 0.0370 bound 1.3208
+class 14 pairs of blocks meeting in 4 sites 5 triples by sizes of groups >1: {(): 90, (2,): 20, (2, 2): 10} max H 0.2222 mean H 0.0370 bound 1.3208
+class 7 pairs of blocks meeting in 4 sites 1 triples by sizes of groups >1: {(): 112, (2,): 8} max H 0.1111 mean H 0.0074 bound 1.3208
+class 17 pairs of blocks meeting in 4 sites 9 triples by sizes of groups >1: {(): 84, (2, 2): 36} max H 0.2222 mean H 0.0667 bound 1.3208

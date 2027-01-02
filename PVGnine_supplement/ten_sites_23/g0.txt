@@ -1,0 +1,13 @@
+i 0 candidates 24 rank-2 triples 0 9 s
+i 20 candidates 1007 rank-2 triples 0 128 s
+i 40 candidates 1639 rank-2 triples 0 216 s
+i 60 candidates 2311 rank-2 triples 0 274 s
+i 80 candidates 2545 rank-2 triples 0 317 s
+i 100 candidates 2597 rank-2 triples 0 347 s
+i 120 candidates 2628 rank-2 triples 0 366 s
+i 140 candidates 2759 rank-2 triples 0 378 s
+i 160 candidates 2768 rank-2 triples 0 385 s
+i 180 candidates 2773 rank-2 triples 0 389 s
+i 200 candidates 2774 rank-2 triples 0 391 s
+i 220 candidates 2774 rank-2 triples 0 391 s
+vertex 0 rank<=4 five-sets 2774 rank-2 triples 0 with positive dependency 0 399 s

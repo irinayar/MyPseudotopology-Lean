@@ -1,0 +1,3 @@
+small positive circuits found by LP sampling: [(np.int64(14), np.int64(60), np.int64(134), np.int64(187)), (np.int64(62), np.int64(96), np.int64(137), np.int64(169))]
+4 21
+4 21

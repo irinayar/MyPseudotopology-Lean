@@ -1,0 +1,1 @@
+vertex 1 rank<=4 five-sets 39 rank-2 triples 0 with positive dependency 1 1 s

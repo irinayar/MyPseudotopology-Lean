@@ -1,0 +1,1 @@
+edges checked 61 from classes [6, 7, 8, 9, 10] all endpoints are 18-pattern vertex boundary laws; all midpoints have 22 patterns, rank 21 (edges)

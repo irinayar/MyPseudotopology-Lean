@@ -1,0 +1,7 @@
+round 1 class 6 candidates 50 positive fours 12
+round 1 class 7 candidates 12 positive fours 12
+round 1 class 8 candidates 10 positive fours 10
+round 1 class 9 candidates 9 positive fours 9
+round 1 class 10 candidates 18 positive fours 18
+round 1 classes now 11 unexpanded 0
+done: classes 11 all expanded

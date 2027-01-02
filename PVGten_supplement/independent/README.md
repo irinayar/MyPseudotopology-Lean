@@ -16,6 +16,7 @@ These programs were written separately from `../verify.py`. Each one takes only 
 | `law23.py` | The 23-pattern law alone: the same conditions, lexicographic indices, rank, the 23 x 23 minor with determinant 360, symmetries (Theorem 3.1(1) of PVG IX). | `law23.txt` |
 | `face.py` | The smallest face containing the laws with 21 and 23 patterns: union of 31 blocks, rank 29, its four vertices with 21, 22, 23 and 27 patterns (Remark 3.3 of PVG IX). | `face.txt` |
 | `few.py` | Checks in rational arithmetic the law with one block of probability 2/27 and the three-site laws for u = 0, 1/12, 1/6 (Proposition 3.4 of PVG IX), and goes through the 230300 sets of four orbits of the double five-cycle (Proposition 3.5(2)). | `few.txt` |
+| `cycles.py` | Exact form of the double five-cycle search: for all 230300 sets of four orbits the 45 pair equations have no solution, even with negative weights (det of N^T N in exact integers; 440 sets of rank 3/4 by exact ranks), and the bound 5/38 for an orbit of one three-cycle (Proposition 3.5(2) of PVG IX). | `cycles.txt` |
 
 `classify.py` provides an invariant and an isomorphism test. It is the same file as in `PVGnine_supplement/ten_sites_23/edgewalk2`.
 

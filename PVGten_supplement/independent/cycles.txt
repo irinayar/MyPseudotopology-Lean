@@ -1,0 +1,5 @@
+(a) orbits of size 5: 50  sets of four: 230300  sets with det(N^T N) = 0: 440
+(a) for these sets: (rank of the pair columns, rank with the right side) -> {(3, 4): 440} ; consistent systems: 0
+(b) block meeting the 3-cycle in 1 site(s): |v|^2 = 38/5  orbit mass at most 5/38
+(b) block meeting the 3-cycle in 2 site(s): |v|^2 = 38/5  orbit mass at most 5/38
+(b) moving mass 5/6 needs at least 7 orbits of size 3

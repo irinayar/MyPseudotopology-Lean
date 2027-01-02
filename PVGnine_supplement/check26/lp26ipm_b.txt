@@ -1,0 +1,4 @@
+eigenvalues of Q [ 0.   1.5 13.5]
+constant classes 10
+k 1 status 2 The problem is infeasible. (HiGHS Status 8: model_status is  119 s
+k 10 status 2 The problem is infeasible. (HiGHS Status 8: model_status is  213 s

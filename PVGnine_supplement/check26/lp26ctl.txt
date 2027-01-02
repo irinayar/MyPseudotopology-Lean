@@ -1,0 +1,5 @@
+eigenvalues of Q [ 0.   1.5 13.5]
+constant classes 10
+control without the (9+k) inequality: k 0 status 2 The problem is infeasible. (HiGHS Status 8: model_status is  104 s
+control without the (9+k) inequality: k 4 status 0 Optimization terminated successfully. (HiGHS Status 7: Optim 298 s
+control without the (9+k) inequality: k 10 status 2 The problem is infeasible. (HiGHS Status 8: model_status is  367 s

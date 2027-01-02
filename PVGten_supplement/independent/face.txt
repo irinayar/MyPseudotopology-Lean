@@ -1,0 +1,11 @@
+union 31  rank 29  face dimension 2
+vertices 4
+ patterns 21  least common denominator 54 R09  support 
+   numerators [3, 3, 3, 3, 3, 4, 2, 2, 2, 2, 3, 2, 2, 2, 2, 2, 2, 3, 3, 3, 3]
+ patterns 22  least common denominator 54   support [2, 6, 45, 52, 70, 76, 85, 99, 103, 104, 111, 149, 153, 154, 167, 168, 172, 175, 198, 200, 230, 248]
+   numerators [3, 3, 3, 3, 3, 1, 2, 2, 2, 2, 3, 2, 2, 2, 2, 2, 2, 3, 3, 3, 3, 3]
+ patterns 23  least common denominator 54 R07  support 
+   numerators [3, 3, 3, 3, 3, 1, 2, 2, 2, 2, 3, 2, 2, 2, 2, 2, 2, 2, 1, 3, 3, 3, 3]
+ patterns 27  least common denominator 54   support [2, 6, 21, 45, 52, 53, 70, 76, 85, 99, 103, 104, 111, 140, 147, 154, 155, 168, 169, 172, 173, 198, 200, 206, 230, 248, 249]
+   numerators [2, 3, 1, 2, 3, 1, 3, 2, 2, 2, 2, 2, 2, 1, 2, 2, 2, 2, 2, 2, 2, 2, 3, 1, 2, 3, 1]
+midpoint positive on all of the union: True

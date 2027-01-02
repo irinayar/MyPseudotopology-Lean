@@ -1,0 +1,6 @@
+R14: law True ; P(B) = 2/27 ; P(complement of B) = 0
+R13: u = 0  law True
+R13: u = 1/12  law True
+R13: u = 1/6  law True
+R10: orbits 52  fixed blocks 2  moving orbits 50
+R10: quadruples 230300  with a solution 0  with a positive solution 0

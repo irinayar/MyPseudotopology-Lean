@@ -1,0 +1,6 @@
+vert_2 index 1 outside 230 dim 23 zero images 0
+vert_2 index 2 outside 230 dim 23 zero images 0
+vert_2 index 3 outside 230 dim 23 zero images 0
+vert_2 index 7 outside 230 dim 23 zero images 0
+vert_2 index 8 outside 230 dim 23 zero images 0
+vert_2 index 9 outside 230 dim 23 zero images 0

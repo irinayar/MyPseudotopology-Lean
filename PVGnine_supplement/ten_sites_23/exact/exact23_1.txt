@@ -1,0 +1,25 @@
+support 1 outside 234 dim 27
+i 0 candidates 23 6 s
+i 10 candidates 432 50 s
+i 20 candidates 807 87 s
+i 30 candidates 1132 121 s
+i 40 candidates 1233 148 s
+i 50 candidates 2056 172 s
+i 60 candidates 2122 192 s
+i 70 candidates 2350 209 s
+i 80 candidates 2534 225 s
+i 90 candidates 2558 236 s
+i 100 candidates 2584 246 s
+i 110 candidates 2610 253 s
+i 120 candidates 2622 260 s
+i 130 candidates 2642 264 s
+i 140 candidates 2665 268 s
+i 150 candidates 2762 270 s
+i 160 candidates 2765 272 s
+i 170 candidates 2773 273 s
+i 180 candidates 2773 274 s
+i 190 candidates 2774 274 s
+i 200 candidates 2774 274 s
+i 210 candidates 2774 274 s
+i 220 candidates 2774 274 s
+support 1 filtered 2774 nullity counts {1: 2774} dependent fives 2774 positive fives 0 positive fours 10 289 s

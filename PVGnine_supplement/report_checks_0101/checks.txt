@@ -1,0 +1,15 @@
+OK   R03 source range R<8/5, exact range R<4, tie at R=4
+OK   R05 chi^2 96/256 pairs, 97/256 exact
+OK   R06 smallest atom 1/80, required a^2=5/2
+OK   R07 rates 3/4 and 1/2
+OK   R08 displayed frequency 1/4 for every r
+OK   R09 gains 3/2 and 7/4
+OK   R12 m=6: 8 equally likely outputs, cap 1/8
+OK   R13 m=4: both bounds 4/7 - eta/2
+OK   R14 collision floor 10201/176418
+OK   R15 orbits {6: 10, 3: 2, 2: 2}, pair probability 3/14
+OK   R16 masses 2/70, 36/70, 32/70; E(X.v)^2=64/7
+OK   R17 Gram eigenvalues 12 (1), 6 (5), 2 (9)
+OK   R19 class mass 1/10
+OK   011954 R17 determinant -7, witness value -7, sign tests pass
+OK   011954 R18 caps 18/119 (four) and 3/17 (pairs)

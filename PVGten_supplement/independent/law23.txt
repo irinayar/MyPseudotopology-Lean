@@ -1,0 +1,6 @@
+lexicographic indices [2, 6, 45, 52, 70, 76, 85, 99, 103, 104, 111, 147, 154, 155, 168, 169, 172, 173, 175, 198, 200, 230, 248]
+23 patterns, positive weights summing to 1, site and pair conditions hold exactly
+rank of the 45 x 23 pair-incidence matrix: 23
+determinant of the stated 23 rows: 360
+site permutations preserving the law: 2  labelled copies: 1814400
+complement support has 23 patterns

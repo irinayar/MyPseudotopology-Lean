@@ -1,0 +1,7 @@
+R07 : patterns 23  pair rank 23  vertex True  symmetries 2  maps to the complement 2  labelled copies 1814400
+R09 : patterns 21  pair rank 21  vertex True  symmetries 10  maps to the complement 10  labelled copies 362880
+R08 end A : patterns 18  pair rank 18  vertex True  symmetries 2  maps to the complement 2  labelled copies 1814400
+R08 end B : patterns 22  pair rank 22  vertex True  symmetries 2  maps to the complement 2  labelled copies 1814400
+R08 union 23 rank 22 ; the midpoint has 23 patterns
+end A weights all 1/18: True
+end A: triple histogram [2, 58, 58, 2]  distinct symmetric differences 132  (class 21 has [2,58,58,2], 132 and 2 symmetries; class 20 has 4)

@@ -18,3 +18,5 @@ The last inequality: for a used x in H the off-diagonal row sum of W(x,y) = ((x.
 | `lp26ctl.py 0 4 10` (control: the same without the inequality for H) | `lp26ctl.txt` | k = 0 and 10 infeasible, k = 4 feasible |
 
 The linear relaxation (n_x between 0 and 1) is infeasible for every k = 0, ..., 10, so there is no such law, if the floating-point solver is right. The control shows that the programs are not infeasible for a trivial reason: the inequality for H is needed for k = 4. Python 3.13, numpy 2.5.5, scipy (HiGHS), OPENBLAS_NUM_THREADS=1 or 2; about 2 minutes for each k.
+
+Correction (2027-01-01): an unused line of `lp26.py` built two dense 24310 x 24310 zero matrices (about 4.7 GB each) and was immediately overwritten. It has been removed; it had no effect on the results, but it could exhaust the memory of a smaller machine.

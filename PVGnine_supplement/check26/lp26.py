@@ -19,7 +19,6 @@ const=np.array([np.all(x.reshape(6,3)==x.reshape(6,3)[:,:1]) for x in X]); H=np.
 # variables: q (m), nvar (m)
 Aeq=np.vstack([np.hstack([F,np.zeros_like(F)]), np.hstack([np.zeros_like(F),F]), np.r_[np.zeros(m),np.ones(m)][None,:]])
 beq=np.r_[Q[iu],C[iu],26]
-Aub=np.hstack([np.eye(m)*0,np.eye(m)*0])  # placeholder not used
 from scipy.sparse import diags
 Aub=hstack([identity(m),-diags(u)]).tocsr()   # q - u n <= 0
 bub=np.zeros(m)

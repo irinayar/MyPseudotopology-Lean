@@ -1,0 +1,7 @@
+support 0 candidates 50 positive fours 12
+support 1 candidates 10 positive fours 10
+support 2 candidates 10 positive fours 10
+support 3 candidates 12 positive fours 12
+support 4 candidates 11 positive fours 11
+support 5 candidates 14 positive fours 14
+endpoints 69 distinct labelled 69 sizes [18]

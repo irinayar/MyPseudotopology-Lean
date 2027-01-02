@@ -1,0 +1,10 @@
+T1 = rep 1: True  T4 = rep 4: True
+19 representatives: pair counts 4, pairwise inequivalent
+h = [16, 16, 16, 1, 2, 6, 8, 1, 1, 9, 2, 2, 1, 8, 8, 2, 72, 6, 9]
+d = [12, 12, 12, 10, 12, 12, 10, 10, 11, 9, 10, 10, 11, 14, 14, 12, 18, 12, 9]
+every neighbour matches a representative
+orbit graph components (1-based): [[1, 2, 3], [4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19]]
+labelled supports 25880400  edges 140162400
+part [1, 2, 3] |K| = 320  components 11340  size 60  edges 360
+part [4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19] |K| = 3628800  components 1  size 25200000  edges 136080000
+direct BFS of the small component: vertices 60  edges 360

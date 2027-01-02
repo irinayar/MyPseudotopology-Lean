@@ -1,0 +1,20 @@
+# PVG IX: a second computation for Theorem 1.1, and Theorem 2.1
+
+These programs were written separately from `../verify.py`. Each one takes only its own files in this folder as input. Run each with `python -I <program>`; Python 3 and SymPy are needed, and all21.py also needs NumPy.
+
+| program | what it does | output |
+|---|---|---|
+| `xch.py` | Rebuilds the 19 classes (the 17 of PVG VIII in `classes_out.json`, plus the complements of classes 6 and 10). It checks the pair counts and that the classes are inequivalent, and computes symmetries, exchanges of four blocks and the classes of all neighbours. It also builds the orbit graph, the groups K (with SymPy) and a direct labelled BFS of a small component. | `xch.txt` |
+| `signs.py` | Finds the class of the complement of each of the 19 classes. | `signs.txt` |
+| `all21.py` | The program `small_designs.py` of PVG VIII with two added lines, which write the 21 laws with 18 patterns to `all21.json`. | `all21.txt`, `all21.json` |
+| `all21xch.py` | Matches the 21 laws with the 19 classes and finds the two laws outside the family. For those two it gives symmetries, exchanges, neighbour classes and complements. | `all21xch.txt` |
+| `part3.py` | Computes the group K for the part {20, 21}, with the number and size of the labelled components and a direct BFS. It also counts all labelled laws with 18 patterns. | `part3.txt` |
+
+`classify.py` provides an invariant and an isomorphism test. It is the same file as in `PVGnine_supplement/ten_sites_23/edgewalk2`.
+
+Results:
+- |K| = 320, 10! and 640;
+- 11340 components of size 60, one of size 25200000, and 5670 of size 480;
+- 28602000 labelled laws in all.
+
+All programs were run a second time inside this folder and gave the same output. Timing lines in `all21.txt` differ between runs.

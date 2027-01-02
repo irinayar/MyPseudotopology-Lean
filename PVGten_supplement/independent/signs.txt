@@ -1,0 +1,2 @@
+complement of class i (1-based) is class [3, 2, 1, 8, 16, 18, 7, 4, 13, 19, 12, 11, 9, 15, 14, 5, 17, 6, 10]
+closed under the change of all signs: True

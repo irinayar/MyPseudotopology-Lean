@@ -1,0 +1,17 @@
+8 sites, product of the first two 4 : 66 sets 2802 nodes
+8 sites, product of the first two -8 : 174 sets 3819 nodes
+  sums of the columns: Counter({(7, 7, 7, 7, 7, 7, 7, 7): 240})
+8 sites: 240 sets; up to permutations of the sites: 4 ; symmetries: [12, 21, 48, 1344] ; seconds 1
+8 sites, check: 6150 sets in all; 7 * 6150 = 43050 = 560 * 66 + 35 * 174 = 43050
+10 sites: 522630 nodes
+10 sites: sets of 18 classes with the two given ones: 7524
+orbits of the permutations that preserve the two given classes: 9 14 s
+up to permutations: 5 symmetries [6, 9, 16, 64, 144] 18 s
+10 sites, check: 1316700 sets of classes in all; 9 * 1316700 = 11850300 = 1575 * 7524 = 11850300
+class set with 64 symmetries: 60 fair choices of signs, 5 up to permutations, symmetries [2, 4, 16, 16, 16]  21 s
+class set with 9 symmetries: 20 fair choices of signs, 4 up to permutations, symmetries [1, 1, 9, 9]  22 s
+class set with 6 symmetries: 20 fair choices of signs, 6 up to permutations, symmetries [1, 1, 2, 2, 6, 6]  23 s
+class set with 16 symmetries: 20 fair choices of signs, 4 up to permutations, symmetries [2, 2, 8, 8]  23 s
+class set with 144 symmetries: 20 fair choices of signs, 2 up to permutations, symmetries [8, 72]  24 s
+laws with 18 patterns on 10 sites: 21
+written all21.json 21

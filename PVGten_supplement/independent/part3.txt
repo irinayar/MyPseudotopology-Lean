@@ -1,0 +1,5 @@
+h = [4, 2]  d = [8, 8]
+|K| = 640  components 5670  size 480  edges 1920
+orbit lengths of K on the sites: [10]  transitive: True
+direct BFS: vertices 480  edges 1920
+labelled laws with 18 patterns: 28602000  check from the class sets: 28602000

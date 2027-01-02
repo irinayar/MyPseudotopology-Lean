@@ -9,6 +9,7 @@ These programs were written separately from `../verify.py`. Each one takes only 
 | `all21.py` | The program `small_designs.py` of PVG VIII with two added lines, which write the 21 laws with 18 patterns to `all21.json`. | `all21.txt`, `all21.json` |
 | `all21xch.py` | Matches the 21 laws with the 19 classes and finds the two laws outside the family. For those two it gives symmetries, exchanges, neighbour classes and complements. | `all21xch.txt` |
 | `part3.py` | Computes the group K for the part {20, 21}, with the number and size of the labelled components and a direct BFS. It also counts all labelled laws with 18 patterns. | `part3.txt` |
+| `triples.py` | For the 21 laws in `all21.json` (blocks as bitmasks), counts the triples of sites by the number of blocks containing them, checks a0+a3 = sum over block pairs of binom(|B∩C|,3) - 60, and counts the distinct symmetric differences (Remark 2.4 of PVG IX). | `triples.txt` |
 
 `classify.py` provides an invariant and an isomorphism test. It is the same file as in `PVGnine_supplement/ten_sites_23/edgewalk2`.
 
